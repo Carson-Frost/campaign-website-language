@@ -1,5 +1,7 @@
 # Campaign website language
 
+https://carson-frost.github.io/campaign-website-language/
+
 Which words and phrases U.S. House and Senate general-election candidates used on their campaign
 websites in 2020, 2022, 2024 and 2026, compared between Democratic and Republican candidates.
 
