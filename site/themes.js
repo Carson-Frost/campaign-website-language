@@ -51,13 +51,8 @@ function panel(terms, p, W, H, labelW) {
   const X = i => m.l + inset + i * (pw - inset * 2) / (YEARS.length - 1);
   const base = m.t + ph;
   const Y = v => base - v * ph;
-  const id = "th" + Math.random().toString(36).slice(2, 7);
   const series = seriesFor(terms, p);
-  let s = `<svg class="tchart ${p}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(PNAME[p])} candidates: share using each term, by cycle">
-    <defs><pattern id="${id}" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-1 9 L9 -1 M-1 1 L1 -1 M7 9 L9 7" stroke="#B3BAC2" stroke-width="1" fill="none"/></pattern></defs>`;
-  /* The 2026 region, which the study has not finished collecting. */
-  const hx = (X(2) + X(3)) / 2;
-  s += `<rect x="${hx.toFixed(1)}" y="${m.t}" width="${(m.l + pw - hx).toFixed(1)}" height="${ph}" fill="url(#${id})"/>`;
+  let s = `<svg class="tchart ${p}" viewBox="0 0 ${W} ${H}" width="${W}" height="${H}" role="img" aria-label="${esc(PNAME[p])} candidates: share using each term, by cycle">`;
   /* The scale: a line at the half, the baseline at its zero. */
   s += `<line class="tgrid" x1="${m.l}" x2="${(m.l + pw).toFixed(1)}" y1="${Y(0.5).toFixed(1)}" y2="${Y(0.5).toFixed(1)}"/>`;
   s += `<line class="tbase" x1="${m.l}" x2="${(m.l + pw).toFixed(1)}" y1="${base + 0.5}" y2="${base + 0.5}"/>`;
