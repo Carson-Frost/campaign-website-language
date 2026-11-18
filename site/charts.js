@@ -62,17 +62,12 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
   // every chart on the page is on one scale, which reaches the highest share drawn, and the baseline is its zero
   const top = range ? 1 : INS.scaleTop();
   const Y = v => base - (v / top) * ph;
-  const id = "h" + Math.random().toString(36).slice(2, 7);
   const r = mini ? 4.5 : 6.5, sw = mini ? 3.2 : 4.4;
   const T = INS.TARGET / 2;
   const ZY = 10;   // the scale's zero is named just under the baseline, out of the row a value at zero is set in
   // a value is 16 px where the cycles are 56 px apart or more, and 13 px where they are closer
   const fs = mini || small || (pw - inset * 2) / 3 < 56 ? 13 : 16;
-  let s = `<svg class="linechart${mini ? " mini" : ""}${!mini && fs === 13 ? " sm" : ""}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(INS.dn(ti))}: share of analyzed candidates by party and cycle">
-    <defs><pattern id="${id}" width="8" height="8" patternUnits="userSpaceOnUse"><path d="M-1 9 L9 -1 M-1 1 L1 -1 M7 9 L9 7" stroke="#B3BAC2" stroke-width="1" fill="none"/></pattern></defs>`;
-  // the 2026 region
-  const hx = (X(2) + X(3)) / 2;
-  s += `<rect x="${hx.toFixed(1)}" y="${m.t}" width="${(m.l + pw - hx).toFixed(1)}" height="${ph}" fill="url(#${id})"/>`;
+  let s = `<svg class="linechart${mini ? " mini" : ""}${!mini && fs === 13 ? " sm" : ""}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(INS.dn(ti))}: share of analyzed candidates by party and cycle">`;
   // baseline with a tick and a label at each cycle, the date 2026 runs through under its label, and the scale's two ends
   s += `<line x1="${m.l}" x2="${m.l + pw}" y1="${base + 0.5}" y2="${base + 0.5}" stroke="#7B848E" stroke-width="1"/>`;
   s += `<text class="ax" x="${m.l - 8}" y="${(Y(top) + 4.5).toFixed(1)}" text-anchor="end">${Math.round(top * 100)}%</text><text class="ax" x="${m.l - 8}" y="${(base + ZY).toFixed(1)}" text-anchor="end">0%</text>`;
