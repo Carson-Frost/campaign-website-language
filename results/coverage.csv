@@ -23,11 +23,11 @@ year,office,party_group,candidates,website_known,any_text,min_words_met,excluded
 2024,Senate,Independent,10,8,5,5,0,5
 2024,Senate,Republican,33,33,27,26,0,26
 2024,Senate,Third party,41,34,22,21,0,21
-2026,House,Democratic,445,442,345,338,2,336
-2026,House,Independent,112,78,47,41,0,41
-2026,House,Republican,428,417,296,284,1,283
-2026,House,Third party,167,98,55,53,0,53
-2026,Senate,Democratic,31,31,24,24,0,24
-2026,Senate,Independent,26,19,12,12,0,12
+2026,House,Democratic,445,442,368,359,1,358
+2026,House,Independent,112,78,56,50,0,50
+2026,House,Republican,428,417,307,297,2,295
+2026,House,Third party,167,98,62,60,0,60
+2026,Senate,Democratic,31,31,27,26,0,26
+2026,Senate,Independent,26,19,13,13,0,13
 2026,Senate,Republican,37,36,26,26,0,26
-2026,Senate,Third party,34,22,16,16,0,16
+2026,Senate,Third party,34,22,18,17,0,17
