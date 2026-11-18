@@ -319,7 +319,7 @@ def selection(meta, analyzed):
         seat = [float(p) for _, _, p in items if p]
         mean = lambda xs: round(sum(xs) / len(xs), 3) if xs else ""
         out.append([y, g, a, len(items), mean([int(r["incumbent"]) for r, _, _ in items]), len(x),
-                    mean([int(v["won"]) for v in x]), mean([float(v["vote_share"]) for v in x]),
+                    mean([int(v["won"]) for v in x if v["won"] != ""]), mean([float(v["vote_share"]) for v in x]),
                     mean([close(p) for p in part]), mean([abs(p - 0.5) for p in part]),
                     len(seat), mean([close(p) for p in seat]), mean([abs(p - 0.5) for p in seat])])
     return out

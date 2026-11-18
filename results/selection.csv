@@ -11,7 +11,7 @@ year,party_group,group,candidates,incumbent_share,with_results,won_share,mean_vo
 2024,Democratic,not analyzed,137,0.343,136,0.375,0.449,0.055,0.16,84,0.107,0.144
 2024,Republican,analyzed,335,0.478,330,0.548,0.519,0.174,0.13,205,0.263,0.112
 2024,Republican,not analyzed,123,0.358,123,0.415,0.465,0.172,0.144,80,0.225,0.134
-2026,Democratic,analyzed,384,0.427,0,,,,,384,0.201,0.121
-2026,Democratic,not analyzed,92,0.261,0,,,,,92,0.098,0.146
-2026,Republican,analyzed,321,0.464,0,,,,,321,0.209,0.115
-2026,Republican,not analyzed,144,0.278,0,,,,,144,0.125,0.132
+2026,Democratic,analyzed,384,0.427,379,0.631,0.564,0.282,0.126,384,0.201,0.121
+2026,Democratic,not analyzed,92,0.261,87,0.435,0.525,0.302,0.131,92,0.098,0.146
+2026,Republican,analyzed,321,0.464,306,0.465,0.452,0.304,0.117,321,0.209,0.115
+2026,Republican,not analyzed,144,0.278,139,0.297,0.38,0.246,0.148,144,0.125,0.132

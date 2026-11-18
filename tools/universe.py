@@ -14,8 +14,8 @@ BP = "https://ballotpedia.org/"
 LI = re.compile(r'<li><a href="(https://ballotpedia\.org/[^"]+)">([^<]+)</a>(.*?)</li>', re.S)
 
 
-def page(title):
-    return fetch(BP + urllib.parse.quote(title.replace(" ", "_"), safe="_,()'%"), "bp", delay=6.0)
+def page(title, kind="bp"):
+    return fetch(BP + urllib.parse.quote(title.replace(" ", "_"), safe="_,()'%"), kind, delay=6.0)
 
 
 def list_after(section, label):
