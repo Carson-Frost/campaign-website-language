@@ -30,10 +30,10 @@ CRAWLS = {
     2020: ["CC-MAIN-2020-40", "CC-MAIN-2020-45"],
     2022: ["CC-MAIN-2022-40"],
     2024: ["CC-MAIN-2024-38", "CC-MAIN-2024-42", "CC-MAIN-2024-46"],
-    2026: ["CC-MAIN-2026-39"],
+    2026: ["CC-MAIN-2026-39", "CC-MAIN-2026-43"],
 }
 # Every crawl with captures between January 1 of the election year and election day
-# (index.commoncrawl.org/collinfo.json, 2026-10-09), used for the 120-day and election-year windows.
+# (index.commoncrawl.org/collinfo.json, 2026-11-17), used for the 120-day and election-year windows.
 YEAR_CRAWLS = {
     2020: ["CC-MAIN-2020-05", "CC-MAIN-2020-10", "CC-MAIN-2020-16", "CC-MAIN-2020-24", "CC-MAIN-2020-29",
            "CC-MAIN-2020-34", "CC-MAIN-2020-40", "CC-MAIN-2020-45"],
@@ -41,7 +41,8 @@ YEAR_CRAWLS = {
     2024: ["CC-MAIN-2024-10", "CC-MAIN-2024-18", "CC-MAIN-2024-22", "CC-MAIN-2024-26", "CC-MAIN-2024-30",
            "CC-MAIN-2024-33", "CC-MAIN-2024-38", "CC-MAIN-2024-42", "CC-MAIN-2024-46"],
     2026: ["CC-MAIN-2026-04", "CC-MAIN-2026-08", "CC-MAIN-2026-12", "CC-MAIN-2026-17", "CC-MAIN-2026-21",
-           "CC-MAIN-2026-25", "CC-MAIN-2026-30", "CC-MAIN-2026-34", "CC-MAIN-2026-39"],
+           "CC-MAIN-2026-25", "CC-MAIN-2026-30", "CC-MAIN-2026-34", "CC-MAIN-2026-39",
+           "CC-MAIN-2026-43"],
 }
 WINDOWS = ("60", "120", "year")
 S = requests.Session()

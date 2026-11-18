@@ -1,17 +1,17 @@
 {
  "live_2026_analyzed": 1025,
  "candidate_years_in_list": 4889,
- "with_text": 3220,
- "min_words_met": 3122,
+ "with_text": 3276,
+ "min_words_met": 3176,
  "excluded_not_campaign": 20,
- "analyzed": 3102,
- "panel_candidates": 578,
- "panel_candidate_years": 1587,
+ "analyzed": 3156,
+ "panel_candidates": 580,
+ "panel_candidate_years": 1593,
  "min_words": 100,
  "source_counts": {
-  "cc": 3100,
+  "cc": 3154,
   "archived+cc": 1,
   "archived": 1
  },
- "median_words": 1306
+ "median_words": 1325
 }

@@ -45,8 +45,8 @@ rows removed.
 ## The data
 
 Of 3,712 Democratic and Republican general-election candidate-years, 3,616 have a usable campaign
-website, 2,773 yielded some saved text, and 2,701 yielded at least 100 words of campaign text from the
-election year. 19 were excluded as not campaign content, leaving **2,682 analyzed**. The 843
+website, 2,810 yielded some saved text, and 2,737 yielded at least 100 words of campaign text from the
+election year. 19 were excluded as not campaign content, leaving **2,718 analyzed**. The 806
 candidate-years with a website and no saved text are the largest gap: no archive saved a usable copy
 inside the window.
 
@@ -57,10 +57,10 @@ Coverage of analyzed candidates, as a share of those on the ballot:
 | 2020 | 370 of 482 (77%) | 353 of 462 (76%) |
 | 2022 | 317 of 454 (70%) | 322 of 462 (70%) |
 | 2024 | 316 of 453 (70%) | 335 of 458 (73%) |
-| 2026 | 360 of 476 (76%) | 309 of 465 (66%) |
+| 2026 | 384 of 476 (81%) | 321 of 465 (69%) |
 
-2026 is a mid-campaign snapshot from crawls of January to September 2026 and will change when the
-final capture is analyzed.
+2026 runs from crawls of January 1 to October 18, 2026, the latest Common Crawl release inside the
+window as of November 17, 2026.
 
 ## How the data was collected
 
