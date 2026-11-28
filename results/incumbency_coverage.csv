@@ -1,0 +1,9 @@
+year,party_group,analyzed,incumbents,non_incumbents,challengers,with_seat_presidential,close_seat,safe_seat_own_party,safe_seat_other_party,with_race_result,close_race
+2020,Democratic,370,180,190,123,42,14,9,19,348,82
+2020,Republican,353,150,203,128,45,14,21,10,343,69
+2022,Democratic,317,147,170,82,317,69,152,96,303,69
+2022,Republican,322,149,173,103,322,62,145,115,305,57
+2024,Democratic,316,150,166,93,201,63,76,62,297,67
+2024,Republican,335,160,175,101,205,54,88,63,311,54
+2026,Democratic,384,164,220,117,384,77,140,167,348,98
+2026,Republican,321,149,172,95,321,67,175,79,296,90
