@@ -1,6 +1,6 @@
 # Tables
 
-A reference for the result tables in `results/`. `results/` holds 25 files in all; the 11 described here are the ones the study's results rest on.
+A reference for the result tables in `results/`. `results/` holds 28 files in all; the 14 described here are the ones the study's results rest on.
 
 Each file is a CSV, a plain-text table that opens in a spreadsheet. They hold counts, shares, gaps, p-values and words per site, never a site's full text, and cover Democratic and Republican candidates only. Rows for 2026 will change until election day. Every column name is written as it appears in the file and is explained under [Column names](#column-names).
 
@@ -71,6 +71,24 @@ Columns: `year, kind, favors, rank, term, welch_t, dem_mean_per_10k, rep_mean_pe
 Hand-coded matches used as intended, by term.
 
 Columns: `term, sample, coded, intended, precision, wilson_low, wilson_high`
+
+### incumbency_coverage.csv
+
+Analyzed candidates by year and party, with how many are incumbents and how many have each measure of how close the seat was.
+
+Columns: `year, party_group, analyzed, incumbents, non_incumbents, challengers, with_seat_presidential, close_seat, safe_seat_own_party, safe_seat_other_party, with_race_result, close_race`
+
+### incumbency_terms.csv
+
+Each term's use by incumbents against non-incumbents, and in close against safe seats and races, within each party and year, with intervals and adjusted p-values.
+
+Columns: `list, family, status, theme, term, hidden_on_site, year, party_group, comparison, group_a, a_using, a_analyzed, a_share, group_b, b_using, b_analyzed, b_share, difference_a_minus_b, difference_low, difference_high, fisher_p, q_benjamini_hochberg, q_benjamini_yekutieli`
+
+### incumbency_hypotheses.csv
+
+Each test of hypotheses H4, H5 and H6 of the analysis plan, with its result.
+
+Columns: `hypothesis, part, years, status, test, group_a, a_n, a_using, a_mean, group_b, b_n, b_using, b_mean, statistic_a_minus_b, p, predicted_sign, direction_as_predicted, supported_at_0.05`
 
 ## Column names
 
@@ -215,3 +233,47 @@ The average number of times a term or phrase appears per 10,000 words or phrases
 ### coded, intended, precision
 
 The matches coded by hand, how many were used as intended, and the second divided by the first.
+
+### challengers
+
+Non-incumbents running in a race where an incumbent also runs. The rest of the non-incumbents ran for open seats.
+
+### close_seat, safe_seat_own_party, safe_seat_other_party
+
+A seat is close when the Democratic share of the two-party presidential vote in it is from 45 to under 55 percent. Otherwise it is safe, either for the candidate's own party or for the other party.
+
+### with_race_result, close_race
+
+Candidates whose race has a two-party result (uncalled and uncontested races have none), and how many of those races fell from 45 to under 55 percent Democratic.
+
+### list, hidden_on_site
+
+The term list a row belongs to: the 57 terms fixed in the analysis plan, or the current list the site uses. hidden_on_site is 1 for a term the site does not show.
+
+### status
+
+Confirmatory for a test the analysis plan fixed with its direction before the result was seen, and exploratory for every other test.
+
+### comparison, group_a, group_b
+
+What is compared, and the two groups: incumbents against non-incumbents, close against safe seats (by the presidential vote), or close against safe races (by the race's own result).
+
+### a_using, a_analyzed, a_share, b_using, b_analyzed, b_share
+
+For each group, how many candidates used the term, how many were analyzed, and the share.
+
+### difference_a_minus_b, difference_low, difference_high
+
+Group a's share minus group b's, with its 95% Newcombe Interval.
+
+### hypothesis, part, years, test
+
+The hypothesis of the analysis plan, which part of it a row tests, the years pooled in the test, and the test used.
+
+### a_n, a_mean, b_n, b_mean, statistic_a_minus_b
+
+For each group, its number of candidates and its mean: the share using the term for a Fisher test, and the mean number of terms used for a permutation test. The statistic is the share difference for a Fisher test, and for a permutation test the difference in means within each site-length tercile, averaged with equal weights across the three terciles.
+
+### p, predicted_sign, direction_as_predicted, supported_at_0.05
+
+The two-sided p-value, the sign the plan predicts for the statistic, whether the observed sign matches it, and whether it matches with p below 0.05.
