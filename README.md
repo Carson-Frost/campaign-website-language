@@ -84,6 +84,7 @@ cheap and every collector resumes where it stopped. `artifacts/` is not in Git. 
 | Spanish paragraph rule checked against langid.py | `check_language.py` |
 | Intervals, gap tests, adjusted p-values and bounds | `inference.py` |
 | Stable and changing words | `questions.py` |
+| Incumbency and closeness of the seat | `incumbency.py` |
 | Shares under the three collection windows | `windows.py` |
 
 Page text extraction is serial, because trafilatura shares one parser across threads, and repeated
@@ -100,13 +101,14 @@ sites and Ballotpedia change.
 From `tools/`:
 
 ```text
-python -m unittest test_terms test_pipeline test_inference test_questions
+python -m unittest test_terms test_pipeline test_inference test_questions test_incumbency
 ```
 
 `test_terms` checks the 57 patterns against every hand-coded match. `test_pipeline` checks party
 grouping, website handling, page choice, screening and exclusion rules, and share counting.
 `test_inference` checks intervals, the exact test, adjusted p-values and bounds against published or
-hand-worked values. None needs collected data.
+hand-worked values. `test_incumbency` checks seat classes, site-length terciles, the stratified
+difference, the permutation test and the per-term test on made-up candidates. None needs collected data.
 
 The term list is `tools/terms.py`. It was fixed before any results were examined, and six patterns
 were narrowed after the precision check.
