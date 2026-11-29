@@ -1,12 +1,17 @@
 """The context rules' effect on every term, and their hand-coded validation (context.py).
 
-  python context_check.py change   # results/term_context_change.csv and results/context_sample.csv
+  python context_check.py change   # results/term_context_change.csv
+  python context_check.py sample   # the same, and draws results/context_sample.csv again (round 2's draw)
+  python context_check.py stays    # results/context_stays_sample.csv, the check of the STAYS ruling
   python context_check.py score    # results/context_validation.csv, from results/context_coded.csv
 
 change: for every term, year and party, the candidates whose full text matches the term (the rate before
-the rules), those whose language counts it (after), and how many of the difference the endorsement
-rule and the proper-name rule each removed. A candidate whose matches the endorsement rule removes and
-whose remaining matches all sit inside names counts once, under "endorsement".
+the rules), those whose language counts it (after), and how many of the difference the endorsement rule,
+the proper-name rule and the boilerplate rule each removed. A candidate whose matches several rules remove
+counts once, under the first of endorsement, boilerplate and name.
+
+The round 2 sample was drawn and coded before two later rulings (STAYS and boilerplate, context.py), so it
+is kept as drawn: those rulings have their own checks (stays, and the change table's boilerplate column).
 
 The validation sample covers every term whose pooled share moves by at least CHANGED points in either
 party. For each, up to N candidate-years with a removed match and up to N with a kept match, each shown
@@ -71,10 +76,13 @@ def kinds(p, site):
     for m in p.finditer(site.endorsements):
         removed.append(("endorsement", located(site.endorsement_pages, site.endorsements, m),
                         *snippet(site.endorsements, m)))
+    for m in p.finditer(getattr(site, "boilerplate", "")):
+        removed.append(("boilerplate", located(site.boilerplate_pages, site.boilerplate, m),
+                        *snippet(site.boilerplate, m)))
     return kept, removed
 
 
-def change():
+def change(draw=False):
     meta, texts, _, _, _, _, analyzed = analyzed_texts()
     pats = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in TERMS if th != "Endorsements"]
     keep = defaultdict(list)
@@ -96,6 +104,8 @@ def change():
                 keep[lab].append((k, kept))
             elif any(x[0] == "endorsement" for x in removed):
                 c["endorsement"] += 1
+            elif any(x[0] == "boilerplate" for x in removed):
+                c["boilerplate"] += 1
             else:
                 c["name"] += 1
             if removed:
@@ -104,12 +114,15 @@ def change():
         w = csv.writer(f)
         w.writerow(["term", "year", "party_group", "candidates_analyzed", "using_before", "using_after",
                     "share_before", "share_after", "change_points", "removed_by_endorsement_rule",
-                    "removed_by_name_rule"])
+                    "removed_by_name_rule", "removed_by_boilerplate_rule"])
         for _, lab, _ in pats:
             for (y, g), n in sorted(cells.items()):
                 c = rows[(lab, y, g)]
                 w.writerow([lab, y, g, n, c["before"], c["after"], round(c["before"] / n, 4), round(c["after"] / n, 4),
-                            round(100 * (c["after"] - c["before"]) / n, 2), c["endorsement"], c["name"]])
+                            round(100 * (c["after"] - c["before"]) / n, 2), c["endorsement"], c["name"],
+                            c["boilerplate"]])
+    if not draw:
+        return  # the validation sample stays the one round 2 coded; "sample" draws it again
     # Terms the rules move: pooled over years, by party.
     pooled = defaultdict(Counter)
     for (lab, y, g), c in rows.items():
@@ -141,6 +154,49 @@ def change():
         w.writerow(["id", "term", "page", "before", "match", "after"])
         w.writerows([i, row[0], row[6], row[7], row[8], row[9]] for i, row in enumerate(sample, 1))
     print(f"{len(moved)} terms moved by at least {CHANGED:.0%}; {len(sample)} sampled matches")
+
+
+STAYS_N = 300
+STAYS = RESULTS / "context_stays_sample.csv"
+
+
+def stays():
+    """A sample of the matches the STAYS ruling returned to term counts (context.split_page): term matches
+    inside a sentence of more than 12 words that reports an endorsement or rating, outside an endorsements
+    page. Up to STAYS_N, one per candidate-year and term, drawn reproducibly; coded blind like the main sample."""
+    meta, texts, _, _, _, _, analyzed = analyzed_texts()
+    pats = [(lab, re.compile(rx, re.I)) for th, lab, rx in TERMS if th != "Endorsements"]
+    pool = []
+    for k in sorted(analyzed):
+        for url, para in texts[k].language_pages:
+            for s in context.SENTENCE.split(para):
+                if not context.is_endorsement(s) or len(s.split()) <= context.LIST_LINE_WORDS:
+                    continue
+                at = para.find(s)
+                for lab, p in pats:
+                    ms = context.matches(p, s)
+                    if ms:
+                        m = re.compile(re.escape(ms[0].group(0))).search(para, at)
+                        pool.append((lab, k, url, *snippet(para, m)))
+    seen, unique = set(), []
+    for row in pool:
+        if (row[0], row[1]) not in seen:
+            seen.add((row[0], row[1]))
+            unique.append(row)
+    rng = random.Random("context stays")
+    sample = rng.sample(unique, min(STAYS_N, len(unique)))
+    with open(STAYS, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "term", "year", "party_group", "cand_key", "page", "before", "match", "after"])
+        w.writerows([f"s{i}", lab, k[0], meta[k]["party_group"], k[1], url, b, hit, a]
+                    for i, (lab, k, url, b, hit, a) in enumerate(sample, 1))
+    blind = ART / "context-coding" / "stays" / "blind.csv"
+    blind.parent.mkdir(parents=True, exist_ok=True)
+    with open(blind, "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(["id", "term", "page", "before", "match", "after"])
+        w.writerows([f"s{i}", lab, url, b, hit, a] for i, (lab, k, url, b, hit, a) in enumerate(sample, 1))
+    print(f"{len(unique)} term matches in full endorsement sentences; {len(sample)} sampled")
 
 
 def score():
@@ -193,4 +249,4 @@ def score():
 
 
 if __name__ == "__main__":
-    {"change": change, "score": score}[sys.argv[1]]()
+    {"change": change, "sample": lambda: change(draw=True), "score": score, "stays": stays}[sys.argv[1]]()

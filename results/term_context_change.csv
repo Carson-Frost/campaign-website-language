@@ -1,1489 +1,1489 @@
-term,year,party_group,candidates_analyzed,using_before,using_after,share_before,share_after,change_points,removed_by_endorsement_rule,removed_by_name_rule
-working people,2020,Democratic,370,57,49,0.1541,0.1324,-2.16,8,0
-working people,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-working people,2020,Republican,353,14,12,0.0397,0.034,-0.57,2,0
-working people,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0
-working people,2022,Democratic,317,44,39,0.1388,0.123,-1.58,5,0
-working people,2022,Independent,28,2,1,0.0714,0.0357,-3.57,1,0
-working people,2022,Republican,322,15,13,0.0466,0.0404,-0.62,2,0
-working people,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-working people,2024,Democratic,316,40,36,0.1266,0.1139,-1.27,4,0
-working people,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-working people,2024,Republican,335,17,17,0.0507,0.0507,0.0,0,0
-working people,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-working people,2026,Democratic,384,104,99,0.2708,0.2578,-1.3,5,0
-working people,2026,Independent,63,17,16,0.2698,0.254,-1.59,1,0
-working people,2026,Republican,321,14,13,0.0436,0.0405,-0.31,1,0
-working people,2026,Third party,77,11,10,0.1429,0.1299,-1.3,0,1
-working families,2020,Democratic,370,120,110,0.3243,0.2973,-2.7,10,0
-working families,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-working families,2020,Republican,353,35,32,0.0992,0.0907,-0.85,3,0
-working families,2020,Third party,89,3,2,0.0337,0.0225,-1.12,0,1
-working families,2022,Democratic,317,111,106,0.3502,0.3344,-1.58,5,0
-working families,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-working families,2022,Republican,322,38,38,0.118,0.118,0.0,0,0
-working families,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-working families,2024,Democratic,316,124,114,0.3924,0.3608,-3.16,10,0
-working families,2024,Independent,18,3,2,0.1667,0.1111,-5.56,1,0
-working families,2024,Republican,335,40,37,0.1194,0.1104,-0.9,3,0
-working families,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-working families,2026,Democratic,384,225,219,0.5859,0.5703,-1.56,6,0
-working families,2026,Independent,63,19,18,0.3016,0.2857,-1.59,1,0
-working families,2026,Republican,321,113,109,0.352,0.3396,-1.25,4,0
-working families,2026,Third party,77,16,16,0.2078,0.2078,0.0,0,0
-working class,2020,Democratic,370,45,40,0.1216,0.1081,-1.35,5,0
-working class,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-working class,2020,Republican,353,13,13,0.0368,0.0368,0.0,0,0
-working class,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0
-working class,2022,Democratic,317,37,34,0.1167,0.1073,-0.95,3,0
-working class,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-working class,2022,Republican,322,22,22,0.0683,0.0683,0.0,0,0
-working class,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0
-working class,2024,Democratic,316,49,48,0.1551,0.1519,-0.32,1,0
-working class,2024,Independent,18,4,3,0.2222,0.1667,-5.56,1,0
-working class,2024,Republican,335,20,20,0.0597,0.0597,0.0,0,0
-working class,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0
-working class,2026,Democratic,384,87,83,0.2266,0.2161,-1.04,4,0
-working class,2026,Independent,63,15,14,0.2381,0.2222,-1.59,1,0
-working class,2026,Republican,321,23,22,0.0717,0.0685,-0.31,1,0
-working class,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0
-middle class,2020,Democratic,370,116,112,0.3135,0.3027,-1.08,4,0
-middle class,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0
-middle class,2020,Republican,353,55,52,0.1558,0.1473,-0.85,3,0
-middle class,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0
-middle class,2022,Democratic,317,77,76,0.2429,0.2397,-0.32,1,0
-middle class,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-middle class,2022,Republican,322,54,51,0.1677,0.1584,-0.93,3,0
-middle class,2022,Third party,61,5,5,0.082,0.082,0.0,0,0
-middle class,2024,Democratic,316,83,83,0.2627,0.2627,0.0,0,0
-middle class,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-middle class,2024,Republican,335,49,43,0.1463,0.1284,-1.79,5,1
-middle class,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0
-middle class,2026,Democratic,384,107,104,0.2786,0.2708,-0.78,3,0
-middle class,2026,Independent,63,16,16,0.254,0.254,0.0,0,0
-middle class,2026,Republican,321,36,35,0.1121,0.109,-0.31,1,0
-middle class,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0
-hardworking,2020,Democratic,370,93,90,0.2514,0.2432,-0.81,3,0
-hardworking,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-hardworking,2020,Republican,353,77,67,0.2181,0.1898,-2.83,10,0
-hardworking,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-hardworking,2022,Democratic,317,71,66,0.224,0.2082,-1.58,5,0
-hardworking,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0
-hardworking,2022,Republican,322,73,68,0.2267,0.2112,-1.55,5,0
-hardworking,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0
-hardworking,2024,Democratic,316,68,63,0.2152,0.1994,-1.58,5,0
-hardworking,2024,Independent,18,5,4,0.2778,0.2222,-5.56,1,0
-hardworking,2024,Republican,335,79,73,0.2358,0.2179,-1.79,6,0
-hardworking,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0
-hardworking,2026,Democratic,384,92,84,0.2396,0.2188,-2.08,8,0
-hardworking,2026,Independent,63,16,15,0.254,0.2381,-1.59,1,0
-hardworking,2026,Republican,321,83,74,0.2586,0.2305,-2.8,9,0
-hardworking,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0
-small business,2020,Democratic,370,158,153,0.427,0.4135,-1.35,5,0
-small business,2020,Independent,33,10,9,0.303,0.2727,-3.03,0,1
-small business,2020,Republican,353,181,170,0.5127,0.4816,-3.12,10,1
-small business,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0
-small business,2022,Democratic,317,153,149,0.4826,0.47,-1.26,4,0
-small business,2022,Independent,28,7,7,0.25,0.25,0.0,0,0
-small business,2022,Republican,322,158,153,0.4907,0.4752,-1.55,5,0
-small business,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0
-small business,2024,Democratic,316,141,139,0.4462,0.4399,-0.63,2,0
-small business,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-small business,2024,Republican,335,149,142,0.4448,0.4239,-2.09,7,0
-small business,2024,Third party,69,14,14,0.2029,0.2029,0.0,0,0
-small business,2026,Democratic,384,190,185,0.4948,0.4818,-1.3,5,0
-small business,2026,Independent,63,30,30,0.4762,0.4762,0.0,0,0
-small business,2026,Republican,321,177,167,0.5514,0.5202,-3.12,9,1
-small business,2026,Third party,77,21,21,0.2727,0.2727,0.0,0,0
-inflation,2020,Democratic,370,12,12,0.0324,0.0324,0.0,0,0
-inflation,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-inflation,2020,Republican,353,11,10,0.0312,0.0283,-0.28,1,0
-inflation,2020,Third party,89,10,10,0.1124,0.1124,0.0,0,0
-inflation,2022,Democratic,317,50,50,0.1577,0.1577,0.0,0,0
-inflation,2022,Independent,28,7,7,0.25,0.25,0.0,0,0
-inflation,2022,Republican,322,133,128,0.413,0.3975,-1.55,5,0
-inflation,2022,Third party,61,19,19,0.3115,0.3115,0.0,0,0
-inflation,2024,Democratic,316,51,51,0.1614,0.1614,0.0,0,0
-inflation,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-inflation,2024,Republican,335,134,128,0.4,0.3821,-1.79,6,0
-inflation,2024,Third party,69,16,16,0.2319,0.2319,0.0,0,0
-inflation,2026,Democratic,384,41,41,0.1068,0.1068,0.0,0,0
-inflation,2026,Independent,63,16,16,0.254,0.254,0.0,0,0
-inflation,2026,Republican,321,94,93,0.2928,0.2897,-0.31,1,0
-inflation,2026,Third party,77,19,19,0.2468,0.2468,0.0,0,0
-cost of living,2020,Democratic,370,21,21,0.0568,0.0568,0.0,0,0
-cost of living,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-cost of living,2020,Republican,353,9,8,0.0255,0.0227,-0.28,1,0
-cost of living,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0
-cost of living,2022,Democratic,317,28,28,0.0883,0.0883,0.0,0,0
-cost of living,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-cost of living,2022,Republican,322,21,21,0.0652,0.0652,0.0,0,0
-cost of living,2022,Third party,61,6,6,0.0984,0.0984,0.0,0,0
-cost of living,2024,Democratic,316,41,39,0.1297,0.1234,-0.63,2,0
-cost of living,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-cost of living,2024,Republican,335,33,30,0.0985,0.0896,-0.9,3,0
-cost of living,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-cost of living,2026,Democratic,384,90,89,0.2344,0.2318,-0.26,1,0
-cost of living,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0
-cost of living,2026,Republican,321,49,49,0.1526,0.1526,0.0,0,0
-cost of living,2026,Third party,77,11,11,0.1429,0.1429,0.0,0,0
-affordable / affordability,2020,Democratic,370,230,214,0.6216,0.5784,-4.32,4,12
-affordable / affordability,2020,Independent,33,8,7,0.2424,0.2121,-3.03,0,1
-affordable / affordability,2020,Republican,353,118,109,0.3343,0.3088,-2.55,2,7
-affordable / affordability,2020,Third party,89,16,12,0.1798,0.1348,-4.49,0,4
-affordable / affordability,2022,Democratic,317,211,203,0.6656,0.6404,-2.52,2,6
-affordable / affordability,2022,Independent,28,9,8,0.3214,0.2857,-3.57,0,1
-affordable / affordability,2022,Republican,322,76,71,0.236,0.2205,-1.55,2,3
-affordable / affordability,2022,Third party,61,18,15,0.2951,0.2459,-4.92,0,3
-affordable / affordability,2024,Democratic,316,225,220,0.712,0.6962,-1.58,2,3
-affordable / affordability,2024,Independent,18,7,6,0.3889,0.3333,-5.56,0,1
-affordable / affordability,2024,Republican,335,88,84,0.2627,0.2507,-1.19,2,2
-affordable / affordability,2024,Third party,69,13,13,0.1884,0.1884,0.0,0,0
-affordable / affordability,2026,Democratic,384,293,285,0.763,0.7422,-2.08,6,2
-affordable / affordability,2026,Independent,63,28,28,0.4444,0.4444,0.0,0,0
-affordable / affordability,2026,Republican,321,149,145,0.4642,0.4517,-1.25,2,2
-affordable / affordability,2026,Third party,77,29,28,0.3766,0.3636,-1.3,0,1
-unions,2020,Democratic,370,143,87,0.3865,0.2351,-15.14,42,14
-unions,2020,Independent,33,6,5,0.1818,0.1515,-3.03,1,0
-unions,2020,Republican,353,77,33,0.2181,0.0935,-12.46,26,18
-unions,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0
-unions,2022,Democratic,317,132,79,0.4164,0.2492,-16.72,43,10
-unions,2022,Independent,28,4,2,0.1429,0.0714,-7.14,2,0
-unions,2022,Republican,322,68,35,0.2112,0.1087,-10.25,16,17
-unions,2022,Third party,61,15,12,0.2459,0.1967,-4.92,1,2
-unions,2024,Democratic,316,137,89,0.4335,0.2816,-15.19,41,7
-unions,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0
-unions,2024,Republican,335,64,34,0.191,0.1015,-8.96,17,13
-unions,2024,Third party,69,10,7,0.1449,0.1014,-4.35,0,3
-unions,2026,Democratic,384,188,129,0.4896,0.3359,-15.36,51,8
-unions,2026,Independent,63,16,13,0.254,0.2063,-4.76,2,1
-unions,2026,Republican,321,57,29,0.1776,0.0903,-8.72,15,13
-unions,2026,Third party,77,16,11,0.2078,0.1429,-6.49,0,5
-billionaires,2020,Democratic,370,19,19,0.0514,0.0514,0.0,0,0
-billionaires,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0
-billionaires,2020,Republican,353,3,3,0.0085,0.0085,0.0,0,0
-billionaires,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-billionaires,2022,Democratic,317,18,18,0.0568,0.0568,0.0,0,0
-billionaires,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-billionaires,2022,Republican,322,0,0,0.0,0.0,0.0,0,0
-billionaires,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-billionaires,2024,Democratic,316,28,28,0.0886,0.0886,0.0,0,0
-billionaires,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-billionaires,2024,Republican,335,3,3,0.009,0.009,0.0,0,0
-billionaires,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0
-billionaires,2026,Democratic,384,125,119,0.3255,0.3099,-1.56,6,0
-billionaires,2026,Independent,63,26,26,0.4127,0.4127,0.0,0,0
-billionaires,2026,Republican,321,5,5,0.0156,0.0156,0.0,0,0
-billionaires,2026,Third party,77,15,15,0.1948,0.1948,0.0,0,0
-corporations / corporate,2020,Democratic,370,134,128,0.3622,0.3459,-1.62,6,0
-corporations / corporate,2020,Independent,33,9,9,0.2727,0.2727,0.0,0,0
-corporations / corporate,2020,Republican,353,30,30,0.085,0.085,0.0,0,0
-corporations / corporate,2020,Third party,89,28,28,0.3146,0.3146,0.0,0,0
-corporations / corporate,2022,Democratic,317,102,99,0.3218,0.3123,-0.95,3,0
-corporations / corporate,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0
-corporations / corporate,2022,Republican,322,28,28,0.087,0.087,0.0,0,0
-corporations / corporate,2022,Third party,61,19,19,0.3115,0.3115,0.0,0,0
-corporations / corporate,2024,Democratic,316,110,110,0.3481,0.3481,0.0,0,0
-corporations / corporate,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-corporations / corporate,2024,Republican,335,26,26,0.0776,0.0776,0.0,0,0
-corporations / corporate,2024,Third party,69,23,23,0.3333,0.3333,0.0,0,0
-corporations / corporate,2026,Democratic,384,204,202,0.5312,0.526,-0.52,2,0
-corporations / corporate,2026,Independent,63,34,34,0.5397,0.5397,0.0,0,0
-corporations / corporate,2026,Republican,321,29,29,0.0903,0.0903,0.0,0,0
-corporations / corporate,2026,Third party,77,34,33,0.4416,0.4286,-1.3,1,0
-Big Pharma,2020,Democratic,370,9,8,0.0243,0.0216,-0.27,1,0
-Big Pharma,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-Big Pharma,2020,Republican,353,5,5,0.0142,0.0142,0.0,0,0
-Big Pharma,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0
-Big Pharma,2022,Democratic,317,18,18,0.0568,0.0568,0.0,0,0
-Big Pharma,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-Big Pharma,2022,Republican,322,8,8,0.0248,0.0248,0.0,0,0
-Big Pharma,2022,Third party,61,5,5,0.082,0.082,0.0,0,0
-Big Pharma,2024,Democratic,316,25,25,0.0791,0.0791,0.0,0,0
-Big Pharma,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-Big Pharma,2024,Republican,335,6,6,0.0179,0.0179,0.0,0,0
-Big Pharma,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-Big Pharma,2026,Democratic,384,25,25,0.0651,0.0651,0.0,0,0
-Big Pharma,2026,Independent,63,1,1,0.0159,0.0159,0.0,0,0
-Big Pharma,2026,Republican,321,2,2,0.0062,0.0062,0.0,0,0
-Big Pharma,2026,Third party,77,2,2,0.026,0.026,0.0,0,0
-tariffs,2020,Democratic,370,16,16,0.0432,0.0432,0.0,0,0
-tariffs,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-tariffs,2020,Republican,353,10,10,0.0283,0.0283,0.0,0,0
-tariffs,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0
-tariffs,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0
-tariffs,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-tariffs,2022,Republican,322,7,7,0.0217,0.0217,0.0,0,0
-tariffs,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0
-tariffs,2024,Democratic,316,5,5,0.0158,0.0158,0.0,0,0
-tariffs,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-tariffs,2024,Republican,335,9,9,0.0269,0.0269,0.0,0,0
-tariffs,2024,Third party,69,6,6,0.087,0.087,0.0,0,0
-tariffs,2026,Democratic,384,92,91,0.2396,0.237,-0.26,1,0
-tariffs,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0
-tariffs,2026,Republican,321,13,13,0.0405,0.0405,0.0,0,0
-tariffs,2026,Third party,77,9,9,0.1169,0.1169,0.0,0,0
-tax cuts,2020,Democratic,370,33,33,0.0892,0.0892,0.0,0,0
-tax cuts,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-tax cuts,2020,Republican,353,81,63,0.2295,0.1785,-5.1,1,17
-tax cuts,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0
-tax cuts,2022,Democratic,317,25,25,0.0789,0.0789,0.0,0,0
-tax cuts,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-tax cuts,2022,Republican,322,58,36,0.1801,0.1118,-6.83,0,22
-tax cuts,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-tax cuts,2024,Democratic,316,24,24,0.0759,0.0759,0.0,0,0
-tax cuts,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-tax cuts,2024,Republican,335,42,31,0.1254,0.0925,-3.28,0,11
-tax cuts,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-tax cuts,2026,Democratic,384,37,36,0.0964,0.0938,-0.26,0,1
-tax cuts,2026,Independent,63,8,8,0.127,0.127,0.0,0,0
-tax cuts,2026,Republican,321,57,51,0.1776,0.1589,-1.87,1,5
-tax cuts,2026,Third party,77,5,4,0.0649,0.0519,-1.3,0,1
-radical left,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0
-radical left,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-radical left,2020,Republican,353,15,14,0.0425,0.0397,-0.28,1,0
-radical left,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-radical left,2022,Democratic,317,0,0,0.0,0.0,0.0,0,0
-radical left,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-radical left,2022,Republican,322,39,36,0.1211,0.1118,-0.93,3,0
-radical left,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-radical left,2024,Democratic,316,0,0,0.0,0.0,0.0,0,0
-radical left,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-radical left,2024,Republican,335,38,36,0.1134,0.1075,-0.6,2,0
-radical left,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0
-radical left,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0
-radical left,2026,Independent,63,0,0,0.0,0.0,0.0,0,0
-radical left,2026,Republican,321,34,32,0.1059,0.0997,-0.62,2,0
-radical left,2026,Third party,77,1,1,0.013,0.013,0.0,0,0
-socialism / socialist,2020,Democratic,370,5,2,0.0135,0.0054,-0.81,3,0
-socialism / socialist,2020,Independent,33,2,1,0.0606,0.0303,-3.03,1,0
-socialism / socialist,2020,Republican,353,74,70,0.2096,0.1983,-1.13,4,0
-socialism / socialist,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0
-socialism / socialist,2022,Democratic,317,2,1,0.0063,0.0032,-0.32,1,0
-socialism / socialist,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-socialism / socialist,2022,Republican,322,70,64,0.2174,0.1988,-1.86,6,0
-socialism / socialist,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0
-socialism / socialist,2024,Democratic,316,2,2,0.0063,0.0063,0.0,0,0
-socialism / socialist,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-socialism / socialist,2024,Republican,335,50,47,0.1493,0.1403,-0.9,3,0
-socialism / socialist,2024,Third party,69,3,2,0.0435,0.029,-1.45,0,1
-socialism / socialist,2026,Democratic,384,7,6,0.0182,0.0156,-0.26,1,0
-socialism / socialist,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0
-socialism / socialist,2026,Republican,321,44,44,0.1371,0.1371,0.0,0,0
-socialism / socialist,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-woke,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0
-woke,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-woke,2020,Republican,353,2,2,0.0057,0.0057,0.0,0,0
-woke,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-woke,2022,Democratic,317,2,2,0.0063,0.0063,0.0,0,0
-woke,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-woke,2022,Republican,322,19,19,0.059,0.059,0.0,0,0
-woke,2022,Third party,61,0,0,0.0,0.0,0.0,0,0
-woke,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0
-woke,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-woke,2024,Republican,335,33,29,0.0985,0.0866,-1.19,4,0
-woke,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0
-woke,2026,Democratic,384,1,1,0.0026,0.0026,0.0,0,0
-woke,2026,Independent,63,1,1,0.0159,0.0159,0.0,0,0
-woke,2026,Republican,321,27,26,0.0841,0.081,-0.31,1,0
-woke,2026,Third party,77,0,0,0.0,0.0,0.0,0,0
-MAGA,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0
-MAGA,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-MAGA,2020,Republican,353,8,6,0.0227,0.017,-0.57,2,0
-MAGA,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-MAGA,2022,Democratic,317,4,4,0.0126,0.0126,0.0,0,0
-MAGA,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-MAGA,2022,Republican,322,4,3,0.0124,0.0093,-0.31,1,0
-MAGA,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-MAGA,2024,Democratic,316,29,27,0.0918,0.0854,-0.63,2,0
-MAGA,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-MAGA,2024,Republican,335,7,2,0.0209,0.006,-1.49,5,0
-MAGA,2024,Third party,69,0,0,0.0,0.0,0.0,0,0
-MAGA,2026,Democratic,384,36,34,0.0938,0.0885,-0.52,2,0
-MAGA,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0
-MAGA,2026,Republican,321,11,6,0.0343,0.0187,-1.56,5,0
-MAGA,2026,Third party,77,1,1,0.013,0.013,0.0,0,0
-extreme / extremist,2020,Democratic,370,40,36,0.1081,0.0973,-1.08,3,1
-extreme / extremist,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-extreme / extremist,2020,Republican,353,49,45,0.1388,0.1275,-1.13,4,0
-extreme / extremist,2020,Third party,89,8,7,0.0899,0.0787,-1.12,1,0
-extreme / extremist,2022,Democratic,317,63,58,0.1987,0.183,-1.58,4,1
-extreme / extremist,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-extreme / extremist,2022,Republican,322,40,36,0.1242,0.1118,-1.24,4,0
-extreme / extremist,2022,Third party,61,8,8,0.1311,0.1311,0.0,0,0
-extreme / extremist,2024,Democratic,316,108,106,0.3418,0.3354,-0.63,2,0
-extreme / extremist,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-extreme / extremist,2024,Republican,335,28,24,0.0836,0.0716,-1.19,4,0
-extreme / extremist,2024,Third party,69,6,6,0.087,0.087,0.0,0,0
-extreme / extremist,2026,Democratic,384,113,107,0.2943,0.2786,-1.56,6,0
-extreme / extremist,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0
-extreme / extremist,2026,Republican,321,33,30,0.1028,0.0935,-0.93,3,0
-extreme / extremist,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0
-Trump,2020,Democratic,370,131,125,0.3541,0.3378,-1.62,6,0
-Trump,2020,Independent,33,7,7,0.2121,0.2121,0.0,0,0
-Trump,2020,Republican,353,179,165,0.5071,0.4674,-3.97,14,0
-Trump,2020,Third party,89,12,12,0.1348,0.1348,0.0,0,0
-Trump,2022,Democratic,317,77,73,0.2429,0.2303,-1.26,4,0
-Trump,2022,Independent,28,5,5,0.1786,0.1786,0.0,0,0
-Trump,2022,Republican,322,132,122,0.4099,0.3789,-3.11,10,0
-Trump,2022,Third party,61,8,8,0.1311,0.1311,0.0,0,0
-Trump,2024,Democratic,316,82,79,0.2595,0.25,-0.95,3,0
-Trump,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-Trump,2024,Republican,335,136,119,0.406,0.3552,-5.07,17,0
-Trump,2024,Third party,69,8,8,0.1159,0.1159,0.0,0,0
-Trump,2026,Democratic,384,169,162,0.4401,0.4219,-1.82,7,0
-Trump,2026,Independent,63,8,8,0.127,0.127,0.0,0,0
-Trump,2026,Republican,321,165,149,0.514,0.4642,-4.98,16,0
-Trump,2026,Third party,77,17,17,0.2208,0.2208,0.0,0,0
-Biden,2020,Democratic,370,40,23,0.1081,0.0622,-4.59,17,0
-Biden,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-Biden,2020,Republican,353,25,23,0.0708,0.0652,-0.57,2,0
-Biden,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0
-Biden,2022,Democratic,317,66,60,0.2082,0.1893,-1.89,5,1
-Biden,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-Biden,2022,Republican,322,143,134,0.4441,0.4161,-2.8,8,1
-Biden,2022,Third party,61,12,12,0.1967,0.1967,0.0,0,0
-Biden,2024,Democratic,316,61,61,0.193,0.193,0.0,0,0
-Biden,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-Biden,2024,Republican,335,145,141,0.4328,0.4209,-1.19,4,0
-Biden,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0
-Biden,2026,Democratic,384,40,39,0.1042,0.1016,-0.26,1,0
-Biden,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0
-Biden,2026,Republican,321,86,84,0.2679,0.2617,-0.62,2,0
-Biden,2026,Third party,77,2,2,0.026,0.026,0.0,0,0
-career politicians,2020,Democratic,370,22,21,0.0595,0.0568,-0.27,1,0
-career politicians,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-career politicians,2020,Republican,353,45,43,0.1275,0.1218,-0.57,2,0
-career politicians,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0
-career politicians,2022,Democratic,317,14,14,0.0442,0.0442,0.0,0,0
-career politicians,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-career politicians,2022,Republican,322,42,42,0.1304,0.1304,0.0,0,0
-career politicians,2022,Third party,61,6,6,0.0984,0.0984,0.0,0,0
-career politicians,2024,Democratic,316,13,13,0.0411,0.0411,0.0,0,0
-career politicians,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-career politicians,2024,Republican,335,38,38,0.1134,0.1134,0.0,0,0
-career politicians,2024,Third party,69,4,3,0.058,0.0435,-1.45,1,0
-career politicians,2026,Democratic,384,52,50,0.1354,0.1302,-0.52,2,0
-career politicians,2026,Independent,63,15,15,0.2381,0.2381,0.0,0,0
-career politicians,2026,Republican,321,57,55,0.1776,0.1713,-0.62,2,0
-career politicians,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0
-the swamp,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0
-the swamp,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-the swamp,2020,Republican,353,16,16,0.0453,0.0453,0.0,0,0
-the swamp,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0
-the swamp,2022,Democratic,317,2,2,0.0063,0.0063,0.0,0,0
-the swamp,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-the swamp,2022,Republican,322,10,9,0.0311,0.028,-0.31,1,0
-the swamp,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-the swamp,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0
-the swamp,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-the swamp,2024,Republican,335,13,12,0.0388,0.0358,-0.3,1,0
-the swamp,2024,Third party,69,0,0,0.0,0.0,0.0,0,0
-the swamp,2026,Democratic,384,2,2,0.0052,0.0052,0.0,0,0
-the swamp,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0
-the swamp,2026,Republican,321,9,7,0.028,0.0218,-0.62,2,0
-the swamp,2026,Third party,77,0,0,0.0,0.0,0.0,0,0
-elites,2020,Democratic,370,8,7,0.0216,0.0189,-0.27,1,0
-elites,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-elites,2020,Republican,353,21,18,0.0595,0.051,-0.85,3,0
-elites,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0
-elites,2022,Democratic,317,9,9,0.0284,0.0284,0.0,0,0
-elites,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-elites,2022,Republican,322,33,31,0.1025,0.0963,-0.62,2,0
-elites,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-elites,2024,Democratic,316,7,7,0.0222,0.0222,0.0,0,0
-elites,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-elites,2024,Republican,335,24,24,0.0716,0.0716,0.0,0,0
-elites,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-elites,2026,Democratic,384,9,9,0.0234,0.0234,0.0,0,0
-elites,2026,Independent,63,10,10,0.1587,0.1587,0.0,0,0
-elites,2026,Republican,321,18,18,0.0561,0.0561,0.0,0,0
-elites,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0
-corruption,2020,Democratic,370,63,58,0.1703,0.1568,-1.35,5,0
-corruption,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0
-corruption,2020,Republican,353,41,40,0.1161,0.1133,-0.28,1,0
-corruption,2020,Third party,89,13,12,0.1461,0.1348,-1.12,1,0
-corruption,2022,Democratic,317,48,44,0.1514,0.1388,-1.26,3,1
-corruption,2022,Independent,28,7,7,0.25,0.25,0.0,0,0
-corruption,2022,Republican,322,38,37,0.118,0.1149,-0.31,1,0
-corruption,2022,Third party,61,12,12,0.1967,0.1967,0.0,0,0
-corruption,2024,Democratic,316,42,41,0.1329,0.1297,-0.32,1,0
-corruption,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-corruption,2024,Republican,335,51,48,0.1522,0.1433,-0.9,3,0
-corruption,2024,Third party,69,14,14,0.2029,0.2029,0.0,0,0
-corruption,2026,Democratic,384,124,118,0.3229,0.3073,-1.56,6,0
-corruption,2026,Independent,63,25,25,0.3968,0.3968,0.0,0,0
-corruption,2026,Republican,321,48,45,0.1495,0.1402,-0.93,3,0
-corruption,2026,Third party,77,16,16,0.2078,0.2078,0.0,0,0
-bipartisan,2020,Democratic,370,133,129,0.3595,0.3486,-1.08,1,3
-bipartisan,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-bipartisan,2020,Republican,353,76,76,0.2153,0.2153,0.0,0,0
-bipartisan,2020,Third party,89,7,7,0.0787,0.0787,0.0,0,0
-bipartisan,2022,Democratic,317,118,114,0.3722,0.3596,-1.26,1,3
-bipartisan,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-bipartisan,2022,Republican,322,48,46,0.1491,0.1429,-0.62,1,1
-bipartisan,2022,Third party,61,4,3,0.0656,0.0492,-1.64,0,1
-bipartisan,2024,Democratic,316,138,124,0.4367,0.3924,-4.43,3,11
-bipartisan,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-bipartisan,2024,Republican,335,52,48,0.1552,0.1433,-1.19,2,2
-bipartisan,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0
-bipartisan,2026,Democratic,384,131,127,0.3411,0.3307,-1.04,1,3
-bipartisan,2026,Independent,63,9,8,0.1429,0.127,-1.59,0,1
-bipartisan,2026,Republican,321,51,49,0.1589,0.1526,-0.62,2,0
-bipartisan,2026,Third party,77,3,3,0.039,0.039,0.0,0,0
-common sense,2020,Democratic,370,91,84,0.2459,0.227,-1.89,7,0
-common sense,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-common sense,2020,Republican,353,80,71,0.2266,0.2011,-2.55,9,0
-common sense,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0
-common sense,2022,Democratic,317,80,75,0.2524,0.2366,-1.58,4,1
-common sense,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0
-common sense,2022,Republican,322,86,81,0.2671,0.2516,-1.55,5,0
-common sense,2022,Third party,61,5,4,0.082,0.0656,-1.64,1,0
-common sense,2024,Democratic,316,91,87,0.288,0.2753,-1.27,4,0
-common sense,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-common sense,2024,Republican,335,87,83,0.2597,0.2478,-1.19,4,0
-common sense,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0
-common sense,2026,Democratic,384,100,97,0.2604,0.2526,-0.78,3,0
-common sense,2026,Independent,63,14,14,0.2222,0.2222,0.0,0,0
-common sense,2026,Republican,321,110,107,0.3427,0.3333,-0.93,3,0
-common sense,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-term limits,2020,Democratic,370,6,5,0.0162,0.0135,-0.27,1,0
-term limits,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-term limits,2020,Republican,353,41,41,0.1161,0.1161,0.0,0,0
-term limits,2020,Third party,89,14,14,0.1573,0.1573,0.0,0,0
-term limits,2022,Democratic,317,7,7,0.0221,0.0221,0.0,0,0
-term limits,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-term limits,2022,Republican,322,31,29,0.0963,0.0901,-0.62,2,0
-term limits,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0
-term limits,2024,Democratic,316,13,13,0.0411,0.0411,0.0,0,0
-term limits,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-term limits,2024,Republican,335,42,39,0.1254,0.1164,-0.9,2,1
-term limits,2024,Third party,69,9,8,0.1304,0.1159,-1.45,1,0
-term limits,2026,Democratic,384,39,37,0.1016,0.0964,-0.52,2,0
-term limits,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0
-term limits,2026,Republican,321,35,35,0.109,0.109,0.0,0,0
-term limits,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-freedom,2020,Democratic,370,85,76,0.2297,0.2054,-2.43,7,2
-freedom,2020,Independent,33,15,15,0.4545,0.4545,0.0,0,0
-freedom,2020,Republican,353,191,183,0.5411,0.5184,-2.27,8,0
-freedom,2020,Third party,89,37,37,0.4157,0.4157,0.0,0,0
-freedom,2022,Democratic,317,111,101,0.3502,0.3186,-3.15,4,6
-freedom,2022,Independent,28,14,14,0.5,0.5,0.0,0,0
-freedom,2022,Republican,322,173,163,0.5373,0.5062,-3.11,9,1
-freedom,2022,Third party,61,37,37,0.6066,0.6066,0.0,0,0
-freedom,2024,Democratic,316,168,149,0.5316,0.4715,-6.01,16,3
-freedom,2024,Independent,18,5,4,0.2778,0.2222,-5.56,1,0
-freedom,2024,Republican,335,178,172,0.5313,0.5134,-1.79,4,2
-freedom,2024,Third party,69,36,35,0.5217,0.5072,-1.45,0,1
-freedom,2026,Democratic,384,192,161,0.5,0.4193,-8.07,24,7
-freedom,2026,Independent,63,32,31,0.5079,0.4921,-1.59,1,0
-freedom,2026,Republican,321,166,161,0.5171,0.5016,-1.56,5,0
-freedom,2026,Third party,77,39,39,0.5065,0.5065,0.0,0,0
-liberty,2020,Democratic,370,29,25,0.0784,0.0676,-1.08,3,1
-liberty,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0
-liberty,2020,Republican,353,81,73,0.2295,0.2068,-2.27,8,0
-liberty,2020,Third party,89,30,29,0.3371,0.3258,-1.12,0,1
-liberty,2022,Democratic,317,27,27,0.0852,0.0852,0.0,0,0
-liberty,2022,Independent,28,6,6,0.2143,0.2143,0.0,0,0
-liberty,2022,Republican,322,79,71,0.2453,0.2205,-2.48,6,2
-liberty,2022,Third party,61,35,34,0.5738,0.5574,-1.64,0,1
-liberty,2024,Democratic,316,26,26,0.0823,0.0823,0.0,0,0
-liberty,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-liberty,2024,Republican,335,86,73,0.2567,0.2179,-3.88,12,1
-liberty,2024,Third party,69,24,24,0.3478,0.3478,0.0,0,0
-liberty,2026,Democratic,384,26,23,0.0677,0.0599,-0.78,3,0
-liberty,2026,Independent,63,17,17,0.2698,0.2698,0.0,0,0
-liberty,2026,Republican,321,71,69,0.2212,0.215,-0.62,0,2
-liberty,2026,Third party,77,29,28,0.3766,0.3636,-1.3,1,0
-democracy,2020,Democratic,370,106,96,0.2865,0.2595,-2.7,8,2
-democracy,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-democracy,2020,Republican,353,20,19,0.0567,0.0538,-0.28,0,1
-democracy,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0
-democracy,2022,Democratic,317,133,119,0.4196,0.3754,-4.42,13,1
-democracy,2022,Independent,28,7,7,0.25,0.25,0.0,0,0
-democracy,2022,Republican,322,38,35,0.118,0.1087,-0.93,1,2
-democracy,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0
-democracy,2024,Democratic,316,144,135,0.4557,0.4272,-2.85,7,2
-democracy,2024,Independent,18,7,7,0.3889,0.3889,0.0,0,0
-democracy,2024,Republican,335,40,38,0.1194,0.1134,-0.6,0,2
-democracy,2024,Third party,69,16,16,0.2319,0.2319,0.0,0,0
-democracy,2026,Democratic,384,185,169,0.4818,0.4401,-4.17,13,3
-democracy,2026,Independent,63,20,19,0.3175,0.3016,-1.59,0,1
-democracy,2026,Republican,321,27,26,0.0841,0.081,-0.31,0,1
-democracy,2026,Third party,77,19,18,0.2468,0.2338,-1.3,0,1
-Constitution,2020,Democratic,370,66,64,0.1784,0.173,-0.54,2,0
-Constitution,2020,Independent,33,13,13,0.3939,0.3939,0.0,0,0
-Constitution,2020,Republican,353,175,170,0.4958,0.4816,-1.42,5,0
-Constitution,2020,Third party,89,38,38,0.427,0.427,0.0,0,0
-Constitution,2022,Democratic,317,78,75,0.2461,0.2366,-0.95,3,0
-Constitution,2022,Independent,28,10,10,0.3571,0.3571,0.0,0,0
-Constitution,2022,Republican,322,161,156,0.5,0.4845,-1.55,5,0
-Constitution,2022,Third party,61,29,29,0.4754,0.4754,0.0,0,0
-Constitution,2024,Democratic,316,59,58,0.1867,0.1835,-0.32,1,0
-Constitution,2024,Independent,18,9,9,0.5,0.5,0.0,0,0
-Constitution,2024,Republican,335,145,139,0.4328,0.4149,-1.79,6,0
-Constitution,2024,Third party,69,31,30,0.4493,0.4348,-1.45,0,1
-Constitution,2026,Democratic,384,119,116,0.3099,0.3021,-0.78,2,1
-Constitution,2026,Independent,63,35,35,0.5556,0.5556,0.0,0,0
-Constitution,2026,Republican,321,134,130,0.4174,0.405,-1.25,4,0
-Constitution,2026,Third party,77,39,39,0.5065,0.5065,0.0,0,0
-Second Amendment,2020,Democratic,370,40,40,0.1081,0.1081,0.0,0,0
-Second Amendment,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0
-Second Amendment,2020,Republican,353,157,149,0.4448,0.4221,-2.27,8,0
-Second Amendment,2020,Third party,89,16,15,0.1798,0.1685,-1.12,1,0
-Second Amendment,2022,Democratic,317,28,28,0.0883,0.0883,0.0,0,0
-Second Amendment,2022,Independent,28,5,5,0.1786,0.1786,0.0,0,0
-Second Amendment,2022,Republican,322,146,138,0.4534,0.4286,-2.48,8,0
-Second Amendment,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0
-Second Amendment,2024,Democratic,316,17,17,0.0538,0.0538,0.0,0,0
-Second Amendment,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0
-Second Amendment,2024,Republican,335,144,139,0.4299,0.4149,-1.49,5,0
-Second Amendment,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0
-Second Amendment,2026,Democratic,384,28,28,0.0729,0.0729,0.0,0,0
-Second Amendment,2026,Independent,63,14,14,0.2222,0.2222,0.0,0,0
-Second Amendment,2026,Republican,321,120,116,0.3738,0.3614,-1.25,4,0
-Second Amendment,2026,Third party,77,15,15,0.1948,0.1948,0.0,0,0
-faith / God,2020,Democratic,370,52,50,0.1405,0.1351,-0.54,2,0
-faith / God,2020,Independent,33,17,17,0.5152,0.5152,0.0,0,0
-faith / God,2020,Republican,353,118,112,0.3343,0.3173,-1.7,6,0
-faith / God,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0
-faith / God,2022,Democratic,317,53,49,0.1672,0.1546,-1.26,4,0
-faith / God,2022,Independent,28,10,10,0.3571,0.3571,0.0,0,0
-faith / God,2022,Republican,322,119,116,0.3696,0.3602,-0.93,3,0
-faith / God,2022,Third party,61,16,14,0.2623,0.2295,-3.28,2,0
-faith / God,2024,Democratic,316,43,41,0.1361,0.1297,-0.63,2,0
-faith / God,2024,Independent,18,6,5,0.3333,0.2778,-5.56,1,0
-faith / God,2024,Republican,335,119,107,0.3552,0.3194,-3.58,11,1
-faith / God,2024,Third party,69,15,14,0.2174,0.2029,-1.45,1,0
-faith / God,2026,Democratic,384,74,67,0.1927,0.1745,-1.82,6,1
-faith / God,2026,Independent,63,18,18,0.2857,0.2857,0.0,0,0
-faith / God,2026,Republican,321,130,123,0.405,0.3832,-2.18,6,1
-faith / God,2026,Third party,77,17,17,0.2208,0.2208,0.0,0,0
-parental rights,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0
-parental rights,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-parental rights,2020,Republican,353,8,7,0.0227,0.0198,-0.28,1,0
-parental rights,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0
-parental rights,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0
-parental rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-parental rights,2022,Republican,322,20,19,0.0621,0.059,-0.31,1,0
-parental rights,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-parental rights,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0
-parental rights,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-parental rights,2024,Republican,335,27,27,0.0806,0.0806,0.0,0,0
-parental rights,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-parental rights,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0
-parental rights,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0
-parental rights,2026,Republican,321,45,43,0.1402,0.134,-0.62,2,0
-parental rights,2026,Third party,77,0,0,0.0,0.0,0.0,0,0
-abortion,2020,Democratic,370,38,35,0.1027,0.0946,-0.81,2,1
-abortion,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0
-abortion,2020,Republican,353,91,86,0.2578,0.2436,-1.42,3,2
-abortion,2020,Third party,89,11,11,0.1236,0.1236,0.0,0,0
-abortion,2022,Democratic,317,90,85,0.2839,0.2681,-1.58,5,0
-abortion,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0
-abortion,2022,Republican,322,86,84,0.2671,0.2609,-0.62,2,0
-abortion,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0
-abortion,2024,Democratic,316,133,128,0.4209,0.4051,-1.58,5,0
-abortion,2024,Independent,18,7,7,0.3889,0.3889,0.0,0,0
-abortion,2024,Republican,335,79,75,0.2358,0.2239,-1.19,1,3
-abortion,2024,Third party,69,13,13,0.1884,0.1884,0.0,0,0
-abortion,2026,Democratic,384,102,96,0.2656,0.25,-1.56,6,0
-abortion,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0
-abortion,2026,Republican,321,51,49,0.1589,0.1526,-0.62,1,1
-abortion,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0
-reproductive freedom / rights,2020,Democratic,370,52,47,0.1405,0.127,-1.35,4,1
-reproductive freedom / rights,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-reproductive freedom / rights,2020,Republican,353,1,1,0.0028,0.0028,0.0,0,0
-reproductive freedom / rights,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-reproductive freedom / rights,2022,Democratic,317,91,89,0.2871,0.2808,-0.63,2,0
-reproductive freedom / rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-reproductive freedom / rights,2022,Republican,322,0,0,0.0,0.0,0.0,0,0
-reproductive freedom / rights,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-reproductive freedom / rights,2024,Democratic,316,165,149,0.5222,0.4715,-5.06,15,1
-reproductive freedom / rights,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-reproductive freedom / rights,2024,Republican,335,1,1,0.003,0.003,0.0,0,0
-reproductive freedom / rights,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-reproductive freedom / rights,2026,Democratic,384,146,120,0.3802,0.3125,-6.77,25,1
-reproductive freedom / rights,2026,Independent,63,5,4,0.0794,0.0635,-1.59,1,0
-reproductive freedom / rights,2026,Republican,321,1,1,0.0031,0.0031,0.0,0,0
-reproductive freedom / rights,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-pro-life / unborn,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0
-pro-life / unborn,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0
-pro-life / unborn,2020,Republican,353,138,126,0.3909,0.3569,-3.4,10,2
-pro-life / unborn,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0
-pro-life / unborn,2022,Democratic,317,4,3,0.0126,0.0095,-0.32,1,0
-pro-life / unborn,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-pro-life / unborn,2022,Republican,322,121,111,0.3758,0.3447,-3.11,9,1
-pro-life / unborn,2022,Third party,61,6,5,0.0984,0.082,-1.64,1,0
-pro-life / unborn,2024,Democratic,316,10,9,0.0316,0.0285,-0.32,0,1
-pro-life / unborn,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-pro-life / unborn,2024,Republican,335,106,95,0.3164,0.2836,-3.28,9,2
-pro-life / unborn,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0
-pro-life / unborn,2026,Democratic,384,3,3,0.0078,0.0078,0.0,0,0
-pro-life / unborn,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0
-pro-life / unborn,2026,Republican,321,85,76,0.2648,0.2368,-2.8,8,1
-pro-life / unborn,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0
-election integrity,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0
-election integrity,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-election integrity,2020,Republican,353,5,5,0.0142,0.0142,0.0,0,0
-election integrity,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-election integrity,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0
-election integrity,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-election integrity,2022,Republican,322,33,30,0.1025,0.0932,-0.93,1,2
-election integrity,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0
-election integrity,2024,Democratic,316,3,2,0.0095,0.0063,-0.32,1,0
-election integrity,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-election integrity,2024,Republican,335,30,26,0.0896,0.0776,-1.19,1,3
-election integrity,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-election integrity,2026,Democratic,384,4,4,0.0104,0.0104,0.0,0,0
-election integrity,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0
-election integrity,2026,Republican,321,34,31,0.1059,0.0966,-0.93,1,2
-election integrity,2026,Third party,77,2,2,0.026,0.026,0.0,0,0
-border,2020,Democratic,370,79,78,0.2135,0.2108,-0.27,1,0
-border,2020,Independent,33,9,9,0.2727,0.2727,0.0,0,0
-border,2020,Republican,353,200,197,0.5666,0.5581,-0.85,3,0
-border,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0
-border,2022,Democratic,317,53,53,0.1672,0.1672,0.0,0,0
-border,2022,Independent,28,9,9,0.3214,0.3214,0.0,0,0
-border,2022,Republican,322,198,193,0.6149,0.5994,-1.55,5,0
-border,2022,Third party,61,24,24,0.3934,0.3934,0.0,0,0
-border,2024,Democratic,316,93,91,0.2943,0.288,-0.63,2,0
-border,2024,Independent,18,12,12,0.6667,0.6667,0.0,0,0
-border,2024,Republican,335,228,222,0.6806,0.6627,-1.79,6,0
-border,2024,Third party,69,26,26,0.3768,0.3768,0.0,0,0
-border,2026,Democratic,384,100,100,0.2604,0.2604,0.0,0,0
-border,2026,Independent,63,18,17,0.2857,0.2698,-1.59,1,0
-border,2026,Republican,321,213,210,0.6636,0.6542,-0.93,3,0
-border,2026,Third party,77,23,23,0.2987,0.2987,0.0,0,0
-illegal immigration / aliens,2020,Democratic,370,4,4,0.0108,0.0108,0.0,0,0
-illegal immigration / aliens,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0
-illegal immigration / aliens,2020,Republican,353,104,103,0.2946,0.2918,-0.28,1,0
-illegal immigration / aliens,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0
-illegal immigration / aliens,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0
-illegal immigration / aliens,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-illegal immigration / aliens,2022,Republican,322,96,95,0.2981,0.295,-0.31,1,0
-illegal immigration / aliens,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-illegal immigration / aliens,2024,Democratic,316,6,6,0.019,0.019,0.0,0,0
-illegal immigration / aliens,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-illegal immigration / aliens,2024,Republican,335,111,108,0.3313,0.3224,-0.9,2,1
-illegal immigration / aliens,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-illegal immigration / aliens,2026,Democratic,384,4,4,0.0104,0.0104,0.0,0,0
-illegal immigration / aliens,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0
-illegal immigration / aliens,2026,Republican,321,79,77,0.2461,0.2399,-0.62,1,1
-illegal immigration / aliens,2026,Third party,77,3,3,0.039,0.039,0.0,0,0
-open borders,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0
-open borders,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-open borders,2020,Republican,353,18,17,0.051,0.0482,-0.28,1,0
-open borders,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0
-open borders,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0
-open borders,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-open borders,2022,Republican,322,40,39,0.1242,0.1211,-0.31,1,0
-open borders,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-open borders,2024,Democratic,316,2,2,0.0063,0.0063,0.0,0,0
-open borders,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-open borders,2024,Republican,335,43,37,0.1284,0.1104,-1.79,6,0
-open borders,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-open borders,2026,Democratic,384,3,3,0.0078,0.0078,0.0,0,0
-open borders,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0
-open borders,2026,Republican,321,24,24,0.0748,0.0748,0.0,0,0
-open borders,2026,Third party,77,1,1,0.013,0.013,0.0,0,0
-fentanyl,2020,Democratic,370,3,3,0.0081,0.0081,0.0,0,0
-fentanyl,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-fentanyl,2020,Republican,353,4,4,0.0113,0.0113,0.0,0,0
-fentanyl,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-fentanyl,2022,Democratic,317,7,6,0.0221,0.0189,-0.32,0,1
-fentanyl,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-fentanyl,2022,Republican,322,27,26,0.0839,0.0807,-0.31,1,0
-fentanyl,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-fentanyl,2024,Democratic,316,29,28,0.0918,0.0886,-0.32,1,0
-fentanyl,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-fentanyl,2024,Republican,335,65,62,0.194,0.1851,-0.9,3,0
-fentanyl,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-fentanyl,2026,Democratic,384,24,21,0.0625,0.0547,-0.78,1,2
-fentanyl,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0
-fentanyl,2026,Republican,321,63,61,0.1963,0.19,-0.62,0,2
-fentanyl,2026,Third party,77,3,3,0.039,0.039,0.0,0,0
-cartels,2020,Democratic,370,3,3,0.0081,0.0081,0.0,0,0
-cartels,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-cartels,2020,Republican,353,14,14,0.0397,0.0397,0.0,0,0
-cartels,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0
-cartels,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0
-cartels,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-cartels,2022,Republican,322,27,27,0.0839,0.0839,0.0,0,0
-cartels,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-cartels,2024,Democratic,316,6,6,0.019,0.019,0.0,0,0
-cartels,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-cartels,2024,Republican,335,41,41,0.1224,0.1224,0.0,0,0
-cartels,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0
-cartels,2026,Democratic,384,8,8,0.0208,0.0208,0.0,0,0
-cartels,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0
-cartels,2026,Republican,321,32,32,0.0997,0.0997,0.0,0,0
-cartels,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0
-law enforcement / police,2020,Democratic,370,108,98,0.2919,0.2649,-2.7,10,0
-law enforcement / police,2020,Independent,33,10,10,0.303,0.303,0.0,0,0
-law enforcement / police,2020,Republican,353,168,152,0.4759,0.4306,-4.53,16,0
-law enforcement / police,2020,Third party,89,36,35,0.4045,0.3933,-1.12,1,0
-law enforcement / police,2022,Democratic,317,114,105,0.3596,0.3312,-2.84,8,1
-law enforcement / police,2022,Independent,28,9,9,0.3214,0.3214,0.0,0,0
-law enforcement / police,2022,Republican,322,176,164,0.5466,0.5093,-3.73,12,0
-law enforcement / police,2022,Third party,61,29,29,0.4754,0.4754,0.0,0,0
-law enforcement / police,2024,Democratic,316,116,107,0.3671,0.3386,-2.85,9,0
-law enforcement / police,2024,Independent,18,8,8,0.4444,0.4444,0.0,0,0
-law enforcement / police,2024,Republican,335,166,150,0.4955,0.4478,-4.78,14,2
-law enforcement / police,2024,Third party,69,26,26,0.3768,0.3768,0.0,0,0
-law enforcement / police,2026,Democratic,384,130,122,0.3385,0.3177,-2.08,8,0
-law enforcement / police,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0
-law enforcement / police,2026,Republican,321,176,161,0.5483,0.5016,-4.67,15,0
-law enforcement / police,2026,Third party,77,20,20,0.2597,0.2597,0.0,0,0
-China,2020,Democratic,370,22,21,0.0595,0.0568,-0.27,1,0
-China,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-China,2020,Republican,353,69,65,0.1955,0.1841,-1.13,3,1
-China,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0
-China,2022,Democratic,317,28,27,0.0883,0.0852,-0.32,1,0
-China,2022,Independent,28,5,5,0.1786,0.1786,0.0,0,0
-China,2022,Republican,322,75,71,0.2329,0.2205,-1.24,4,0
-China,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0
-China,2024,Democratic,316,42,39,0.1329,0.1234,-0.95,1,2
-China,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-China,2024,Republican,335,83,82,0.2478,0.2448,-0.3,1,0
-China,2024,Third party,69,8,8,0.1159,0.1159,0.0,0,0
-China,2026,Democratic,384,34,33,0.0885,0.0859,-0.26,0,1
-China,2026,Independent,63,9,9,0.1429,0.1429,0.0,0,0
-China,2026,Republican,321,67,65,0.2087,0.2025,-0.62,1,1
-China,2026,Third party,77,6,6,0.0779,0.0779,0.0,0,0
-Social Security,2020,Democratic,370,142,135,0.3838,0.3649,-1.89,7,0
-Social Security,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-Social Security,2020,Republican,353,58,57,0.1643,0.1615,-0.28,0,1
-Social Security,2020,Third party,89,17,17,0.191,0.191,0.0,0,0
-Social Security,2022,Democratic,317,111,103,0.3502,0.3249,-2.52,7,1
-Social Security,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-Social Security,2022,Republican,322,45,45,0.1398,0.1398,0.0,0,0
-Social Security,2022,Third party,61,10,10,0.1639,0.1639,0.0,0,0
-Social Security,2024,Democratic,316,143,137,0.4525,0.4335,-1.9,6,0
-Social Security,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-Social Security,2024,Republican,335,69,69,0.206,0.206,0.0,0,0
-Social Security,2024,Third party,69,13,13,0.1884,0.1884,0.0,0,0
-Social Security,2026,Democratic,384,148,140,0.3854,0.3646,-2.08,7,1
-Social Security,2026,Independent,63,17,17,0.2698,0.2698,0.0,0,0
-Social Security,2026,Republican,321,74,72,0.2305,0.2243,-0.62,2,0
-Social Security,2026,Third party,77,15,15,0.1948,0.1948,0.0,0,0
-Medicare,2020,Democratic,370,175,171,0.473,0.4622,-1.08,4,0
-Medicare,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0
-Medicare,2020,Republican,353,86,84,0.2436,0.238,-0.57,2,0
-Medicare,2020,Third party,89,14,14,0.1573,0.1573,0.0,0,0
-Medicare,2022,Democratic,317,144,138,0.4543,0.4353,-1.89,6,0
-Medicare,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-Medicare,2022,Republican,322,52,51,0.1615,0.1584,-0.31,1,0
-Medicare,2022,Third party,61,16,16,0.2623,0.2623,0.0,0,0
-Medicare,2024,Democratic,316,154,149,0.4873,0.4715,-1.58,4,1
-Medicare,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-Medicare,2024,Republican,335,60,60,0.1791,0.1791,0.0,0,0
-Medicare,2024,Third party,69,11,11,0.1594,0.1594,0.0,0,0
-Medicare,2026,Democratic,384,196,188,0.5104,0.4896,-2.08,6,2
-Medicare,2026,Independent,63,15,14,0.2381,0.2222,-1.59,0,1
-Medicare,2026,Republican,321,62,60,0.1931,0.1869,-0.62,2,0
-Medicare,2026,Third party,77,18,18,0.2338,0.2338,0.0,0,0
-veterans,2020,Democratic,370,204,196,0.5514,0.5297,-2.16,7,1
-veterans,2020,Independent,33,12,12,0.3636,0.3636,0.0,0,0
-veterans,2020,Republican,353,211,206,0.5977,0.5836,-1.42,5,0
-veterans,2020,Third party,89,21,21,0.236,0.236,0.0,0,0
-veterans,2022,Democratic,317,173,167,0.5457,0.5268,-1.89,6,0
-veterans,2022,Independent,28,7,7,0.25,0.25,0.0,0,0
-veterans,2022,Republican,322,184,177,0.5714,0.5497,-2.17,7,0
-veterans,2022,Third party,61,26,26,0.4262,0.4262,0.0,0,0
-veterans,2024,Democratic,316,179,176,0.5665,0.557,-0.95,3,0
-veterans,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0
-veterans,2024,Republican,335,192,182,0.5731,0.5433,-2.99,10,0
-veterans,2024,Third party,69,18,18,0.2609,0.2609,0.0,0,0
-veterans,2026,Democratic,384,199,192,0.5182,0.5,-1.82,7,0
-veterans,2026,Independent,63,23,23,0.3651,0.3651,0.0,0,0
-veterans,2026,Republican,321,176,167,0.5483,0.5202,-2.8,9,0
-veterans,2026,Third party,77,27,26,0.3506,0.3377,-1.3,1,0
-health care,2020,Democratic,370,313,308,0.8459,0.8324,-1.35,4,1
-health care,2020,Independent,33,21,21,0.6364,0.6364,0.0,0,0
-health care,2020,Republican,353,223,222,0.6317,0.6289,-0.28,1,0
-health care,2020,Third party,89,48,48,0.5393,0.5393,0.0,0,0
-health care,2022,Democratic,317,270,269,0.8517,0.8486,-0.32,1,0
-health care,2022,Independent,28,9,9,0.3214,0.3214,0.0,0,0
-health care,2022,Republican,322,150,149,0.4658,0.4627,-0.31,0,1
-health care,2022,Third party,61,33,33,0.541,0.541,0.0,0,0
-health care,2024,Democratic,316,273,269,0.8639,0.8513,-1.27,4,0
-health care,2024,Independent,18,12,12,0.6667,0.6667,0.0,0,0
-health care,2024,Republican,335,150,147,0.4478,0.4388,-0.9,2,1
-health care,2024,Third party,69,30,30,0.4348,0.4348,0.0,0,0
-health care,2026,Democratic,384,339,335,0.8828,0.8724,-1.04,4,0
-health care,2026,Independent,63,46,46,0.7302,0.7302,0.0,0,0
-health care,2026,Republican,321,162,160,0.5047,0.4984,-0.62,2,0
-health care,2026,Third party,77,40,40,0.5195,0.5195,0.0,0,0
-climate,2020,Democratic,370,188,179,0.5081,0.4838,-2.43,7,2
-climate,2020,Independent,33,9,9,0.2727,0.2727,0.0,0,0
-climate,2020,Republican,353,33,32,0.0935,0.0907,-0.28,1,0
-climate,2020,Third party,89,23,23,0.2584,0.2584,0.0,0,0
-climate,2022,Democratic,317,160,152,0.5047,0.4795,-2.52,8,0
-climate,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-climate,2022,Republican,322,36,35,0.1118,0.1087,-0.31,0,1
-climate,2022,Third party,61,9,9,0.1475,0.1475,0.0,0,0
-climate,2024,Democratic,316,157,151,0.4968,0.4778,-1.9,6,0
-climate,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0
-climate,2024,Republican,335,33,31,0.0985,0.0925,-0.6,0,2
-climate,2024,Third party,69,14,14,0.2029,0.2029,0.0,0,0
-climate,2026,Democratic,384,131,124,0.3411,0.3229,-1.82,7,0
-climate,2026,Independent,63,10,10,0.1587,0.1587,0.0,0,0
-climate,2026,Republican,321,13,11,0.0405,0.0343,-0.62,1,1
-climate,2026,Third party,77,11,11,0.1429,0.1429,0.0,0,0
-clean energy,2020,Democratic,370,69,67,0.1865,0.1811,-0.54,2,0
-clean energy,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-clean energy,2020,Republican,353,11,9,0.0312,0.0255,-0.57,2,0
-clean energy,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-clean energy,2022,Democratic,317,68,66,0.2145,0.2082,-0.63,2,0
-clean energy,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-clean energy,2022,Republican,322,9,8,0.028,0.0248,-0.31,1,0
-clean energy,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0
-clean energy,2024,Democratic,316,72,70,0.2278,0.2215,-0.63,2,0
-clean energy,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-clean energy,2024,Republican,335,11,11,0.0328,0.0328,0.0,0,0
-clean energy,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-clean energy,2026,Democratic,384,76,75,0.1979,0.1953,-0.26,1,0
-clean energy,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0
-clean energy,2026,Republican,321,3,3,0.0093,0.0093,0.0,0,0
-clean energy,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0
-energy independence / dominance,2020,Democratic,370,9,9,0.0243,0.0243,0.0,0,0
-energy independence / dominance,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-energy independence / dominance,2020,Republican,353,37,36,0.1048,0.102,-0.28,1,0
-energy independence / dominance,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0
-energy independence / dominance,2022,Democratic,317,12,12,0.0379,0.0379,0.0,0,0
-energy independence / dominance,2022,Independent,28,6,6,0.2143,0.2143,0.0,0,0
-energy independence / dominance,2022,Republican,322,87,85,0.2702,0.264,-0.62,1,1
-energy independence / dominance,2022,Third party,61,7,6,0.1148,0.0984,-1.64,1,0
-energy independence / dominance,2024,Democratic,316,16,16,0.0506,0.0506,0.0,0,0
-energy independence / dominance,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-energy independence / dominance,2024,Republican,335,75,73,0.2239,0.2179,-0.6,1,1
-energy independence / dominance,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-energy independence / dominance,2026,Democratic,384,10,10,0.026,0.026,0.0,0,0
-energy independence / dominance,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0
-energy independence / dominance,2026,Republican,321,75,70,0.2336,0.2181,-1.56,5,0
-energy independence / dominance,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0
-housing,2020,Democratic,370,137,135,0.3703,0.3649,-0.54,2,0
-housing,2020,Independent,33,6,5,0.1818,0.1515,-3.03,0,1
-housing,2020,Republican,353,52,50,0.1473,0.1416,-0.57,2,0
-housing,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0
-housing,2022,Democratic,317,151,149,0.4763,0.47,-0.63,1,1
-housing,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0
-housing,2022,Republican,322,48,47,0.1491,0.146,-0.31,1,0
-housing,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0
-housing,2024,Democratic,316,175,174,0.5538,0.5506,-0.32,1,0
-housing,2024,Independent,18,8,8,0.4444,0.4444,0.0,0,0
-housing,2024,Republican,335,64,61,0.191,0.1821,-0.9,3,0
-housing,2024,Third party,69,16,16,0.2319,0.2319,0.0,0,0
-housing,2026,Democratic,384,255,249,0.6641,0.6484,-1.56,5,1
-housing,2026,Independent,63,36,36,0.5714,0.5714,0.0,0,0
-housing,2026,Republican,321,95,93,0.296,0.2897,-0.62,2,0
-housing,2026,Third party,77,24,24,0.3117,0.3117,0.0,0,0
-child care,2020,Democratic,370,52,52,0.1405,0.1405,0.0,0,0
-child care,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-child care,2020,Republican,353,6,5,0.017,0.0142,-0.28,0,1
-child care,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-child care,2022,Democratic,317,74,73,0.2334,0.2303,-0.32,1,0
-child care,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0
-child care,2022,Republican,322,5,5,0.0155,0.0155,0.0,0,0
-child care,2022,Third party,61,5,5,0.082,0.082,0.0,0,0
-child care,2024,Democratic,316,77,74,0.2437,0.2342,-0.95,2,1
-child care,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-child care,2024,Republican,335,12,11,0.0358,0.0328,-0.3,0,1
-child care,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-child care,2026,Democratic,384,128,122,0.3333,0.3177,-1.56,6,0
-child care,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0
-child care,2026,Republican,321,14,13,0.0436,0.0405,-0.31,0,1
-child care,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0
-artificial intelligence,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0
-artificial intelligence,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-artificial intelligence,2020,Republican,353,3,3,0.0085,0.0085,0.0,0,0
-artificial intelligence,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-artificial intelligence,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0
-artificial intelligence,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-artificial intelligence,2022,Republican,322,3,3,0.0093,0.0093,0.0,0,0
-artificial intelligence,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-artificial intelligence,2024,Democratic,316,15,14,0.0475,0.0443,-0.32,1,0
-artificial intelligence,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-artificial intelligence,2024,Republican,335,9,9,0.0269,0.0269,0.0,0,0
-artificial intelligence,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-artificial intelligence,2026,Democratic,384,68,63,0.1771,0.1641,-1.3,3,2
-artificial intelligence,2026,Independent,63,23,23,0.3651,0.3651,0.0,0,0
-artificial intelligence,2026,Republican,321,33,33,0.1028,0.1028,0.0,0,0
-artificial intelligence,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0
-pro-choice,2020,Democratic,370,39,11,0.1054,0.0297,-7.57,23,5
-pro-choice,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-pro-choice,2020,Republican,353,2,2,0.0057,0.0057,0.0,0,0
-pro-choice,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0
-pro-choice,2022,Democratic,317,51,24,0.1609,0.0757,-8.52,23,4
-pro-choice,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-pro-choice,2022,Republican,322,2,1,0.0062,0.0031,-0.31,0,1
-pro-choice,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-pro-choice,2024,Democratic,316,36,16,0.1139,0.0506,-6.33,15,5
-pro-choice,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-pro-choice,2024,Republican,335,1,1,0.003,0.003,0.0,0,0
-pro-choice,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-pro-choice,2026,Democratic,384,35,15,0.0911,0.0391,-5.21,14,6
-pro-choice,2026,Independent,63,4,3,0.0635,0.0476,-1.59,1,0
-pro-choice,2026,Republican,321,0,0,0.0,0.0,0.0,0,0
-pro-choice,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0
-a woman's right to choose,2020,Democratic,370,24,24,0.0649,0.0649,0.0,0,0
-a woman's right to choose,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-a woman's right to choose,2020,Republican,353,0,0,0.0,0.0,0.0,0,0
-a woman's right to choose,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-a woman's right to choose,2022,Democratic,317,32,31,0.1009,0.0978,-0.32,1,0
-a woman's right to choose,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-a woman's right to choose,2022,Republican,322,0,0,0.0,0.0,0.0,0,0
-a woman's right to choose,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-a woman's right to choose,2024,Democratic,316,37,34,0.1171,0.1076,-0.95,3,0
-a woman's right to choose,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-a woman's right to choose,2024,Republican,335,1,1,0.003,0.003,0.0,0,0
-a woman's right to choose,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0
-a woman's right to choose,2026,Democratic,384,32,30,0.0833,0.0781,-0.52,2,0
-a woman's right to choose,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0
-a woman's right to choose,2026,Republican,321,0,0,0.0,0.0,0.0,0,0
-a woman's right to choose,2026,Third party,77,0,0,0.0,0.0,0.0,0,0
-bodily autonomy,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0
-bodily autonomy,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-bodily autonomy,2020,Republican,353,0,0,0.0,0.0,0.0,0,0
-bodily autonomy,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0
-bodily autonomy,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0
-bodily autonomy,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-bodily autonomy,2022,Republican,322,0,0,0.0,0.0,0.0,0,0
-bodily autonomy,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0
-bodily autonomy,2024,Democratic,316,13,12,0.0411,0.038,-0.32,1,0
-bodily autonomy,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-bodily autonomy,2024,Republican,335,1,1,0.003,0.003,0.0,0,0
-bodily autonomy,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0
-bodily autonomy,2026,Democratic,384,11,10,0.0286,0.026,-0.26,1,0
-bodily autonomy,2026,Independent,63,0,0,0.0,0.0,0.0,0,0
-bodily autonomy,2026,Republican,321,1,1,0.0031,0.0031,0.0,0,0
-bodily autonomy,2026,Third party,77,3,3,0.039,0.039,0.0,0,0
-Roe v. Wade / Dobbs,2020,Democratic,370,15,14,0.0405,0.0378,-0.27,1,0
-Roe v. Wade / Dobbs,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-Roe v. Wade / Dobbs,2020,Republican,353,5,5,0.0142,0.0142,0.0,0,0
-Roe v. Wade / Dobbs,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-Roe v. Wade / Dobbs,2022,Democratic,317,61,57,0.1924,0.1798,-1.26,4,0
-Roe v. Wade / Dobbs,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-Roe v. Wade / Dobbs,2022,Republican,322,16,16,0.0497,0.0497,0.0,0,0
-Roe v. Wade / Dobbs,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-Roe v. Wade / Dobbs,2024,Democratic,316,68,68,0.2152,0.2152,0.0,0,0
-Roe v. Wade / Dobbs,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-Roe v. Wade / Dobbs,2024,Republican,335,6,6,0.0179,0.0179,0.0,0,0
-Roe v. Wade / Dobbs,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-Roe v. Wade / Dobbs,2026,Democratic,384,57,55,0.1484,0.1432,-0.52,2,0
-Roe v. Wade / Dobbs,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0
-Roe v. Wade / Dobbs,2026,Republican,321,4,4,0.0125,0.0125,0.0,0,0
-Roe v. Wade / Dobbs,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0
-abortion ban,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0
-abortion ban,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-abortion ban,2020,Republican,353,2,2,0.0057,0.0057,0.0,0,0
-abortion ban,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-abortion ban,2022,Democratic,317,14,14,0.0442,0.0442,0.0,0,0
-abortion ban,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-abortion ban,2022,Republican,322,4,4,0.0124,0.0124,0.0,0,0
-abortion ban,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-abortion ban,2024,Democratic,316,45,44,0.1424,0.1392,-0.32,1,0
-abortion ban,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-abortion ban,2024,Republican,335,7,7,0.0209,0.0209,0.0,0,0
-abortion ban,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0
-abortion ban,2026,Democratic,384,20,20,0.0521,0.0521,0.0,0,0
-abortion ban,2026,Independent,63,1,1,0.0159,0.0159,0.0,0,0
-abortion ban,2026,Republican,321,0,0,0.0,0.0,0.0,0,0
-abortion ban,2026,Third party,77,1,1,0.013,0.013,0.0,0,0
-pro-abortion,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0
-pro-abortion,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-pro-abortion,2020,Republican,353,3,2,0.0085,0.0057,-0.28,1,0
-pro-abortion,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-pro-abortion,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0
-pro-abortion,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-pro-abortion,2022,Republican,322,4,3,0.0124,0.0093,-0.31,1,0
-pro-abortion,2022,Third party,61,0,0,0.0,0.0,0.0,0,0
-pro-abortion,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0
-pro-abortion,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-pro-abortion,2024,Republican,335,3,3,0.009,0.009,0.0,0,0
-pro-abortion,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-pro-abortion,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0
-pro-abortion,2026,Independent,63,0,0,0.0,0.0,0.0,0,0
-pro-abortion,2026,Republican,321,2,2,0.0062,0.0062,0.0,0,0
-pro-abortion,2026,Third party,77,1,1,0.013,0.013,0.0,0,0
-partial-birth / late-term abortion,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2020,Republican,353,17,15,0.0482,0.0425,-0.57,2,0
-partial-birth / late-term abortion,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2022,Democratic,317,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2022,Republican,322,12,11,0.0373,0.0342,-0.31,1,0
-partial-birth / late-term abortion,2022,Third party,61,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2024,Democratic,316,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2024,Republican,335,12,11,0.0358,0.0328,-0.3,1,0
-partial-birth / late-term abortion,2024,Third party,69,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2026,Independent,63,0,0,0.0,0.0,0.0,0,0
-partial-birth / late-term abortion,2026,Republican,321,7,6,0.0218,0.0187,-0.31,1,0
-partial-birth / late-term abortion,2026,Third party,77,0,0,0.0,0.0,0.0,0,0
-right to life / sanctity of life,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0
-right to life / sanctity of life,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-right to life / sanctity of life,2020,Republican,353,104,63,0.2946,0.1785,-11.61,39,2
-right to life / sanctity of life,2020,Third party,89,6,5,0.0674,0.0562,-1.12,0,1
-right to life / sanctity of life,2022,Democratic,317,2,1,0.0063,0.0032,-0.32,1,0
-right to life / sanctity of life,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-right to life / sanctity of life,2022,Republican,322,80,49,0.2484,0.1522,-9.63,30,1
-right to life / sanctity of life,2022,Third party,61,5,4,0.082,0.0656,-1.64,1,0
-right to life / sanctity of life,2024,Democratic,316,6,4,0.019,0.0127,-0.63,2,0
-right to life / sanctity of life,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-right to life / sanctity of life,2024,Republican,335,68,45,0.203,0.1343,-6.87,23,0
-right to life / sanctity of life,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-right to life / sanctity of life,2026,Democratic,384,1,1,0.0026,0.0026,0.0,0,0
-right to life / sanctity of life,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0
-right to life / sanctity of life,2026,Republican,321,54,40,0.1682,0.1246,-4.36,14,0
-right to life / sanctity of life,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0
-Minimum wage,2020,Democratic,370,86,83,0.2324,0.2243,-0.81,3,0
-Minimum wage,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-Minimum wage,2020,Republican,353,6,6,0.017,0.017,0.0,0,0
-Minimum wage,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0
-Minimum wage,2022,Democratic,317,66,65,0.2082,0.205,-0.32,1,0
-Minimum wage,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-Minimum wage,2022,Republican,322,7,7,0.0217,0.0217,0.0,0,0
-Minimum wage,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0
-Minimum wage,2024,Democratic,316,60,59,0.1899,0.1867,-0.32,1,0
-Minimum wage,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-Minimum wage,2024,Republican,335,4,4,0.0119,0.0119,0.0,0,0
-Minimum wage,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-Minimum wage,2026,Democratic,384,74,73,0.1927,0.1901,-0.26,1,0
-Minimum wage,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0
-Minimum wage,2026,Republican,321,4,4,0.0125,0.0125,0.0,0,0
-Minimum wage,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0
-Prescription drugs,2020,Democratic,370,119,118,0.3216,0.3189,-0.27,1,0
-Prescription drugs,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-Prescription drugs,2020,Republican,353,47,46,0.1331,0.1303,-0.28,1,0
-Prescription drugs,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-Prescription drugs,2022,Democratic,317,100,100,0.3155,0.3155,0.0,0,0
-Prescription drugs,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-Prescription drugs,2022,Republican,322,30,30,0.0932,0.0932,0.0,0,0
-Prescription drugs,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0
-Prescription drugs,2024,Democratic,316,104,103,0.3291,0.3259,-0.32,1,0
-Prescription drugs,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-Prescription drugs,2024,Republican,335,22,20,0.0657,0.0597,-0.6,2,0
-Prescription drugs,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-Prescription drugs,2026,Democratic,384,113,112,0.2943,0.2917,-0.26,1,0
-Prescription drugs,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0
-Prescription drugs,2026,Republican,321,27,26,0.0841,0.081,-0.31,1,0
-Prescription drugs,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0
-Rural communities,2020,Democratic,370,122,122,0.3297,0.3297,0.0,0,0
-Rural communities,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0
-Rural communities,2020,Republican,353,68,64,0.1926,0.1813,-1.13,4,0
-Rural communities,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0
-Rural communities,2022,Democratic,317,100,96,0.3155,0.3028,-1.26,4,0
-Rural communities,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-Rural communities,2022,Republican,322,66,60,0.205,0.1863,-1.86,3,3
-Rural communities,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0
-Rural communities,2024,Democratic,316,94,92,0.2975,0.2911,-0.63,1,1
-Rural communities,2024,Independent,18,4,3,0.2222,0.1667,-5.56,0,1
-Rural communities,2024,Republican,335,67,61,0.2,0.1821,-1.79,3,3
-Rural communities,2024,Third party,69,10,10,0.1449,0.1449,0.0,0,0
-Rural communities,2026,Democratic,384,146,141,0.3802,0.3672,-1.3,5,0
-Rural communities,2026,Independent,63,19,19,0.3016,0.3016,0.0,0,0
-Rural communities,2026,Republican,321,85,83,0.2648,0.2586,-0.62,2,0
-Rural communities,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0
-Republican Party,2020,Democratic,370,152,147,0.4108,0.3973,-1.35,4,1
-Republican Party,2020,Independent,33,8,8,0.2424,0.2424,0.0,0,0
-Republican Party,2020,Republican,353,221,200,0.6261,0.5666,-5.95,21,0
-Republican Party,2020,Third party,89,35,35,0.3933,0.3933,0.0,0,0
-Republican Party,2022,Democratic,317,149,146,0.47,0.4606,-0.95,3,0
-Republican Party,2022,Independent,28,13,13,0.4643,0.4643,0.0,0,0
-Republican Party,2022,Republican,322,209,185,0.6491,0.5745,-7.45,23,1
-Republican Party,2022,Third party,61,32,31,0.5246,0.5082,-1.64,1,0
-Republican Party,2024,Democratic,316,166,158,0.5253,0.5,-2.53,8,0
-Republican Party,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-Republican Party,2024,Republican,335,228,201,0.6806,0.6,-8.06,27,0
-Republican Party,2024,Third party,69,23,22,0.3333,0.3188,-1.45,0,1
-Republican Party,2026,Democratic,384,181,173,0.4714,0.4505,-2.08,8,0
-Republican Party,2026,Independent,63,25,25,0.3968,0.3968,0.0,0,0
-Republican Party,2026,Republican,321,202,173,0.6293,0.5389,-9.03,28,1
-Republican Party,2026,Third party,77,32,31,0.4156,0.4026,-1.3,1,0
-Democratic Party,2020,Democratic,370,255,217,0.6892,0.5865,-10.27,35,3
-Democratic Party,2020,Independent,33,9,8,0.2727,0.2424,-3.03,0,1
-Democratic Party,2020,Republican,353,170,153,0.4816,0.4334,-4.82,17,0
-Democratic Party,2020,Third party,89,39,39,0.4382,0.4382,0.0,0,0
-Democratic Party,2022,Democratic,317,247,210,0.7792,0.6625,-11.67,36,1
-Democratic Party,2022,Independent,28,13,13,0.4643,0.4643,0.0,0,0
-Democratic Party,2022,Republican,322,155,143,0.4814,0.4441,-3.73,12,0
-Democratic Party,2022,Third party,61,31,31,0.5082,0.5082,0.0,0,0
-Democratic Party,2024,Democratic,316,229,195,0.7247,0.6171,-10.76,34,0
-Democratic Party,2024,Independent,18,8,8,0.4444,0.4444,0.0,0,0
-Democratic Party,2024,Republican,335,149,143,0.4448,0.4269,-1.79,6,0
-Democratic Party,2024,Third party,69,24,24,0.3478,0.3478,0.0,0,0
-Democratic Party,2026,Democratic,384,299,259,0.7786,0.6745,-10.42,39,1
-Democratic Party,2026,Independent,63,30,28,0.4762,0.4444,-3.17,2,0
-Democratic Party,2026,Republican,321,128,120,0.3988,0.3738,-2.49,8,0
-Democratic Party,2026,Third party,77,38,38,0.4935,0.4935,0.0,0,0
-economic growth,2020,Democratic,370,37,36,0.1,0.0973,-0.27,1,0
-economic growth,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0
-economic growth,2020,Republican,353,56,55,0.1586,0.1558,-0.28,1,0
-economic growth,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-economic growth,2022,Democratic,317,36,35,0.1136,0.1104,-0.32,1,0
-economic growth,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-economic growth,2022,Republican,322,45,44,0.1398,0.1366,-0.31,1,0
-economic growth,2022,Third party,61,4,3,0.0656,0.0492,-1.64,1,0
-economic growth,2024,Democratic,316,41,40,0.1297,0.1266,-0.32,1,0
-economic growth,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-economic growth,2024,Republican,335,64,58,0.191,0.1731,-1.79,6,0
-economic growth,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0
-economic growth,2026,Democratic,384,34,33,0.0885,0.0859,-0.26,1,0
-economic growth,2026,Independent,63,7,6,0.1111,0.0952,-1.59,1,0
-economic growth,2026,Republican,321,62,56,0.1931,0.1745,-1.87,6,0
-economic growth,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0
-special interests,2020,Democratic,370,63,60,0.1703,0.1622,-0.81,3,0
-special interests,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-special interests,2020,Republican,353,26,26,0.0737,0.0737,0.0,0,0
-special interests,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0
-special interests,2022,Democratic,317,42,40,0.1325,0.1262,-0.63,2,0
-special interests,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-special interests,2022,Republican,322,26,23,0.0807,0.0714,-0.93,3,0
-special interests,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0
-special interests,2024,Democratic,316,39,38,0.1234,0.1203,-0.32,1,0
-special interests,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-special interests,2024,Republican,335,25,22,0.0746,0.0657,-0.9,3,0
-special interests,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0
-special interests,2026,Democratic,384,94,88,0.2448,0.2292,-1.56,6,0
-special interests,2026,Independent,63,17,17,0.2698,0.2698,0.0,0,0
-special interests,2026,Republican,321,34,34,0.1059,0.1059,0.0,0,0
-special interests,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-Citizens United,2020,Democratic,370,78,37,0.2108,0.1,-11.08,35,6
-Citizens United,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-Citizens United,2020,Republican,353,3,0,0.0085,0.0,-0.85,3,0
-Citizens United,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0
-Citizens United,2022,Democratic,317,42,25,0.1325,0.0789,-5.36,15,2
-Citizens United,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-Citizens United,2022,Republican,322,0,0,0.0,0.0,0.0,0,0
-Citizens United,2022,Third party,61,0,0,0.0,0.0,0.0,0,0
-Citizens United,2024,Democratic,316,38,20,0.1203,0.0633,-5.7,17,1
-Citizens United,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-Citizens United,2024,Republican,335,0,0,0.0,0.0,0.0,0,0
-Citizens United,2024,Third party,69,0,0,0.0,0.0,0.0,0,0
-Citizens United,2026,Democratic,384,85,51,0.2214,0.1328,-8.85,29,5
-Citizens United,2026,Independent,63,12,10,0.1905,0.1587,-3.17,1,1
-Citizens United,2026,Republican,321,1,1,0.0031,0.0031,0.0,0,0
-Citizens United,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-future generations,2020,Democratic,370,64,62,0.173,0.1676,-0.54,2,0
-future generations,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-future generations,2020,Republican,353,61,59,0.1728,0.1671,-0.57,2,0
-future generations,2020,Third party,89,7,7,0.0787,0.0787,0.0,0,0
-future generations,2022,Democratic,317,35,34,0.1104,0.1073,-0.32,1,0
-future generations,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-future generations,2022,Republican,322,50,49,0.1553,0.1522,-0.31,1,0
-future generations,2022,Third party,61,10,9,0.1639,0.1475,-1.64,1,0
-future generations,2024,Democratic,316,43,41,0.1361,0.1297,-0.63,2,0
-future generations,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-future generations,2024,Republican,335,51,51,0.1522,0.1522,0.0,0,0
-future generations,2024,Third party,69,10,10,0.1449,0.1449,0.0,0,0
-future generations,2026,Democratic,384,55,53,0.1432,0.138,-0.52,2,0
-future generations,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0
-future generations,2026,Republican,321,49,48,0.1526,0.1495,-0.31,1,0
-future generations,2026,Third party,77,14,13,0.1818,0.1688,-1.3,1,0
-elected officials,2020,Democratic,370,88,59,0.2378,0.1595,-7.84,29,0
-elected officials,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-elected officials,2020,Republican,353,60,47,0.17,0.1331,-3.68,13,0
-elected officials,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0
-elected officials,2022,Democratic,317,97,59,0.306,0.1861,-11.99,38,0
-elected officials,2022,Independent,28,2,1,0.0714,0.0357,-3.57,1,0
-elected officials,2022,Republican,322,45,35,0.1398,0.1087,-3.11,10,0
-elected officials,2022,Third party,61,9,9,0.1475,0.1475,0.0,0,0
-elected officials,2024,Democratic,316,81,50,0.2563,0.1582,-9.81,31,0
-elected officials,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-elected officials,2024,Republican,335,54,37,0.1612,0.1104,-5.07,17,0
-elected officials,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0
-elected officials,2026,Democratic,384,108,69,0.2812,0.1797,-10.16,39,0
-elected officials,2026,Independent,63,13,11,0.2063,0.1746,-3.17,2,0
-elected officials,2026,Republican,321,44,30,0.1371,0.0935,-4.36,13,1
-elected officials,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-civil rights,2020,Democratic,370,83,73,0.2243,0.1973,-2.7,7,3
-civil rights,2020,Independent,33,5,4,0.1515,0.1212,-3.03,0,1
-civil rights,2020,Republican,353,22,19,0.0623,0.0538,-0.85,3,0
-civil rights,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0
-civil rights,2022,Democratic,317,79,70,0.2492,0.2208,-2.84,8,1
-civil rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-civil rights,2022,Republican,322,11,10,0.0342,0.0311,-0.31,1,0
-civil rights,2022,Third party,61,5,5,0.082,0.082,0.0,0,0
-civil rights,2024,Democratic,316,62,56,0.1962,0.1772,-1.9,4,2
-civil rights,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-civil rights,2024,Republican,335,14,12,0.0418,0.0358,-0.6,1,1
-civil rights,2024,Third party,69,2,2,0.029,0.029,0.0,0,0
-civil rights,2026,Democratic,384,84,75,0.2188,0.1953,-2.34,8,1
-civil rights,2026,Independent,63,11,11,0.1746,0.1746,0.0,0,0
-civil rights,2026,Republican,321,9,9,0.028,0.028,0.0,0,0
-civil rights,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-voting rights,2020,Democratic,370,54,43,0.1459,0.1162,-2.97,2,9
-voting rights,2020,Independent,33,2,1,0.0606,0.0303,-3.03,0,1
-voting rights,2020,Republican,353,4,3,0.0113,0.0085,-0.28,0,1
-voting rights,2020,Third party,89,4,3,0.0449,0.0337,-1.12,0,1
-voting rights,2022,Democratic,317,94,78,0.2965,0.2461,-5.05,3,13
-voting rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-voting rights,2022,Republican,322,3,3,0.0093,0.0093,0.0,0,0
-voting rights,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-voting rights,2024,Democratic,316,93,77,0.2943,0.2437,-5.06,1,15
-voting rights,2024,Independent,18,1,0,0.0556,0.0,-5.56,0,1
-voting rights,2024,Republican,335,1,1,0.003,0.003,0.0,0,0
-voting rights,2024,Third party,69,4,3,0.058,0.0435,-1.45,0,1
-voting rights,2026,Democratic,384,94,66,0.2448,0.1719,-7.29,3,25
-voting rights,2026,Independent,63,6,6,0.0952,0.0952,0.0,0,0
-voting rights,2026,Republican,321,0,0,0.0,0.0,0.0,0,0
-voting rights,2026,Third party,77,3,2,0.039,0.026,-1.3,0,1
-human rights,2020,Democratic,370,65,40,0.1757,0.1081,-6.76,22,3
-human rights,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-human rights,2020,Republican,353,24,22,0.068,0.0623,-0.57,2,0
-human rights,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0
-human rights,2022,Democratic,317,61,41,0.1924,0.1293,-6.31,20,0
-human rights,2022,Independent,28,4,3,0.1429,0.1071,-3.57,0,1
-human rights,2022,Republican,322,20,18,0.0621,0.0559,-0.62,2,0
-human rights,2022,Third party,61,7,6,0.1148,0.0984,-1.64,1,0
-human rights,2024,Democratic,316,65,34,0.2057,0.1076,-9.81,30,1
-human rights,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-human rights,2024,Republican,335,15,15,0.0448,0.0448,0.0,0,0
-human rights,2024,Third party,69,8,8,0.1159,0.1159,0.0,0,0
-human rights,2026,Democratic,384,84,56,0.2188,0.1458,-7.29,26,2
-human rights,2026,Independent,63,6,6,0.0952,0.0952,0.0,0,0
-human rights,2026,Republican,321,11,11,0.0343,0.0343,0.0,0,0
-human rights,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0
-bear arms,2020,Democratic,370,6,6,0.0162,0.0162,0.0,0,0
-bear arms,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-bear arms,2020,Republican,353,85,83,0.2408,0.2351,-0.57,2,0
-bear arms,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0
-bear arms,2022,Democratic,317,7,7,0.0221,0.0221,0.0,0,0
-bear arms,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-bear arms,2022,Republican,322,64,62,0.1988,0.1925,-0.62,2,0
-bear arms,2022,Third party,61,6,6,0.0984,0.0984,0.0,0,0
-bear arms,2024,Democratic,316,3,3,0.0095,0.0095,0.0,0,0
-bear arms,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-bear arms,2024,Republican,335,64,62,0.191,0.1851,-0.6,2,0
-bear arms,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-bear arms,2026,Democratic,384,8,8,0.0208,0.0208,0.0,0,0
-bear arms,2026,Independent,63,8,8,0.127,0.127,0.0,0,0
-bear arms,2026,Republican,321,50,49,0.1558,0.1526,-0.31,1,0
-bear arms,2026,Third party,77,9,9,0.1169,0.1169,0.0,0,0
-American dream,2020,Democratic,370,65,63,0.1757,0.1703,-0.54,0,2
-American dream,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0
-American dream,2020,Republican,353,69,69,0.1955,0.1955,0.0,0,0
-American dream,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0
-American dream,2022,Democratic,317,54,52,0.1703,0.164,-0.63,0,2
-American dream,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-American dream,2022,Republican,322,75,72,0.2329,0.2236,-0.93,3,0
-American dream,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0
-American dream,2024,Democratic,316,46,42,0.1456,0.1329,-1.27,0,4
-American dream,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-American dream,2024,Republican,335,91,87,0.2716,0.2597,-1.19,4,0
-American dream,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-American dream,2026,Democratic,384,70,64,0.1823,0.1667,-1.56,1,5
-American dream,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0
-American dream,2026,Republican,321,91,91,0.2835,0.2835,0.0,0,0
-American dream,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0
-Supreme Court,2020,Democratic,370,50,46,0.1351,0.1243,-1.08,4,0
-Supreme Court,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0
-Supreme Court,2020,Republican,353,48,44,0.136,0.1246,-1.13,4,0
-Supreme Court,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-Supreme Court,2022,Democratic,317,67,62,0.2114,0.1956,-1.58,5,0
-Supreme Court,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-Supreme Court,2022,Republican,322,34,29,0.1056,0.0901,-1.55,5,0
-Supreme Court,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0
-Supreme Court,2024,Democratic,316,64,64,0.2025,0.2025,0.0,0,0
-Supreme Court,2024,Independent,18,7,7,0.3889,0.3889,0.0,0,0
-Supreme Court,2024,Republican,335,34,31,0.1015,0.0925,-0.9,3,0
-Supreme Court,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0
-Supreme Court,2026,Democratic,384,75,72,0.1953,0.1875,-0.78,3,0
-Supreme Court,2026,Independent,63,11,11,0.1746,0.1746,0.0,0,0
-Supreme Court,2026,Republican,321,22,20,0.0685,0.0623,-0.62,2,0
-Supreme Court,2026,Third party,77,6,6,0.0779,0.0779,0.0,0,0
-national security,2020,Democratic,370,67,65,0.1811,0.1757,-0.54,2,0
-national security,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-national security,2020,Republican,353,103,97,0.2918,0.2748,-1.7,4,2
-national security,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0
-national security,2022,Democratic,317,62,60,0.1956,0.1893,-0.63,1,1
-national security,2022,Independent,28,6,6,0.2143,0.2143,0.0,0,0
-national security,2022,Republican,322,92,87,0.2857,0.2702,-1.55,4,1
-national security,2022,Third party,61,10,10,0.1639,0.1639,0.0,0,0
-national security,2024,Democratic,316,65,60,0.2057,0.1899,-1.58,4,1
-national security,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0
-national security,2024,Republican,335,117,113,0.3493,0.3373,-1.19,3,1
-national security,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0
-national security,2026,Democratic,384,58,57,0.151,0.1484,-0.26,1,0
-national security,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0
-national security,2026,Republican,321,104,101,0.324,0.3146,-0.93,3,0
-national security,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0
-gun violence,2020,Democratic,370,103,90,0.2784,0.2432,-3.51,13,0
-gun violence,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-gun violence,2020,Republican,353,11,9,0.0312,0.0255,-0.57,2,0
-gun violence,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0
-gun violence,2022,Democratic,317,89,80,0.2808,0.2524,-2.84,9,0
-gun violence,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-gun violence,2022,Republican,322,7,7,0.0217,0.0217,0.0,0,0
-gun violence,2022,Third party,61,5,5,0.082,0.082,0.0,0,0
-gun violence,2024,Democratic,316,104,92,0.3291,0.2911,-3.8,11,1
-gun violence,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-gun violence,2024,Republican,335,10,10,0.0299,0.0299,0.0,0,0
-gun violence,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-gun violence,2026,Democratic,384,88,74,0.2292,0.1927,-3.65,14,0
-gun violence,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0
-gun violence,2026,Republican,321,2,2,0.0062,0.0062,0.0,0,0
-gun violence,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0
-background checks,2020,Democratic,370,66,66,0.1784,0.1784,0.0,0,0
-background checks,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-background checks,2020,Republican,353,17,16,0.0482,0.0453,-0.28,1,0
-background checks,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0
-background checks,2022,Democratic,317,44,42,0.1388,0.1325,-0.63,0,2
-background checks,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-background checks,2022,Republican,322,7,6,0.0217,0.0186,-0.31,1,0
-background checks,2022,Third party,61,5,5,0.082,0.082,0.0,0,0
-background checks,2024,Democratic,316,62,59,0.1962,0.1867,-0.95,0,3
-background checks,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-background checks,2024,Republican,335,4,4,0.0119,0.0119,0.0,0,0
-background checks,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-background checks,2026,Democratic,384,55,53,0.1432,0.138,-0.52,1,1
-background checks,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0
-background checks,2026,Republican,321,3,3,0.0093,0.0093,0.0,0,0
-background checks,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0
-criminal justice,2020,Democratic,370,82,79,0.2216,0.2135,-0.81,3,0
-criminal justice,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0
-criminal justice,2020,Republican,353,24,23,0.068,0.0652,-0.28,1,0
-criminal justice,2020,Third party,89,12,12,0.1348,0.1348,0.0,0,0
-criminal justice,2022,Democratic,317,72,69,0.2271,0.2177,-0.95,2,1
-criminal justice,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-criminal justice,2022,Republican,322,22,22,0.0683,0.0683,0.0,0,0
-criminal justice,2022,Third party,61,12,12,0.1967,0.1967,0.0,0,0
-criminal justice,2024,Democratic,316,55,53,0.1741,0.1677,-0.63,2,0
-criminal justice,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0
-criminal justice,2024,Republican,335,24,24,0.0716,0.0716,0.0,0,0
-criminal justice,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-criminal justice,2026,Democratic,384,41,40,0.1068,0.1042,-0.26,1,0
-criminal justice,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0
-criminal justice,2026,Republican,321,11,11,0.0343,0.0343,0.0,0,0
-criminal justice,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0
-public safety,2020,Democratic,370,30,24,0.0811,0.0649,-1.62,5,1
-public safety,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-public safety,2020,Republican,353,25,18,0.0708,0.051,-1.98,6,1
-public safety,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0
-public safety,2022,Democratic,317,42,38,0.1325,0.1199,-1.26,4,0
-public safety,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-public safety,2022,Republican,322,44,39,0.1366,0.1211,-1.55,5,0
-public safety,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0
-public safety,2024,Democratic,316,65,54,0.2057,0.1709,-3.48,11,0
-public safety,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0
-public safety,2024,Republican,335,46,42,0.1373,0.1254,-1.19,3,1
-public safety,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0
-public safety,2026,Democratic,384,93,88,0.2422,0.2292,-1.3,5,0
-public safety,2026,Independent,63,11,11,0.1746,0.1746,0.0,0,0
-public safety,2026,Republican,321,77,73,0.2399,0.2274,-1.25,4,0
-public safety,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0
-mental health,2020,Democratic,370,86,86,0.2324,0.2324,0.0,0,0
-mental health,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0
-mental health,2020,Republican,353,39,38,0.1105,0.1076,-0.28,0,1
-mental health,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0
-mental health,2022,Democratic,317,90,90,0.2839,0.2839,0.0,0,0
-mental health,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-mental health,2022,Republican,322,45,43,0.1398,0.1335,-0.62,1,1
-mental health,2022,Third party,61,9,9,0.1475,0.1475,0.0,0,0
-mental health,2024,Democratic,316,105,98,0.3323,0.3101,-2.22,4,3
-mental health,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-mental health,2024,Republican,335,53,52,0.1582,0.1552,-0.3,0,1
-mental health,2024,Third party,69,11,11,0.1594,0.1594,0.0,0,0
-mental health,2026,Democratic,384,126,120,0.3281,0.3125,-1.56,5,1
-mental health,2026,Independent,63,15,15,0.2381,0.2381,0.0,0,0
-mental health,2026,Republican,321,46,45,0.1433,0.1402,-0.31,1,0
-mental health,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0
-health insurance,2020,Democratic,370,74,74,0.2,0.2,0.0,0,0
-health insurance,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-health insurance,2020,Republican,353,65,65,0.1841,0.1841,0.0,0,0
-health insurance,2020,Third party,89,10,10,0.1124,0.1124,0.0,0,0
-health insurance,2022,Democratic,317,54,53,0.1703,0.1672,-0.32,1,0
-health insurance,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0
-health insurance,2022,Republican,322,27,26,0.0839,0.0807,-0.31,1,0
-health insurance,2022,Third party,61,8,8,0.1311,0.1311,0.0,0,0
-health insurance,2024,Democratic,316,41,40,0.1297,0.1266,-0.32,1,0
-health insurance,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0
-health insurance,2024,Republican,335,23,23,0.0687,0.0687,0.0,0,0
-health insurance,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0
-health insurance,2026,Democratic,384,62,61,0.1615,0.1589,-0.26,1,0
-health insurance,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0
-health insurance,2026,Republican,321,21,21,0.0654,0.0654,0.0,0,0
-health insurance,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0
-public schools,2020,Democratic,370,136,133,0.3676,0.3595,-0.81,3,0
-public schools,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-public schools,2020,Republican,353,42,42,0.119,0.119,0.0,0,0
-public schools,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0
-public schools,2022,Democratic,317,118,113,0.3722,0.3565,-1.58,5,0
-public schools,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-public schools,2022,Republican,322,48,47,0.1491,0.146,-0.31,0,1
-public schools,2022,Third party,61,7,6,0.1148,0.0984,-1.64,0,1
-public schools,2024,Democratic,316,112,108,0.3544,0.3418,-1.27,4,0
-public schools,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-public schools,2024,Republican,335,47,46,0.1403,0.1373,-0.3,1,0
-public schools,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-public schools,2026,Democratic,384,155,147,0.4036,0.3828,-2.08,8,0
-public schools,2026,Independent,63,14,14,0.2222,0.2222,0.0,0,0
-public schools,2026,Republican,321,33,32,0.1028,0.0997,-0.31,1,0
-public schools,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0
-renewable energy,2020,Democratic,370,63,62,0.1703,0.1676,-0.27,0,1
-renewable energy,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0
-renewable energy,2020,Republican,353,18,17,0.051,0.0482,-0.28,0,1
-renewable energy,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0
-renewable energy,2022,Democratic,317,43,42,0.1356,0.1325,-0.32,0,1
-renewable energy,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-renewable energy,2022,Republican,322,12,12,0.0373,0.0373,0.0,0,0
-renewable energy,2022,Third party,61,5,5,0.082,0.082,0.0,0,0
-renewable energy,2024,Democratic,316,52,51,0.1646,0.1614,-0.32,0,1
-renewable energy,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0
-renewable energy,2024,Republican,335,22,21,0.0657,0.0627,-0.3,1,0
-renewable energy,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0
-renewable energy,2026,Democratic,384,46,46,0.1198,0.1198,0.0,0,0
-renewable energy,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0
-renewable energy,2026,Republican,321,6,6,0.0187,0.0187,0.0,0,0
-renewable energy,2026,Third party,77,6,6,0.0779,0.0779,0.0,0,0
-foreign policy,2020,Democratic,370,56,53,0.1514,0.1432,-0.81,3,0
-foreign policy,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0
-foreign policy,2020,Republican,353,32,32,0.0907,0.0907,0.0,0,0
-foreign policy,2020,Third party,89,14,14,0.1573,0.1573,0.0,0,0
-foreign policy,2022,Democratic,317,41,37,0.1293,0.1167,-1.26,4,0
-foreign policy,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0
-foreign policy,2022,Republican,322,48,46,0.1491,0.1429,-0.62,2,0
-foreign policy,2022,Third party,61,18,18,0.2951,0.2951,0.0,0,0
-foreign policy,2024,Democratic,316,48,39,0.1519,0.1234,-2.85,9,0
-foreign policy,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0
-foreign policy,2024,Republican,335,53,53,0.1582,0.1582,0.0,0,0
-foreign policy,2024,Third party,69,19,19,0.2754,0.2754,0.0,0,0
-foreign policy,2026,Democratic,384,62,59,0.1615,0.1536,-0.78,3,0
-foreign policy,2026,Independent,63,6,6,0.0952,0.0952,0.0,0,0
-foreign policy,2026,Republican,321,30,30,0.0935,0.0935,0.0,0,0
-foreign policy,2026,Third party,77,23,22,0.2987,0.2857,-1.3,1,0
-school choice,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0
-school choice,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0
-school choice,2020,Republican,353,31,30,0.0878,0.085,-0.28,1,0
-school choice,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0
-school choice,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0
-school choice,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0
-school choice,2022,Republican,322,46,45,0.1429,0.1398,-0.31,1,0
-school choice,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0
-school choice,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0
-school choice,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-school choice,2024,Republican,335,42,41,0.1254,0.1224,-0.3,1,0
-school choice,2024,Third party,69,4,4,0.058,0.058,0.0,0,0
-school choice,2026,Democratic,384,1,1,0.0026,0.0026,0.0,0,0
-school choice,2026,Independent,63,0,0,0.0,0.0,0.0,0,0
-school choice,2026,Republican,321,36,35,0.1121,0.109,-0.31,1,0
-school choice,2026,Third party,77,2,2,0.026,0.026,0.0,0,0
-data centers,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0
-data centers,2020,Independent,33,0,0,0.0,0.0,0.0,0,0
-data centers,2020,Republican,353,0,0,0.0,0.0,0.0,0,0
-data centers,2020,Third party,89,0,0,0.0,0.0,0.0,0,0
-data centers,2022,Democratic,317,0,0,0.0,0.0,0.0,0,0
-data centers,2022,Independent,28,0,0,0.0,0.0,0.0,0,0
-data centers,2022,Republican,322,1,1,0.0031,0.0031,0.0,0,0
-data centers,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0
-data centers,2024,Democratic,316,0,0,0.0,0.0,0.0,0,0
-data centers,2024,Independent,18,0,0,0.0,0.0,0.0,0,0
-data centers,2024,Republican,335,1,1,0.003,0.003,0.0,0,0
-data centers,2024,Third party,69,0,0,0.0,0.0,0.0,0,0
-data centers,2026,Democratic,384,63,62,0.1641,0.1615,-0.26,1,0
-data centers,2026,Independent,63,17,17,0.2698,0.2698,0.0,0,0
-data centers,2026,Republican,321,8,8,0.0249,0.0249,0.0,0,0
-data centers,2026,Third party,77,9,9,0.1169,0.1169,0.0,0,0
+term,year,party_group,candidates_analyzed,using_before,using_after,share_before,share_after,change_points,removed_by_endorsement_rule,removed_by_name_rule,removed_by_boilerplate_rule
+working people,2020,Democratic,370,57,49,0.1541,0.1324,-2.16,8,0,0
+working people,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+working people,2020,Republican,353,14,12,0.0397,0.034,-0.57,2,0,0
+working people,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0,0
+working people,2022,Democratic,317,44,39,0.1388,0.123,-1.58,5,0,0
+working people,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+working people,2022,Republican,322,15,13,0.0466,0.0404,-0.62,2,0,0
+working people,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+working people,2024,Democratic,316,40,36,0.1266,0.1139,-1.27,4,0,0
+working people,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+working people,2024,Republican,335,17,17,0.0507,0.0507,0.0,0,0,0
+working people,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+working people,2026,Democratic,384,104,99,0.2708,0.2578,-1.3,5,0,0
+working people,2026,Independent,63,17,16,0.2698,0.254,-1.59,1,0,0
+working people,2026,Republican,321,14,13,0.0436,0.0405,-0.31,1,0,0
+working people,2026,Third party,77,11,10,0.1429,0.1299,-1.3,0,1,0
+working families,2020,Democratic,370,120,110,0.3243,0.2973,-2.7,10,0,0
+working families,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+working families,2020,Republican,353,35,32,0.0992,0.0907,-0.85,3,0,0
+working families,2020,Third party,89,3,2,0.0337,0.0225,-1.12,0,1,0
+working families,2022,Democratic,317,111,106,0.3502,0.3344,-1.58,5,0,0
+working families,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+working families,2022,Republican,322,38,38,0.118,0.118,0.0,0,0,0
+working families,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+working families,2024,Democratic,316,124,114,0.3924,0.3608,-3.16,10,0,0
+working families,2024,Independent,18,3,2,0.1667,0.1111,-5.56,1,0,0
+working families,2024,Republican,335,40,37,0.1194,0.1104,-0.9,3,0,0
+working families,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+working families,2026,Democratic,384,225,219,0.5859,0.5703,-1.56,6,0,0
+working families,2026,Independent,63,19,18,0.3016,0.2857,-1.59,1,0,0
+working families,2026,Republican,321,113,109,0.352,0.3396,-1.25,4,0,0
+working families,2026,Third party,77,16,16,0.2078,0.2078,0.0,0,0,0
+working class,2020,Democratic,370,45,40,0.1216,0.1081,-1.35,5,0,0
+working class,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+working class,2020,Republican,353,13,13,0.0368,0.0368,0.0,0,0,0
+working class,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0,0
+working class,2022,Democratic,317,37,34,0.1167,0.1073,-0.95,3,0,0
+working class,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+working class,2022,Republican,322,22,22,0.0683,0.0683,0.0,0,0,0
+working class,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0,0
+working class,2024,Democratic,316,49,48,0.1551,0.1519,-0.32,1,0,0
+working class,2024,Independent,18,4,3,0.2222,0.1667,-5.56,1,0,0
+working class,2024,Republican,335,20,20,0.0597,0.0597,0.0,0,0,0
+working class,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0,0
+working class,2026,Democratic,384,87,83,0.2266,0.2161,-1.04,4,0,0
+working class,2026,Independent,63,15,14,0.2381,0.2222,-1.59,1,0,0
+working class,2026,Republican,321,23,22,0.0717,0.0685,-0.31,1,0,0
+working class,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0,0
+middle class,2020,Democratic,370,116,112,0.3135,0.3027,-1.08,4,0,0
+middle class,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0,0
+middle class,2020,Republican,353,55,52,0.1558,0.1473,-0.85,3,0,0
+middle class,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0,0
+middle class,2022,Democratic,317,77,76,0.2429,0.2397,-0.32,1,0,0
+middle class,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+middle class,2022,Republican,322,54,51,0.1677,0.1584,-0.93,3,0,0
+middle class,2022,Third party,61,5,5,0.082,0.082,0.0,0,0,0
+middle class,2024,Democratic,316,83,83,0.2627,0.2627,0.0,0,0,0
+middle class,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+middle class,2024,Republican,335,49,45,0.1463,0.1343,-1.19,3,1,0
+middle class,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0,0
+middle class,2026,Democratic,384,107,104,0.2786,0.2708,-0.78,3,0,0
+middle class,2026,Independent,63,16,16,0.254,0.254,0.0,0,0,0
+middle class,2026,Republican,321,36,35,0.1121,0.109,-0.31,1,0,0
+middle class,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0,0
+hardworking,2020,Democratic,370,93,90,0.2514,0.2432,-0.81,3,0,0
+hardworking,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+hardworking,2020,Republican,353,77,67,0.2181,0.1898,-2.83,10,0,0
+hardworking,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+hardworking,2022,Democratic,317,71,66,0.224,0.2082,-1.58,5,0,0
+hardworking,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0,0
+hardworking,2022,Republican,322,73,68,0.2267,0.2112,-1.55,5,0,0
+hardworking,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0,0
+hardworking,2024,Democratic,316,68,64,0.2152,0.2025,-1.27,4,0,0
+hardworking,2024,Independent,18,5,4,0.2778,0.2222,-5.56,1,0,0
+hardworking,2024,Republican,335,79,74,0.2358,0.2209,-1.49,5,0,0
+hardworking,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0,0
+hardworking,2026,Democratic,384,92,84,0.2396,0.2188,-2.08,8,0,0
+hardworking,2026,Independent,63,16,15,0.254,0.2381,-1.59,1,0,0
+hardworking,2026,Republican,321,83,75,0.2586,0.2336,-2.49,8,0,0
+hardworking,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0,0
+small business,2020,Democratic,370,158,153,0.427,0.4135,-1.35,5,0,0
+small business,2020,Independent,33,10,9,0.303,0.2727,-3.03,0,1,0
+small business,2020,Republican,353,181,174,0.5127,0.4929,-1.98,6,1,0
+small business,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0,0
+small business,2022,Democratic,317,153,149,0.4826,0.47,-1.26,4,0,0
+small business,2022,Independent,28,7,7,0.25,0.25,0.0,0,0,0
+small business,2022,Republican,322,158,154,0.4907,0.4783,-1.24,4,0,0
+small business,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0,0
+small business,2024,Democratic,316,141,139,0.4462,0.4399,-0.63,2,0,0
+small business,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+small business,2024,Republican,335,149,142,0.4448,0.4239,-2.09,7,0,0
+small business,2024,Third party,69,14,14,0.2029,0.2029,0.0,0,0,0
+small business,2026,Democratic,384,190,185,0.4948,0.4818,-1.3,5,0,0
+small business,2026,Independent,63,30,30,0.4762,0.4762,0.0,0,0,0
+small business,2026,Republican,321,177,168,0.5514,0.5234,-2.8,8,1,0
+small business,2026,Third party,77,21,21,0.2727,0.2727,0.0,0,0,0
+inflation,2020,Democratic,370,12,12,0.0324,0.0324,0.0,0,0,0
+inflation,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+inflation,2020,Republican,353,11,10,0.0312,0.0283,-0.28,1,0,0
+inflation,2020,Third party,89,10,10,0.1124,0.1124,0.0,0,0,0
+inflation,2022,Democratic,317,50,50,0.1577,0.1577,0.0,0,0,0
+inflation,2022,Independent,28,7,7,0.25,0.25,0.0,0,0,0
+inflation,2022,Republican,322,133,128,0.413,0.3975,-1.55,5,0,0
+inflation,2022,Third party,61,19,19,0.3115,0.3115,0.0,0,0,0
+inflation,2024,Democratic,316,51,51,0.1614,0.1614,0.0,0,0,0
+inflation,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+inflation,2024,Republican,335,134,128,0.4,0.3821,-1.79,6,0,0
+inflation,2024,Third party,69,16,16,0.2319,0.2319,0.0,0,0,0
+inflation,2026,Democratic,384,41,41,0.1068,0.1068,0.0,0,0,0
+inflation,2026,Independent,63,16,16,0.254,0.254,0.0,0,0,0
+inflation,2026,Republican,321,94,93,0.2928,0.2897,-0.31,1,0,0
+inflation,2026,Third party,77,19,19,0.2468,0.2468,0.0,0,0,0
+cost of living,2020,Democratic,370,21,21,0.0568,0.0568,0.0,0,0,0
+cost of living,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+cost of living,2020,Republican,353,9,8,0.0255,0.0227,-0.28,1,0,0
+cost of living,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0,0
+cost of living,2022,Democratic,317,28,28,0.0883,0.0883,0.0,0,0,0
+cost of living,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+cost of living,2022,Republican,322,21,21,0.0652,0.0652,0.0,0,0,0
+cost of living,2022,Third party,61,6,6,0.0984,0.0984,0.0,0,0,0
+cost of living,2024,Democratic,316,41,39,0.1297,0.1234,-0.63,2,0,0
+cost of living,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+cost of living,2024,Republican,335,33,30,0.0985,0.0896,-0.9,3,0,0
+cost of living,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+cost of living,2026,Democratic,384,90,89,0.2344,0.2318,-0.26,1,0,0
+cost of living,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0,0
+cost of living,2026,Republican,321,49,49,0.1526,0.1526,0.0,0,0,0
+cost of living,2026,Third party,77,11,11,0.1429,0.1429,0.0,0,0,0
+affordable / affordability,2020,Democratic,370,230,214,0.6216,0.5784,-4.32,4,12,0
+affordable / affordability,2020,Independent,33,8,7,0.2424,0.2121,-3.03,0,1,0
+affordable / affordability,2020,Republican,353,118,109,0.3343,0.3088,-2.55,2,7,0
+affordable / affordability,2020,Third party,89,16,12,0.1798,0.1348,-4.49,0,4,0
+affordable / affordability,2022,Democratic,317,211,203,0.6656,0.6404,-2.52,2,6,0
+affordable / affordability,2022,Independent,28,9,8,0.3214,0.2857,-3.57,0,1,0
+affordable / affordability,2022,Republican,322,76,71,0.236,0.2205,-1.55,2,3,0
+affordable / affordability,2022,Third party,61,18,15,0.2951,0.2459,-4.92,0,3,0
+affordable / affordability,2024,Democratic,316,225,220,0.712,0.6962,-1.58,2,3,0
+affordable / affordability,2024,Independent,18,7,6,0.3889,0.3333,-5.56,0,1,0
+affordable / affordability,2024,Republican,335,88,84,0.2627,0.2507,-1.19,2,2,0
+affordable / affordability,2024,Third party,69,13,13,0.1884,0.1884,0.0,0,0,0
+affordable / affordability,2026,Democratic,384,293,285,0.763,0.7422,-2.08,6,2,0
+affordable / affordability,2026,Independent,63,28,28,0.4444,0.4444,0.0,0,0,0
+affordable / affordability,2026,Republican,321,149,145,0.4642,0.4517,-1.25,2,2,0
+affordable / affordability,2026,Third party,77,29,28,0.3766,0.3636,-1.3,0,1,0
+unions,2020,Democratic,370,143,88,0.3865,0.2378,-14.86,41,14,0
+unions,2020,Independent,33,6,5,0.1818,0.1515,-3.03,1,0,0
+unions,2020,Republican,353,77,33,0.2181,0.0935,-12.46,24,18,2
+unions,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0,0
+unions,2022,Democratic,317,132,79,0.4164,0.2492,-16.72,43,10,0
+unions,2022,Independent,28,4,3,0.1429,0.1071,-3.57,1,0,0
+unions,2022,Republican,322,68,36,0.2112,0.1118,-9.94,15,17,0
+unions,2022,Third party,61,15,13,0.2459,0.2131,-3.28,0,2,0
+unions,2024,Democratic,316,137,90,0.4335,0.2848,-14.87,40,7,0
+unions,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0,0
+unions,2024,Republican,335,64,35,0.191,0.1045,-8.66,15,13,1
+unions,2024,Third party,69,10,7,0.1449,0.1014,-4.35,0,3,0
+unions,2026,Democratic,384,188,132,0.4896,0.3438,-14.58,48,8,0
+unions,2026,Independent,63,16,13,0.254,0.2063,-4.76,2,1,0
+unions,2026,Republican,321,57,29,0.1776,0.0903,-8.72,14,13,1
+unions,2026,Third party,77,16,11,0.2078,0.1429,-6.49,0,5,0
+billionaires,2020,Democratic,370,19,19,0.0514,0.0514,0.0,0,0,0
+billionaires,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0,0
+billionaires,2020,Republican,353,3,3,0.0085,0.0085,0.0,0,0,0
+billionaires,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+billionaires,2022,Democratic,317,18,18,0.0568,0.0568,0.0,0,0,0
+billionaires,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+billionaires,2022,Republican,322,0,0,0.0,0.0,0.0,0,0,0
+billionaires,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+billionaires,2024,Democratic,316,28,28,0.0886,0.0886,0.0,0,0,0
+billionaires,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+billionaires,2024,Republican,335,3,3,0.009,0.009,0.0,0,0,0
+billionaires,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0,0
+billionaires,2026,Democratic,384,125,120,0.3255,0.3125,-1.3,5,0,0
+billionaires,2026,Independent,63,26,26,0.4127,0.4127,0.0,0,0,0
+billionaires,2026,Republican,321,5,5,0.0156,0.0156,0.0,0,0,0
+billionaires,2026,Third party,77,15,15,0.1948,0.1948,0.0,0,0,0
+corporations / corporate,2020,Democratic,370,134,129,0.3622,0.3486,-1.35,5,0,0
+corporations / corporate,2020,Independent,33,9,9,0.2727,0.2727,0.0,0,0,0
+corporations / corporate,2020,Republican,353,30,25,0.085,0.0708,-1.42,0,0,5
+corporations / corporate,2020,Third party,89,28,28,0.3146,0.3146,0.0,0,0,0
+corporations / corporate,2022,Democratic,317,102,100,0.3218,0.3155,-0.63,2,0,0
+corporations / corporate,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0,0
+corporations / corporate,2022,Republican,322,28,28,0.087,0.087,0.0,0,0,0
+corporations / corporate,2022,Third party,61,19,19,0.3115,0.3115,0.0,0,0,0
+corporations / corporate,2024,Democratic,316,110,110,0.3481,0.3481,0.0,0,0,0
+corporations / corporate,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+corporations / corporate,2024,Republican,335,26,24,0.0776,0.0716,-0.6,0,0,2
+corporations / corporate,2024,Third party,69,23,23,0.3333,0.3333,0.0,0,0,0
+corporations / corporate,2026,Democratic,384,204,202,0.5312,0.526,-0.52,2,0,0
+corporations / corporate,2026,Independent,63,34,34,0.5397,0.5397,0.0,0,0,0
+corporations / corporate,2026,Republican,321,29,27,0.0903,0.0841,-0.62,0,0,2
+corporations / corporate,2026,Third party,77,34,33,0.4416,0.4286,-1.3,1,0,0
+Big Pharma,2020,Democratic,370,9,8,0.0243,0.0216,-0.27,1,0,0
+Big Pharma,2020,Independent,33,2,1,0.0606,0.0303,-3.03,0,0,1
+Big Pharma,2020,Republican,353,5,5,0.0142,0.0142,0.0,0,0,0
+Big Pharma,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0,0
+Big Pharma,2022,Democratic,317,18,18,0.0568,0.0568,0.0,0,0,0
+Big Pharma,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+Big Pharma,2022,Republican,322,8,8,0.0248,0.0248,0.0,0,0,0
+Big Pharma,2022,Third party,61,5,5,0.082,0.082,0.0,0,0,0
+Big Pharma,2024,Democratic,316,25,25,0.0791,0.0791,0.0,0,0,0
+Big Pharma,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+Big Pharma,2024,Republican,335,6,6,0.0179,0.0179,0.0,0,0,0
+Big Pharma,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+Big Pharma,2026,Democratic,384,25,25,0.0651,0.0651,0.0,0,0,0
+Big Pharma,2026,Independent,63,1,1,0.0159,0.0159,0.0,0,0,0
+Big Pharma,2026,Republican,321,2,2,0.0062,0.0062,0.0,0,0,0
+Big Pharma,2026,Third party,77,2,2,0.026,0.026,0.0,0,0,0
+tariffs,2020,Democratic,370,16,16,0.0432,0.0432,0.0,0,0,0
+tariffs,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+tariffs,2020,Republican,353,10,10,0.0283,0.0283,0.0,0,0,0
+tariffs,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0,0
+tariffs,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0,0
+tariffs,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+tariffs,2022,Republican,322,7,7,0.0217,0.0217,0.0,0,0,0
+tariffs,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0,0
+tariffs,2024,Democratic,316,5,5,0.0158,0.0158,0.0,0,0,0
+tariffs,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+tariffs,2024,Republican,335,9,9,0.0269,0.0269,0.0,0,0,0
+tariffs,2024,Third party,69,6,6,0.087,0.087,0.0,0,0,0
+tariffs,2026,Democratic,384,92,91,0.2396,0.237,-0.26,1,0,0
+tariffs,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0,0
+tariffs,2026,Republican,321,13,13,0.0405,0.0405,0.0,0,0,0
+tariffs,2026,Third party,77,9,9,0.1169,0.1169,0.0,0,0,0
+tax cuts,2020,Democratic,370,33,33,0.0892,0.0892,0.0,0,0,0
+tax cuts,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+tax cuts,2020,Republican,353,81,63,0.2295,0.1785,-5.1,1,17,0
+tax cuts,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0,0
+tax cuts,2022,Democratic,317,25,25,0.0789,0.0789,0.0,0,0,0
+tax cuts,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+tax cuts,2022,Republican,322,58,36,0.1801,0.1118,-6.83,0,22,0
+tax cuts,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+tax cuts,2024,Democratic,316,24,24,0.0759,0.0759,0.0,0,0,0
+tax cuts,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+tax cuts,2024,Republican,335,42,31,0.1254,0.0925,-3.28,0,11,0
+tax cuts,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+tax cuts,2026,Democratic,384,37,36,0.0964,0.0938,-0.26,0,1,0
+tax cuts,2026,Independent,63,8,8,0.127,0.127,0.0,0,0,0
+tax cuts,2026,Republican,321,57,51,0.1776,0.1589,-1.87,1,5,0
+tax cuts,2026,Third party,77,5,4,0.0649,0.0519,-1.3,0,1,0
+radical left,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0,0
+radical left,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+radical left,2020,Republican,353,15,14,0.0425,0.0397,-0.28,1,0,0
+radical left,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+radical left,2022,Democratic,317,0,0,0.0,0.0,0.0,0,0,0
+radical left,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+radical left,2022,Republican,322,39,36,0.1211,0.1118,-0.93,3,0,0
+radical left,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+radical left,2024,Democratic,316,0,0,0.0,0.0,0.0,0,0,0
+radical left,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+radical left,2024,Republican,335,38,36,0.1134,0.1075,-0.6,2,0,0
+radical left,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0,0
+radical left,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0,0
+radical left,2026,Independent,63,0,0,0.0,0.0,0.0,0,0,0
+radical left,2026,Republican,321,34,32,0.1059,0.0997,-0.62,2,0,0
+radical left,2026,Third party,77,1,1,0.013,0.013,0.0,0,0,0
+socialism / socialist,2020,Democratic,370,5,2,0.0135,0.0054,-0.81,3,0,0
+socialism / socialist,2020,Independent,33,2,1,0.0606,0.0303,-3.03,1,0,0
+socialism / socialist,2020,Republican,353,74,70,0.2096,0.1983,-1.13,4,0,0
+socialism / socialist,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0,0
+socialism / socialist,2022,Democratic,317,2,1,0.0063,0.0032,-0.32,1,0,0
+socialism / socialist,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+socialism / socialist,2022,Republican,322,70,64,0.2174,0.1988,-1.86,6,0,0
+socialism / socialist,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0,0
+socialism / socialist,2024,Democratic,316,2,2,0.0063,0.0063,0.0,0,0,0
+socialism / socialist,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+socialism / socialist,2024,Republican,335,50,47,0.1493,0.1403,-0.9,3,0,0
+socialism / socialist,2024,Third party,69,3,2,0.0435,0.029,-1.45,0,1,0
+socialism / socialist,2026,Democratic,384,7,6,0.0182,0.0156,-0.26,1,0,0
+socialism / socialist,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0,0
+socialism / socialist,2026,Republican,321,44,44,0.1371,0.1371,0.0,0,0,0
+socialism / socialist,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+woke,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0,0
+woke,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+woke,2020,Republican,353,2,2,0.0057,0.0057,0.0,0,0,0
+woke,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+woke,2022,Democratic,317,2,2,0.0063,0.0063,0.0,0,0,0
+woke,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+woke,2022,Republican,322,19,19,0.059,0.059,0.0,0,0,0
+woke,2022,Third party,61,0,0,0.0,0.0,0.0,0,0,0
+woke,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0,0
+woke,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+woke,2024,Republican,335,33,30,0.0985,0.0896,-0.9,3,0,0
+woke,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0,0
+woke,2026,Democratic,384,1,1,0.0026,0.0026,0.0,0,0,0
+woke,2026,Independent,63,1,1,0.0159,0.0159,0.0,0,0,0
+woke,2026,Republican,321,27,26,0.0841,0.081,-0.31,1,0,0
+woke,2026,Third party,77,0,0,0.0,0.0,0.0,0,0,0
+MAGA,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0,0
+MAGA,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+MAGA,2020,Republican,353,8,6,0.0227,0.017,-0.57,2,0,0
+MAGA,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+MAGA,2022,Democratic,317,4,4,0.0126,0.0126,0.0,0,0,0
+MAGA,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+MAGA,2022,Republican,322,4,3,0.0124,0.0093,-0.31,1,0,0
+MAGA,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+MAGA,2024,Democratic,316,29,27,0.0918,0.0854,-0.63,2,0,0
+MAGA,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+MAGA,2024,Republican,335,7,3,0.0209,0.009,-1.19,4,0,0
+MAGA,2024,Third party,69,0,0,0.0,0.0,0.0,0,0,0
+MAGA,2026,Democratic,384,36,35,0.0938,0.0911,-0.26,1,0,0
+MAGA,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0,0
+MAGA,2026,Republican,321,11,6,0.0343,0.0187,-1.56,5,0,0
+MAGA,2026,Third party,77,1,1,0.013,0.013,0.0,0,0,0
+extreme / extremist,2020,Democratic,370,40,36,0.1081,0.0973,-1.08,3,1,0
+extreme / extremist,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+extreme / extremist,2020,Republican,353,49,46,0.1388,0.1303,-0.85,3,0,0
+extreme / extremist,2020,Third party,89,8,7,0.0899,0.0787,-1.12,1,0,0
+extreme / extremist,2022,Democratic,317,63,59,0.1987,0.1861,-1.26,3,1,0
+extreme / extremist,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+extreme / extremist,2022,Republican,322,40,36,0.1242,0.1118,-1.24,4,0,0
+extreme / extremist,2022,Third party,61,8,8,0.1311,0.1311,0.0,0,0,0
+extreme / extremist,2024,Democratic,316,108,106,0.3418,0.3354,-0.63,2,0,0
+extreme / extremist,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+extreme / extremist,2024,Republican,335,28,24,0.0836,0.0716,-1.19,4,0,0
+extreme / extremist,2024,Third party,69,6,6,0.087,0.087,0.0,0,0,0
+extreme / extremist,2026,Democratic,384,113,107,0.2943,0.2786,-1.56,6,0,0
+extreme / extremist,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0,0
+extreme / extremist,2026,Republican,321,33,31,0.1028,0.0966,-0.62,2,0,0
+extreme / extremist,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0,0
+Trump,2020,Democratic,370,131,126,0.3541,0.3405,-1.35,5,0,0
+Trump,2020,Independent,33,7,7,0.2121,0.2121,0.0,0,0,0
+Trump,2020,Republican,353,179,167,0.5071,0.4731,-3.4,12,0,0
+Trump,2020,Third party,89,12,12,0.1348,0.1348,0.0,0,0,0
+Trump,2022,Democratic,317,77,73,0.2429,0.2303,-1.26,4,0,0
+Trump,2022,Independent,28,5,5,0.1786,0.1786,0.0,0,0,0
+Trump,2022,Republican,322,132,122,0.4099,0.3789,-3.11,10,0,0
+Trump,2022,Third party,61,8,8,0.1311,0.1311,0.0,0,0,0
+Trump,2024,Democratic,316,82,80,0.2595,0.2532,-0.63,2,0,0
+Trump,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+Trump,2024,Republican,335,136,122,0.406,0.3642,-4.18,14,0,0
+Trump,2024,Third party,69,8,8,0.1159,0.1159,0.0,0,0,0
+Trump,2026,Democratic,384,169,163,0.4401,0.4245,-1.56,6,0,0
+Trump,2026,Independent,63,8,8,0.127,0.127,0.0,0,0,0
+Trump,2026,Republican,321,165,151,0.514,0.4704,-4.36,14,0,0
+Trump,2026,Third party,77,17,17,0.2208,0.2208,0.0,0,0,0
+Biden,2020,Democratic,370,40,24,0.1081,0.0649,-4.32,16,0,0
+Biden,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+Biden,2020,Republican,353,25,23,0.0708,0.0652,-0.57,2,0,0
+Biden,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0,0
+Biden,2022,Democratic,317,66,60,0.2082,0.1893,-1.89,5,1,0
+Biden,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+Biden,2022,Republican,322,143,134,0.4441,0.4161,-2.8,8,1,0
+Biden,2022,Third party,61,12,12,0.1967,0.1967,0.0,0,0,0
+Biden,2024,Democratic,316,61,61,0.193,0.193,0.0,0,0,0
+Biden,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+Biden,2024,Republican,335,145,141,0.4328,0.4209,-1.19,4,0,0
+Biden,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0,0
+Biden,2026,Democratic,384,40,39,0.1042,0.1016,-0.26,1,0,0
+Biden,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0,0
+Biden,2026,Republican,321,86,84,0.2679,0.2617,-0.62,2,0,0
+Biden,2026,Third party,77,2,2,0.026,0.026,0.0,0,0,0
+career politicians,2020,Democratic,370,22,21,0.0595,0.0568,-0.27,1,0,0
+career politicians,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+career politicians,2020,Republican,353,45,43,0.1275,0.1218,-0.57,2,0,0
+career politicians,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0,0
+career politicians,2022,Democratic,317,14,14,0.0442,0.0442,0.0,0,0,0
+career politicians,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+career politicians,2022,Republican,322,42,42,0.1304,0.1304,0.0,0,0,0
+career politicians,2022,Third party,61,6,6,0.0984,0.0984,0.0,0,0,0
+career politicians,2024,Democratic,316,13,13,0.0411,0.0411,0.0,0,0,0
+career politicians,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+career politicians,2024,Republican,335,38,38,0.1134,0.1134,0.0,0,0,0
+career politicians,2024,Third party,69,4,3,0.058,0.0435,-1.45,1,0,0
+career politicians,2026,Democratic,384,52,50,0.1354,0.1302,-0.52,2,0,0
+career politicians,2026,Independent,63,15,15,0.2381,0.2381,0.0,0,0,0
+career politicians,2026,Republican,321,57,55,0.1776,0.1713,-0.62,2,0,0
+career politicians,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0,0
+the swamp,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0,0
+the swamp,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+the swamp,2020,Republican,353,16,16,0.0453,0.0453,0.0,0,0,0
+the swamp,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0,0
+the swamp,2022,Democratic,317,2,2,0.0063,0.0063,0.0,0,0,0
+the swamp,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+the swamp,2022,Republican,322,10,9,0.0311,0.028,-0.31,1,0,0
+the swamp,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+the swamp,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0,0
+the swamp,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+the swamp,2024,Republican,335,13,12,0.0388,0.0358,-0.3,1,0,0
+the swamp,2024,Third party,69,0,0,0.0,0.0,0.0,0,0,0
+the swamp,2026,Democratic,384,2,2,0.0052,0.0052,0.0,0,0,0
+the swamp,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0,0
+the swamp,2026,Republican,321,9,7,0.028,0.0218,-0.62,2,0,0
+the swamp,2026,Third party,77,0,0,0.0,0.0,0.0,0,0,0
+elites,2020,Democratic,370,8,7,0.0216,0.0189,-0.27,1,0,0
+elites,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+elites,2020,Republican,353,21,18,0.0595,0.051,-0.85,3,0,0
+elites,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0,0
+elites,2022,Democratic,317,9,9,0.0284,0.0284,0.0,0,0,0
+elites,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+elites,2022,Republican,322,33,31,0.1025,0.0963,-0.62,2,0,0
+elites,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+elites,2024,Democratic,316,7,7,0.0222,0.0222,0.0,0,0,0
+elites,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+elites,2024,Republican,335,24,24,0.0716,0.0716,0.0,0,0,0
+elites,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+elites,2026,Democratic,384,9,9,0.0234,0.0234,0.0,0,0,0
+elites,2026,Independent,63,10,10,0.1587,0.1587,0.0,0,0,0
+elites,2026,Republican,321,18,18,0.0561,0.0561,0.0,0,0,0
+elites,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0,0
+corruption,2020,Democratic,370,63,58,0.1703,0.1568,-1.35,5,0,0
+corruption,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0,0
+corruption,2020,Republican,353,41,40,0.1161,0.1133,-0.28,1,0,0
+corruption,2020,Third party,89,13,12,0.1461,0.1348,-1.12,1,0,0
+corruption,2022,Democratic,317,48,44,0.1514,0.1388,-1.26,3,1,0
+corruption,2022,Independent,28,7,7,0.25,0.25,0.0,0,0,0
+corruption,2022,Republican,322,38,37,0.118,0.1149,-0.31,1,0,0
+corruption,2022,Third party,61,12,12,0.1967,0.1967,0.0,0,0,0
+corruption,2024,Democratic,316,42,42,0.1329,0.1329,0.0,0,0,0
+corruption,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+corruption,2024,Republican,335,51,48,0.1522,0.1433,-0.9,3,0,0
+corruption,2024,Third party,69,14,14,0.2029,0.2029,0.0,0,0,0
+corruption,2026,Democratic,384,124,119,0.3229,0.3099,-1.3,5,0,0
+corruption,2026,Independent,63,25,25,0.3968,0.3968,0.0,0,0,0
+corruption,2026,Republican,321,48,45,0.1495,0.1402,-0.93,3,0,0
+corruption,2026,Third party,77,16,16,0.2078,0.2078,0.0,0,0,0
+bipartisan,2020,Democratic,370,133,129,0.3595,0.3486,-1.08,1,3,0
+bipartisan,2020,Independent,33,4,3,0.1212,0.0909,-3.03,0,0,1
+bipartisan,2020,Republican,353,76,76,0.2153,0.2153,0.0,0,0,0
+bipartisan,2020,Third party,89,7,7,0.0787,0.0787,0.0,0,0,0
+bipartisan,2022,Democratic,317,118,114,0.3722,0.3596,-1.26,1,3,0
+bipartisan,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+bipartisan,2022,Republican,322,48,47,0.1491,0.146,-0.31,0,1,0
+bipartisan,2022,Third party,61,4,3,0.0656,0.0492,-1.64,0,1,0
+bipartisan,2024,Democratic,316,138,125,0.4367,0.3956,-4.11,2,11,0
+bipartisan,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+bipartisan,2024,Republican,335,52,49,0.1552,0.1463,-0.9,1,2,0
+bipartisan,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0,0
+bipartisan,2026,Democratic,384,131,127,0.3411,0.3307,-1.04,1,3,0
+bipartisan,2026,Independent,63,9,8,0.1429,0.127,-1.59,0,1,0
+bipartisan,2026,Republican,321,51,50,0.1589,0.1558,-0.31,1,0,0
+bipartisan,2026,Third party,77,3,3,0.039,0.039,0.0,0,0,0
+common sense,2020,Democratic,370,91,84,0.2459,0.227,-1.89,7,0,0
+common sense,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+common sense,2020,Republican,353,80,72,0.2266,0.204,-2.27,8,0,0
+common sense,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0,0
+common sense,2022,Democratic,317,80,76,0.2524,0.2397,-1.26,3,1,0
+common sense,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0,0
+common sense,2022,Republican,322,86,82,0.2671,0.2547,-1.24,4,0,0
+common sense,2022,Third party,61,5,4,0.082,0.0656,-1.64,1,0,0
+common sense,2024,Democratic,316,91,87,0.288,0.2753,-1.27,4,0,0
+common sense,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+common sense,2024,Republican,335,87,83,0.2597,0.2478,-1.19,4,0,0
+common sense,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0,0
+common sense,2026,Democratic,384,100,97,0.2604,0.2526,-0.78,3,0,0
+common sense,2026,Independent,63,14,14,0.2222,0.2222,0.0,0,0,0
+common sense,2026,Republican,321,110,107,0.3427,0.3333,-0.93,3,0,0
+common sense,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+term limits,2020,Democratic,370,6,5,0.0162,0.0135,-0.27,1,0,0
+term limits,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+term limits,2020,Republican,353,41,41,0.1161,0.1161,0.0,0,0,0
+term limits,2020,Third party,89,14,14,0.1573,0.1573,0.0,0,0,0
+term limits,2022,Democratic,317,7,7,0.0221,0.0221,0.0,0,0,0
+term limits,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+term limits,2022,Republican,322,31,29,0.0963,0.0901,-0.62,2,0,0
+term limits,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0,0
+term limits,2024,Democratic,316,13,13,0.0411,0.0411,0.0,0,0,0
+term limits,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+term limits,2024,Republican,335,42,39,0.1254,0.1164,-0.9,2,1,0
+term limits,2024,Third party,69,9,8,0.1304,0.1159,-1.45,1,0,0
+term limits,2026,Democratic,384,39,37,0.1016,0.0964,-0.52,2,0,0
+term limits,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0,0
+term limits,2026,Republican,321,35,35,0.109,0.109,0.0,0,0,0
+term limits,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+freedom,2020,Democratic,370,85,76,0.2297,0.2054,-2.43,7,2,0
+freedom,2020,Independent,33,15,15,0.4545,0.4545,0.0,0,0,0
+freedom,2020,Republican,353,191,184,0.5411,0.5212,-1.98,7,0,0
+freedom,2020,Third party,89,37,37,0.4157,0.4157,0.0,0,0,0
+freedom,2022,Democratic,317,111,101,0.3502,0.3186,-3.15,4,6,0
+freedom,2022,Independent,28,14,14,0.5,0.5,0.0,0,0,0
+freedom,2022,Republican,322,173,164,0.5373,0.5093,-2.8,8,1,0
+freedom,2022,Third party,61,37,37,0.6066,0.6066,0.0,0,0,0
+freedom,2024,Democratic,316,168,149,0.5316,0.4715,-6.01,16,3,0
+freedom,2024,Independent,18,5,4,0.2778,0.2222,-5.56,1,0,0
+freedom,2024,Republican,335,178,172,0.5313,0.5134,-1.79,4,2,0
+freedom,2024,Third party,69,36,35,0.5217,0.5072,-1.45,0,1,0
+freedom,2026,Democratic,384,192,161,0.5,0.4193,-8.07,24,7,0
+freedom,2026,Independent,63,32,31,0.5079,0.4921,-1.59,1,0,0
+freedom,2026,Republican,321,166,162,0.5171,0.5047,-1.25,4,0,0
+freedom,2026,Third party,77,39,39,0.5065,0.5065,0.0,0,0,0
+liberty,2020,Democratic,370,29,25,0.0784,0.0676,-1.08,3,1,0
+liberty,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0,0
+liberty,2020,Republican,353,81,73,0.2295,0.2068,-2.27,8,0,0
+liberty,2020,Third party,89,30,29,0.3371,0.3258,-1.12,0,1,0
+liberty,2022,Democratic,317,27,27,0.0852,0.0852,0.0,0,0,0
+liberty,2022,Independent,28,6,6,0.2143,0.2143,0.0,0,0,0
+liberty,2022,Republican,322,79,71,0.2453,0.2205,-2.48,6,2,0
+liberty,2022,Third party,61,35,34,0.5738,0.5574,-1.64,0,1,0
+liberty,2024,Democratic,316,26,26,0.0823,0.0823,0.0,0,0,0
+liberty,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+liberty,2024,Republican,335,86,74,0.2567,0.2209,-3.58,11,1,0
+liberty,2024,Third party,69,24,24,0.3478,0.3478,0.0,0,0,0
+liberty,2026,Democratic,384,26,23,0.0677,0.0599,-0.78,3,0,0
+liberty,2026,Independent,63,17,17,0.2698,0.2698,0.0,0,0,0
+liberty,2026,Republican,321,71,69,0.2212,0.215,-0.62,0,2,0
+liberty,2026,Third party,77,29,28,0.3766,0.3636,-1.3,1,0,0
+democracy,2020,Democratic,370,106,96,0.2865,0.2595,-2.7,8,2,0
+democracy,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+democracy,2020,Republican,353,20,19,0.0567,0.0538,-0.28,0,1,0
+democracy,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0,0
+democracy,2022,Democratic,317,133,119,0.4196,0.3754,-4.42,13,1,0
+democracy,2022,Independent,28,7,7,0.25,0.25,0.0,0,0,0
+democracy,2022,Republican,322,38,35,0.118,0.1087,-0.93,1,2,0
+democracy,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0,0
+democracy,2024,Democratic,316,144,135,0.4557,0.4272,-2.85,7,2,0
+democracy,2024,Independent,18,7,7,0.3889,0.3889,0.0,0,0,0
+democracy,2024,Republican,335,40,38,0.1194,0.1134,-0.6,0,2,0
+democracy,2024,Third party,69,16,16,0.2319,0.2319,0.0,0,0,0
+democracy,2026,Democratic,384,185,169,0.4818,0.4401,-4.17,13,3,0
+democracy,2026,Independent,63,20,19,0.3175,0.3016,-1.59,0,1,0
+democracy,2026,Republican,321,27,26,0.0841,0.081,-0.31,0,1,0
+democracy,2026,Third party,77,19,18,0.2468,0.2338,-1.3,0,1,0
+Constitution,2020,Democratic,370,66,64,0.1784,0.173,-0.54,2,0,0
+Constitution,2020,Independent,33,13,13,0.3939,0.3939,0.0,0,0,0
+Constitution,2020,Republican,353,175,171,0.4958,0.4844,-1.13,4,0,0
+Constitution,2020,Third party,89,38,38,0.427,0.427,0.0,0,0,0
+Constitution,2022,Democratic,317,78,76,0.2461,0.2397,-0.63,2,0,0
+Constitution,2022,Independent,28,10,10,0.3571,0.3571,0.0,0,0,0
+Constitution,2022,Republican,322,161,156,0.5,0.4845,-1.55,5,0,0
+Constitution,2022,Third party,61,29,29,0.4754,0.4754,0.0,0,0,0
+Constitution,2024,Democratic,316,59,58,0.1867,0.1835,-0.32,1,0,0
+Constitution,2024,Independent,18,9,9,0.5,0.5,0.0,0,0,0
+Constitution,2024,Republican,335,145,139,0.4328,0.4149,-1.79,6,0,0
+Constitution,2024,Third party,69,31,30,0.4493,0.4348,-1.45,0,1,0
+Constitution,2026,Democratic,384,119,116,0.3099,0.3021,-0.78,2,1,0
+Constitution,2026,Independent,63,35,35,0.5556,0.5556,0.0,0,0,0
+Constitution,2026,Republican,321,134,130,0.4174,0.405,-1.25,4,0,0
+Constitution,2026,Third party,77,39,39,0.5065,0.5065,0.0,0,0,0
+Second Amendment,2020,Democratic,370,40,40,0.1081,0.1081,0.0,0,0,0
+Second Amendment,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0,0
+Second Amendment,2020,Republican,353,157,151,0.4448,0.4278,-1.7,6,0,0
+Second Amendment,2020,Third party,89,16,15,0.1798,0.1685,-1.12,1,0,0
+Second Amendment,2022,Democratic,317,28,28,0.0883,0.0883,0.0,0,0,0
+Second Amendment,2022,Independent,28,5,5,0.1786,0.1786,0.0,0,0,0
+Second Amendment,2022,Republican,322,146,141,0.4534,0.4379,-1.55,5,0,0
+Second Amendment,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0,0
+Second Amendment,2024,Democratic,316,17,17,0.0538,0.0538,0.0,0,0,0
+Second Amendment,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0,0
+Second Amendment,2024,Republican,335,144,141,0.4299,0.4209,-0.9,3,0,0
+Second Amendment,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0,0
+Second Amendment,2026,Democratic,384,28,28,0.0729,0.0729,0.0,0,0,0
+Second Amendment,2026,Independent,63,14,14,0.2222,0.2222,0.0,0,0,0
+Second Amendment,2026,Republican,321,120,118,0.3738,0.3676,-0.62,2,0,0
+Second Amendment,2026,Third party,77,15,15,0.1948,0.1948,0.0,0,0,0
+faith / God,2020,Democratic,370,52,50,0.1405,0.1351,-0.54,2,0,0
+faith / God,2020,Independent,33,17,17,0.5152,0.5152,0.0,0,0,0
+faith / God,2020,Republican,353,118,112,0.3343,0.3173,-1.7,6,0,0
+faith / God,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0,0
+faith / God,2022,Democratic,317,53,49,0.1672,0.1546,-1.26,4,0,0
+faith / God,2022,Independent,28,10,10,0.3571,0.3571,0.0,0,0,0
+faith / God,2022,Republican,322,119,116,0.3696,0.3602,-0.93,3,0,0
+faith / God,2022,Third party,61,16,16,0.2623,0.2623,0.0,0,0,0
+faith / God,2024,Democratic,316,43,42,0.1361,0.1329,-0.32,1,0,0
+faith / God,2024,Independent,18,6,5,0.3333,0.2778,-5.56,1,0,0
+faith / God,2024,Republican,335,119,108,0.3552,0.3224,-3.28,10,1,0
+faith / God,2024,Third party,69,15,14,0.2174,0.2029,-1.45,1,0,0
+faith / God,2026,Democratic,384,74,68,0.1927,0.1771,-1.56,5,1,0
+faith / God,2026,Independent,63,18,18,0.2857,0.2857,0.0,0,0,0
+faith / God,2026,Republican,321,130,123,0.405,0.3832,-2.18,6,1,0
+faith / God,2026,Third party,77,17,17,0.2208,0.2208,0.0,0,0,0
+parental rights,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0,0
+parental rights,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+parental rights,2020,Republican,353,8,7,0.0227,0.0198,-0.28,1,0,0
+parental rights,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0,0
+parental rights,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0,0
+parental rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+parental rights,2022,Republican,322,20,19,0.0621,0.059,-0.31,1,0,0
+parental rights,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+parental rights,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0,0
+parental rights,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+parental rights,2024,Republican,335,27,27,0.0806,0.0806,0.0,0,0,0
+parental rights,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+parental rights,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0,0
+parental rights,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0,0
+parental rights,2026,Republican,321,45,43,0.1402,0.134,-0.62,2,0,0
+parental rights,2026,Third party,77,0,0,0.0,0.0,0.0,0,0,0
+abortion,2020,Democratic,370,38,35,0.1027,0.0946,-0.81,2,1,0
+abortion,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0,0
+abortion,2020,Republican,353,91,86,0.2578,0.2436,-1.42,3,2,0
+abortion,2020,Third party,89,11,11,0.1236,0.1236,0.0,0,0,0
+abortion,2022,Democratic,317,90,86,0.2839,0.2713,-1.26,4,0,0
+abortion,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0,0
+abortion,2022,Republican,322,86,84,0.2671,0.2609,-0.62,2,0,0
+abortion,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0,0
+abortion,2024,Democratic,316,133,128,0.4209,0.4051,-1.58,5,0,0
+abortion,2024,Independent,18,7,7,0.3889,0.3889,0.0,0,0,0
+abortion,2024,Republican,335,79,75,0.2358,0.2239,-1.19,1,3,0
+abortion,2024,Third party,69,13,13,0.1884,0.1884,0.0,0,0,0
+abortion,2026,Democratic,384,102,97,0.2656,0.2526,-1.3,5,0,0
+abortion,2026,Independent,63,13,13,0.2063,0.2063,0.0,0,0,0
+abortion,2026,Republican,321,51,49,0.1589,0.1526,-0.62,1,1,0
+abortion,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0,0
+reproductive freedom / rights,2020,Democratic,370,52,47,0.1405,0.127,-1.35,4,1,0
+reproductive freedom / rights,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+reproductive freedom / rights,2020,Republican,353,1,1,0.0028,0.0028,0.0,0,0,0
+reproductive freedom / rights,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+reproductive freedom / rights,2022,Democratic,317,91,89,0.2871,0.2808,-0.63,2,0,0
+reproductive freedom / rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+reproductive freedom / rights,2022,Republican,322,0,0,0.0,0.0,0.0,0,0,0
+reproductive freedom / rights,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+reproductive freedom / rights,2024,Democratic,316,165,149,0.5222,0.4715,-5.06,15,1,0
+reproductive freedom / rights,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+reproductive freedom / rights,2024,Republican,335,1,1,0.003,0.003,0.0,0,0,0
+reproductive freedom / rights,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+reproductive freedom / rights,2026,Democratic,384,146,121,0.3802,0.3151,-6.51,24,1,0
+reproductive freedom / rights,2026,Independent,63,5,4,0.0794,0.0635,-1.59,1,0,0
+reproductive freedom / rights,2026,Republican,321,1,1,0.0031,0.0031,0.0,0,0,0
+reproductive freedom / rights,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+pro-life / unborn,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0,0
+pro-life / unborn,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0,0
+pro-life / unborn,2020,Republican,353,138,131,0.3909,0.3711,-1.98,5,2,0
+pro-life / unborn,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0,0
+pro-life / unborn,2022,Democratic,317,4,3,0.0126,0.0095,-0.32,1,0,0
+pro-life / unborn,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+pro-life / unborn,2022,Republican,322,121,114,0.3758,0.354,-2.17,6,1,0
+pro-life / unborn,2022,Third party,61,6,5,0.0984,0.082,-1.64,1,0,0
+pro-life / unborn,2024,Democratic,316,10,9,0.0316,0.0285,-0.32,0,1,0
+pro-life / unborn,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+pro-life / unborn,2024,Republican,335,106,95,0.3164,0.2836,-3.28,9,2,0
+pro-life / unborn,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0,0
+pro-life / unborn,2026,Democratic,384,3,3,0.0078,0.0078,0.0,0,0,0
+pro-life / unborn,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0,0
+pro-life / unborn,2026,Republican,321,85,76,0.2648,0.2368,-2.8,8,1,0
+pro-life / unborn,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0,0
+election integrity,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0,0
+election integrity,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+election integrity,2020,Republican,353,5,5,0.0142,0.0142,0.0,0,0,0
+election integrity,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+election integrity,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0,0
+election integrity,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+election integrity,2022,Republican,322,33,30,0.1025,0.0932,-0.93,1,2,0
+election integrity,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0,0
+election integrity,2024,Democratic,316,3,2,0.0095,0.0063,-0.32,1,0,0
+election integrity,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+election integrity,2024,Republican,335,30,26,0.0896,0.0776,-1.19,1,3,0
+election integrity,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+election integrity,2026,Democratic,384,4,4,0.0104,0.0104,0.0,0,0,0
+election integrity,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0,0
+election integrity,2026,Republican,321,34,31,0.1059,0.0966,-0.93,1,2,0
+election integrity,2026,Third party,77,2,2,0.026,0.026,0.0,0,0,0
+border,2020,Democratic,370,79,78,0.2135,0.2108,-0.27,1,0,0
+border,2020,Independent,33,9,9,0.2727,0.2727,0.0,0,0,0
+border,2020,Republican,353,200,198,0.5666,0.5609,-0.57,2,0,0
+border,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0,0
+border,2022,Democratic,317,53,53,0.1672,0.1672,0.0,0,0,0
+border,2022,Independent,28,9,9,0.3214,0.3214,0.0,0,0,0
+border,2022,Republican,322,198,193,0.6149,0.5994,-1.55,5,0,0
+border,2022,Third party,61,24,24,0.3934,0.3934,0.0,0,0,0
+border,2024,Democratic,316,93,91,0.2943,0.288,-0.63,2,0,0
+border,2024,Independent,18,12,12,0.6667,0.6667,0.0,0,0,0
+border,2024,Republican,335,228,222,0.6806,0.6627,-1.79,6,0,0
+border,2024,Third party,69,26,26,0.3768,0.3768,0.0,0,0,0
+border,2026,Democratic,384,100,100,0.2604,0.2604,0.0,0,0,0
+border,2026,Independent,63,18,17,0.2857,0.2698,-1.59,1,0,0
+border,2026,Republican,321,213,210,0.6636,0.6542,-0.93,3,0,0
+border,2026,Third party,77,23,23,0.2987,0.2987,0.0,0,0,0
+illegal immigration / aliens,2020,Democratic,370,4,4,0.0108,0.0108,0.0,0,0,0
+illegal immigration / aliens,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0,0
+illegal immigration / aliens,2020,Republican,353,104,103,0.2946,0.2918,-0.28,1,0,0
+illegal immigration / aliens,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0,0
+illegal immigration / aliens,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0,0
+illegal immigration / aliens,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+illegal immigration / aliens,2022,Republican,322,96,95,0.2981,0.295,-0.31,1,0,0
+illegal immigration / aliens,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+illegal immigration / aliens,2024,Democratic,316,6,6,0.019,0.019,0.0,0,0,0
+illegal immigration / aliens,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+illegal immigration / aliens,2024,Republican,335,111,108,0.3313,0.3224,-0.9,2,1,0
+illegal immigration / aliens,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+illegal immigration / aliens,2026,Democratic,384,4,4,0.0104,0.0104,0.0,0,0,0
+illegal immigration / aliens,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0,0
+illegal immigration / aliens,2026,Republican,321,79,78,0.2461,0.243,-0.31,0,1,0
+illegal immigration / aliens,2026,Third party,77,3,3,0.039,0.039,0.0,0,0,0
+open borders,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0,0
+open borders,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+open borders,2020,Republican,353,18,17,0.051,0.0482,-0.28,1,0,0
+open borders,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0,0
+open borders,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0,0
+open borders,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+open borders,2022,Republican,322,40,39,0.1242,0.1211,-0.31,1,0,0
+open borders,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+open borders,2024,Democratic,316,2,2,0.0063,0.0063,0.0,0,0,0
+open borders,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+open borders,2024,Republican,335,43,37,0.1284,0.1104,-1.79,6,0,0
+open borders,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+open borders,2026,Democratic,384,3,3,0.0078,0.0078,0.0,0,0,0
+open borders,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0,0
+open borders,2026,Republican,321,24,24,0.0748,0.0748,0.0,0,0,0
+open borders,2026,Third party,77,1,1,0.013,0.013,0.0,0,0,0
+fentanyl,2020,Democratic,370,3,3,0.0081,0.0081,0.0,0,0,0
+fentanyl,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+fentanyl,2020,Republican,353,4,4,0.0113,0.0113,0.0,0,0,0
+fentanyl,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+fentanyl,2022,Democratic,317,7,6,0.0221,0.0189,-0.32,0,1,0
+fentanyl,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+fentanyl,2022,Republican,322,27,26,0.0839,0.0807,-0.31,1,0,0
+fentanyl,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+fentanyl,2024,Democratic,316,29,29,0.0918,0.0918,0.0,0,0,0
+fentanyl,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+fentanyl,2024,Republican,335,65,62,0.194,0.1851,-0.9,3,0,0
+fentanyl,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+fentanyl,2026,Democratic,384,24,21,0.0625,0.0547,-0.78,1,2,0
+fentanyl,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0,0
+fentanyl,2026,Republican,321,63,61,0.1963,0.19,-0.62,0,2,0
+fentanyl,2026,Third party,77,3,3,0.039,0.039,0.0,0,0,0
+cartels,2020,Democratic,370,3,3,0.0081,0.0081,0.0,0,0,0
+cartels,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+cartels,2020,Republican,353,14,14,0.0397,0.0397,0.0,0,0,0
+cartels,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0,0
+cartels,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0,0
+cartels,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+cartels,2022,Republican,322,27,27,0.0839,0.0839,0.0,0,0,0
+cartels,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+cartels,2024,Democratic,316,6,6,0.019,0.019,0.0,0,0,0
+cartels,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+cartels,2024,Republican,335,41,41,0.1224,0.1224,0.0,0,0,0
+cartels,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0,0
+cartels,2026,Democratic,384,8,8,0.0208,0.0208,0.0,0,0,0
+cartels,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0,0
+cartels,2026,Republican,321,32,32,0.0997,0.0997,0.0,0,0,0
+cartels,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0,0
+law enforcement / police,2020,Democratic,370,108,99,0.2919,0.2676,-2.43,9,0,0
+law enforcement / police,2020,Independent,33,10,10,0.303,0.303,0.0,0,0,0
+law enforcement / police,2020,Republican,353,168,152,0.4759,0.4306,-4.53,16,0,0
+law enforcement / police,2020,Third party,89,36,35,0.4045,0.3933,-1.12,1,0,0
+law enforcement / police,2022,Democratic,317,114,106,0.3596,0.3344,-2.52,7,1,0
+law enforcement / police,2022,Independent,28,9,9,0.3214,0.3214,0.0,0,0,0
+law enforcement / police,2022,Republican,322,176,164,0.5466,0.5093,-3.73,12,0,0
+law enforcement / police,2022,Third party,61,29,29,0.4754,0.4754,0.0,0,0,0
+law enforcement / police,2024,Democratic,316,116,108,0.3671,0.3418,-2.53,8,0,0
+law enforcement / police,2024,Independent,18,8,8,0.4444,0.4444,0.0,0,0,0
+law enforcement / police,2024,Republican,335,166,150,0.4955,0.4478,-4.78,14,2,0
+law enforcement / police,2024,Third party,69,26,26,0.3768,0.3768,0.0,0,0,0
+law enforcement / police,2026,Democratic,384,130,124,0.3385,0.3229,-1.56,6,0,0
+law enforcement / police,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0,0
+law enforcement / police,2026,Republican,321,176,163,0.5483,0.5078,-4.05,13,0,0
+law enforcement / police,2026,Third party,77,20,20,0.2597,0.2597,0.0,0,0,0
+China,2020,Democratic,370,22,21,0.0595,0.0568,-0.27,1,0,0
+China,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+China,2020,Republican,353,69,65,0.1955,0.1841,-1.13,3,1,0
+China,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0,0
+China,2022,Democratic,317,28,27,0.0883,0.0852,-0.32,1,0,0
+China,2022,Independent,28,5,5,0.1786,0.1786,0.0,0,0,0
+China,2022,Republican,322,75,71,0.2329,0.2205,-1.24,4,0,0
+China,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0,0
+China,2024,Democratic,316,42,39,0.1329,0.1234,-0.95,1,2,0
+China,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+China,2024,Republican,335,83,82,0.2478,0.2448,-0.3,1,0,0
+China,2024,Third party,69,8,8,0.1159,0.1159,0.0,0,0,0
+China,2026,Democratic,384,34,33,0.0885,0.0859,-0.26,0,1,0
+China,2026,Independent,63,9,9,0.1429,0.1429,0.0,0,0,0
+China,2026,Republican,321,67,66,0.2087,0.2056,-0.31,0,1,0
+China,2026,Third party,77,6,6,0.0779,0.0779,0.0,0,0,0
+Social Security,2020,Democratic,370,142,135,0.3838,0.3649,-1.89,7,0,0
+Social Security,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+Social Security,2020,Republican,353,58,57,0.1643,0.1615,-0.28,0,1,0
+Social Security,2020,Third party,89,17,17,0.191,0.191,0.0,0,0,0
+Social Security,2022,Democratic,317,111,103,0.3502,0.3249,-2.52,7,1,0
+Social Security,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+Social Security,2022,Republican,322,45,45,0.1398,0.1398,0.0,0,0,0
+Social Security,2022,Third party,61,10,10,0.1639,0.1639,0.0,0,0,0
+Social Security,2024,Democratic,316,143,137,0.4525,0.4335,-1.9,6,0,0
+Social Security,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+Social Security,2024,Republican,335,69,69,0.206,0.206,0.0,0,0,0
+Social Security,2024,Third party,69,13,13,0.1884,0.1884,0.0,0,0,0
+Social Security,2026,Democratic,384,148,140,0.3854,0.3646,-2.08,7,1,0
+Social Security,2026,Independent,63,17,17,0.2698,0.2698,0.0,0,0,0
+Social Security,2026,Republican,321,74,72,0.2305,0.2243,-0.62,2,0,0
+Social Security,2026,Third party,77,15,15,0.1948,0.1948,0.0,0,0,0
+Medicare,2020,Democratic,370,175,171,0.473,0.4622,-1.08,4,0,0
+Medicare,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0,0
+Medicare,2020,Republican,353,86,84,0.2436,0.238,-0.57,2,0,0
+Medicare,2020,Third party,89,14,14,0.1573,0.1573,0.0,0,0,0
+Medicare,2022,Democratic,317,144,138,0.4543,0.4353,-1.89,6,0,0
+Medicare,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+Medicare,2022,Republican,322,52,51,0.1615,0.1584,-0.31,1,0,0
+Medicare,2022,Third party,61,16,16,0.2623,0.2623,0.0,0,0,0
+Medicare,2024,Democratic,316,154,149,0.4873,0.4715,-1.58,4,1,0
+Medicare,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+Medicare,2024,Republican,335,60,60,0.1791,0.1791,0.0,0,0,0
+Medicare,2024,Third party,69,11,11,0.1594,0.1594,0.0,0,0,0
+Medicare,2026,Democratic,384,196,188,0.5104,0.4896,-2.08,6,2,0
+Medicare,2026,Independent,63,15,14,0.2381,0.2222,-1.59,0,1,0
+Medicare,2026,Republican,321,62,60,0.1931,0.1869,-0.62,2,0,0
+Medicare,2026,Third party,77,18,18,0.2338,0.2338,0.0,0,0,0
+veterans,2020,Democratic,370,204,196,0.5514,0.5297,-2.16,7,1,0
+veterans,2020,Independent,33,12,12,0.3636,0.3636,0.0,0,0,0
+veterans,2020,Republican,353,211,207,0.5977,0.5864,-1.13,4,0,0
+veterans,2020,Third party,89,21,21,0.236,0.236,0.0,0,0,0
+veterans,2022,Democratic,317,173,168,0.5457,0.53,-1.58,5,0,0
+veterans,2022,Independent,28,7,7,0.25,0.25,0.0,0,0,0
+veterans,2022,Republican,322,184,177,0.5714,0.5497,-2.17,7,0,0
+veterans,2022,Third party,61,26,26,0.4262,0.4262,0.0,0,0,0
+veterans,2024,Democratic,316,179,176,0.5665,0.557,-0.95,3,0,0
+veterans,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0,0
+veterans,2024,Republican,335,192,182,0.5731,0.5433,-2.99,10,0,0
+veterans,2024,Third party,69,18,18,0.2609,0.2609,0.0,0,0,0
+veterans,2026,Democratic,384,199,192,0.5182,0.5,-1.82,7,0,0
+veterans,2026,Independent,63,23,23,0.3651,0.3651,0.0,0,0,0
+veterans,2026,Republican,321,176,167,0.5483,0.5202,-2.8,9,0,0
+veterans,2026,Third party,77,27,26,0.3506,0.3377,-1.3,1,0,0
+health care,2020,Democratic,370,313,308,0.8459,0.8324,-1.35,4,1,0
+health care,2020,Independent,33,21,21,0.6364,0.6364,0.0,0,0,0
+health care,2020,Republican,353,223,222,0.6317,0.6289,-0.28,1,0,0
+health care,2020,Third party,89,48,48,0.5393,0.5393,0.0,0,0,0
+health care,2022,Democratic,317,270,269,0.8517,0.8486,-0.32,1,0,0
+health care,2022,Independent,28,9,9,0.3214,0.3214,0.0,0,0,0
+health care,2022,Republican,322,150,149,0.4658,0.4627,-0.31,0,1,0
+health care,2022,Third party,61,33,33,0.541,0.541,0.0,0,0,0
+health care,2024,Democratic,316,273,269,0.8639,0.8513,-1.27,4,0,0
+health care,2024,Independent,18,12,12,0.6667,0.6667,0.0,0,0,0
+health care,2024,Republican,335,150,147,0.4478,0.4388,-0.9,2,1,0
+health care,2024,Third party,69,30,30,0.4348,0.4348,0.0,0,0,0
+health care,2026,Democratic,384,339,335,0.8828,0.8724,-1.04,4,0,0
+health care,2026,Independent,63,46,46,0.7302,0.7302,0.0,0,0,0
+health care,2026,Republican,321,162,160,0.5047,0.4984,-0.62,2,0,0
+health care,2026,Third party,77,40,40,0.5195,0.5195,0.0,0,0,0
+climate,2020,Democratic,370,188,179,0.5081,0.4838,-2.43,7,2,0
+climate,2020,Independent,33,9,9,0.2727,0.2727,0.0,0,0,0
+climate,2020,Republican,353,33,32,0.0935,0.0907,-0.28,1,0,0
+climate,2020,Third party,89,23,23,0.2584,0.2584,0.0,0,0,0
+climate,2022,Democratic,317,160,152,0.5047,0.4795,-2.52,8,0,0
+climate,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+climate,2022,Republican,322,36,35,0.1118,0.1087,-0.31,0,1,0
+climate,2022,Third party,61,9,9,0.1475,0.1475,0.0,0,0,0
+climate,2024,Democratic,316,157,151,0.4968,0.4778,-1.9,6,0,0
+climate,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0,0
+climate,2024,Republican,335,33,31,0.0985,0.0925,-0.6,0,2,0
+climate,2024,Third party,69,14,14,0.2029,0.2029,0.0,0,0,0
+climate,2026,Democratic,384,131,124,0.3411,0.3229,-1.82,7,0,0
+climate,2026,Independent,63,10,10,0.1587,0.1587,0.0,0,0,0
+climate,2026,Republican,321,13,12,0.0405,0.0374,-0.31,0,1,0
+climate,2026,Third party,77,11,11,0.1429,0.1429,0.0,0,0,0
+clean energy,2020,Democratic,370,69,67,0.1865,0.1811,-0.54,2,0,0
+clean energy,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+clean energy,2020,Republican,353,11,9,0.0312,0.0255,-0.57,2,0,0
+clean energy,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+clean energy,2022,Democratic,317,68,66,0.2145,0.2082,-0.63,2,0,0
+clean energy,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+clean energy,2022,Republican,322,9,8,0.028,0.0248,-0.31,1,0,0
+clean energy,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0,0
+clean energy,2024,Democratic,316,72,70,0.2278,0.2215,-0.63,2,0,0
+clean energy,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+clean energy,2024,Republican,335,11,11,0.0328,0.0328,0.0,0,0,0
+clean energy,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+clean energy,2026,Democratic,384,76,76,0.1979,0.1979,0.0,0,0,0
+clean energy,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0,0
+clean energy,2026,Republican,321,3,3,0.0093,0.0093,0.0,0,0,0
+clean energy,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0,0
+energy independence / dominance,2020,Democratic,370,9,9,0.0243,0.0243,0.0,0,0,0
+energy independence / dominance,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+energy independence / dominance,2020,Republican,353,37,36,0.1048,0.102,-0.28,1,0,0
+energy independence / dominance,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0,0
+energy independence / dominance,2022,Democratic,317,12,12,0.0379,0.0379,0.0,0,0,0
+energy independence / dominance,2022,Independent,28,6,6,0.2143,0.2143,0.0,0,0,0
+energy independence / dominance,2022,Republican,322,87,85,0.2702,0.264,-0.62,1,1,0
+energy independence / dominance,2022,Third party,61,7,6,0.1148,0.0984,-1.64,1,0,0
+energy independence / dominance,2024,Democratic,316,16,16,0.0506,0.0506,0.0,0,0,0
+energy independence / dominance,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+energy independence / dominance,2024,Republican,335,75,73,0.2239,0.2179,-0.6,1,1,0
+energy independence / dominance,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+energy independence / dominance,2026,Democratic,384,10,10,0.026,0.026,0.0,0,0,0
+energy independence / dominance,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0,0
+energy independence / dominance,2026,Republican,321,75,70,0.2336,0.2181,-1.56,5,0,0
+energy independence / dominance,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0,0
+housing,2020,Democratic,370,137,135,0.3703,0.3649,-0.54,2,0,0
+housing,2020,Independent,33,6,5,0.1818,0.1515,-3.03,0,1,0
+housing,2020,Republican,353,52,50,0.1473,0.1416,-0.57,2,0,0
+housing,2020,Third party,89,18,18,0.2022,0.2022,0.0,0,0,0
+housing,2022,Democratic,317,151,149,0.4763,0.47,-0.63,1,1,0
+housing,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0,0
+housing,2022,Republican,322,48,47,0.1491,0.146,-0.31,1,0,0
+housing,2022,Third party,61,13,13,0.2131,0.2131,0.0,0,0,0
+housing,2024,Democratic,316,175,174,0.5538,0.5506,-0.32,1,0,0
+housing,2024,Independent,18,8,8,0.4444,0.4444,0.0,0,0,0
+housing,2024,Republican,335,64,61,0.191,0.1821,-0.9,3,0,0
+housing,2024,Third party,69,16,16,0.2319,0.2319,0.0,0,0,0
+housing,2026,Democratic,384,255,249,0.6641,0.6484,-1.56,5,1,0
+housing,2026,Independent,63,36,36,0.5714,0.5714,0.0,0,0,0
+housing,2026,Republican,321,95,93,0.296,0.2897,-0.62,2,0,0
+housing,2026,Third party,77,24,24,0.3117,0.3117,0.0,0,0,0
+child care,2020,Democratic,370,52,52,0.1405,0.1405,0.0,0,0,0
+child care,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+child care,2020,Republican,353,6,5,0.017,0.0142,-0.28,0,1,0
+child care,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+child care,2022,Democratic,317,74,73,0.2334,0.2303,-0.32,1,0,0
+child care,2022,Independent,28,4,4,0.1429,0.1429,0.0,0,0,0
+child care,2022,Republican,322,5,5,0.0155,0.0155,0.0,0,0,0
+child care,2022,Third party,61,5,5,0.082,0.082,0.0,0,0,0
+child care,2024,Democratic,316,77,74,0.2437,0.2342,-0.95,2,1,0
+child care,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+child care,2024,Republican,335,12,11,0.0358,0.0328,-0.3,0,1,0
+child care,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+child care,2026,Democratic,384,128,123,0.3333,0.3203,-1.3,5,0,0
+child care,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0,0
+child care,2026,Republican,321,14,13,0.0436,0.0405,-0.31,0,1,0
+child care,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0,0
+artificial intelligence,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0,0
+artificial intelligence,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+artificial intelligence,2020,Republican,353,3,3,0.0085,0.0085,0.0,0,0,0
+artificial intelligence,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+artificial intelligence,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0,0
+artificial intelligence,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+artificial intelligence,2022,Republican,322,3,3,0.0093,0.0093,0.0,0,0,0
+artificial intelligence,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+artificial intelligence,2024,Democratic,316,15,14,0.0475,0.0443,-0.32,1,0,0
+artificial intelligence,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+artificial intelligence,2024,Republican,335,9,9,0.0269,0.0269,0.0,0,0,0
+artificial intelligence,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+artificial intelligence,2026,Democratic,384,68,63,0.1771,0.1641,-1.3,3,2,0
+artificial intelligence,2026,Independent,63,23,22,0.3651,0.3492,-1.59,0,0,1
+artificial intelligence,2026,Republican,321,33,33,0.1028,0.1028,0.0,0,0,0
+artificial intelligence,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0,0
+pro-choice,2020,Democratic,370,39,12,0.1054,0.0324,-7.3,22,5,0
+pro-choice,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+pro-choice,2020,Republican,353,2,2,0.0057,0.0057,0.0,0,0,0
+pro-choice,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0,0
+pro-choice,2022,Democratic,317,51,25,0.1609,0.0789,-8.2,22,4,0
+pro-choice,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+pro-choice,2022,Republican,322,2,1,0.0062,0.0031,-0.31,0,1,0
+pro-choice,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+pro-choice,2024,Democratic,316,36,18,0.1139,0.057,-5.7,13,5,0
+pro-choice,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+pro-choice,2024,Republican,335,1,1,0.003,0.003,0.0,0,0,0
+pro-choice,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+pro-choice,2026,Democratic,384,35,17,0.0911,0.0443,-4.69,12,6,0
+pro-choice,2026,Independent,63,4,3,0.0635,0.0476,-1.59,1,0,0
+pro-choice,2026,Republican,321,0,0,0.0,0.0,0.0,0,0,0
+pro-choice,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0,0
+a woman's right to choose,2020,Democratic,370,24,24,0.0649,0.0649,0.0,0,0,0
+a woman's right to choose,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+a woman's right to choose,2020,Republican,353,0,0,0.0,0.0,0.0,0,0,0
+a woman's right to choose,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+a woman's right to choose,2022,Democratic,317,32,31,0.1009,0.0978,-0.32,1,0,0
+a woman's right to choose,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+a woman's right to choose,2022,Republican,322,0,0,0.0,0.0,0.0,0,0,0
+a woman's right to choose,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+a woman's right to choose,2024,Democratic,316,37,34,0.1171,0.1076,-0.95,3,0,0
+a woman's right to choose,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+a woman's right to choose,2024,Republican,335,1,1,0.003,0.003,0.0,0,0,0
+a woman's right to choose,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0,0
+a woman's right to choose,2026,Democratic,384,32,30,0.0833,0.0781,-0.52,2,0,0
+a woman's right to choose,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0,0
+a woman's right to choose,2026,Republican,321,0,0,0.0,0.0,0.0,0,0,0
+a woman's right to choose,2026,Third party,77,0,0,0.0,0.0,0.0,0,0,0
+bodily autonomy,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0,0
+bodily autonomy,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+bodily autonomy,2020,Republican,353,0,0,0.0,0.0,0.0,0,0,0
+bodily autonomy,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0,0
+bodily autonomy,2022,Democratic,317,3,3,0.0095,0.0095,0.0,0,0,0
+bodily autonomy,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+bodily autonomy,2022,Republican,322,0,0,0.0,0.0,0.0,0,0,0
+bodily autonomy,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0,0
+bodily autonomy,2024,Democratic,316,13,12,0.0411,0.038,-0.32,1,0,0
+bodily autonomy,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+bodily autonomy,2024,Republican,335,1,1,0.003,0.003,0.0,0,0,0
+bodily autonomy,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0,0
+bodily autonomy,2026,Democratic,384,11,10,0.0286,0.026,-0.26,1,0,0
+bodily autonomy,2026,Independent,63,0,0,0.0,0.0,0.0,0,0,0
+bodily autonomy,2026,Republican,321,1,1,0.0031,0.0031,0.0,0,0,0
+bodily autonomy,2026,Third party,77,3,3,0.039,0.039,0.0,0,0,0
+Roe v. Wade / Dobbs,2020,Democratic,370,15,14,0.0405,0.0378,-0.27,1,0,0
+Roe v. Wade / Dobbs,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+Roe v. Wade / Dobbs,2020,Republican,353,5,5,0.0142,0.0142,0.0,0,0,0
+Roe v. Wade / Dobbs,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+Roe v. Wade / Dobbs,2022,Democratic,317,61,57,0.1924,0.1798,-1.26,4,0,0
+Roe v. Wade / Dobbs,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+Roe v. Wade / Dobbs,2022,Republican,322,16,16,0.0497,0.0497,0.0,0,0,0
+Roe v. Wade / Dobbs,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+Roe v. Wade / Dobbs,2024,Democratic,316,68,68,0.2152,0.2152,0.0,0,0,0
+Roe v. Wade / Dobbs,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+Roe v. Wade / Dobbs,2024,Republican,335,7,7,0.0209,0.0209,0.0,0,0,0
+Roe v. Wade / Dobbs,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+Roe v. Wade / Dobbs,2026,Democratic,384,57,57,0.1484,0.1484,0.0,0,0,0
+Roe v. Wade / Dobbs,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0,0
+Roe v. Wade / Dobbs,2026,Republican,321,4,4,0.0125,0.0125,0.0,0,0,0
+Roe v. Wade / Dobbs,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0,0
+abortion ban,2020,Democratic,370,2,2,0.0054,0.0054,0.0,0,0,0
+abortion ban,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+abortion ban,2020,Republican,353,2,2,0.0057,0.0057,0.0,0,0,0
+abortion ban,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+abortion ban,2022,Democratic,317,14,14,0.0442,0.0442,0.0,0,0,0
+abortion ban,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+abortion ban,2022,Republican,322,4,4,0.0124,0.0124,0.0,0,0,0
+abortion ban,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+abortion ban,2024,Democratic,316,45,45,0.1424,0.1424,0.0,0,0,0
+abortion ban,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+abortion ban,2024,Republican,335,7,7,0.0209,0.0209,0.0,0,0,0
+abortion ban,2024,Third party,69,1,1,0.0145,0.0145,0.0,0,0,0
+abortion ban,2026,Democratic,384,20,20,0.0521,0.0521,0.0,0,0,0
+abortion ban,2026,Independent,63,1,1,0.0159,0.0159,0.0,0,0,0
+abortion ban,2026,Republican,321,0,0,0.0,0.0,0.0,0,0,0
+abortion ban,2026,Third party,77,1,1,0.013,0.013,0.0,0,0,0
+pro-abortion,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0,0
+pro-abortion,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+pro-abortion,2020,Republican,353,3,2,0.0085,0.0057,-0.28,1,0,0
+pro-abortion,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+pro-abortion,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0,0
+pro-abortion,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+pro-abortion,2022,Republican,322,4,3,0.0124,0.0093,-0.31,1,0,0
+pro-abortion,2022,Third party,61,0,0,0.0,0.0,0.0,0,0,0
+pro-abortion,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0,0
+pro-abortion,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+pro-abortion,2024,Republican,335,3,3,0.009,0.009,0.0,0,0,0
+pro-abortion,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+pro-abortion,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0,0
+pro-abortion,2026,Independent,63,0,0,0.0,0.0,0.0,0,0,0
+pro-abortion,2026,Republican,321,2,2,0.0062,0.0062,0.0,0,0,0
+pro-abortion,2026,Third party,77,1,1,0.013,0.013,0.0,0,0,0
+partial-birth / late-term abortion,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2020,Republican,353,17,15,0.0482,0.0425,-0.57,2,0,0
+partial-birth / late-term abortion,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2022,Democratic,317,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2022,Republican,322,12,11,0.0373,0.0342,-0.31,1,0,0
+partial-birth / late-term abortion,2022,Third party,61,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2024,Democratic,316,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2024,Republican,335,12,11,0.0358,0.0328,-0.3,1,0,0
+partial-birth / late-term abortion,2024,Third party,69,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2026,Democratic,384,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2026,Independent,63,0,0,0.0,0.0,0.0,0,0,0
+partial-birth / late-term abortion,2026,Republican,321,7,6,0.0218,0.0187,-0.31,1,0,0
+partial-birth / late-term abortion,2026,Third party,77,0,0,0.0,0.0,0.0,0,0,0
+right to life / sanctity of life,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0,0
+right to life / sanctity of life,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+right to life / sanctity of life,2020,Republican,353,104,73,0.2946,0.2068,-8.78,29,2,0
+right to life / sanctity of life,2020,Third party,89,6,5,0.0674,0.0562,-1.12,0,1,0
+right to life / sanctity of life,2022,Democratic,317,2,1,0.0063,0.0032,-0.32,1,0,0
+right to life / sanctity of life,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+right to life / sanctity of life,2022,Republican,322,80,56,0.2484,0.1739,-7.45,23,1,0
+right to life / sanctity of life,2022,Third party,61,5,4,0.082,0.0656,-1.64,1,0,0
+right to life / sanctity of life,2024,Democratic,316,6,4,0.019,0.0127,-0.63,2,0,0
+right to life / sanctity of life,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+right to life / sanctity of life,2024,Republican,335,68,48,0.203,0.1433,-5.97,20,0,0
+right to life / sanctity of life,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+right to life / sanctity of life,2026,Democratic,384,1,1,0.0026,0.0026,0.0,0,0,0
+right to life / sanctity of life,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0,0
+right to life / sanctity of life,2026,Republican,321,54,43,0.1682,0.134,-3.43,11,0,0
+right to life / sanctity of life,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0,0
+Minimum wage,2020,Democratic,370,86,83,0.2324,0.2243,-0.81,3,0,0
+Minimum wage,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+Minimum wage,2020,Republican,353,6,6,0.017,0.017,0.0,0,0,0
+Minimum wage,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0,0
+Minimum wage,2022,Democratic,317,66,65,0.2082,0.205,-0.32,1,0,0
+Minimum wage,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+Minimum wage,2022,Republican,322,7,7,0.0217,0.0217,0.0,0,0,0
+Minimum wage,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0,0
+Minimum wage,2024,Democratic,316,60,59,0.1899,0.1867,-0.32,1,0,0
+Minimum wage,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+Minimum wage,2024,Republican,335,4,4,0.0119,0.0119,0.0,0,0,0
+Minimum wage,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+Minimum wage,2026,Democratic,384,74,73,0.1927,0.1901,-0.26,1,0,0
+Minimum wage,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0,0
+Minimum wage,2026,Republican,321,4,4,0.0125,0.0125,0.0,0,0,0
+Minimum wage,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0,0
+Prescription drugs,2020,Democratic,370,119,118,0.3216,0.3189,-0.27,1,0,0
+Prescription drugs,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+Prescription drugs,2020,Republican,353,47,46,0.1331,0.1303,-0.28,1,0,0
+Prescription drugs,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+Prescription drugs,2022,Democratic,317,100,100,0.3155,0.3155,0.0,0,0,0
+Prescription drugs,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+Prescription drugs,2022,Republican,322,30,30,0.0932,0.0932,0.0,0,0,0
+Prescription drugs,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0,0
+Prescription drugs,2024,Democratic,316,104,103,0.3291,0.3259,-0.32,1,0,0
+Prescription drugs,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+Prescription drugs,2024,Republican,335,22,20,0.0657,0.0597,-0.6,2,0,0
+Prescription drugs,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+Prescription drugs,2026,Democratic,384,113,112,0.2943,0.2917,-0.26,1,0,0
+Prescription drugs,2026,Independent,63,7,7,0.1111,0.1111,0.0,0,0,0
+Prescription drugs,2026,Republican,321,27,26,0.0841,0.081,-0.31,1,0,0
+Prescription drugs,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0,0
+Rural communities,2020,Democratic,370,122,122,0.3297,0.3297,0.0,0,0,0
+Rural communities,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0,0
+Rural communities,2020,Republican,353,68,64,0.1926,0.1813,-1.13,4,0,0
+Rural communities,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0,0
+Rural communities,2022,Democratic,317,100,96,0.3155,0.3028,-1.26,4,0,0
+Rural communities,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+Rural communities,2022,Republican,322,66,60,0.205,0.1863,-1.86,3,3,0
+Rural communities,2022,Third party,61,7,7,0.1148,0.1148,0.0,0,0,0
+Rural communities,2024,Democratic,316,94,92,0.2975,0.2911,-0.63,1,1,0
+Rural communities,2024,Independent,18,4,3,0.2222,0.1667,-5.56,0,1,0
+Rural communities,2024,Republican,335,67,61,0.2,0.1821,-1.79,3,3,0
+Rural communities,2024,Third party,69,10,10,0.1449,0.1449,0.0,0,0,0
+Rural communities,2026,Democratic,384,146,141,0.3802,0.3672,-1.3,5,0,0
+Rural communities,2026,Independent,63,19,19,0.3016,0.3016,0.0,0,0,0
+Rural communities,2026,Republican,321,85,83,0.2648,0.2586,-0.62,2,0,0
+Rural communities,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0,0
+Republican Party,2020,Democratic,370,152,147,0.4108,0.3973,-1.35,4,1,0
+Republican Party,2020,Independent,33,8,8,0.2424,0.2424,0.0,0,0,0
+Republican Party,2020,Republican,353,221,203,0.6261,0.5751,-5.1,18,0,0
+Republican Party,2020,Third party,89,35,35,0.3933,0.3933,0.0,0,0,0
+Republican Party,2022,Democratic,317,149,146,0.47,0.4606,-0.95,3,0,0
+Republican Party,2022,Independent,28,13,13,0.4643,0.4643,0.0,0,0,0
+Republican Party,2022,Republican,322,209,188,0.6491,0.5839,-6.52,20,1,0
+Republican Party,2022,Third party,61,32,31,0.5246,0.5082,-1.64,1,0,0
+Republican Party,2024,Democratic,316,166,158,0.5253,0.5,-2.53,8,0,0
+Republican Party,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+Republican Party,2024,Republican,335,228,203,0.6806,0.606,-7.46,25,0,0
+Republican Party,2024,Third party,69,23,22,0.3333,0.3188,-1.45,0,1,0
+Republican Party,2026,Democratic,384,181,175,0.4714,0.4557,-1.56,6,0,0
+Republican Party,2026,Independent,63,25,25,0.3968,0.3968,0.0,0,0,0
+Republican Party,2026,Republican,321,202,176,0.6293,0.5483,-8.1,25,1,0
+Republican Party,2026,Third party,77,32,31,0.4156,0.4026,-1.3,1,0,0
+Democratic Party,2020,Democratic,370,255,219,0.6892,0.5919,-9.73,33,3,0
+Democratic Party,2020,Independent,33,9,8,0.2727,0.2424,-3.03,0,1,0
+Democratic Party,2020,Republican,353,170,157,0.4816,0.4448,-3.68,13,0,0
+Democratic Party,2020,Third party,89,39,39,0.4382,0.4382,0.0,0,0,0
+Democratic Party,2022,Democratic,317,247,212,0.7792,0.6688,-11.04,34,1,0
+Democratic Party,2022,Independent,28,13,13,0.4643,0.4643,0.0,0,0,0
+Democratic Party,2022,Republican,322,155,144,0.4814,0.4472,-3.42,11,0,0
+Democratic Party,2022,Third party,61,31,31,0.5082,0.5082,0.0,0,0,0
+Democratic Party,2024,Democratic,316,229,197,0.7247,0.6234,-10.13,32,0,0
+Democratic Party,2024,Independent,18,8,8,0.4444,0.4444,0.0,0,0,0
+Democratic Party,2024,Republican,335,149,144,0.4448,0.4299,-1.49,5,0,0
+Democratic Party,2024,Third party,69,24,24,0.3478,0.3478,0.0,0,0,0
+Democratic Party,2026,Democratic,384,299,261,0.7786,0.6797,-9.9,37,1,0
+Democratic Party,2026,Independent,63,30,28,0.4762,0.4444,-3.17,2,0,0
+Democratic Party,2026,Republican,321,128,122,0.3988,0.3801,-1.87,6,0,0
+Democratic Party,2026,Third party,77,38,38,0.4935,0.4935,0.0,0,0,0
+economic growth,2020,Democratic,370,37,36,0.1,0.0973,-0.27,1,0,0
+economic growth,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0,0
+economic growth,2020,Republican,353,56,55,0.1586,0.1558,-0.28,1,0,0
+economic growth,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+economic growth,2022,Democratic,317,36,35,0.1136,0.1104,-0.32,1,0,0
+economic growth,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+economic growth,2022,Republican,322,45,44,0.1398,0.1366,-0.31,1,0,0
+economic growth,2022,Third party,61,4,3,0.0656,0.0492,-1.64,1,0,0
+economic growth,2024,Democratic,316,41,40,0.1297,0.1266,-0.32,1,0,0
+economic growth,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+economic growth,2024,Republican,335,64,58,0.191,0.1731,-1.79,6,0,0
+economic growth,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0,0
+economic growth,2026,Democratic,384,34,33,0.0885,0.0859,-0.26,1,0,0
+economic growth,2026,Independent,63,7,6,0.1111,0.0952,-1.59,1,0,0
+economic growth,2026,Republican,321,62,56,0.1931,0.1745,-1.87,6,0,0
+economic growth,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0,0
+special interests,2020,Democratic,370,63,60,0.1703,0.1622,-0.81,3,0,0
+special interests,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+special interests,2020,Republican,353,26,26,0.0737,0.0737,0.0,0,0,0
+special interests,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0,0
+special interests,2022,Democratic,317,42,40,0.1325,0.1262,-0.63,2,0,0
+special interests,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+special interests,2022,Republican,322,26,23,0.0807,0.0714,-0.93,3,0,0
+special interests,2022,Third party,61,11,11,0.1803,0.1803,0.0,0,0,0
+special interests,2024,Democratic,316,39,38,0.1234,0.1203,-0.32,1,0,0
+special interests,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+special interests,2024,Republican,335,25,22,0.0746,0.0657,-0.9,3,0,0
+special interests,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0,0
+special interests,2026,Democratic,384,94,88,0.2448,0.2292,-1.56,6,0,0
+special interests,2026,Independent,63,17,17,0.2698,0.2698,0.0,0,0,0
+special interests,2026,Republican,321,34,34,0.1059,0.1059,0.0,0,0,0
+special interests,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+Citizens United,2020,Democratic,370,78,37,0.2108,0.1,-11.08,35,6,0
+Citizens United,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+Citizens United,2020,Republican,353,3,0,0.0085,0.0,-0.85,3,0,0
+Citizens United,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0,0
+Citizens United,2022,Democratic,317,42,25,0.1325,0.0789,-5.36,15,2,0
+Citizens United,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+Citizens United,2022,Republican,322,0,0,0.0,0.0,0.0,0,0,0
+Citizens United,2022,Third party,61,0,0,0.0,0.0,0.0,0,0,0
+Citizens United,2024,Democratic,316,38,20,0.1203,0.0633,-5.7,17,1,0
+Citizens United,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+Citizens United,2024,Republican,335,0,0,0.0,0.0,0.0,0,0,0
+Citizens United,2024,Third party,69,0,0,0.0,0.0,0.0,0,0,0
+Citizens United,2026,Democratic,384,85,51,0.2214,0.1328,-8.85,29,5,0
+Citizens United,2026,Independent,63,12,10,0.1905,0.1587,-3.17,1,1,0
+Citizens United,2026,Republican,321,1,1,0.0031,0.0031,0.0,0,0,0
+Citizens United,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+future generations,2020,Democratic,370,64,62,0.173,0.1676,-0.54,2,0,0
+future generations,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+future generations,2020,Republican,353,61,59,0.1728,0.1671,-0.57,2,0,0
+future generations,2020,Third party,89,7,7,0.0787,0.0787,0.0,0,0,0
+future generations,2022,Democratic,317,35,34,0.1104,0.1073,-0.32,1,0,0
+future generations,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+future generations,2022,Republican,322,50,49,0.1553,0.1522,-0.31,1,0,0
+future generations,2022,Third party,61,10,10,0.1639,0.1639,0.0,0,0,0
+future generations,2024,Democratic,316,43,41,0.1361,0.1297,-0.63,2,0,0
+future generations,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+future generations,2024,Republican,335,51,51,0.1522,0.1522,0.0,0,0,0
+future generations,2024,Third party,69,10,10,0.1449,0.1449,0.0,0,0,0
+future generations,2026,Democratic,384,55,53,0.1432,0.138,-0.52,2,0,0
+future generations,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0,0
+future generations,2026,Republican,321,49,48,0.1526,0.1495,-0.31,1,0,0
+future generations,2026,Third party,77,14,13,0.1818,0.1688,-1.3,1,0,0
+elected officials,2020,Democratic,370,88,59,0.2378,0.1595,-7.84,29,0,0
+elected officials,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+elected officials,2020,Republican,353,60,49,0.17,0.1388,-3.12,11,0,0
+elected officials,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0,0
+elected officials,2022,Democratic,317,97,60,0.306,0.1893,-11.67,37,0,0
+elected officials,2022,Independent,28,2,1,0.0714,0.0357,-3.57,1,0,0
+elected officials,2022,Republican,322,45,35,0.1398,0.1087,-3.11,10,0,0
+elected officials,2022,Third party,61,9,9,0.1475,0.1475,0.0,0,0,0
+elected officials,2024,Democratic,316,81,50,0.2563,0.1582,-9.81,31,0,0
+elected officials,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+elected officials,2024,Republican,335,54,37,0.1612,0.1104,-5.07,17,0,0
+elected officials,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0,0
+elected officials,2026,Democratic,384,108,73,0.2812,0.1901,-9.11,35,0,0
+elected officials,2026,Independent,63,13,11,0.2063,0.1746,-3.17,2,0,0
+elected officials,2026,Republican,321,44,31,0.1371,0.0966,-4.05,12,1,0
+elected officials,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+civil rights,2020,Democratic,370,83,73,0.2243,0.1973,-2.7,7,3,0
+civil rights,2020,Independent,33,5,4,0.1515,0.1212,-3.03,0,1,0
+civil rights,2020,Republican,353,22,19,0.0623,0.0538,-0.85,3,0,0
+civil rights,2020,Third party,89,3,3,0.0337,0.0337,0.0,0,0,0
+civil rights,2022,Democratic,317,79,70,0.2492,0.2208,-2.84,8,1,0
+civil rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+civil rights,2022,Republican,322,11,10,0.0342,0.0311,-0.31,1,0,0
+civil rights,2022,Third party,61,5,5,0.082,0.082,0.0,0,0,0
+civil rights,2024,Democratic,316,62,56,0.1962,0.1772,-1.9,4,2,0
+civil rights,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+civil rights,2024,Republican,335,14,12,0.0418,0.0358,-0.6,1,1,0
+civil rights,2024,Third party,69,2,2,0.029,0.029,0.0,0,0,0
+civil rights,2026,Democratic,384,84,76,0.2188,0.1979,-2.08,7,1,0
+civil rights,2026,Independent,63,11,11,0.1746,0.1746,0.0,0,0,0
+civil rights,2026,Republican,321,9,9,0.028,0.028,0.0,0,0,0
+civil rights,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+voting rights,2020,Democratic,370,54,43,0.1459,0.1162,-2.97,2,9,0
+voting rights,2020,Independent,33,2,1,0.0606,0.0303,-3.03,0,1,0
+voting rights,2020,Republican,353,4,3,0.0113,0.0085,-0.28,0,1,0
+voting rights,2020,Third party,89,4,3,0.0449,0.0337,-1.12,0,1,0
+voting rights,2022,Democratic,317,94,78,0.2965,0.2461,-5.05,3,13,0
+voting rights,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+voting rights,2022,Republican,322,3,3,0.0093,0.0093,0.0,0,0,0
+voting rights,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+voting rights,2024,Democratic,316,93,77,0.2943,0.2437,-5.06,1,15,0
+voting rights,2024,Independent,18,1,0,0.0556,0.0,-5.56,0,1,0
+voting rights,2024,Republican,335,1,1,0.003,0.003,0.0,0,0,0
+voting rights,2024,Third party,69,4,3,0.058,0.0435,-1.45,0,1,0
+voting rights,2026,Democratic,384,94,66,0.2448,0.1719,-7.29,3,25,0
+voting rights,2026,Independent,63,6,6,0.0952,0.0952,0.0,0,0,0
+voting rights,2026,Republican,321,0,0,0.0,0.0,0.0,0,0,0
+voting rights,2026,Third party,77,3,2,0.039,0.026,-1.3,0,1,0
+human rights,2020,Democratic,370,65,40,0.1757,0.1081,-6.76,22,3,0
+human rights,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+human rights,2020,Republican,353,24,22,0.068,0.0623,-0.57,2,0,0
+human rights,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0,0
+human rights,2022,Democratic,317,61,41,0.1924,0.1293,-6.31,20,0,0
+human rights,2022,Independent,28,4,3,0.1429,0.1071,-3.57,0,1,0
+human rights,2022,Republican,322,20,18,0.0621,0.0559,-0.62,2,0,0
+human rights,2022,Third party,61,7,6,0.1148,0.0984,-1.64,1,0,0
+human rights,2024,Democratic,316,65,34,0.2057,0.1076,-9.81,30,1,0
+human rights,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+human rights,2024,Republican,335,15,15,0.0448,0.0448,0.0,0,0,0
+human rights,2024,Third party,69,8,8,0.1159,0.1159,0.0,0,0,0
+human rights,2026,Democratic,384,84,56,0.2188,0.1458,-7.29,26,2,0
+human rights,2026,Independent,63,6,6,0.0952,0.0952,0.0,0,0,0
+human rights,2026,Republican,321,11,11,0.0343,0.0343,0.0,0,0,0
+human rights,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0,0
+bear arms,2020,Democratic,370,6,6,0.0162,0.0162,0.0,0,0,0
+bear arms,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+bear arms,2020,Republican,353,85,84,0.2408,0.238,-0.28,1,0,0
+bear arms,2020,Third party,89,8,8,0.0899,0.0899,0.0,0,0,0
+bear arms,2022,Democratic,317,7,7,0.0221,0.0221,0.0,0,0,0
+bear arms,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+bear arms,2022,Republican,322,64,63,0.1988,0.1957,-0.31,1,0,0
+bear arms,2022,Third party,61,6,6,0.0984,0.0984,0.0,0,0,0
+bear arms,2024,Democratic,316,3,3,0.0095,0.0095,0.0,0,0,0
+bear arms,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+bear arms,2024,Republican,335,64,63,0.191,0.1881,-0.3,1,0,0
+bear arms,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+bear arms,2026,Democratic,384,8,8,0.0208,0.0208,0.0,0,0,0
+bear arms,2026,Independent,63,8,8,0.127,0.127,0.0,0,0,0
+bear arms,2026,Republican,321,50,49,0.1558,0.1526,-0.31,1,0,0
+bear arms,2026,Third party,77,9,9,0.1169,0.1169,0.0,0,0,0
+American dream,2020,Democratic,370,65,63,0.1757,0.1703,-0.54,0,2,0
+American dream,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0,0
+American dream,2020,Republican,353,69,69,0.1955,0.1955,0.0,0,0,0
+American dream,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0,0
+American dream,2022,Democratic,317,54,52,0.1703,0.164,-0.63,0,2,0
+American dream,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+American dream,2022,Republican,322,75,72,0.2329,0.2236,-0.93,3,0,0
+American dream,2022,Third party,61,3,3,0.0492,0.0492,0.0,0,0,0
+American dream,2024,Democratic,316,46,42,0.1456,0.1329,-1.27,0,4,0
+American dream,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+American dream,2024,Republican,335,91,87,0.2716,0.2597,-1.19,4,0,0
+American dream,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+American dream,2026,Democratic,384,70,64,0.1823,0.1667,-1.56,1,5,0
+American dream,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0,0
+American dream,2026,Republican,321,91,91,0.2835,0.2835,0.0,0,0,0
+American dream,2026,Third party,77,5,5,0.0649,0.0649,0.0,0,0,0
+Supreme Court,2020,Democratic,370,50,46,0.1351,0.1243,-1.08,4,0,0
+Supreme Court,2020,Independent,33,3,3,0.0909,0.0909,0.0,0,0,0
+Supreme Court,2020,Republican,353,48,45,0.136,0.1275,-0.85,3,0,0
+Supreme Court,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+Supreme Court,2022,Democratic,317,67,63,0.2114,0.1987,-1.26,4,0,0
+Supreme Court,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+Supreme Court,2022,Republican,322,34,29,0.1056,0.0901,-1.55,5,0,0
+Supreme Court,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0,0
+Supreme Court,2024,Democratic,316,64,64,0.2025,0.2025,0.0,0,0,0
+Supreme Court,2024,Independent,18,7,7,0.3889,0.3889,0.0,0,0,0
+Supreme Court,2024,Republican,335,34,32,0.1015,0.0955,-0.6,2,0,0
+Supreme Court,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0,0
+Supreme Court,2026,Democratic,384,75,72,0.1953,0.1875,-0.78,3,0,0
+Supreme Court,2026,Independent,63,11,11,0.1746,0.1746,0.0,0,0,0
+Supreme Court,2026,Republican,321,22,20,0.0685,0.0623,-0.62,2,0,0
+Supreme Court,2026,Third party,77,6,6,0.0779,0.0779,0.0,0,0,0
+national security,2020,Democratic,370,67,65,0.1811,0.1757,-0.54,2,0,0
+national security,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+national security,2020,Republican,353,103,98,0.2918,0.2776,-1.42,3,2,0
+national security,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0,0
+national security,2022,Democratic,317,62,60,0.1956,0.1893,-0.63,1,1,0
+national security,2022,Independent,28,6,6,0.2143,0.2143,0.0,0,0,0
+national security,2022,Republican,322,92,87,0.2857,0.2702,-1.55,4,1,0
+national security,2022,Third party,61,10,10,0.1639,0.1639,0.0,0,0,0
+national security,2024,Democratic,316,65,60,0.2057,0.1899,-1.58,4,1,0
+national security,2024,Independent,18,6,6,0.3333,0.3333,0.0,0,0,0
+national security,2024,Republican,335,117,113,0.3493,0.3373,-1.19,3,1,0
+national security,2024,Third party,69,9,9,0.1304,0.1304,0.0,0,0,0
+national security,2026,Democratic,384,58,57,0.151,0.1484,-0.26,1,0,0
+national security,2026,Independent,63,12,12,0.1905,0.1905,0.0,0,0,0
+national security,2026,Republican,321,104,101,0.324,0.3146,-0.93,3,0,0
+national security,2026,Third party,77,12,12,0.1558,0.1558,0.0,0,0,0
+gun violence,2020,Democratic,370,103,91,0.2784,0.2459,-3.24,12,0,0
+gun violence,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+gun violence,2020,Republican,353,11,10,0.0312,0.0283,-0.28,1,0,0
+gun violence,2020,Third party,89,2,2,0.0225,0.0225,0.0,0,0,0
+gun violence,2022,Democratic,317,89,83,0.2808,0.2618,-1.89,6,0,0
+gun violence,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+gun violence,2022,Republican,322,7,7,0.0217,0.0217,0.0,0,0,0
+gun violence,2022,Third party,61,5,5,0.082,0.082,0.0,0,0,0
+gun violence,2024,Democratic,316,104,93,0.3291,0.2943,-3.48,10,1,0
+gun violence,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+gun violence,2024,Republican,335,10,10,0.0299,0.0299,0.0,0,0,0
+gun violence,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+gun violence,2026,Democratic,384,88,75,0.2292,0.1953,-3.39,13,0,0
+gun violence,2026,Independent,63,3,3,0.0476,0.0476,0.0,0,0,0
+gun violence,2026,Republican,321,2,2,0.0062,0.0062,0.0,0,0,0
+gun violence,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0,0
+background checks,2020,Democratic,370,66,66,0.1784,0.1784,0.0,0,0,0
+background checks,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+background checks,2020,Republican,353,17,16,0.0482,0.0453,-0.28,1,0,0
+background checks,2020,Third party,89,4,4,0.0449,0.0449,0.0,0,0,0
+background checks,2022,Democratic,317,44,42,0.1388,0.1325,-0.63,0,2,0
+background checks,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+background checks,2022,Republican,322,7,6,0.0217,0.0186,-0.31,1,0,0
+background checks,2022,Third party,61,5,5,0.082,0.082,0.0,0,0,0
+background checks,2024,Democratic,316,62,59,0.1962,0.1867,-0.95,0,3,0
+background checks,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+background checks,2024,Republican,335,4,4,0.0119,0.0119,0.0,0,0,0
+background checks,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+background checks,2026,Democratic,384,55,53,0.1432,0.138,-0.52,1,1,0
+background checks,2026,Independent,63,4,4,0.0635,0.0635,0.0,0,0,0
+background checks,2026,Republican,321,3,3,0.0093,0.0093,0.0,0,0,0
+background checks,2026,Third party,77,4,4,0.0519,0.0519,0.0,0,0,0
+criminal justice,2020,Democratic,370,82,79,0.2216,0.2135,-0.81,3,0,0
+criminal justice,2020,Independent,33,6,6,0.1818,0.1818,0.0,0,0,0
+criminal justice,2020,Republican,353,24,23,0.068,0.0652,-0.28,1,0,0
+criminal justice,2020,Third party,89,12,12,0.1348,0.1348,0.0,0,0,0
+criminal justice,2022,Democratic,317,72,69,0.2271,0.2177,-0.95,2,1,0
+criminal justice,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+criminal justice,2022,Republican,322,22,22,0.0683,0.0683,0.0,0,0,0
+criminal justice,2022,Third party,61,12,12,0.1967,0.1967,0.0,0,0,0
+criminal justice,2024,Democratic,316,55,53,0.1741,0.1677,-0.63,2,0,0
+criminal justice,2024,Independent,18,1,1,0.0556,0.0556,0.0,0,0,0
+criminal justice,2024,Republican,335,24,24,0.0716,0.0716,0.0,0,0,0
+criminal justice,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+criminal justice,2026,Democratic,384,41,40,0.1068,0.1042,-0.26,1,0,0
+criminal justice,2026,Independent,63,2,2,0.0317,0.0317,0.0,0,0,0
+criminal justice,2026,Republican,321,11,11,0.0343,0.0343,0.0,0,0,0
+criminal justice,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0,0
+public safety,2020,Democratic,370,30,25,0.0811,0.0676,-1.35,4,1,0
+public safety,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+public safety,2020,Republican,353,25,18,0.0708,0.051,-1.98,6,1,0
+public safety,2020,Third party,89,1,1,0.0112,0.0112,0.0,0,0,0
+public safety,2022,Democratic,317,42,39,0.1325,0.123,-0.95,3,0,0
+public safety,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+public safety,2022,Republican,322,44,39,0.1366,0.1211,-1.55,5,0,0
+public safety,2022,Third party,61,4,4,0.0656,0.0656,0.0,0,0,0
+public safety,2024,Democratic,316,65,56,0.2057,0.1772,-2.85,9,0,0
+public safety,2024,Independent,18,3,3,0.1667,0.1667,0.0,0,0,0
+public safety,2024,Republican,335,46,42,0.1373,0.1254,-1.19,3,1,0
+public safety,2024,Third party,69,3,3,0.0435,0.0435,0.0,0,0,0
+public safety,2026,Democratic,384,93,88,0.2422,0.2292,-1.3,5,0,0
+public safety,2026,Independent,63,11,11,0.1746,0.1746,0.0,0,0,0
+public safety,2026,Republican,321,77,74,0.2399,0.2305,-0.93,3,0,0
+public safety,2026,Third party,77,8,8,0.1039,0.1039,0.0,0,0,0
+mental health,2020,Democratic,370,86,86,0.2324,0.2324,0.0,0,0,0
+mental health,2020,Independent,33,5,5,0.1515,0.1515,0.0,0,0,0
+mental health,2020,Republican,353,39,38,0.1105,0.1076,-0.28,0,1,0
+mental health,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0,0
+mental health,2022,Democratic,317,90,90,0.2839,0.2839,0.0,0,0,0
+mental health,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+mental health,2022,Republican,322,45,43,0.1398,0.1335,-0.62,1,1,0
+mental health,2022,Third party,61,9,9,0.1475,0.1475,0.0,0,0,0
+mental health,2024,Democratic,316,105,98,0.3323,0.3101,-2.22,4,3,0
+mental health,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+mental health,2024,Republican,335,53,52,0.1582,0.1552,-0.3,0,1,0
+mental health,2024,Third party,69,11,11,0.1594,0.1594,0.0,0,0,0
+mental health,2026,Democratic,384,126,120,0.3281,0.3125,-1.56,5,1,0
+mental health,2026,Independent,63,15,15,0.2381,0.2381,0.0,0,0,0
+mental health,2026,Republican,321,46,45,0.1433,0.1402,-0.31,1,0,0
+mental health,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0,0
+health insurance,2020,Democratic,370,74,74,0.2,0.2,0.0,0,0,0
+health insurance,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+health insurance,2020,Republican,353,65,65,0.1841,0.1841,0.0,0,0,0
+health insurance,2020,Third party,89,10,10,0.1124,0.1124,0.0,0,0,0
+health insurance,2022,Democratic,317,54,53,0.1703,0.1672,-0.32,1,0,0
+health insurance,2022,Independent,28,3,3,0.1071,0.1071,0.0,0,0,0
+health insurance,2022,Republican,322,27,26,0.0839,0.0807,-0.31,1,0,0
+health insurance,2022,Third party,61,8,8,0.1311,0.1311,0.0,0,0,0
+health insurance,2024,Democratic,316,41,40,0.1297,0.1266,-0.32,1,0,0
+health insurance,2024,Independent,18,2,2,0.1111,0.1111,0.0,0,0,0
+health insurance,2024,Republican,335,23,23,0.0687,0.0687,0.0,0,0,0
+health insurance,2024,Third party,69,7,7,0.1014,0.1014,0.0,0,0,0
+health insurance,2026,Democratic,384,62,61,0.1615,0.1589,-0.26,1,0,0
+health insurance,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0,0
+health insurance,2026,Republican,321,21,21,0.0654,0.0654,0.0,0,0,0
+health insurance,2026,Third party,77,7,7,0.0909,0.0909,0.0,0,0,0
+public schools,2020,Democratic,370,136,133,0.3676,0.3595,-0.81,3,0,0
+public schools,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+public schools,2020,Republican,353,42,42,0.119,0.119,0.0,0,0,0
+public schools,2020,Third party,89,9,9,0.1011,0.1011,0.0,0,0,0
+public schools,2022,Democratic,317,118,113,0.3722,0.3565,-1.58,5,0,0
+public schools,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+public schools,2022,Republican,322,48,47,0.1491,0.146,-0.31,0,1,0
+public schools,2022,Third party,61,7,6,0.1148,0.0984,-1.64,0,1,0
+public schools,2024,Democratic,316,112,108,0.3544,0.3418,-1.27,4,0,0
+public schools,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+public schools,2024,Republican,335,47,46,0.1403,0.1373,-0.3,1,0,0
+public schools,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+public schools,2026,Democratic,384,155,148,0.4036,0.3854,-1.82,7,0,0
+public schools,2026,Independent,63,14,14,0.2222,0.2222,0.0,0,0,0
+public schools,2026,Republican,321,33,32,0.1028,0.0997,-0.31,1,0,0
+public schools,2026,Third party,77,10,10,0.1299,0.1299,0.0,0,0,0
+renewable energy,2020,Democratic,370,63,62,0.1703,0.1676,-0.27,0,1,0
+renewable energy,2020,Independent,33,4,4,0.1212,0.1212,0.0,0,0,0
+renewable energy,2020,Republican,353,18,17,0.051,0.0482,-0.28,0,1,0
+renewable energy,2020,Third party,89,6,6,0.0674,0.0674,0.0,0,0,0
+renewable energy,2022,Democratic,317,43,42,0.1356,0.1325,-0.32,0,1,0
+renewable energy,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+renewable energy,2022,Republican,322,12,12,0.0373,0.0373,0.0,0,0,0
+renewable energy,2022,Third party,61,5,5,0.082,0.082,0.0,0,0,0
+renewable energy,2024,Democratic,316,52,51,0.1646,0.1614,-0.32,0,1,0
+renewable energy,2024,Independent,18,4,4,0.2222,0.2222,0.0,0,0,0
+renewable energy,2024,Republican,335,22,21,0.0657,0.0627,-0.3,1,0,0
+renewable energy,2024,Third party,69,5,5,0.0725,0.0725,0.0,0,0,0
+renewable energy,2026,Democratic,384,46,46,0.1198,0.1198,0.0,0,0,0
+renewable energy,2026,Independent,63,5,5,0.0794,0.0794,0.0,0,0,0
+renewable energy,2026,Republican,321,6,6,0.0187,0.0187,0.0,0,0,0
+renewable energy,2026,Third party,77,6,6,0.0779,0.0779,0.0,0,0,0
+foreign policy,2020,Democratic,370,56,53,0.1514,0.1432,-0.81,3,0,0
+foreign policy,2020,Independent,33,2,2,0.0606,0.0606,0.0,0,0,0
+foreign policy,2020,Republican,353,32,32,0.0907,0.0907,0.0,0,0,0
+foreign policy,2020,Third party,89,14,14,0.1573,0.1573,0.0,0,0,0
+foreign policy,2022,Democratic,317,41,37,0.1293,0.1167,-1.26,4,0,0
+foreign policy,2022,Independent,28,2,2,0.0714,0.0714,0.0,0,0,0
+foreign policy,2022,Republican,322,48,46,0.1491,0.1429,-0.62,2,0,0
+foreign policy,2022,Third party,61,18,18,0.2951,0.2951,0.0,0,0,0
+foreign policy,2024,Democratic,316,48,40,0.1519,0.1266,-2.53,8,0,0
+foreign policy,2024,Independent,18,5,5,0.2778,0.2778,0.0,0,0,0
+foreign policy,2024,Republican,335,53,53,0.1582,0.1582,0.0,0,0,0
+foreign policy,2024,Third party,69,19,19,0.2754,0.2754,0.0,0,0,0
+foreign policy,2026,Democratic,384,62,59,0.1615,0.1536,-0.78,3,0,0
+foreign policy,2026,Independent,63,6,6,0.0952,0.0952,0.0,0,0,0
+foreign policy,2026,Republican,321,30,30,0.0935,0.0935,0.0,0,0,0
+foreign policy,2026,Third party,77,23,22,0.2987,0.2857,-1.3,1,0,0
+school choice,2020,Democratic,370,1,1,0.0027,0.0027,0.0,0,0,0
+school choice,2020,Independent,33,1,1,0.0303,0.0303,0.0,0,0,0
+school choice,2020,Republican,353,31,30,0.0878,0.085,-0.28,1,0,0
+school choice,2020,Third party,89,5,5,0.0562,0.0562,0.0,0,0,0
+school choice,2022,Democratic,317,1,1,0.0032,0.0032,0.0,0,0,0
+school choice,2022,Independent,28,1,1,0.0357,0.0357,0.0,0,0,0
+school choice,2022,Republican,322,46,45,0.1429,0.1398,-0.31,1,0,0
+school choice,2022,Third party,61,2,2,0.0328,0.0328,0.0,0,0,0
+school choice,2024,Democratic,316,1,1,0.0032,0.0032,0.0,0,0,0
+school choice,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+school choice,2024,Republican,335,42,41,0.1254,0.1224,-0.3,1,0,0
+school choice,2024,Third party,69,4,4,0.058,0.058,0.0,0,0,0
+school choice,2026,Democratic,384,1,1,0.0026,0.0026,0.0,0,0,0
+school choice,2026,Independent,63,0,0,0.0,0.0,0.0,0,0,0
+school choice,2026,Republican,321,36,35,0.1121,0.109,-0.31,1,0,0
+school choice,2026,Third party,77,2,2,0.026,0.026,0.0,0,0,0
+data centers,2020,Democratic,370,0,0,0.0,0.0,0.0,0,0,0
+data centers,2020,Independent,33,0,0,0.0,0.0,0.0,0,0,0
+data centers,2020,Republican,353,0,0,0.0,0.0,0.0,0,0,0
+data centers,2020,Third party,89,0,0,0.0,0.0,0.0,0,0,0
+data centers,2022,Democratic,317,0,0,0.0,0.0,0.0,0,0,0
+data centers,2022,Independent,28,0,0,0.0,0.0,0.0,0,0,0
+data centers,2022,Republican,322,1,1,0.0031,0.0031,0.0,0,0,0
+data centers,2022,Third party,61,1,1,0.0164,0.0164,0.0,0,0,0
+data centers,2024,Democratic,316,0,0,0.0,0.0,0.0,0,0,0
+data centers,2024,Independent,18,0,0,0.0,0.0,0.0,0,0,0
+data centers,2024,Republican,335,1,1,0.003,0.003,0.0,0,0,0
+data centers,2024,Third party,69,0,0,0.0,0.0,0.0,0,0,0
+data centers,2026,Democratic,384,63,62,0.1641,0.1615,-0.26,1,0,0
+data centers,2026,Independent,63,17,16,0.2698,0.254,-1.59,0,0,1
+data centers,2026,Republican,321,8,8,0.0249,0.0249,0.0,0,0,0
+data centers,2026,Third party,77,9,9,0.1169,0.1169,0.0,0,0,0

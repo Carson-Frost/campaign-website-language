@@ -95,12 +95,15 @@ class SiteText(str):
 
     language is the text every term is counted in, and endorsements holds the endorsement and rating
     passages that context.split_page() took out of it. language_pages and endorsement_pages hold the
-    same paragraphs as (page URL, paragraph) pairs.
+    same paragraphs as (page URL, paragraph) pairs, and boilerplate_pages the legal boilerplate taken out
+    of both.
     """
 
-    def __new__(cls, text, language_pages, endorsement_pages):
+    def __new__(cls, text, language_pages, endorsement_pages, boilerplate_pages=()):
         s = super().__new__(cls, text)
         s.language_pages, s.endorsement_pages = language_pages, endorsement_pages
+        s.boilerplate_pages = list(boilerplate_pages)
+        s.boilerplate = "\n".join(p for _, p in s.boilerplate_pages)
         s.language = "\n".join(p for _, p in language_pages)
         s.endorsements = "\n".join(p for _, p in endorsement_pages)
         return s
@@ -141,7 +144,7 @@ def load_texts(live2026=False, paras_out=None, window=WINDOW):
         mode = "live" if (live2026 and k[0] == "2026") else "pool"
         if not by_mode.get(mode):
             continue
-        paras, lang, endo, seen = [], [], [], set()
+        paras, lang, endo, boiler, seen = [], [], [], [], set()
         docs = by_mode[mode]
         docs = [d for d in docs if d["kind"] == "home"][:1] + [d for d in docs if d["kind"] != "home"][:MAX_PAGES]
         for d in docs:
@@ -159,10 +162,12 @@ def load_texts(live2026=False, paras_out=None, window=WINDOW):
                 else:
                     page.append(para)
             paras += page
-            l, e = context.split_page(d["url"], page)
+            legal = []
+            l, e = context.split_page(d["url"], page, legal)
             lang += [(d["url"], x) for x in l]
             endo += [(d["url"], x) for x in e]
-        texts[k] = SiteText("\n".join(paras), lang, endo)
+            boiler += [(d["url"], x) for x in legal]
+        texts[k] = SiteText("\n".join(paras), lang, endo, boiler)
         source[k] = mode if mode == "live" else "+".join(sorted({d["mode"] for d in by_mode[mode]}))
     return meta, texts, source, status, dropped
 
