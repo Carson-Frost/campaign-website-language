@@ -5,9 +5,7 @@ one random match and coded intended = 1 when the match is the sense the term is 
 regex_version v1 is the prespecified pattern; v2 rows are a fresh sample drawn after a pattern was
 narrowed. A narrowed term's precision comes from its fresh sample alone, because the first sample
 shaped the narrowing and would understate its error (Hastie, Tibshirani and Friedman 2009, sec. 7.2).
-Every precision carries a 95% Wilson score interval (Brown, Cai and DasGupta 2001). A coded match that now
-sits inside a proper name is left out, as the term no longer counts it; the context rules have their own
-check (context_check.py). The snippets carry no page address, so endorsement passages cannot be told apart here.
+Every precision carries a 95% Wilson score interval (Brown, Cai and DasGupta 2001).
 Writes results/term_precision.csv.
 """
 import csv
@@ -15,7 +13,6 @@ import math
 import re
 from collections import defaultdict
 
-import context
 from common import ROOT
 from inference import wilson
 from terms import TERMS
@@ -32,8 +29,6 @@ def main():
         if not any(m.start() == pos for m in pats[r["term"]].finditer(text)):
             assert r["regex_version"] == "v1", f"a fresh-sample match no longer matches: {r['term']}"
             continue  # a first-round match that the narrowed pattern no longer produces
-        if not any(m.start() == pos for m in context.matches(pats[r["term"]], text)):
-            continue  # inside a proper name, so the context rules no longer count it (context.py)
         by[r["term"]][r["regex_version"]].append(int(r["intended"]))
     with open(RESULTS / "term_precision.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
