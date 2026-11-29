@@ -372,6 +372,21 @@ function termPickerHTML() {
     </div>
   </div>`;
 }
+/* Which layer of text the term charts count: the candidate's own language (the default), or all mentions, which
+   adds the endorsement and rating passages (endorser lists, "endorsed by" sentences, endorsements pages). */
+function layerToggleHTML() {
+  const b = (k, lab) => `<button type="button" class="layer-btn" data-layer="${k}" aria-pressed="${S.layer === k}">${lab}</button>`;
+  return `<div class="layer-toggle" role="group" aria-label="Which mentions to count"><span class="cat-prefix">Count:</span>${b("own", "Own Language")}${b("all", "All Mentions")}</div>`;
+}
+/* Pooled over the four cycles, the share of a party's candidates mentioning a term who do so only in endorsement passages. */
+function endoLine(ti) {
+  const parts = INS.PARTIES.map(p => {
+    let own = 0, endo = 0;
+    YEARS.forEach(y => { const g = INS.group(y, p); if (g) { own += g.counts[ti]; endo += g.countsEndo[ti]; } });
+    return own + endo ? `${PNAME[p]} ${Math.round(100 * endo / (own + endo))}%` : null;
+  }).filter(Boolean);
+  return parts.length ? `<p class="endo-line">Only In Endorsement Passages: ${esc(parts.join(", "))} of the candidates who mention it</p>` : "";
+}
 function sortPickerHTML() {
   const opts = [["category", "By Category"], ["alpha", "Alphabetical"], ["prom", "Most Used (2026)"], ["change", "Largest Change (2026)"]];
   const current = opts.find(([k]) => k === S.gridSort) || opts[0];
@@ -434,10 +449,19 @@ function themesWithFoot() {
   const card = ti => {
     const has = INS.lineHasData(INS.lineData(ti));
     const cv = caveat(ti);
-    const isIg = INS.D.terms[ti].theme === "Endorsements";
     if (cv && cv.dagger && has && YEARS.some(yy => INS.PARTIES.some(p => cv.dagger({ y: yy, p })))) fn.mark(cv.mark, cv.long(esc(INS.dn(ti))));
+    const chart = i => INS.lineHasData(INS.lineData(i)) ? INS.lineChart(i, w, Object.assign(mo(i), { h: hhAll, oneLine }))
+      : `<p class="nochart">Fewer than ten analyzed candidates in every group</p>`;
+    /* An interest group's card draws its two measures: the candidates whose endorsements or ratings name it, and
+       those who name it anywhere in their own text. */
+    const tw = INS.twin(ti);
+    if (tw !== undefined) {
+      return `<figure class="multiple"><figcaption>${esc(INS.dn(ti))}${has ? markFor(ti) : ""}</figcaption>
+        <p class="measure">Endorsed Or Rated By</p>${chart(tw)}
+        <p class="measure">${S.layer === "all" ? "Named Anywhere (Own Text Or Endorsements)" : "Named In Their Own Text"}</p>${chart(ti)}${endoLine(ti)}</figure>`;
+    }
     return `<figure class="multiple"><figcaption>${esc(INS.dn(ti))}${has ? markFor(ti) : ""}</figcaption>
-      ${has ? INS.lineChart(ti, w, Object.assign(mo(ti), { h: hhAll, oneLine })) : `<p class="nochart">Fewer than ten analyzed candidates in every group</p>`}</figure>`;
+      ${chart(ti)}${INS.D.terms[ti].of ? "" : endoLine(ti)}</figure>`;
   };
   let secs;
   const byName = (a, b) => INS.dn(a).localeCompare(INS.dn(b));
@@ -489,7 +513,7 @@ function renderTable(host) {
     ${none ? "" : `<p class="sub">${shareDef(f.counts ? "count" : smallCell(S.year) ? "mixed" : "share")}</p>`}
     <div class="toprow">
       <div id="topicshost">${showTabs ? topicChipsHTML() : ""}</div>
-      <div id="sorthost">${showTabs ? sortPickerHTML() : ""}</div>
+      <div id="sorthost">${showTabs ? sortPickerHTML() + layerToggleHTML() : ""}</div>
       ${controlsTable(f, none)}
       <div class="chartkey parties" aria-label="Party key"><span><i class="psw d" aria-hidden="true"></i>Democratic</span><span><i class="psw r" aria-hidden="true"></i>Republican</span></div>
     </div>
@@ -636,7 +660,9 @@ async function renderPanel(anchor = null) {
     if (!e) return "";
     const before = trimText(e[0], 100, true), after = trimText(e[2], 100, false);
     const lead = before.startsWith("…") ? before : "…" + before, tail = after.endsWith("…") ? after : after + "…";
-    return `<div class="exc" id="exc"><p class="ex">${esc(lead)}<mark>${esc(e[1])}</mark>${esc(tail)}</p>
+    /* A line break in the excerpt is a paragraph or list-entry boundary on the page; it shows as a dot between the two. */
+    const sep = s => esc(s).replace(/\s*\n\s*/g, " · ");
+    return `<div class="exc" id="exc"><p class="ex">${sep(lead)}<mark>${esc(e[1])}</mark>${sep(tail)}</p>
       <p class="src">Saved ${e[3] ? INS.fmtDate(e[3], true) + " " : ""}from ${esc(x.site)}${e[4] === "archived" ? ` by the Wayback Machine` : ""}</p></div>`;
   };
   /* A name that opens a sentence has a chevron; the names in the other lists are plain text. */
@@ -811,6 +837,17 @@ function setup() {
       if (!open) {
         const cur = m.querySelector(".cat-opt.on") || m.querySelector(".cat-opt");
         if (cur) cur.focus();
+      }
+      return;
+    }
+    const lb = e.target.closest(".layer-btn");
+    if (lb) {
+      e.preventDefault();
+      if (S.layer !== lb.dataset.layer) {
+        S.layer = lb.dataset.layer;
+        S.panel = null; S.cand = null;
+        INS.setScaleTop();
+        INS.commit({ push: true });
       }
       return;
     }

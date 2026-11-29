@@ -1,6 +1,19 @@
 # Tables
 
-A reference for the result tables in `results/`. `results/` holds 28 files in all; the 14 described here are the ones the study's results rest on.
+A reference for the result tables in `results/`. `results/` holds 42 files in all; the 20 described here are the ones the study's results rest on.
+
+## Two Layers Of Text
+
+Every term is counted in two layers of each site's text, under the rules in the README's "What a term counts".
+
+- **Own language** is everything the campaign wrote except endorsement and rating passages, legal boilerplate, and proper names. It is the headline rate in every table not marked otherwise.
+- **All mentions** adds the endorsement and rating passages: endorsements pages, endorser lists, and every sentence that reports an endorsement or rating, including one that also states the candidate's stance.
+
+Why two: naming Planned Parenthood or the NRA, even in an endorsement, is still rhetoric the project studies, but endorsements come to some candidates more than others (incumbents most of all), so a comparison of groups could reflect who collects endorsements rather than how candidates write. Each comparison is therefore given in both layers, and the gap between them shows how much of a difference rests on endorsements.
+
+The own-language layer keeps Druckman, Kifer and Parkin's (2009) practice of treating an endorsement as a whole unit. A rule that kept sentences stating a stance beside an endorsement in the own-language layer was tried after Carson coded such a sentence Yes (line 280 of his check). Of 300 matches it brought back, the two agents judged 35% the candidate's own use (`context_stays_sample.csv`, `context_stays_coded.csv`), so it was withdrawn. Carson's line 280 sentence is now an endorsement-passage use, counted in the all-mentions layer.
+
+Five unit tests fail against these tables, on `main` as well as here, and are unrelated to them: they still expect the original 57-term list (two in `test_terms`, two in `test_inference`, one in `test_questions`), while the term list now holds 111 entries.
 
 Each file is a CSV, a plain-text table that opens in a spreadsheet. They hold counts, shares, gaps, p-values and words per site, never a site's full text, and cover Democratic and Republican candidates only. Rows for 2026 will change until election day. Every column name is written as it appears in the file and is explained under [Column names](#column-names).
 
@@ -71,6 +84,42 @@ Columns: `year, kind, favors, rank, term, welch_t, dem_mean_per_10k, rep_mean_pe
 Hand-coded matches used as intended, by term.
 
 Columns: `term, sample, coded, intended, precision, wilson_low, wilson_high`
+
+### term_shares_all_mentions.csv
+
+The all-mentions layer of term_shares.csv: each term's share by year, office and party, counting the candidate's own language and the endorsement passages together.
+
+Columns: `theme, term, year, office, party_group, candidates_using, candidates_analyzed, share`
+
+### term_layers.csv
+
+Both layers of each term by year and party, side by side, with the share of the term's users who mention it only in endorsement passages.
+
+Columns: `theme, term, year, party_group, candidates_analyzed, using_own_language, using_all_mentions, share_own_language, share_all_mentions, endorsement_only_share_of_users`
+
+### group_layers.csv
+
+Every group comparison of every term in both layers: Democratic against Republican candidates, and within each party incumbents against non-incumbents, close against safe seats, and close against safe races. Each row gives both groups' shares and their difference in the own-language layer and in the all-mentions layer, and how much the endorsement passages add to the difference.
+
+Columns: `comparison, theme, term, year, party_group, group_a, group_b, a_analyzed, b_analyzed, a_share_own_language, b_share_own_language, difference_own_language, a_share_all_mentions, b_share_all_mentions, difference_all_mentions, difference_from_endorsement_passages`
+
+### endorsements.csv
+
+The endorsement measure: the share of candidates whose endorsement and rating passages name each interest group, or Donald Trump (his counts only on a list entry or a line that speaks of an endorsement), plus the share with any endorsement or rating passage at all. The `theme` column reads "Endorsed or rated by" and `term` names the endorser.
+
+Columns: `theme, term, year, office, party_group, candidates_using, candidates_analyzed, share`
+
+### term_context_change.csv
+
+Each term's rate before and after the context rules, by year and party, with how many candidates each rule removed.
+
+Columns: `term, year, party_group, candidates_analyzed, using_before, using_after, share_before, share_after, change_points, removed_by_endorsement_rule, removed_by_name_rule`
+
+### context_validation.csv
+
+The hand-coded check of the context rules (round 2), by term: how many kept matches were the term's sense, and how many removed matches were wrongly removed, each with a 95% Wilson interval; then agreement between coders.
+
+Columns: `term, kept_coded, kept_intended, kept_precision, kept_low, kept_high, removed_coded, removed_intended, false_exclusion, removed_low, removed_high`, then `coder_a, coder_b, lines, rows_both_coded, agreement, krippendorff_alpha`
 
 ### incumbency_coverage.csv
 
@@ -233,6 +282,30 @@ The average number of times a term or phrase appears per 10,000 words or phrases
 ### coded, intended, precision
 
 The matches coded by hand, how many were used as intended, and the second divided by the first.
+
+### using_before, using_after, share_before, share_after, change_points
+
+Candidates whose text matches the term before the context rules and after them, those as shares of the analyzed candidates, and the change in percentage points.
+
+### removed_by_endorsement_rule, removed_by_name_rule
+
+Candidates who no longer use the term after the rules, by the rule that removed them. A candidate whose matches the endorsement rule removed counts there even when other matches sat inside names.
+
+### kept_precision, false_exclusion
+
+The share of kept matches coded as the term's intended sense in the candidate's own words, and the share of removed matches coded that way (removed in error). Each comes from the main coder, with its 95% Wilson interval in the `_low` and `_high` columns.
+
+### coder_a, coder_b, lines, agreement, krippendorff_alpha
+
+Two coders, which lines both coded (`all` for the two agents; `hard` for each agent against Carson), the share they coded the same, and Krippendorff's alpha for two coders, where 1 is perfect agreement and 0.80 is the usual floor for relying on the coding. Carson decided only hard cases: matches where the agents disagreed or one was unsure, less those whose answer is plain from the text (`results/context_carson_lines.csv`). His agreement with the agents describes those calls, not the sample as a whole. No random sample was hand-coded by a person, so the precision and false-exclusion rates rest on the two agents.
+
+### using_own_language, using_all_mentions, endorsement_only_share_of_users
+
+Candidates using the term in their own language, and mentioning it at all (own language or endorsement passages); and of the candidates who mention it at all, the share who mention it only in endorsement passages.
+
+### difference_own_language, difference_all_mentions, difference_from_endorsement_passages
+
+Group a's share minus group b's in each layer, and the all-mentions difference minus the own-language difference. A large value means the gap between the groups rests on endorsement passages more than on how the candidates write.
 
 ### challengers
 
