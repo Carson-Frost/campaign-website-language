@@ -29,3 +29,5 @@ working families,50,49,0.98,0.895,0.996,50,5,0.1,0.043,0.214
 
 coder_a,coder_b,lines,rows_both_coded,agreement,krippendorff_alpha
 a,b,all,540,0.974,0.947
+a,carson,hard,12,0.667,0.343
+b,carson,hard,2,0.5,0.0

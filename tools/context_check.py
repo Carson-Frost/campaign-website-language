@@ -171,7 +171,7 @@ def score():
         kind_of = {}
         if (RESULTS / "context_carson_lines.csv").exists():
             kind_of = {r["id"]: r["kind"] for r in csv.DictReader(open(RESULTS / "context_carson_lines.csv", encoding="utf-8"))}
-        names = sorted(codes)
+        names = sorted(c for c in codes if c != "triage")
         w.writerow([])
         w.writerow(["coder_a", "coder_b", "lines", "rows_both_coded", "agreement", "krippendorff_alpha"])
         for i, a in enumerate(names):
