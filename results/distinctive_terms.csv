@@ -1,641 +1,641 @@
 year,kind,favors,rank,term,welch_t,dem_mean_per_10k,rep_mean_per_10k,dem_candidates_using,rep_candidates_using,dem_analyzed,rep_analyzed
-2020,word,Democratic,1,affordable,9.36,12.064,3.678,223,107,370,353
-2020,word,Democratic,2,access,9.35,15.208,5.261,242,133,370,353
-2020,word,Democratic,3,climate,8.96,8.045,1.004,182,36,370,353
-2020,word,Democratic,4,public,8.91,21.045,9.844,292,197,370,353
-2020,word,Democratic,5,education,8.06,25.055,11.889,297,180,370,353
-2020,word,Democratic,6,equality,7.97,3.678,0.254,111,14,370,353
-2020,word,Democratic,7,lgbtq,7.74,2.899,0.012,80,1,370,353
-2020,word,Democratic,8,equal,7.7,4.163,0.612,120,26,370,353
-2020,word,Democratic,9,wage,7.57,3.945,0.513,116,23,370,353
-2020,word,Democratic,10,universal,7.49,2.429,0.06,84,5,370,353
-2020,word,Democratic,11,corporations,7.45,3.009,0.231,91,13,370,353
-2020,word,Democratic,12,health,7.3,28.819,15.235,289,205,370,353
-2020,word,Democratic,13,working,7.16,19.184,10.277,280,229,370,353
-2020,word,Democratic,14,democratic,7.12,7.702,1.482,150,50,370,353
-2020,word,Democratic,15,minimum,7.09,2.535,0.319,95,17,370,353
-2020,word,Democratic,16,violence,7.07,5.161,1.377,129,59,370,353
-2020,word,Democratic,17,discrimination,6.94,2.1,0.233,88,12,370,353
-2020,word,Democratic,18,communities,6.75,13.611,6.704,234,155,370,353
-2020,word,Democratic,19,paid,6.56,2.993,0.731,110,34,370,353
-2020,word,Democratic,20,reproductive,6.53,2.281,0.021,70,1,370,353
-2020,word,Democratic,21,democracy,6.52,3.22,0.29,98,20,370,353
-2020,word,Democratic,22,gun,6.49,8.297,2.517,137,87,370,353
-2020,word,Democratic,23,change,6.44,9.682,3.996,212,111,370,353
-2020,word,Democratic,24,everyone,6.19,6.391,2.529,161,85,370,353
-2020,word,Democratic,25,expanding,6.11,3.159,0.759,106,37,370,353
-2020,word,Democratic,26,justice,6.03,8.451,2.654,166,80,370,353
-2020,word,Democratic,27,leave,5.97,2.677,0.701,101,37,370,353
-2020,word,Democratic,28,people,5.94,30.424,19.412,313,251,370,353
-2020,word,Democratic,29,student,5.8,5.187,1.809,147,63,370,353
-2020,word,Democratic,30,workers,5.61,7.633,3.301,170,101,370,353
-2020,word,Democratic,31,pay,5.6,6.546,3.085,163,107,370,353
-2020,word,Democratic,32,investing,5.57,1.921,0.414,80,19,370,353
-2020,word,Democratic,33,social,5.56,9.562,4.707,202,119,370,353
-2020,word,Democratic,34,wealthy,5.53,1.37,0.03,51,5,370,353
-2020,word,Democratic,35,wages,5.43,2.767,0.704,94,38,370,353
-2020,word,Democratic,36,color,5.4,1.749,0.231,61,13,370,353
-2020,word,Democratic,37,gender,5.39,1.404,0.17,59,10,370,353
-2020,word,Democratic,38,prescription,5.33,4.23,1.375,131,55,370,353
-2020,word,Democratic,39,environment,5.31,6.667,2.943,165,90,370,353
-2020,word,Democratic,40,care,5.28,23.863,14.753,278,211,370,353
-2020,word,Republican,1,conservative,-10.13,0.302,11.388,18,160,370,353
-2020,word,Republican,2,amendment,-9.26,1.842,8.791,76,173,370,353
-2020,word,Republican,3,spending,-9.22,1.224,6.894,59,149,370,353
-2020,word,Republican,4,pro-life,-9.17,0.0,3.163,0,93,370,353
-2020,word,Republican,5,government,-9.01,11.051,25.016,219,270,370,353
-2020,word,Republican,6,regulations,-8.87,0.588,4.52,36,128,370,353
-2020,word,Republican,7,taxes,-8.61,2.193,9.173,78,180,370,353
-2020,word,Republican,8,unborn,-8.3,0.0,2.387,0,82,370,353
-2020,word,Republican,9,arms,-8.15,0.159,2.493,11,88,370,353
-2020,word,Republican,10,constitution,-7.76,0.829,4.428,34,132,370,353
-2020,word,Republican,11,border,-7.36,2.132,8.288,62,160,370,353
-2020,word,Republican,12,bear,-7.33,0.317,2.501,13,92,370,353
-2020,word,Republican,13,freedom,-7.11,1.855,6.619,71,152,370,353
-2020,word,Republican,14,borders,-6.92,0.521,3.395,34,103,370,353
-2020,word,Republican,15,competition,-6.79,0.192,1.642,15,72,370,353
-2020,word,Republican,16,bureaucrats,-6.76,0.036,1.438,2,58,370,353
-2020,word,Republican,17,second,-6.38,2.448,6.631,98,152,370,353
-2020,word,Republican,18,illegal,-6.27,0.372,5.138,22,122,370,353
-2020,word,Republican,19,radical,-6.25,0.157,2.021,7,69,370,353
-2020,word,Republican,20,republican,-6.22,3.617,12.51,107,183,370,353
-2020,word,Republican,21,president,-6.22,8.044,17.087,178,219,370,353
-2020,word,Republican,22,enforcement,-6.16,1.891,6.095,73,130,370,353
-2020,word,Republican,23,individual,-6.08,0.868,3.357,43,101,370,353
-2020,word,Republican,24,liberal,-5.96,0.092,1.426,7,56,370,353
-2020,word,Republican,25,taxpayers,-5.87,0.489,2.947,26,82,370,353
-2020,word,Republican,26,free,-5.79,2.467,5.974,97,147,370,353
-2020,word,Republican,27,burdensome,-5.62,0.06,1.072,4,46,370,353
-2020,word,Republican,28,military,-5.56,5.04,10.292,124,190,370,353
-2020,word,Republican,29,obamacare,-5.53,0.361,3.324,13,84,370,353
-2020,word,Republican,30,liberty,-5.51,0.49,3.021,26,72,370,353
-2020,word,Republican,31,nation,-5.5,7.716,13.389,188,218,370,353
-2020,word,Republican,32,defend,-5.45,1.302,3.838,56,114,370,353
-2020,word,Republican,33,business,-5.31,9.014,15.741,181,242,370,353
-2020,word,Republican,34,america,-5.31,9.377,15.52,203,231,370,353
-2020,word,Republican,35,infringed,-5.29,0.0,0.694,0,32,370,353
-2020,word,Republican,36,sanctuary,-5.29,0.135,1.735,6,53,370,353
-2020,word,Republican,37,states,-5.22,8.163,13.77,184,236,370,353
-2020,word,Republican,38,constitutional,-5.16,0.829,3.359,42,94,370,353
-2020,word,Republican,39,abortion,-5.12,0.552,2.647,29,72,370,353
-2020,word,Republican,40,regulation,-5.06,0.21,1.156,15,53,370,353
-2020,phrase,Democratic,1,access to,9.13,13.087,3.993,227,112,370,353
-2020,phrase,Democratic,2,climate change,9.02,5.479,0.477,146,21,370,353
-2020,phrase,Democratic,3,gun violence,7.72,3.142,0.102,90,9,370,353
-2020,phrase,Democratic,4,minimum wage,6.84,2.258,0.172,83,6,370,353
-2020,phrase,Democratic,5,affordable care act,6.79,2.275,0.272,88,21,370,353
-2020,phrase,Democratic,6,affordable care,6.72,2.307,0.33,90,24,370,353
-2020,phrase,Democratic,7,public schools,6.66,2.956,0.515,103,27,370,353
-2020,phrase,Democratic,8,the affordable care,6.59,2.167,0.27,86,20,370,353
-2020,phrase,Democratic,9,the affordable,6.55,2.193,0.316,88,22,370,353
-2020,phrase,Democratic,10,working families,6.48,3.787,0.558,105,26,370,353
-2020,phrase,Democratic,11,public education,6.33,2.616,0.191,75,11,370,353
-2020,phrase,Democratic,12,a public,5.98,1.987,0.357,81,21,370,353
-2020,phrase,Democratic,13,equal pay,5.94,0.995,0.039,50,2,370,353
-2020,phrase,Democratic,14,economy that,5.85,1.546,0.185,60,10,370,353
-2020,phrase,Democratic,15,for equal,5.75,0.871,0.023,48,3,370,353
-2020,phrase,Democratic,16,civil rights,5.59,2.384,0.4,76,19,370,353
-2020,phrase,Democratic,17,the minimum,5.58,1.234,0.059,56,3,370,353
-2020,phrase,Democratic,18,of color,5.52,1.474,0.068,54,3,370,353
-2020,phrase,Democratic,19,voting rights,5.5,1.756,0.057,52,4,370,353
-2020,phrase,Democratic,20,investing in,5.42,1.829,0.359,74,15,370,353
-2020,phrase,Democratic,21,background checks,5.4,1.364,0.152,64,13,370,353
-2020,phrase,Democratic,22,to affordable,5.4,1.439,0.247,64,14,370,353
-2020,phrase,Democratic,23,access to affordable,5.37,1.43,0.227,61,13,370,353
-2020,phrase,Democratic,24,with dignity,5.27,0.93,0.061,51,3,370,353
-2020,phrase,Democratic,25,the minimum wage,5.27,1.17,0.031,51,1,370,353
-2020,phrase,Democratic,26,education and,5.26,4.848,1.924,148,64,370,353
-2020,phrase,Democratic,27,an economy that,5.25,1.197,0.054,41,4,370,353
-2020,phrase,Democratic,28,affordable health,5.25,1.909,0.327,64,18,370,353
-2020,phrase,Democratic,29,equal pay for,5.23,0.644,0.022,38,1,370,353
-2020,phrase,Democratic,30,invest in,5.22,3.247,0.971,109,38,370,353
-2020,phrase,Democratic,31,our public,5.19,1.576,0.298,67,16,370,353
-2020,phrase,Democratic,32,campaign finance,5.18,1.026,0.036,42,2,370,353
-2020,phrase,Democratic,33,affordable health care,5.16,1.709,0.247,59,13,370,353
-2020,phrase,Democratic,34,social security,5.15,6.372,2.413,134,58,370,353
-2020,phrase,Democratic,35,ensure that,5.1,5.3,2.239,150,88,370,353
-2020,phrase,Democratic,36,an economy,5.05,1.307,0.121,45,8,370,353
-2020,phrase,Democratic,37,for working,5.03,1.862,0.19,57,8,370,353
-2020,phrase,Democratic,38,our democracy,5.01,2.118,0.052,65,5,370,353
-2020,phrase,Democratic,39,corporations and,5.0,0.951,0.031,41,4,370,353
-2020,phrase,Democratic,40,the lgbtq,4.98,0.684,0.012,36,1,370,353
-2020,phrase,Republican,1,bear arms,-7.99,0.085,2.339,6,83,370,353
-2020,phrase,Republican,2,second amendment,-7.99,0.5,4.167,28,110,370,353
-2020,phrase,Republican,3,the unborn,-7.05,0.0,1.742,0,62,370,353
-2020,phrase,Republican,4,president trump,-6.86,1.676,7.299,49,134,370,353
-2020,phrase,Republican,5,illegal immigration,-6.59,0.024,2.009,2,68,370,353
-2020,phrase,Republican,6,the constitution,-6.47,0.337,2.734,19,86,370,353
-2020,phrase,Republican,7,and bear,-6.35,0.033,1.525,1,54,370,353
-2020,phrase,Republican,8,2nd amendment,-6.34,0.232,2.26,12,66,370,353
-2020,phrase,Republican,9,amendment rights,-6.26,0.153,1.76,10,65,370,353
-2020,phrase,Republican,10,and bear arms,-6.25,0.035,1.551,1,52,370,353
-2020,phrase,Republican,11,keep and bear,-6.25,0.035,1.551,1,52,370,353
-2020,phrase,Republican,12,federal government,-6.03,1.732,4.988,72,132,370,353
-2020,phrase,Republican,13,keep and,-6.0,0.066,1.525,2,52,370,353
-2020,phrase,Republican,14,to keep and,-5.99,0.035,1.487,1,50,370,353
-2020,phrase,Republican,15,taxes and,-5.92,0.318,2.434,13,73,370,353
-2020,phrase,Republican,16,law enforcement,-5.88,1.466,5.476,54,109,370,353
-2020,phrase,Republican,17,illegal immigrants,-5.87,0.034,1.199,2,47,370,353
-2020,phrase,Republican,18,men and,-5.86,0.934,3.355,51,106,370,353
-2020,phrase,Republican,19,with president trump,-5.8,0.016,1.597,1,49,370,353
-2020,phrase,Republican,20,the second amendment,-5.69,0.336,2.041,18,69,370,353
-2020,phrase,Republican,21,men and women,-5.69,0.935,3.338,49,104,370,353
-2020,phrase,Republican,22,with president,-5.66,0.065,1.732,5,53,370,353
-2020,phrase,Republican,23,secure our,-5.49,0.25,1.717,14,62,370,353
-2020,phrase,Republican,24,right to life,-5.45,0.04,1.431,2,48,370,353
-2020,phrase,Republican,25,free market,-5.44,0.007,1.325,1,42,370,353
-2020,phrase,Republican,26,a conservative,-5.42,0.035,1.359,1,41,370,353
-2020,phrase,Republican,27,our military,-5.41,0.659,2.869,29,88,370,353
-2020,phrase,Republican,28,national debt,-5.4,0.163,1.641,8,57,370,353
-2020,phrase,Republican,29,tax cuts and,-5.28,0.028,0.846,1,39,370,353
-2020,phrase,Republican,30,the federal government,-5.26,1.502,4.047,61,117,370,353
-2020,phrase,Republican,31,southern border,-5.2,0.208,1.432,10,55,370,353
-2020,phrase,Republican,32,right to keep,-5.08,0.035,1.011,1,36,370,353
-2020,phrase,Republican,33,spending and,-5.02,0.131,1.105,7,47,370,353
-2020,phrase,Republican,34,the sanctity,-5.01,0.05,0.856,4,33,370,353
-2020,phrase,Republican,35,balanced budget,-5.0,0.07,1.284,4,45,370,353
-2020,phrase,Republican,36,our nation,-5.0,3.89,7.62,117,159,370,353
-2020,phrase,Republican,37,of the unborn,-4.99,0.0,0.711,0,31,370,353
-2020,phrase,Republican,38,our borders,-4.95,0.403,2.183,24,72,370,353
-2020,phrase,Republican,39,legal immigration,-4.92,0.036,0.738,5,32,370,353
-2020,phrase,Republican,40,to bear,-4.91,0.068,0.955,6,40,370,353
-2022,word,Democratic,1,affordable,12.66,13.315,2.074,207,66,317,322
-2022,word,Democratic,2,access,9.99,15.805,5.186,221,112,317,322
-2022,word,Democratic,3,climate,9.54,8.885,1.129,154,37,317,322
-2022,word,Democratic,4,health,9.17,27.884,10.577,252,152,317,322
-2022,word,Democratic,5,reproductive,8.83,4.259,0.0,108,0,317,322
-2022,word,Democratic,6,democratic,8.64,8.433,1.111,148,37,317,322
-2022,word,Democratic,7,working,7.83,22.866,10.98,261,196,317,322
-2022,word,Democratic,8,care,7.72,23.471,10.083,239,156,317,322
-2022,word,Democratic,9,for,7.42,180.46,145.578,317,321,317,322
-2022,word,Democratic,10,invest,7.39,4.072,0.81,112,37,317,322
-2022,word,Democratic,11,justice,7.2,10.453,2.805,153,67,317,322
-2022,word,Democratic,12,public,7.01,20.83,10.81,254,186,317,322
-2022,word,Democratic,13,everyone,6.82,5.595,1.852,145,60,317,322
-2022,word,Democratic,14,housing,6.79,10.105,1.554,150,47,317,322
-2022,word,Democratic,15,gun,6.79,8.697,2.263,125,69,317,322
-2022,word,Democratic,16,clean,6.78,6.185,1.438,125,50,317,322
-2022,word,Democratic,17,democracy,6.71,6.047,1.151,119,36,317,322
-2022,word,Democratic,18,equal,6.67,4.156,0.712,95,26,317,322
-2022,word,Democratic,19,women,6.65,13.247,5.48,186,145,317,322
-2022,word,Democratic,20,wage,6.65,4.286,0.589,97,18,317,322
-2022,word,Democratic,21,equality,6.62,3.799,0.311,94,10,317,322
-2022,word,Democratic,22,families,6.6,24.227,12.586,242,204,317,322
-2022,word,Democratic,23,medicare,6.56,7.007,1.874,137,50,317,322
-2022,word,Democratic,24,lgbtq,6.41,2.926,0.143,72,3,317,322
-2022,word,Democratic,25,expand,6.37,5.87,1.967,136,64,317,322
-2022,word,Democratic,26,prescription,6.37,3.767,0.961,107,35,317,322
-2022,word,Democratic,27,protections,6.29,3.217,0.698,90,24,317,322
-2022,word,Democratic,28,civil,6.28,3.519,0.741,100,34,317,322
-2022,word,Democratic,29,communities,6.21,15.545,8.057,220,154,317,322
-2022,word,Democratic,30,woman,6.17,4.194,0.935,107,28,317,322
-2022,word,Democratic,31,change,6.15,8.992,3.701,171,91,317,322
-2022,word,Democratic,32,healthcare,6.11,15.284,6.885,199,108,317,322
-2022,word,Democratic,33,universal,6.08,2.089,0.117,69,6,317,322
-2022,word,Democratic,34,pandemic,6.04,6.301,2.173,129,60,317,322
-2022,word,Democratic,35,infrastructure,5.96,8.512,3.401,155,78,317,322
-2022,word,Democratic,36,paid,5.9,2.994,0.741,93,30,317,322
-2022,word,Democratic,37,childcare,5.85,1.214,0.042,45,4,317,322
-2022,word,Democratic,38,violence,5.68,6.299,1.868,120,54,317,322
-2022,word,Democratic,39,social,5.66,8.374,3.684,164,93,317,322
-2022,word,Democratic,40,minimum,5.64,2.683,0.424,72,13,317,322
-2022,word,Republican,1,spending,-10.81,1.063,9.842,44,165,317,322
-2022,word,Republican,2,border,-9.73,1.534,13.085,37,167,317,322
-2022,word,Republican,3,government,-9.43,9.996,24.026,180,248,317,322
-2022,word,Republican,4,illegal,-9.12,0.439,4.766,23,120,317,322
-2022,word,Republican,5,conservative,-8.97,0.147,12.333,10,152,317,322
-2022,word,Republican,6,amendment,-8.31,1.944,8.165,64,157,317,322
-2022,word,Republican,7,regulations,-8.21,0.508,3.703,26,102,317,322
-2022,word,Republican,8,taxes,-8.1,2.155,8.779,65,157,317,322
-2022,word,Republican,9,borders,-7.97,0.504,3.471,24,103,317,322
-2022,word,Republican,10,republican,-7.16,3.467,12.946,93,166,317,322
-2022,word,Republican,11,radical,-7.14,0.317,4.41,10,88,317,322
-2022,word,Republican,12,biden,-7.07,2.392,11.145,61,132,317,322
-2022,word,Republican,13,america,-6.96,9.954,21.016,173,220,317,322
-2022,word,Republican,14,unborn,-6.94,0.0,2.341,0,68,317,322
-2022,word,Republican,15,enforcement,-6.92,2.275,7.436,70,152,317,322
-2022,word,Republican,16,inflation,-6.48,2.115,8.576,56,131,317,322
-2022,word,Republican,17,constitution,-6.32,1.317,4.588,46,120,317,322
-2022,word,Republican,18,crime,-6.26,1.051,5.736,40,100,317,322
-2022,word,Republican,19,business,-6.1,8.333,16.804,157,216,317,322
-2022,word,Republican,20,second,-6.04,2.565,6.2,83,146,317,322
-2022,word,Republican,21,fiscal,-6.01,0.557,2.905,25,75,317,322
-2022,word,Republican,22,states,-5.95,7.259,14.466,160,213,317,322
-2022,word,Republican,23,independence,-5.88,0.514,3.358,19,86,317,322
-2022,word,Republican,24,bureaucrats,-5.84,0.0,1.604,0,54,317,322
-2022,word,Republican,25,stop,-5.83,3.419,8.12,103,160,317,322
-2022,word,Republican,26,pro-life,-5.81,0.087,3.556,3,85,317,322
-2022,word,Republican,27,taxpayer,-5.77,0.299,1.731,17,66,317,322
-2022,word,Republican,28,wasteful,-5.6,0.105,1.824,5,54,317,322
-2022,word,Republican,29,mandates,-5.55,0.113,1.868,5,52,317,322
-2022,word,Republican,30,military,-5.51,4.535,9.911,100,163,317,322
-2022,word,Republican,31,back,-5.38,6.874,12.447,165,213,317,322
-2022,word,Republican,32,men,-5.36,1.356,3.574,51,115,317,322
-2022,word,Republican,33,individual,-5.36,0.696,2.65,34,81,317,322
-2022,word,Republican,34,constitutional,-5.31,1.072,3.891,43,99,317,322
-2022,word,Republican,35,regulation,-5.22,0.125,1.087,7,44,317,322
-2022,word,Republican,36,criminals,-5.2,0.257,1.873,12,59,317,322
-2022,word,Republican,37,policies,-5.18,4.288,9.17,113,169,317,322
-2022,word,Republican,38,balanced,-5.16,0.19,1.509,11,54,317,322
-2022,word,Republican,39,budget,-4.92,1.848,5.226,59,106,317,322
-2022,word,Republican,40,theory,-4.9,0.036,1.07,3,37,317,322
-2022,phrase,Democratic,1,access to,9.81,12.851,3.86,201,92,317,322
-2022,phrase,Democratic,2,climate change,7.85,4.919,0.606,115,17,317,322
-2022,phrase,Democratic,3,voting rights,7.71,3.892,0.037,91,3,317,322
-2022,phrase,Democratic,4,invest in,7.61,3.734,0.596,105,28,317,322
-2022,phrase,Democratic,5,for all,6.87,10.09,3.997,180,113,317,322
-2022,phrase,Democratic,6,gun violence,6.79,3.969,0.171,80,7,317,322
-2022,phrase,Democratic,7,our democracy,6.72,3.634,0.148,86,10,317,322
-2022,phrase,Democratic,8,reproductive rights,6.41,1.894,0.0,60,0,317,322
-2022,phrase,Democratic,9,clean energy,6.38,2.115,0.118,66,8,317,322
-2022,phrase,Democratic,10,a woman,6.28,2.305,0.153,70,7,317,322
-2022,phrase,Democratic,11,health care,6.23,13.696,5.098,190,84,317,322
-2022,phrase,Democratic,12,working families,6.19,5.648,0.899,104,30,317,322
-2022,phrase,Democratic,13,the affordable,6.13,1.709,0.125,62,9,317,322
-2022,phrase,Democratic,14,civil rights,6.0,2.434,0.185,71,10,317,322
-2022,phrase,Democratic,15,to affordable,5.95,1.739,0.23,63,12,317,322
-2022,phrase,Democratic,16,access to affordable,5.86,1.781,0.215,61,11,317,322
-2022,phrase,Democratic,17,affordable health,5.86,2.12,0.324,65,13,317,322
-2022,phrase,Democratic,18,affordable housing,5.78,2.543,0.205,63,10,317,322
-2022,phrase,Democratic,19,affordable health care,5.66,1.944,0.258,61,9,317,322
-2022,phrase,Democratic,20,care act,5.62,1.501,0.125,58,9,317,322
-2022,phrase,Democratic,21,affordable care,5.55,1.449,0.104,55,8,317,322
-2022,phrase,Democratic,22,background checks,5.46,0.784,0.034,39,3,317,322
-2022,phrase,Democratic,23,of color,5.43,1.184,0.047,45,3,317,322
-2022,phrase,Democratic,24,minimum wage,5.38,2.495,0.336,65,7,317,322
-2022,phrase,Democratic,25,affordable care act,5.36,1.465,0.106,52,8,317,322
-2022,phrase,Democratic,26,equal pay,5.35,0.728,0.0,33,0,317,322
-2022,phrase,Democratic,27,prescription drug,5.34,1.567,0.193,60,13,317,322
-2022,phrase,Democratic,28,the affordable care,5.32,1.451,0.106,52,8,317,322
-2022,phrase,Democratic,29,investments in,5.32,1.411,0.177,52,11,317,322
-2022,phrase,Democratic,30,investing in,5.28,1.942,0.351,62,16,317,322
-2022,phrase,Democratic,31,campaign finance,5.25,0.921,0.017,36,1,317,322
-2022,phrase,Democratic,32,right to choose,5.21,1.696,0.069,48,4,317,322
-2022,phrase,Democratic,33,gun safety,5.15,1.084,0.024,33,2,317,322
-2022,phrase,Democratic,34,woman right,5.14,1.229,0.0,43,0,317,322
-2022,phrase,Democratic,35,a woman right,5.12,1.267,0.0,42,0,317,322
-2022,phrase,Democratic,36,for working,5.08,2.803,0.419,67,15,317,322
-2022,phrase,Democratic,37,woman right to,5.06,1.248,0.0,42,0,317,322
-2022,phrase,Democratic,38,have access,4.94,1.915,0.643,77,27,317,322
-2022,phrase,Democratic,39,funding for,4.94,4.291,1.654,108,57,317,322
-2022,phrase,Democratic,40,quality affordable,4.93,0.985,0.03,33,2,317,322
-2022,phrase,Republican,1,second amendment,-8.24,0.368,3.853,20,96,317,322
-2022,phrase,Republican,2,illegal immigration,-7.02,0.02,1.997,2,64,317,322
-2022,phrase,Republican,3,southern border,-6.83,0.158,2.541,8,69,317,322
-2022,phrase,Republican,4,law enforcement,-6.54,1.966,6.634,60,134,317,322
-2022,phrase,Republican,5,the unborn,-6.33,0.0,1.815,0,54,317,322
-2022,phrase,Republican,6,the biden,-5.99,0.384,3.213,22,82,317,322
-2022,phrase,Republican,7,the second amendment,-5.97,0.27,1.953,15,63,317,322
-2022,phrase,Republican,8,the border,-5.94,0.528,3.466,19,83,317,322
-2022,phrase,Republican,9,our southern border,-5.86,0.063,1.491,3,50,317,322
-2022,phrase,Republican,10,our southern,-5.84,0.074,1.445,3,51,317,322
-2022,phrase,Republican,11,bear arms,-5.83,0.169,1.664,7,62,317,322
-2022,phrase,Republican,12,the biden administration,-5.8,0.359,2.752,18,73,317,322
-2022,phrase,Republican,13,america first,-5.76,0.0,2.273,0,52,317,322
-2022,phrase,Republican,14,our military,-5.76,0.364,2.741,17,73,317,322
-2022,phrase,Republican,15,school choice,-5.71,0.021,1.567,1,45,317,322
-2022,phrase,Republican,16,biden administration,-5.7,0.364,2.732,18,74,317,322
-2022,phrase,Republican,17,national debt,-5.69,0.142,1.554,3,57,317,322
-2022,phrase,Republican,18,spending and,-5.68,0.027,1.603,4,55,317,322
-2022,phrase,Republican,19,our borders,-5.66,0.352,1.845,18,61,317,322
-2022,phrase,Republican,20,taxes and,-5.63,0.479,2.542,16,69,317,322
-2022,phrase,Republican,21,energy independence,-5.57,0.282,2.539,11,67,317,322
-2022,phrase,Republican,22,men and women,-5.57,0.897,3.111,33,99,317,322
-2022,phrase,Republican,23,men and,-5.56,0.961,3.094,37,101,317,322
-2022,phrase,Republican,24,illegal immigrants,-5.56,0.043,1.107,3,39,317,322
-2022,phrase,Republican,25,border security,-5.54,0.226,1.472,10,54,317,322
-2022,phrase,Republican,26,federal government,-5.52,1.685,4.518,62,118,317,322
-2022,phrase,Republican,27,2nd amendment,-5.42,0.288,2.23,8,57,317,322
-2022,phrase,Republican,28,balanced budget,-5.35,0.028,1.141,2,42,317,322
-2022,phrase,Republican,29,government spending,-5.3,0.047,1.129,5,45,317,322
-2022,phrase,Republican,30,biden and,-5.27,0.162,1.752,7,47,317,322
-2022,phrase,Republican,31,keep and bear,-5.18,0.01,0.897,1,36,317,322
-2022,phrase,Republican,32,the constitution,-5.16,0.71,2.698,25,80,317,322
-2022,phrase,Republican,33,keep and,-5.14,0.01,0.884,1,36,317,322
-2022,phrase,Republican,34,united states,-5.13,5.721,11.935,130,184,317,322
-2022,phrase,Republican,35,to keep and,-5.13,0.01,0.918,1,36,317,322
-2022,phrase,Republican,36,and bear,-5.13,0.01,0.897,1,37,317,322
-2022,phrase,Republican,37,of control,-5.02,0.111,1.187,7,45,317,322
-2022,phrase,Republican,38,the republican,-5.02,0.587,3.226,19,77,317,322
-2022,phrase,Republican,39,race theory,-5.01,0.012,1.027,1,34,317,322
-2022,phrase,Republican,40,and bear arms,-5.0,0.01,0.905,1,36,317,322
-2024,word,Democratic,1,reproductive,13.48,9.4,0.056,174,2,316,335
-2024,word,Democratic,2,access,12.48,18.239,4.435,220,111,316,335
-2024,word,Democratic,3,affordable,11.5,16.211,3.105,219,78,316,335
-2024,word,Democratic,4,health,9.61,26.937,9.652,250,155,316,335
-2024,word,Democratic,5,care,9.09,25.494,9.509,241,169,316,335
-2024,word,Democratic,6,women,8.84,16.838,5.271,219,132,316,335
-2024,word,Democratic,7,democracy,8.39,8.952,0.91,136,40,316,335
-2024,word,Democratic,8,prescription,8.2,4.323,0.603,108,26,316,335
-2024,word,Democratic,9,for,8.13,182.589,146.872,315,334,316,335
-2024,word,Democratic,10,democratic,8.09,8.798,1.316,134,47,316,335
-2024,word,Democratic,11,healthcare,8.03,17.991,6.271,205,112,316,335
-2024,word,Democratic,12,rights,8.0,22.667,9.965,232,181,316,335
-2024,word,Democratic,13,climate,7.93,9.675,1.227,151,42,316,335
-2024,word,Democratic,14,working,7.88,22.068,10.055,251,193,316,335
-2024,word,Democratic,15,violence,7.74,7.46,1.671,129,57,316,335
-2024,word,Democratic,16,housing,7.68,12.359,2.818,174,61,316,335
-2024,word,Democratic,17,gun,7.67,10.981,2.421,142,70,316,335
-2024,word,Democratic,18,expand,7.61,6.828,1.889,147,64,316,335
-2024,word,Democratic,19,woman,7.58,5.436,0.876,122,32,316,335
-2024,word,Democratic,20,public,7.15,22.818,11.659,254,200,316,335
-2024,word,Democratic,21,expanding,7.03,4.285,0.883,109,35,316,335
-2024,word,Democratic,22,everyone,6.9,5.91,1.843,145,66,316,335
-2024,word,Democratic,23,equality,6.85,3.681,0.322,87,9,316,335
-2024,word,Democratic,24,benefits,6.66,6.259,2.269,145,74,316,335
-2024,word,Democratic,25,wage,6.54,3.927,0.247,91,10,316,335
-2024,word,Democratic,26,funding,6.52,10.343,4.351,175,114,316,335
-2024,word,Democratic,27,medicare,6.52,8.217,2.569,150,59,316,335
-2024,word,Democratic,28,clean,6.44,5.532,1.498,123,48,316,335
-2024,word,Democratic,29,workers,6.37,6.722,2.331,135,67,316,335
-2024,word,Democratic,30,her,6.28,37.573,13.907,187,108,316,335
-2024,word,Democratic,31,families,6.2,24.683,14.712,255,223,316,335
-2024,word,Democratic,32,universal,6.15,2.152,0.127,72,6,316,335
-2024,word,Democratic,33,lgbtq,6.12,2.705,0.047,66,2,316,335
-2024,word,Democratic,34,corporate,6.07,3.191,0.544,81,21,316,335
-2024,word,Democratic,35,communities,6.03,16.915,8.736,209,166,316,335
-2024,word,Democratic,36,fair,6.01,4.983,1.79,128,63,316,335
-2024,word,Democratic,37,coverage,5.97,2.272,0.496,78,21,316,335
-2024,word,Democratic,38,infrastructure,5.97,9.0,3.614,162,89,316,335
-2024,word,Democratic,39,checks,5.94,1.399,0.167,61,11,316,335
-2024,word,Democratic,40,she,5.88,38.462,15.276,159,83,316,335
-2024,word,Republican,1,spending,-10.03,1.258,9.119,49,171,316,335
-2024,word,Republican,2,border,-9.7,4.452,18.117,82,205,316,335
-2024,word,Republican,3,amendment,-8.64,1.828,7.281,58,159,316,335
-2024,word,Republican,4,conservative,-8.6,0.166,11.053,9,141,316,335
-2024,word,Republican,5,america,-8.47,8.798,22.466,162,244,316,335
-2024,word,Republican,6,illegal,-8.25,0.896,6.759,32,135,316,335
-2024,word,Republican,7,borders,-8.09,0.488,3.867,30,107,316,335
-2024,word,Republican,8,government,-7.94,11.1,23.015,183,255,316,335
-2024,word,Republican,9,regulations,-7.92,0.526,4.191,32,105,316,335
-2024,word,Republican,10,republican,-6.91,4.37,12.152,105,180,316,335
-2024,word,Republican,11,radical,-6.77,0.31,3.899,12,86,316,335
-2024,word,Republican,12,taxes,-6.71,2.531,7.614,71,158,316,335
-2024,word,Republican,13,unborn,-6.63,0.026,1.653,1,55,316,335
-2024,word,Republican,14,bear,-6.62,0.134,1.591,7,68,316,335
-2024,word,Republican,15,biden,-6.56,2.227,9.48,59,137,316,335
-2024,word,Republican,16,bureaucrats,-6.49,0.07,1.512,4,58,316,335
-2024,word,Republican,17,crime,-6.41,1.19,5.208,41,110,316,335
-2024,word,Republican,18,arms,-6.33,0.204,1.628,10,67,316,335
-2024,word,Republican,19,pro-life,-6.26,0.204,2.567,9,74,316,335
-2024,word,Republican,20,states,-6.23,6.639,12.832,152,221,316,335
-2024,word,Republican,21,second,-6.13,2.152,6.103,60,140,316,335
-2024,word,Republican,22,fiscal,-6.09,0.535,3.043,21,83,316,335
-2024,word,Republican,23,country,-5.85,9.786,16.855,187,238,316,335
-2024,word,Republican,24,national,-5.81,8.348,14.869,161,220,316,335
-2024,word,Republican,25,inflation,-5.81,2.228,6.801,78,128,316,335
-2024,word,Republican,26,secure,-5.55,3.725,7.812,109,169,316,335
-2024,word,Republican,27,stop,-5.5,4.498,8.842,126,179,316,335
-2024,word,Republican,28,trafficking,-5.48,0.61,2.716,27,74,316,335
-2024,word,Republican,29,american,-5.48,12.161,21.401,190,239,316,335
-2024,word,Republican,30,god,-5.45,0.158,2.251,6,57,316,335
-2024,word,Republican,31,great,-5.44,2.459,6.402,78,144,316,335
-2024,word,Republican,32,independence,-5.37,0.689,2.534,28,78,316,335
-2024,word,Republican,33,illegally,-5.37,0.037,0.983,2,40,316,335
-2024,word,Republican,34,enforcement,-5.35,2.942,6.973,85,141,316,335
-2024,word,Republican,35,mandates,-5.29,0.087,1.149,7,45,316,335
-2024,word,Republican,36,china,-5.28,0.98,4.404,38,81,316,335
-2024,word,Republican,37,united,-5.24,6.222,11.458,146,203,316,335
-2024,word,Republican,38,wasteful,-5.22,0.097,1.298,7,48,316,335
-2024,word,Republican,39,budget,-5.17,1.975,5.728,63,115,316,335
-2024,word,Republican,40,military,-5.01,5.16,10.586,98,171,316,335
-2024,phrase,Democratic,1,access to,12.12,14.524,3.118,201,90,316,335
-2024,phrase,Democratic,2,climate change,9.06,5.691,0.394,119,16,316,335
-2024,phrase,Democratic,3,reproductive rights,8.2,3.267,0.031,86,1,316,335
-2024,phrase,Democratic,4,gun violence,7.9,5.016,0.24,93,10,316,335
-2024,phrase,Democratic,5,our democracy,7.82,5.235,0.08,103,6,316,335
-2024,phrase,Democratic,6,a woman,7.32,2.598,0.126,76,8,316,335
-2024,phrase,Democratic,7,for all,7.02,11.293,4.124,186,109,316,335
-2024,phrase,Democratic,8,background checks,6.93,1.256,0.035,58,4,316,335
-2024,phrase,Democratic,9,health care,6.93,12.918,3.732,180,72,316,335
-2024,phrase,Democratic,10,working families,6.84,5.411,1.066,110,32,316,335
-2024,phrase,Democratic,11,voting rights,6.68,4.663,0.028,92,1,316,335
-2024,phrase,Democratic,12,the affordable,6.59,2.231,0.111,71,6,316,335
-2024,phrase,Democratic,13,affordable housing,6.34,3.568,0.598,91,16,316,335
-2024,phrase,Democratic,14,and expand,6.25,1.598,0.174,59,13,316,335
-2024,phrase,Democratic,15,affordable care,6.13,2.104,0.111,68,6,316,335
-2024,phrase,Democratic,16,for working,6.11,3.155,0.393,73,14,316,335
-2024,phrase,Democratic,17,reproductive freedom,6.07,2.548,0.0,61,0,316,335
-2024,phrase,Democratic,18,women health,6.03,1.331,0.112,56,5,316,335
-2024,phrase,Democratic,19,care act,5.95,2.114,0.151,66,7,316,335
-2024,phrase,Democratic,20,affordable care act,5.94,2.132,0.114,64,6,316,335
-2024,phrase,Democratic,21,prescription drug,5.93,1.989,0.221,66,10,316,335
-2024,phrase,Democratic,22,to affordable,5.92,1.865,0.168,59,8,316,335
-2024,phrase,Democratic,23,clean energy,5.85,2.514,0.215,70,11,316,335
-2024,phrase,Democratic,24,the affordable care,5.85,2.027,0.114,62,6,316,335
-2024,phrase,Democratic,25,prescription drugs,5.81,2.154,0.311,64,14,316,335
-2024,phrase,Democratic,26,gun safety,5.79,2.533,0.01,55,1,316,335
-2024,phrase,Democratic,27,drug prices,5.76,1.419,0.102,53,7,316,335
-2024,phrase,Democratic,28,woman right,5.75,1.588,0.018,51,1,316,335
-2024,phrase,Democratic,29,woman right to,5.74,1.648,0.019,51,1,316,335
-2024,phrase,Democratic,30,access to affordable,5.71,1.766,0.123,53,6,316,335
-2024,phrase,Democratic,31,right to choose,5.7,1.676,0.058,47,4,316,335
-2024,phrase,Democratic,32,for women,5.66,1.96,0.19,59,11,316,335
-2024,phrase,Democratic,33,reproductive health,5.64,1.426,0.0,43,0,316,335
-2024,phrase,Democratic,34,a woman right,5.61,1.609,0.019,49,1,316,335
-2024,phrase,Democratic,35,minimum wage,5.52,2.237,0.108,59,4,316,335
-2024,phrase,Democratic,36,social security,5.45,8.091,2.97,136,69,316,335
-2024,phrase,Democratic,37,housing and,5.39,2.161,0.412,70,17,316,335
-2024,phrase,Democratic,38,public schools,5.37,3.312,0.919,91,32,316,335
-2024,phrase,Democratic,39,for working families,5.35,2.303,0.28,52,8,316,335
-2024,phrase,Democratic,40,the bipartisan,5.34,1.659,0.283,57,14,316,335
-2024,phrase,Republican,1,second amendment,-8.05,0.332,3.835,11,99,316,335
-2024,phrase,Republican,2,bear arms,-6.62,0.07,1.503,3,62,316,335
-2024,phrase,Republican,3,the border,-6.58,1.15,4.863,40,113,316,335
-2024,phrase,Republican,4,spending and,-6.39,0.063,1.687,7,62,316,335
-2024,phrase,Republican,5,illegal immigration,-6.38,0.109,2.55,5,70,316,335
-2024,phrase,Republican,6,southern border,-6.36,0.477,3.435,16,83,316,335
-2024,phrase,Republican,7,the second amendment,-6.14,0.176,2.031,7,64,316,335
-2024,phrase,Republican,8,2nd amendment,-6.1,0.17,2.023,6,58,316,335
-2024,phrase,Republican,9,united states,-6.06,5.094,10.767,128,194,316,335
-2024,phrase,Republican,10,our border,-5.96,0.417,2.965,22,77,316,335
-2024,phrase,Republican,11,secure the,-5.89,0.29,1.935,16,66,316,335
-2024,phrase,Republican,12,secure our,-5.87,0.457,2.689,18,77,316,335
-2024,phrase,Republican,13,illegal immigrants,-5.8,0.0,1.437,0,45,316,335
-2024,phrase,Republican,14,our borders,-5.68,0.335,2.067,18,66,316,335
-2024,phrase,Republican,15,the biden,-5.68,0.418,2.659,21,76,316,335
-2024,phrase,Republican,16,president trump,-5.66,0.477,4.95,19,83,316,335
-2024,phrase,Republican,17,border and,-5.64,0.555,2.304,24,75,316,335
-2024,phrase,Republican,18,conservative values,-5.59,0.0,1.261,0,38,316,335
-2024,phrase,Republican,19,the united states,-5.42,4.645,9.589,119,180,316,335
-2024,phrase,Republican,20,taxes and,-5.28,0.374,2.065,13,67,316,335
-2024,phrase,Republican,21,secure the border,-5.27,0.127,1.493,6,48,316,335
-2024,phrase,Republican,22,government spending,-5.27,0.058,1.593,5,51,316,335
-2024,phrase,Republican,23,the united,-5.27,4.843,9.643,124,184,316,335
-2024,phrase,Republican,24,the unborn,-5.27,0.026,1.24,1,40,316,335
-2024,phrase,Republican,25,and his,-5.25,2.82,6.402,71,148,316,335
-2024,phrase,Republican,26,his wife,-5.23,1.913,4.862,58,123,316,335
-2024,phrase,Republican,27,biden administration,-5.2,0.455,2.288,21,69,316,335
-2024,phrase,Republican,28,national debt,-5.18,0.112,1.823,6,52,316,335
-2024,phrase,Republican,29,law enforcement,-5.16,2.584,6.343,69,125,316,335
-2024,phrase,Republican,30,america first,-5.11,0.141,2.4,5,49,316,335
-2024,phrase,Republican,31,the constitution,-5.09,0.4,2.489,18,66,316,335
-2024,phrase,Republican,32,the biden administration,-5.08,0.388,2.168,18,64,316,335
-2024,phrase,Republican,33,defund the police,-5.03,0.01,0.603,1,28,316,335
-2024,phrase,Republican,34,of illegal,-5.01,0.057,1.109,3,42,316,335
-2024,phrase,Republican,35,energy independence,-4.99,0.316,1.759,14,56,316,335
-2024,phrase,Republican,36,human trafficking,-4.95,0.177,1.517,11,46,316,335
-2024,phrase,Republican,37,school choice,-4.94,0.014,1.383,1,41,316,335
-2024,phrase,Republican,38,american energy,-4.94,0.095,1.803,4,43,316,335
-2024,phrase,Republican,39,the american,-4.94,4.099,8.299,106,167,316,335
-2024,phrase,Republican,40,and bear,-4.92,0.049,0.851,1,37,316,335
-2026,word,Democratic,1,care,12.22,24.064,7.52,301,153,384,321
-2026,word,Democratic,2,health,10.62,24.229,7.889,306,131,384,321
-2026,word,Democratic,3,reproductive,10.59,5.0,0.057,147,2,384,321
-2026,word,Democratic,4,access,10.55,16.906,5.886,283,130,384,321
-2026,word,Democratic,5,democratic,9.03,6.869,0.874,167,34,384,321
-2026,word,Democratic,6,affordable,8.79,14.989,5.989,272,123,384,321
-2026,word,Democratic,7,corporate,8.65,7.065,0.8,165,21,384,321
-2026,word,Democratic,8,everyone,8.55,7.126,1.663,199,53,384,321
-2026,word,Democratic,9,healthcare,8.23,20.674,8.477,270,126,384,321
-2026,word,Democratic,10,people,8.21,37.497,21.045,340,237,384,321
-2026,word,Democratic,11,democracy,8.19,7.36,0.69,170,27,384,321
-2026,word,Democratic,12,housing,7.99,14.693,5.288,250,93,384,321
-2026,word,Democratic,13,fair,7.95,6.655,2.054,189,72,384,321
-2026,word,Democratic,14,billionaires,7.93,3.099,0.018,103,1,384,321
-2026,word,Democratic,15,working,7.65,28.247,15.553,343,220,384,321
-2026,word,Democratic,16,workers,7.43,9.33,3.038,195,77,384,321
-2026,word,Democratic,17,universal,7.4,2.405,0.173,92,8,384,321
-2026,word,Democratic,18,medicaid,7.36,4.364,0.744,135,19,384,321
-2026,word,Democratic,19,pay,7.35,7.301,2.968,198,90,384,321
-2026,word,Democratic,20,corporations,7.18,5.093,0.604,140,22,384,321
-2026,word,Democratic,21,lgbtq,7.18,2.051,0.0,70,0,384,321
-2026,word,Democratic,22,prescription,7.04,3.541,0.842,134,28,384,321
-2026,word,Democratic,23,climate,6.93,5.559,0.553,126,17,384,321
-2026,word,Democratic,24,violence,6.93,4.898,0.887,130,28,384,321
-2026,word,Democratic,25,wealthy,6.91,2.015,0.163,92,8,384,321
-2026,word,Democratic,26,wages,6.85,3.078,0.494,120,20,384,321
-2026,word,Democratic,27,clean,6.81,4.981,1.389,152,44,384,321
-2026,word,Democratic,28,wage,6.76,3.388,0.406,107,10,384,321
-2026,word,Democratic,29,protections,6.75,3.915,1.065,141,34,384,321
-2026,word,Democratic,30,childcare,6.69,3.006,0.334,88,12,384,321
-2026,word,Democratic,31,public,6.57,25.07,15.162,327,212,384,321
-2026,word,Democratic,32,checks,6.51,1.643,0.16,84,9,384,321
-2026,word,Democratic,33,schools,6.5,9.142,4.145,212,105,384,321
-2026,word,Democratic,34,medicare,6.41,7.592,2.846,190,60,384,321
-2026,word,Democratic,35,coverage,6.13,3.073,0.844,133,28,384,321
-2026,word,Democratic,36,roe,6.11,1.191,0.093,64,4,384,321
-2026,word,Democratic,37,investing,6.03,2.694,0.74,109,27,384,321
-2026,word,Democratic,38,civil,5.94,3.103,0.716,102,29,384,321
-2026,word,Democratic,39,insulin,5.93,1.125,0.022,49,1,384,321
-2026,word,Democratic,40,centers,5.9,3.021,0.731,112,28,384,321
-2026,word,Republican,1,spending,-10.73,1.411,9.472,65,170,384,321
-2026,word,Republican,2,conservative,-10.67,0.102,14.512,10,159,384,321
-2026,word,Republican,3,border,-10.31,2.416,13.844,82,185,384,321
-2026,word,Republican,4,america,-9.11,8.071,23.509,199,228,384,321
-2026,word,Republican,5,regulations,-8.18,0.671,4.182,43,114,384,321
-2026,word,Republican,6,amendment,-8.16,1.489,7.464,71,132,384,321
-2026,word,Republican,7,taxes,-7.64,2.663,10.465,96,174,384,321
-2026,word,Republican,8,enforcement,-7.47,3.105,8.869,122,166,384,321
-2026,word,Republican,9,borders,-7.3,0.793,3.764,46,106,384,321
-2026,word,Republican,10,bureaucrats,-7.02,0.015,1.573,1,58,384,321
-2026,word,Republican,11,wife,-6.91,2.199,6.748,87,146,384,321
-2026,word,Republican,12,policies,-6.87,5.892,12.425,198,200,384,321
-2026,word,Republican,13,american,-6.61,13.142,24.434,256,226,384,321
-2026,word,Republican,14,business,-6.56,7.896,15.989,192,212,384,321
-2026,word,Republican,15,republican,-6.53,3.334,9.934,109,157,384,321
-2026,word,Republican,16,illegal,-6.43,1.108,5.593,56,104,384,321
-2026,word,Republican,17,secure,-6.41,4.426,9.128,162,185,384,321
-2026,word,Republican,18,unborn,-6.37,0.0,1.53,0,49,384,321
-2026,word,Republican,19,president,-6.25,6.457,16.714,173,171,384,321
-2026,word,Republican,20,parental,-6.19,0.122,1.752,11,53,384,321
-2026,word,Republican,21,wasteful,-6.16,0.262,2.235,15,68,384,321
-2026,word,Republican,22,radical,-6.1,0.198,4.051,12,79,384,321
-2026,word,Republican,23,liberty,-6.06,0.329,2.759,22,71,384,321
-2026,word,Republican,24,sports,-6.05,0.277,2.346,16,58,384,321
-2026,word,Republican,25,pro-life,-6.05,0.041,1.812,3,53,384,321
-2026,word,Republican,26,fiscal,-6.03,0.703,3.473,30,87,384,321
-2026,word,Republican,27,values,-5.95,5.731,12.544,168,182,384,321
-2026,word,Republican,28,chairman,-5.93,0.464,4.442,20,74,384,321
-2026,word,Republican,29,mandates,-5.85,0.055,1.534,7,50,384,321
-2026,word,Republican,30,criminals,-5.82,0.505,2.873,32,70,384,321
-2026,word,Republican,31,independence,-5.82,0.59,2.725,36,78,384,321
-2026,word,Republican,32,second,-5.67,2.502,6.484,103,129,384,321
-2026,word,Republican,33,his,-5.5,29.822,50.884,234,240,384,321
-2026,word,Republican,34,government,-5.5,14.046,23.172,261,240,384,321
-2026,word,Republican,35,national,-5.34,7.993,14.003,221,194,384,321
-2026,word,Republican,36,overreach,-5.28,0.198,1.61,14,47,384,321
-2026,word,Republican,37,strong,-5.28,7.108,12.315,198,198,384,321
-2026,word,Republican,38,god,-5.27,0.145,2.018,7,45,384,321
-2026,word,Republican,39,agenda,-5.23,1.686,5.261,67,101,384,321
-2026,word,Republican,40,burdensome,-5.17,0.099,1.171,5,40,384,321
-2026,phrase,Democratic,1,access to,10.13,12.657,3.884,255,96,384,321
-2026,phrase,Democratic,2,health care,8.77,11.329,2.667,201,61,384,321
-2026,phrase,Democratic,3,affordable housing,8.54,3.373,0.263,121,9,384,321
-2026,phrase,Democratic,4,for all,8.06,9.549,2.538,219,78,384,321
-2026,phrase,Democratic,5,voting rights,7.41,3.161,0.0,91,0,384,321
-2026,phrase,Democratic,6,gun violence,7.32,2.794,0.034,74,2,384,321
-2026,phrase,Democratic,7,public schools,7.21,3.751,0.712,123,21,384,321
-2026,phrase,Democratic,8,climate change,7.15,3.046,0.118,91,5,384,321
-2026,phrase,Democratic,9,affordable care,7.09,1.578,0.129,78,10,384,321
-2026,phrase,Democratic,10,healthcare and,6.82,3.064,0.611,113,25,384,321
-2026,phrase,Democratic,11,working people,6.7,2.922,0.269,93,9,384,321
-2026,phrase,Democratic,12,our democracy,6.66,3.755,0.105,106,8,384,321
-2026,phrase,Democratic,13,affordable care act,6.64,1.51,0.128,71,9,384,321
-2026,phrase,Democratic,14,clean energy,6.57,1.983,0.066,75,3,384,321
-2026,phrase,Democratic,15,the affordable,6.57,1.306,0.102,65,7,384,321
-2026,phrase,Democratic,16,civil rights,6.55,1.929,0.157,76,9,384,321
-2026,phrase,Democratic,17,to choose,6.52,2.21,0.52,104,26,384,321
-2026,phrase,Democratic,18,reproductive rights,6.39,1.117,0.01,55,1,384,321
-2026,phrase,Democratic,19,healthcare is,6.28,1.07,0.041,56,4,384,321
-2026,phrase,Democratic,20,investment in,6.26,1.458,0.223,77,14,384,321
-2026,phrase,Democratic,21,minimum wage,6.17,1.939,0.131,73,4,384,321
-2026,phrase,Democratic,22,care act,6.13,1.505,0.215,74,11,384,321
-2026,phrase,Democratic,23,the affordable care,6.13,1.195,0.106,59,7,384,321
-2026,phrase,Democratic,24,choose between,6.07,1.375,0.18,69,9,384,321
-2026,phrase,Democratic,25,medicare for all,5.97,1.741,0.082,55,6,384,321
-2026,phrase,Democratic,26,to choose between,5.95,1.372,0.191,69,9,384,321
-2026,phrase,Democratic,27,investing in,5.92,2.552,0.649,102,21,384,321
-2026,phrase,Democratic,28,no one,5.88,2.503,0.623,100,25,384,321
-2026,phrase,Democratic,29,reproductive freedom,5.85,1.439,0.0,59,0,384,321
-2026,phrase,Democratic,30,rural hospitals,5.84,1.458,0.133,58,6,384,321
-2026,phrase,Democratic,31,citizens united,5.83,1.139,0.023,57,1,384,321
-2026,phrase,Democratic,32,care is,5.79,0.673,0.025,46,3,384,321
-2026,phrase,Democratic,33,to affordable,5.77,1.654,0.129,67,7,384,321
-2026,phrase,Democratic,34,no one should,5.73,1.122,0.032,51,2,384,321
-2026,phrase,Democratic,35,fair share,5.72,1.553,0.171,74,8,384,321
-2026,phrase,Democratic,36,one should,5.71,1.079,0.041,52,3,384,321
-2026,phrase,Democratic,37,healthcare is a,5.68,0.658,0.0,39,0,384,321
-2026,phrase,Democratic,38,to healthcare,5.65,1.176,0.096,52,5,384,321
-2026,phrase,Democratic,39,for everyone,5.64,2.72,0.518,94,21,384,321
-2026,phrase,Democratic,40,access to affordable,5.62,1.649,0.124,63,7,384,321
-2026,phrase,Republican,1,president trump,-8.23,0.727,10.079,36,122,384,321
-2026,phrase,Republican,2,law enforcement,-7.99,1.831,7.726,80,143,384,321
-2026,phrase,Republican,3,the border,-7.42,0.641,3.86,38,95,384,321
-2026,phrase,Republican,4,america first,-7.31,0.031,5.128,2,81,384,321
-2026,phrase,Republican,5,american energy,-6.94,0.015,2.666,2,67,384,321
-2026,phrase,Republican,6,second amendment,-6.7,0.479,4.5,24,90,384,321
-2026,phrase,Republican,7,conservative values,-6.66,0.0,2.431,0,54,384,321
-2026,phrase,Republican,8,spending and,-6.26,0.149,1.75,12,58,384,321
-2026,phrase,Republican,9,energy independence,-6.11,0.168,1.926,10,56,384,321
-2026,phrase,Republican,10,policies that,-6.08,2.381,6.317,112,129,384,321
-2026,phrase,Republican,11,government spending,-6.03,0.029,1.277,3,44,384,321
-2026,phrase,Republican,12,with president trump,-5.91,0.0,2.342,0,51,384,321
-2026,phrase,Republican,13,southern border,-5.86,0.105,2.417,6,56,384,321
-2026,phrase,Republican,14,border security,-5.74,0.609,2.603,27,77,384,321
-2026,phrase,Republican,15,chairman of,-5.71,0.359,3.326,14,61,384,321
-2026,phrase,Republican,16,his wife,-5.68,1.735,5.398,67,110,384,321
-2026,phrase,Republican,17,trump to,-5.65,0.035,1.674,3,43,384,321
-2026,phrase,Republican,18,wasteful spending,-5.63,0.09,1.385,7,46,384,321
-2026,phrase,Republican,19,with president,-5.62,0.149,2.417,6,56,384,321
-2026,phrase,Republican,20,the unborn,-5.61,0.0,1.278,0,41,384,321
-2026,phrase,Republican,21,lower taxes,-5.57,0.203,1.998,6,51,384,321
-2026,phrase,Republican,22,secure our,-5.56,0.317,2.276,24,64,384,321
-2026,phrase,Republican,23,our border,-5.53,0.109,2.078,11,52,384,321
-2026,phrase,Republican,24,chairman of the,-5.53,0.293,3.225,12,54,384,321
-2026,phrase,Republican,25,national security,-5.51,1.401,4.565,57,101,384,321
-2026,phrase,Republican,26,bear arms,-5.47,0.119,1.298,8,48,384,321
-2026,phrase,Republican,27,president trump to,-5.46,0.013,1.585,2,38,384,321
-2026,phrase,Republican,28,and his wife,-5.42,0.728,3.623,31,79,384,321
-2026,phrase,Republican,29,parental rights,-5.39,0.0,1.176,0,37,384,321
-2026,phrase,Republican,30,america first agenda,-5.36,0.0,1.835,0,37,384,321
-2026,phrase,Republican,31,federal spending,-5.32,0.049,1.159,5,41,384,321
-2026,phrase,Republican,32,enforcement and,-5.24,0.445,2.166,30,60,384,321
-2026,phrase,Republican,33,the wall,-5.21,0.042,1.055,2,35,384,321
-2026,phrase,Republican,34,our military,-5.18,0.306,2.672,21,59,384,321
-2026,phrase,Republican,35,first agenda,-5.14,0.063,1.76,2,37,384,321
-2026,phrase,Republican,36,taxes and,-5.13,0.563,2.699,27,70,384,321
-2026,phrase,Republican,37,law enforcement and,-5.11,0.348,2.001,23,52,384,321
-2026,phrase,Republican,38,the republican,-5.09,0.311,2.276,17,51,384,321
-2026,phrase,Republican,39,secure the,-5.02,0.445,2.394,29,61,384,321
-2026,phrase,Republican,40,2nd amendment,-4.98,0.098,1.67,3,40,384,321
+2020,word,Democratic,1,affordable,9.75,11.537,3.264,227,110,370,353
+2020,word,Democratic,2,access,9.67,14.18,4.765,245,135,370,353
+2020,word,Democratic,3,equality,9.05,3.967,0.312,131,17,370,353
+2020,word,Democratic,4,public,8.93,20.32,9.577,301,207,370,353
+2020,word,Democratic,5,climate,8.84,7.54,0.967,188,37,370,353
+2020,word,Democratic,6,education,8.67,24.343,11.102,312,186,370,353
+2020,word,Democratic,7,democratic,8.41,11.754,1.652,193,58,370,353
+2020,word,Democratic,8,working,8.17,18.672,9.613,286,233,370,353
+2020,word,Democratic,9,universal,7.9,2.257,0.065,87,6,370,353
+2020,word,Democratic,10,violence,7.77,5.341,1.225,139,63,370,353
+2020,word,Democratic,11,equal,7.66,3.858,0.608,124,27,370,353
+2020,word,Democratic,12,lgbtq,7.66,2.642,0.012,80,1,370,353
+2020,word,Democratic,13,wage,7.49,3.722,0.469,120,23,370,353
+2020,word,Democratic,14,workers,7.45,9.48,3.312,199,104,370,353
+2020,word,Democratic,15,health,7.29,26.658,13.949,294,205,370,353
+2020,word,Democratic,16,minimum,7.0,2.375,0.308,98,17,370,353
+2020,word,Democratic,17,gun,6.99,9.288,2.78,163,97,370,353
+2020,word,Democratic,18,discrimination,6.94,1.938,0.222,89,12,370,353
+2020,word,Democratic,19,democracy,6.75,3.029,0.278,106,20,370,353
+2020,word,Democratic,20,corporations,6.7,2.839,0.383,94,17,370,353
+2020,word,Democratic,21,communities,6.67,13.04,6.577,241,163,370,353
+2020,word,Democratic,22,change,6.48,9.372,3.913,220,118,370,353
+2020,word,Democratic,23,reproductive,6.42,2.258,0.021,75,1,370,353
+2020,word,Democratic,24,everyone,6.42,6.045,2.349,166,88,370,353
+2020,word,Democratic,25,justice,6.21,8.316,2.517,173,83,370,353
+2020,word,Democratic,26,leave,6.15,2.476,0.667,105,38,370,353
+2020,word,Democratic,27,afl-cio,6.1,1.684,0.043,62,3,370,353
+2020,word,Democratic,28,social,6.07,9.515,4.435,214,122,370,353
+2020,word,Democratic,29,expanding,5.98,2.827,0.725,107,38,370,353
+2020,word,Democratic,30,people,5.92,29.545,18.868,318,258,370,353
+2020,word,Democratic,31,environment,5.74,6.472,2.663,173,93,370,353
+2020,word,Democratic,32,prescription,5.68,4.018,1.171,132,57,370,353
+2020,word,Democratic,33,women,5.67,12.735,6.387,228,165,370,353
+2020,word,Democratic,34,action,5.63,7.419,3.147,170,110,370,353
+2020,word,Democratic,35,gender,5.57,1.371,0.164,62,10,370,353
+2020,word,Democratic,36,progressive,5.55,3.6,0.336,76,18,370,353
+2020,word,Democratic,37,class,5.5,4.855,1.884,150,76,370,353
+2020,word,Democratic,38,wealthy,5.48,1.298,0.03,54,5,370,353
+2020,word,Democratic,39,care,5.47,22.381,13.522,286,213,370,353
+2020,word,Democratic,40,investing,5.43,1.785,0.385,81,19,370,353
+2020,word,Republican,1,conservative,-11.04,0.278,12.217,19,181,370,353
+2020,word,Republican,2,pro-life,-9.71,0.0,3.655,0,108,370,353
+2020,word,Republican,3,amendment,-9.44,1.747,8.509,78,180,370,353
+2020,word,Republican,4,spending,-9.32,1.11,6.211,59,149,370,353
+2020,word,Republican,5,government,-9.08,10.757,23.571,231,275,370,353
+2020,word,Republican,6,regulations,-8.88,0.588,4.151,37,135,370,353
+2020,word,Republican,7,taxes,-8.63,2.09,8.57,80,188,370,353
+2020,word,Republican,8,unborn,-8.43,0.0,2.456,0,86,370,353
+2020,word,Republican,9,republican,-8.4,3.332,14.49,112,204,370,353
+2020,word,Republican,10,arms,-8.22,0.161,2.392,12,92,370,353
+2020,word,Republican,11,constitution,-8.15,0.76,4.297,34,137,370,353
+2020,word,Republican,12,freedom,-7.58,1.689,6.754,75,162,370,353
+2020,word,Republican,13,border,-7.4,1.953,7.71,62,164,370,353
+2020,word,Republican,14,borders,-7.27,0.515,2.902,35,104,370,353
+2020,word,Republican,15,bear,-7.1,0.326,2.45,14,96,370,353
+2020,word,Republican,16,bureaucrats,-6.98,0.026,1.289,2,60,370,353
+2020,word,Republican,17,competition,-6.6,0.185,1.484,15,72,370,353
+2020,word,Republican,18,radical,-6.53,0.165,1.979,9,75,370,353
+2020,word,Republican,19,individual,-6.39,0.841,3.094,47,106,370,353
+2020,word,Republican,20,enforcement,-6.37,1.888,6.035,77,140,370,353
+2020,word,Republican,21,second,-6.28,2.572,6.403,106,165,370,353
+2020,word,Republican,22,taxpayers,-6.23,0.456,3.044,26,91,370,353
+2020,word,Republican,23,the,-6.16,407.656,456.561,370,353,370,353
+2020,word,Republican,24,illegal,-5.93,0.365,4.784,22,123,370,353
+2020,word,Republican,25,business,-5.87,8.666,15.982,188,254,370,353
+2020,word,Republican,26,nation,-5.84,7.263,12.892,195,228,370,353
+2020,word,Republican,27,liberal,-5.73,0.117,1.396,10,58,370,353
+2020,word,Republican,28,constitutional,-5.71,0.774,3.182,44,99,370,353
+2020,word,Republican,29,military,-5.66,4.777,9.709,128,196,370,353
+2020,word,Republican,30,burdensome,-5.61,0.054,0.973,4,47,370,353
+2020,word,Republican,31,defend,-5.54,1.231,3.74,58,118,370,353
+2020,word,Republican,32,liberty,-5.54,0.501,2.994,29,80,370,353
+2020,word,Republican,33,life,-5.52,10.937,18.221,236,271,370,353
+2020,word,Republican,34,regulation,-5.38,0.185,1.144,15,56,370,353
+2020,word,Republican,35,abortion,-5.38,0.532,2.658,31,76,370,353
+2020,word,Republican,36,free,-5.36,2.422,5.435,99,151,370,353
+2020,word,Republican,37,obamacare,-5.35,0.314,3.021,14,84,370,353
+2020,word,Republican,38,principles,-5.35,0.592,2.538,31,88,370,353
+2020,word,Republican,39,sanctuary,-5.33,0.11,1.656,6,54,370,353
+2020,word,Republican,40,infringed,-5.32,0.0,0.651,0,33,370,353
+2020,phrase,Democratic,1,access to,9.61,12.27,3.58,230,113,370,353
+2020,phrase,Democratic,2,climate change,8.82,5.109,0.452,149,22,370,353
+2020,phrase,Democratic,3,gun violence,7.89,3.515,0.134,103,11,370,353
+2020,phrase,Democratic,4,affordable care,6.96,2.213,0.3,94,24,370,353
+2020,phrase,Democratic,5,affordable care act,6.95,2.198,0.256,91,21,370,353
+2020,phrase,Democratic,6,working families,6.87,3.971,0.544,115,29,370,353
+2020,phrase,Democratic,7,minimum wage,6.79,2.121,0.163,86,6,370,353
+2020,phrase,Democratic,8,the affordable care,6.75,2.093,0.253,89,20,370,353
+2020,phrase,Democratic,9,the affordable,6.69,2.106,0.296,91,22,370,353
+2020,phrase,Democratic,10,public schools,6.66,3.043,0.503,106,27,370,353
+2020,phrase,Democratic,11,public education,6.37,2.454,0.18,76,11,370,353
+2020,phrase,Democratic,12,equal pay,6.05,0.94,0.039,52,2,370,353
+2020,phrase,Democratic,13,a public,6.04,1.876,0.379,85,22,370,353
+2020,phrase,Democratic,14,gun safety,5.75,1.807,0.067,65,3,370,353
+2020,phrase,Democratic,15,for equal,5.74,0.845,0.023,49,3,370,353
+2020,phrase,Democratic,16,action fund,5.74,2.198,0.059,56,2,370,353
+2020,phrase,Democratic,17,affordable health,5.68,1.967,0.287,70,18,370,353
+2020,phrase,Democratic,18,the minimum,5.59,1.177,0.059,58,3,370,353
+2020,phrase,Democratic,19,for working,5.58,2.145,0.171,65,9,370,353
+2020,phrase,Democratic,20,voting rights,5.57,1.536,0.037,54,4,370,353
+2020,phrase,Democratic,21,economy that,5.56,1.391,0.208,61,11,370,353
+2020,phrase,Democratic,22,affordable health care,5.55,1.805,0.218,65,13,370,353
+2020,phrase,Democratic,23,league of conservation,5.55,1.058,0.0,43,0,370,353
+2020,phrase,Democratic,24,sierra club,5.51,1.605,0.012,59,1,370,353
+2020,phrase,Democratic,25,to affordable,5.5,1.387,0.236,65,15,370,353
+2020,phrase,Democratic,26,with dignity,5.5,0.805,0.06,51,3,370,353
+2020,phrase,Democratic,27,of color,5.49,1.427,0.068,56,3,370,353
+2020,phrase,Democratic,28,of conservation voters,5.49,1.046,0.0,42,0,370,353
+2020,phrase,Democratic,29,conservation voters,5.43,0.978,0.0,42,0,370,353
+2020,phrase,Democratic,30,education and,5.43,4.436,1.703,151,64,370,353
+2020,phrase,Democratic,31,access to affordable,5.4,1.398,0.23,63,14,370,353
+2020,phrase,Democratic,32,women rights,5.37,1.27,0.0,42,0,370,353
+2020,phrase,Democratic,33,citizens united,5.33,2.281,0.083,78,3,370,353
+2020,phrase,Democratic,34,civil rights,5.3,2.507,0.497,83,22,370,353
+2020,phrase,Democratic,35,investing in,5.3,1.716,0.34,75,15,370,353
+2020,phrase,Democratic,36,our public,5.29,1.492,0.294,69,18,370,353
+2020,phrase,Democratic,37,the minimum wage,5.28,1.123,0.031,53,1,370,353
+2020,phrase,Democratic,38,equal pay for,5.27,0.613,0.022,39,1,370,353
+2020,phrase,Democratic,39,social security,5.25,6.11,2.233,141,58,370,353
+2020,phrase,Democratic,40,background checks,5.25,1.285,0.148,64,13,370,353
+2020,phrase,Republican,1,second amendment,-8.38,0.466,4.18,28,120,370,353
+2020,phrase,Republican,2,bear arms,-8.03,0.073,2.226,6,85,370,353
+2020,phrase,Republican,3,president trump,-7.14,1.657,7.1,52,143,370,353
+2020,phrase,Republican,4,the constitution,-7.1,0.311,2.652,19,91,370,353
+2020,phrase,Republican,5,the unborn,-7.06,0.0,1.72,0,63,370,353
+2020,phrase,Republican,6,amendment rights,-6.74,0.146,1.728,10,72,370,353
+2020,phrase,Republican,7,2nd amendment,-6.68,0.201,2.175,12,74,370,353
+2020,phrase,Republican,8,illegal immigration,-6.57,0.018,1.844,2,69,370,353
+2020,phrase,Republican,9,right to life,-6.51,0.04,3.242,2,90,370,353
+2020,phrase,Republican,10,to life,-6.43,0.182,3.166,9,95,370,353
+2020,phrase,Republican,11,and bear,-6.31,0.021,1.415,1,54,370,353
+2020,phrase,Republican,12,law enforcement,-6.22,1.489,5.586,58,121,370,353
+2020,phrase,Republican,13,and bear arms,-6.21,0.022,1.445,1,52,370,353
+2020,phrase,Republican,14,keep and bear,-6.21,0.022,1.445,1,52,370,353
+2020,phrase,Republican,15,with president,-6.18,0.062,1.605,5,56,370,353
+2020,phrase,Republican,16,with president trump,-6.05,0.016,1.514,1,52,370,353
+2020,phrase,Republican,17,taxes and,-6.05,0.291,2.346,13,80,370,353
+2020,phrase,Republican,18,men and,-6.02,0.891,3.271,52,112,370,353
+2020,phrase,Republican,19,to keep and,-6.0,0.022,1.389,1,50,370,353
+2020,phrase,Republican,20,keep and,-5.99,0.055,1.423,2,52,370,353
+2020,phrase,Republican,21,federal government,-5.94,1.628,4.649,75,135,370,353
+2020,phrase,Republican,22,men and women,-5.86,0.896,3.276,50,110,370,353
+2020,phrase,Republican,23,illegal immigrants,-5.81,0.033,1.079,2,48,370,353
+2020,phrase,Republican,24,the second amendment,-5.79,0.318,2.021,18,74,370,353
+2020,phrase,Republican,25,right to,-5.7,3.236,7.283,112,170,370,353
+2020,phrase,Republican,26,a conservative,-5.68,0.04,1.375,2,46,370,353
+2020,phrase,Republican,27,our military,-5.59,0.577,2.761,30,90,370,353
+2020,phrase,Republican,28,our borders,-5.57,0.376,1.777,24,73,370,353
+2020,phrase,Republican,29,president donald,-5.52,0.261,1.792,13,59,370,353
+2020,phrase,Republican,30,free market,-5.44,0.007,1.176,1,42,370,353
+2020,phrase,Republican,31,our nation,-5.43,3.653,7.433,121,167,370,353
+2020,phrase,Republican,32,secure our,-5.35,0.24,1.563,14,62,370,353
+2020,phrase,Republican,33,tax cuts and,-5.34,0.028,0.821,1,40,370,353
+2020,phrase,Republican,34,conservative values,-5.34,0.0,1.634,0,46,370,353
+2020,phrase,Republican,35,of independent,-5.23,0.004,0.733,1,35,370,353
+2020,phrase,Republican,36,right to keep,-5.19,0.022,0.96,1,36,370,353
+2020,phrase,Republican,37,the federal government,-5.19,1.445,3.844,65,121,370,353
+2020,phrase,Republican,38,national debt,-5.15,0.157,1.441,8,58,370,353
+2020,phrase,Republican,39,the sanctity,-5.11,0.049,0.866,4,35,370,353
+2020,phrase,Republican,40,of the unborn,-5.1,0.0,0.729,0,32,370,353
+2022,word,Democratic,1,affordable,12.4,11.99,1.942,209,67,317,322
+2022,word,Democratic,2,democratic,10.53,15.106,1.052,191,38,317,322
+2022,word,Democratic,3,access,9.98,14.734,4.842,226,113,317,322
+2022,word,Democratic,4,climate,9.47,8.081,1.018,162,38,317,322
+2022,word,Democratic,5,health,8.87,25.146,9.821,254,154,317,322
+2022,word,Democratic,6,reproductive,8.71,3.893,0.0,110,0,317,322
+2022,word,Democratic,7,equality,7.5,4.163,0.305,113,10,317,322
+2022,word,Democratic,8,working,7.48,20.569,10.732,262,202,317,322
+2022,word,Democratic,9,care,7.42,21.037,9.318,242,157,317,322
+2022,word,Democratic,10,gun,7.39,9.468,2.453,139,76,317,322
+2022,word,Democratic,11,universal,7.15,1.725,0.117,71,7,317,322
+2022,word,Democratic,12,justice,7.14,9.634,2.618,159,69,317,322
+2022,word,Democratic,13,invest,7.13,3.654,0.737,112,38,317,322
+2022,word,Democratic,14,civil,7.12,3.378,0.661,111,35,317,322
+2022,word,Democratic,15,democracy,7.07,5.779,1.104,132,37,317,322
+2022,word,Democratic,16,women,6.94,14.18,5.902,203,156,317,322
+2022,word,Democratic,17,public,6.89,19.741,10.716,262,198,317,322
+2022,word,Democratic,18,wage,6.84,3.685,0.553,99,19,317,322
+2022,word,Democratic,19,workers,6.83,10.239,2.963,170,90,317,322
+2022,word,Democratic,20,medicare,6.74,6.554,1.648,143,51,317,322
+2022,word,Democratic,21,equal,6.74,3.742,0.688,97,26,317,322
+2022,word,Democratic,22,clean,6.73,5.611,1.386,130,52,317,322
+2022,word,Democratic,23,protections,6.55,2.94,0.633,95,26,317,322
+2022,word,Democratic,24,lgbtq,6.51,3.056,0.14,81,3,317,322
+2022,word,Democratic,25,families,6.48,21.926,11.867,245,207,317,322
+2022,word,Democratic,26,everyone,6.37,5.044,1.796,146,65,317,322
+2022,word,Democratic,27,woman,6.36,3.752,0.866,111,32,317,322
+2022,word,Democratic,28,expand,6.35,5.379,1.864,138,67,317,322
+2022,word,Democratic,29,action,6.31,9.358,3.105,170,84,317,322
+2022,word,Democratic,30,prescription,6.26,3.343,0.853,107,35,317,322
+2022,word,Democratic,31,housing,6.14,8.971,1.557,151,48,317,322
+2022,word,Democratic,32,social,6.06,8.523,3.412,171,94,317,322
+2022,word,Democratic,33,healthcare,6.05,14.076,6.361,204,109,317,322
+2022,word,Democratic,34,violence,6.05,6.084,1.638,128,55,317,322
+2022,word,Democratic,35,afl-cio,6.03,1.809,0.006,57,1,317,322
+2022,word,Democratic,36,childcare,5.87,1.039,0.042,45,4,317,322
+2022,word,Democratic,37,pandemic,5.8,5.519,2.067,130,63,317,322
+2022,word,Democratic,38,progressive,5.79,4.411,0.727,89,26,317,322
+2022,word,Democratic,39,change,5.77,8.23,3.594,176,99,317,322
+2022,word,Democratic,40,communities,5.75,14.306,7.89,225,161,317,322
+2022,word,Republican,1,spending,-10.97,0.995,9.327,45,170,317,322
+2022,word,Republican,2,border,-10.24,1.383,12.201,37,172,317,322
+2022,word,Republican,3,conservative,-10.05,0.14,13.646,10,174,317,322
+2022,word,Republican,4,government,-9.2,9.829,22.955,193,251,317,322
+2022,word,Republican,5,illegal,-9.1,0.428,4.383,24,121,317,322
+2022,word,Republican,6,amendment,-8.69,1.838,7.941,65,165,317,322
+2022,word,Republican,7,republican,-8.4,2.983,16.362,95,191,317,322
+2022,word,Republican,8,regulations,-8.29,0.504,3.525,27,107,317,322
+2022,word,Republican,9,taxes,-8.08,2.027,8.34,66,162,317,322
+2022,word,Republican,10,borders,-7.94,0.493,3.263,24,107,317,322
+2022,word,Republican,11,pro-life,-7.62,0.165,3.673,4,97,317,322
+2022,word,Republican,12,enforcement,-7.58,2.166,7.427,71,163,317,322
+2022,word,Republican,13,biden,-7.32,2.237,10.665,66,139,317,322
+2022,word,Republican,14,radical,-7.32,0.312,4.166,10,93,317,322
+2022,word,Republican,15,unborn,-7.0,0.0,2.223,0,72,317,322
+2022,word,Republican,16,life,-6.97,9.717,17.73,209,243,317,322
+2022,word,Republican,17,second,-6.94,2.394,6.31,87,158,317,322
+2022,word,Republican,18,crime,-6.54,0.919,5.73,41,106,317,322
+2022,word,Republican,19,inflation,-6.52,1.956,8.05,56,136,317,322
+2022,word,Republican,20,business,-6.49,7.899,16.516,165,227,317,322
+2022,word,Republican,21,constitution,-6.37,1.226,4.38,47,123,317,322
+2022,word,Republican,22,stop,-6.37,3.099,7.482,107,167,317,322
+2022,word,Republican,23,back,-6.26,6.378,12.454,168,228,317,322
+2022,word,Republican,24,america,-6.18,11.547,21.184,206,229,317,322
+2022,word,Republican,25,military,-6.14,4.273,10.055,102,174,317,322
+2022,word,Republican,26,taxpayer,-6.09,0.265,1.661,17,70,317,322
+2022,word,Republican,27,fiscal,-6.07,0.553,2.749,26,78,317,322
+2022,word,Republican,28,independence,-5.8,0.491,3.227,19,88,317,322
+2022,word,Republican,29,bureaucrats,-5.79,0.0,1.497,0,55,317,322
+2022,word,Republican,30,states,-5.77,7.436,14.207,166,222,317,322
+2022,word,Republican,31,mandates,-5.68,0.096,1.815,5,55,317,322
+2022,word,Republican,32,policies,-5.63,4.151,8.521,117,177,317,322
+2022,word,Republican,33,wasteful,-5.55,0.104,1.638,6,54,317,322
+2022,word,Republican,34,rule,-5.51,0.341,1.896,22,67,317,322
+2022,word,Republican,35,men,-5.49,1.353,3.638,55,122,317,322
+2022,word,Republican,36,criminals,-5.44,0.228,1.663,12,59,317,322
+2022,word,Republican,37,strong,-5.43,6.184,11.131,157,204,317,322
+2022,word,Republican,38,administration,-5.3,2.843,6.271,90,151,317,322
+2022,word,Republican,39,budget,-5.28,1.583,4.802,61,107,317,322
+2022,word,Republican,40,agenda,-5.27,1.119,3.882,52,96,317,322
+2022,phrase,Democratic,1,access to,9.77,12.049,3.595,205,93,317,322
+2022,phrase,Democratic,2,climate change,8.0,4.376,0.506,118,17,317,322
+2022,phrase,Democratic,3,voting rights,7.58,3.608,0.036,94,3,317,322
+2022,phrase,Democratic,4,invest in,7.51,3.412,0.536,105,29,317,322
+2022,phrase,Democratic,5,our democracy,7.24,3.418,0.137,91,10,317,322
+2022,phrase,Democratic,6,for all,7.12,9.427,3.766,187,116,317,322
+2022,phrase,Democratic,7,gun violence,7.01,3.964,0.167,89,7,317,322
+2022,phrase,Democratic,8,democratic party,6.92,3.295,0.098,77,5,317,322
+2022,phrase,Democratic,9,working families,6.72,5.109,0.816,108,30,317,322
+2022,phrase,Democratic,10,civil rights,6.71,2.393,0.172,79,11,317,322
+2022,phrase,Democratic,11,the affordable,6.21,1.555,0.12,63,9,317,322
+2022,phrase,Democratic,12,clean energy,6.21,1.984,0.154,68,9,317,322
+2022,phrase,Democratic,13,a woman,6.19,2.118,0.172,71,9,317,322
+2022,phrase,Democratic,14,health care,6.04,12.35,4.694,195,85,317,322
+2022,phrase,Democratic,15,reproductive rights,6.0,1.807,0.0,62,0,317,322
+2022,phrase,Democratic,16,to affordable,5.96,1.609,0.229,64,13,317,322
+2022,phrase,Democratic,17,affordable health,5.91,1.94,0.304,67,13,317,322
+2022,phrase,Democratic,18,access to affordable,5.87,1.672,0.209,62,11,317,322
+2022,phrase,Democratic,19,citizens united,5.78,0.854,0.0,42,0,317,322
+2022,phrase,Democratic,20,affordable health care,5.77,1.801,0.242,63,9,317,322
+2022,phrase,Democratic,21,gun safety,5.76,1.536,0.021,48,2,317,322
+2022,phrase,Democratic,22,affordable care,5.7,1.316,0.099,57,8,317,322
+2022,phrase,Democratic,23,care act,5.69,1.348,0.12,59,9,317,322
+2022,phrase,Democratic,24,action fund,5.65,2.574,0.03,59,2,317,322
+2022,phrase,Democratic,25,affordable housing,5.6,2.283,0.194,64,10,317,322
+2022,phrase,Democratic,26,of color,5.53,1.194,0.046,48,3,317,322
+2022,phrase,Democratic,27,parenthood action,5.51,1.287,0.0,48,0,317,322
+2022,phrase,Democratic,28,investing in,5.49,1.728,0.327,64,16,317,322
+2022,phrase,Democratic,29,for working,5.47,2.494,0.402,71,15,317,322
+2022,phrase,Democratic,30,funding for,5.46,3.996,1.408,111,58,317,322
+2022,phrase,Democratic,31,affordable care act,5.46,1.322,0.102,53,8,317,322
+2022,phrase,Democratic,32,campaign finance,5.45,0.836,0.017,39,1,317,322
+2022,phrase,Democratic,33,background checks,5.43,0.708,0.034,39,3,317,322
+2022,phrase,Democratic,34,the affordable care,5.42,1.308,0.102,53,8,317,322
+2022,phrase,Democratic,35,minimum wage,5.4,2.212,0.308,66,7,317,322
+2022,phrase,Democratic,36,investments in,5.37,1.298,0.159,53,11,317,322
+2022,phrase,Democratic,37,equal pay,5.36,0.704,0.0,34,0,317,322
+2022,phrase,Democratic,38,planned parenthood action,5.34,1.426,0.0,48,0,317,322
+2022,phrase,Democratic,39,woman right,5.29,1.035,0.0,43,0,317,322
+2022,phrase,Democratic,40,prescription drug,5.26,1.398,0.182,60,13,317,322
+2022,phrase,Republican,1,second amendment,-9.04,0.337,3.984,20,107,317,322
+2022,phrase,Republican,2,law enforcement,-7.21,1.894,6.704,61,145,317,322
+2022,phrase,Republican,3,illegal immigration,-7.17,0.019,1.89,2,66,317,322
+2022,phrase,Republican,4,southern border,-7.09,0.151,2.307,8,74,317,322
+2022,phrase,Republican,5,america first,-6.62,0.0,2.556,0,60,317,322
+2022,phrase,Republican,6,our border,-6.53,0.068,1.828,4,64,317,322
+2022,phrase,Republican,7,the unborn,-6.47,0.0,1.708,0,58,317,322
+2022,phrase,Republican,8,our military,-6.37,0.336,2.965,18,83,317,322
+2022,phrase,Republican,9,to life,-6.33,0.089,3.152,4,79,317,322
+2022,phrase,Republican,10,the biden,-6.3,0.346,3.164,22,88,317,322
+2022,phrase,Republican,11,president trump,-6.27,0.465,5.815,20,103,317,322
+2022,phrase,Republican,12,the second amendment,-6.25,0.247,1.926,15,68,317,322
+2022,phrase,Republican,13,our southern border,-6.16,0.063,1.424,3,56,317,322
+2022,phrase,Republican,14,the biden administration,-6.12,0.334,2.753,18,79,317,322
+2022,phrase,Republican,15,our southern,-6.1,0.074,1.379,3,57,317,322
+2022,phrase,Republican,16,the border,-6.04,0.493,3.226,19,89,317,322
+2022,phrase,Republican,17,biden administration,-6.03,0.328,2.724,18,80,317,322
+2022,phrase,Republican,18,right to life,-5.95,0.07,3.01,2,71,317,322
+2022,phrase,Republican,19,bear arms,-5.89,0.156,1.597,7,64,317,322
+2022,phrase,Republican,20,border security,-5.84,0.19,1.369,10,56,317,322
+2022,phrase,Republican,21,the republican,-5.81,0.462,3.516,19,87,317,322
+2022,phrase,Republican,22,school choice,-5.76,0.02,1.499,1,46,317,322
+2022,phrase,Republican,23,secure our,-5.69,0.192,1.808,11,60,317,322
+2022,phrase,Republican,24,taxes and,-5.68,0.45,2.332,16,72,317,322
+2022,phrase,Republican,25,spending and,-5.67,0.027,1.564,4,57,317,322
+2022,phrase,Republican,26,men and women,-5.66,0.935,3.121,36,106,317,322
+2022,phrase,Republican,27,men and,-5.62,0.992,3.065,40,108,317,322
+2022,phrase,Republican,28,our borders,-5.61,0.342,1.695,18,63,317,322
+2022,phrase,Republican,29,border and,-5.6,0.211,1.426,13,56,317,322
+2022,phrase,Republican,30,national debt,-5.59,0.135,1.42,3,58,317,322
+2022,phrase,Republican,31,illegal immigrants,-5.54,0.042,0.987,3,40,317,322
+2022,phrase,Republican,32,energy independence,-5.5,0.264,2.418,11,69,317,322
+2022,phrase,Republican,33,government spending,-5.45,0.044,1.117,5,47,317,322
+2022,phrase,Republican,34,federal government,-5.4,1.618,4.234,65,119,317,322
+2022,phrase,Republican,35,biden and,-5.4,0.15,1.641,7,49,317,322
+2022,phrase,Republican,36,2nd amendment,-5.27,0.279,2.132,8,61,317,322
+2022,phrase,Republican,37,keep and bear,-5.26,0.01,0.854,1,38,317,322
+2022,phrase,Republican,38,keep and,-5.23,0.01,0.836,1,38,317,322
+2022,phrase,Republican,39,to keep and,-5.21,0.01,0.872,1,38,317,322
+2022,phrase,Republican,40,balanced budget,-5.2,0.028,1.079,2,42,317,322
+2024,word,Democratic,1,reproductive,14.19,9.399,0.049,187,2,316,335
+2024,word,Democratic,2,access,12.1,16.724,4.154,223,113,316,335
+2024,word,Democratic,3,affordable,11.02,14.938,2.888,222,80,316,335
+2024,word,Democratic,4,women,10.03,17.818,5.258,241,139,316,335
+2024,word,Democratic,5,democratic,10.02,13.838,1.184,181,49,316,335
+2024,word,Democratic,6,health,9.36,25.186,9.123,261,157,316,335
+2024,word,Democratic,7,democracy,9.04,8.138,0.859,143,40,316,335
+2024,word,Democratic,8,care,8.81,23.751,9.012,249,172,316,335
+2024,word,Democratic,9,equality,8.69,4.12,0.254,110,9,316,335
+2024,word,Democratic,10,workers,8.64,9.82,2.303,169,74,316,335
+2024,word,Democratic,11,healthcare,8.3,17.256,5.835,215,114,316,335
+2024,word,Democratic,12,gun,8.16,11.083,2.606,162,76,316,335
+2024,word,Democratic,13,prescription,8.11,3.877,0.582,109,28,316,335
+2024,word,Democratic,14,rights,8.03,21.987,9.968,250,190,316,335
+2024,word,Democratic,15,woman,7.99,4.678,0.845,128,35,316,335
+2024,word,Democratic,16,working,7.92,20.97,9.863,255,201,316,335
+2024,word,Democratic,17,violence,7.8,6.895,1.583,136,58,316,335
+2024,word,Democratic,18,expand,7.73,6.147,1.752,151,65,316,335
+2024,word,Democratic,19,climate,7.66,8.9,1.122,157,42,316,335
+2024,word,Democratic,20,public,7.45,21.468,11.219,262,210,316,335
+2024,word,Democratic,21,housing,7.17,10.985,2.66,175,64,316,335
+2024,word,Democratic,22,labor,7.01,4.792,1.247,129,46,316,335
+2024,word,Democratic,23,wage,6.96,3.428,0.223,92,10,316,335
+2024,word,Democratic,24,expanding,6.92,3.805,0.838,112,37,316,335
+2024,word,Democratic,25,universal,6.8,1.815,0.127,73,6,316,335
+2024,word,Democratic,26,everyone,6.72,5.504,1.801,148,72,316,335
+2024,word,Democratic,27,for,6.67,179.668,150.128,316,334,316,335
+2024,word,Democratic,28,clean,6.66,5.107,1.382,129,49,316,335
+2024,word,Democratic,29,benefits,6.64,5.871,2.128,147,74,316,335
+2024,word,Democratic,30,medicare,6.54,7.826,2.389,154,59,316,335
+2024,word,Democratic,31,funding,6.42,9.503,4.043,177,115,316,335
+2024,word,Democratic,32,lgbtq,6.39,2.779,0.034,74,2,316,335
+2024,word,Democratic,33,families,6.22,23.112,13.839,262,228,316,335
+2024,word,Democratic,34,checks,6.13,1.272,0.15,63,11,316,335
+2024,word,Democratic,35,action,6.02,8.833,2.963,150,92,316,335
+2024,word,Democratic,36,fair,6.02,4.766,1.76,134,66,316,335
+2024,word,Democratic,37,corporate,5.93,2.971,0.531,82,21,316,335
+2024,word,Democratic,38,her,5.92,33.613,13.767,188,114,316,335
+2024,word,Democratic,39,planned,5.91,2.187,0.412,77,23,316,335
+2024,word,Democratic,40,afl-cio,5.89,1.584,0.012,51,1,316,335
+2024,word,Republican,1,conservative,-10.27,0.179,12.167,11,158,316,335
+2024,word,Republican,2,spending,-9.83,1.271,8.505,51,175,316,335
+2024,word,Republican,3,border,-9.64,4.375,16.892,83,211,316,335
+2024,word,Republican,4,amendment,-8.87,1.731,7.126,59,165,316,335
+2024,word,Republican,5,republican,-8.86,4.176,15.233,112,202,316,335
+2024,word,Republican,6,illegal,-8.24,0.849,6.124,32,136,316,335
+2024,word,Republican,7,regulations,-8.21,0.509,3.864,33,111,316,335
+2024,word,Republican,8,borders,-8.02,0.486,3.588,31,111,316,335
+2024,word,Republican,9,america,-7.56,10.476,22.223,195,251,316,335
+2024,word,Republican,10,government,-7.56,10.857,21.848,194,259,316,335
+2024,word,Republican,11,unborn,-7.04,0.025,1.65,1,60,316,335
+2024,word,Republican,12,radical,-6.92,0.311,3.564,12,90,316,335
+2024,word,Republican,13,crime,-6.77,1.044,4.882,42,115,316,335
+2024,word,Republican,14,biden,-6.69,2.151,8.868,59,141,316,335
+2024,word,Republican,15,taxes,-6.63,2.455,7.19,71,164,316,335
+2024,word,Republican,16,second,-6.52,2.027,6.004,62,146,316,335
+2024,word,Republican,17,bear,-6.52,0.164,1.457,9,70,316,335
+2024,word,Republican,18,pro-life,-6.49,0.245,2.772,9,83,316,335
+2024,word,Republican,19,arms,-6.45,0.195,1.502,10,69,316,335
+2024,word,Republican,20,bureaucrats,-6.41,0.068,1.422,4,59,316,335
+2024,word,Republican,21,great,-6.4,2.309,6.451,85,157,316,335
+2024,word,Republican,22,fiscal,-6.4,0.554,2.951,22,90,316,335
+2024,word,Republican,23,secure,-6.21,3.286,7.622,111,176,316,335
+2024,word,Republican,24,states,-5.82,6.845,13.075,164,230,316,335
+2024,word,Republican,25,inflation,-5.8,2.089,6.312,78,134,316,335
+2024,word,Republican,26,trump,-5.79,3.041,9.334,80,136,316,335
+2024,word,Republican,27,country,-5.73,9.309,15.771,193,244,316,335
+2024,word,Republican,28,the,-5.69,396.24,447.664,315,335,316,335
+2024,word,Republican,29,god,-5.68,0.157,2.122,6,61,316,335
+2024,word,Republican,30,trafficking,-5.56,0.561,2.536,27,75,316,335
+2024,word,Republican,31,enforcement,-5.51,2.924,6.91,89,149,316,335
+2024,word,Republican,32,stop,-5.46,4.304,8.335,131,185,316,335
+2024,word,Republican,33,mandates,-5.45,0.071,1.089,7,47,316,335
+2024,word,Republican,34,independence,-5.41,0.68,2.463,29,83,316,335
+2024,word,Republican,35,illegally,-5.36,0.043,0.838,3,40,316,335
+2024,word,Republican,36,liberty,-5.33,0.716,2.829,26,86,316,335
+2024,word,Republican,37,criminals,-5.31,0.326,2.265,21,68,316,335
+2024,word,Republican,38,wasteful,-5.23,0.091,1.193,7,49,316,335
+2024,word,Republican,39,values,-5.18,5.294,10.371,139,184,316,335
+2024,word,Republican,40,military,-5.18,4.834,10.063,100,177,316,335
+2024,phrase,Democratic,1,access to,11.86,13.388,2.903,203,92,316,335
+2024,phrase,Democratic,2,climate change,8.79,5.151,0.356,120,16,316,335
+2024,phrase,Democratic,3,our democracy,8.35,4.586,0.078,106,6,316,335
+2024,phrase,Democratic,4,gun violence,8.27,4.854,0.236,104,10,316,335
+2024,phrase,Democratic,5,reproductive rights,8.03,3.167,0.031,93,1,316,335
+2024,phrase,Democratic,6,reproductive freedom,7.77,2.843,0.0,81,0,316,335
+2024,phrase,Democratic,7,a woman,7.74,2.456,0.123,80,8,316,335
+2024,phrase,Democratic,8,for all,7.45,11.255,4.087,203,112,316,335
+2024,phrase,Democratic,9,working families,7.17,5.486,1.043,119,35,316,335
+2024,phrase,Democratic,10,for women,6.98,2.632,0.218,79,14,316,335
+2024,phrase,Democratic,11,background checks,6.88,1.119,0.035,58,4,316,335
+2024,phrase,Democratic,12,health care,6.86,12.317,3.555,189,72,316,335
+2024,phrase,Democratic,13,planned parenthood action,6.74,1.47,0.0,50,0,316,335
+2024,phrase,Democratic,14,parenthood action,6.74,1.31,0.0,50,0,316,335
+2024,phrase,Democratic,15,parenthood action fund,6.65,1.443,0.0,49,0,316,335
+2024,phrase,Democratic,16,gun safety,6.49,2.675,0.032,70,2,316,335
+2024,phrase,Democratic,17,the affordable,6.48,2.053,0.106,71,6,316,335
+2024,phrase,Democratic,18,for working,6.4,3.152,0.371,82,15,316,335
+2024,phrase,Democratic,19,voting rights,6.38,4.28,0.028,93,1,316,335
+2024,phrase,Democratic,20,and expand,6.37,1.505,0.162,61,13,316,335
+2024,phrase,Democratic,21,affordable housing,6.33,3.154,0.522,92,17,316,335
+2024,phrase,Democratic,22,woman right,6.3,1.497,0.017,55,1,316,335
+2024,phrase,Democratic,23,action fund,6.26,3.163,0.0,61,0,316,335
+2024,phrase,Democratic,24,woman right to,6.22,1.592,0.018,55,1,316,335
+2024,phrase,Democratic,25,women health,6.11,1.196,0.109,57,6,316,335
+2024,phrase,Democratic,26,investing in,6.1,2.12,0.46,83,21,316,335
+2024,phrase,Democratic,27,a woman right,6.1,1.556,0.018,53,1,316,335
+2024,phrase,Democratic,28,affordable care,6.02,1.941,0.106,68,6,316,335
+2024,phrase,Democratic,29,planned parenthood,6.0,2.284,0.376,74,20,316,335
+2024,phrase,Democratic,30,to affordable,5.93,1.713,0.146,59,8,316,335
+2024,phrase,Democratic,31,prescription drugs,5.92,1.899,0.279,65,14,316,335
+2024,phrase,Democratic,32,affordable care act,5.84,1.986,0.109,64,6,316,335
+2024,phrase,Democratic,33,care act,5.83,1.95,0.144,66,7,316,335
+2024,phrase,Democratic,34,reproductive health,5.83,1.404,0.0,47,0,316,335
+2024,phrase,Democratic,35,clean energy,5.79,2.385,0.208,72,11,316,335
+2024,phrase,Democratic,36,democratic party,5.78,2.353,0.153,59,8,316,335
+2024,phrase,Democratic,37,the affordable care,5.76,1.881,0.109,62,6,316,335
+2024,phrase,Democratic,38,prescription drug,5.75,1.872,0.241,66,12,316,335
+2024,phrase,Democratic,39,access to affordable,5.72,1.638,0.107,53,6,316,335
+2024,phrase,Democratic,40,right to choose,5.69,1.573,0.073,48,5,316,335
+2024,phrase,Republican,1,second amendment,-8.36,0.308,3.828,11,105,316,335
+2024,phrase,Republican,2,illegal immigration,-6.91,0.108,2.372,5,74,316,335
+2024,phrase,Republican,3,bear arms,-6.81,0.07,1.391,3,64,316,335
+2024,phrase,Republican,4,southern border,-6.46,0.46,3.191,16,89,316,335
+2024,phrase,Republican,5,spending and,-6.4,0.062,1.551,7,63,316,335
+2024,phrase,Republican,6,the border,-6.39,1.165,4.55,40,118,316,335
+2024,phrase,Republican,7,the second amendment,-6.35,0.157,1.979,7,67,316,335
+2024,phrase,Republican,8,secure our,-6.23,0.438,2.708,18,86,316,335
+2024,phrase,Republican,9,conservative values,-6.2,0.0,1.449,0,47,316,335
+2024,phrase,Republican,10,our border,-6.05,0.395,2.778,22,83,316,335
+2024,phrase,Republican,11,2nd amendment,-6.02,0.168,1.901,6,61,316,335
+2024,phrase,Republican,12,illegal immigrants,-5.99,0.0,1.254,0,46,316,335
+2024,phrase,Republican,13,president trump,-5.97,0.458,5.081,20,91,316,335
+2024,phrase,Republican,14,the biden,-5.91,0.399,2.529,21,81,316,335
+2024,phrase,Republican,15,america first,-5.86,0.139,2.674,5,59,316,335
+2024,phrase,Republican,16,united states,-5.85,5.268,10.675,136,204,316,335
+2024,phrase,Republican,17,our borders,-5.79,0.321,1.928,18,69,316,335
+2024,phrase,Republican,18,border and,-5.78,0.566,2.306,25,82,316,335
+2024,phrase,Republican,19,secure the,-5.74,0.28,1.959,16,71,316,335
+2024,phrase,Republican,20,the united states,-5.67,4.502,9.438,124,186,316,335
+2024,phrase,Republican,21,the unborn,-5.62,0.026,1.174,1,45,316,335
+2024,phrase,Republican,22,and his,-5.61,2.617,6.18,74,154,316,335
+2024,phrase,Republican,23,the republican,-5.49,0.572,2.929,22,77,316,335
+2024,phrase,Republican,24,of illegal,-5.48,0.056,0.944,3,43,316,335
+2024,phrase,Republican,25,the united,-5.44,4.697,9.426,131,189,316,335
+2024,phrase,Republican,26,a conservative,-5.44,0.0,1.138,0,42,316,335
+2024,phrase,Republican,27,taxes and,-5.42,0.405,1.95,14,74,316,335
+2024,phrase,Republican,28,biden administration,-5.34,0.43,2.157,21,74,316,335
+2024,phrase,Republican,29,lower taxes,-5.33,0.093,1.275,4,46,316,335
+2024,phrase,Republican,30,law enforcement,-5.28,2.639,6.397,73,133,316,335
+2024,phrase,Republican,31,right to life,-5.21,0.178,1.729,6,56,316,335
+2024,phrase,Republican,32,his wife,-5.2,1.727,4.357,58,123,316,335
+2024,phrase,Republican,33,defund the police,-5.2,0.01,0.6,1,30,316,335
+2024,phrase,Republican,34,the biden administration,-5.2,0.374,2.04,18,69,316,335
+2024,phrase,Republican,35,national debt,-5.17,0.103,1.621,6,53,316,335
+2024,phrase,Republican,36,the constitution,-5.15,0.377,2.404,18,70,316,335
+2024,phrase,Republican,37,secure the border,-5.14,0.125,1.552,6,54,316,335
+2024,phrase,Republican,38,the southern border,-5.13,0.109,1.281,6,47,316,335
+2024,phrase,Republican,39,to life,-5.12,0.244,1.758,8,59,316,335
+2024,phrase,Republican,40,government spending,-5.1,0.102,1.53,6,53,316,335
+2026,word,Democratic,1,care,11.99,22.246,7.27,305,158,384,321
+2026,word,Democratic,2,reproductive,11.48,5.214,0.055,164,2,384,321
+2026,word,Democratic,3,democratic,10.94,12.254,0.968,221,39,384,321
+2026,word,Democratic,4,health,10.31,22.405,7.832,314,137,384,321
+2026,word,Democratic,5,access,10.24,15.493,5.543,289,132,384,321
+2026,word,Democratic,6,workers,9.52,12.108,3.023,233,84,384,321
+2026,word,Democratic,7,democracy,9.27,6.682,0.652,183,27,384,321
+2026,word,Democratic,8,corporate,8.82,6.361,0.826,166,23,384,321
+2026,word,Democratic,9,affordable,8.68,13.624,5.514,278,124,384,321
+2026,word,Democratic,10,everyone,8.6,6.373,1.655,207,57,384,321
+2026,word,Democratic,11,climate,8.23,5.204,0.493,134,18,384,321
+2026,word,Democratic,12,healthcare,8.22,19.594,7.945,280,126,384,321
+2026,word,Democratic,13,people,8.14,35.59,20.239,346,241,384,321
+2026,word,Democratic,14,wage,8.02,2.934,0.243,108,11,384,321
+2026,word,Democratic,15,lgbtq,7.96,2.073,0.0,81,0,384,321
+2026,word,Democratic,16,working,7.89,26.66,14.816,348,228,384,321
+2026,word,Democratic,17,billionaires,7.84,2.822,0.018,107,1,384,321
+2026,word,Democratic,18,fair,7.8,6.126,1.946,197,73,384,321
+2026,word,Democratic,19,union,7.62,7.01,1.837,169,51,384,321
+2026,word,Democratic,20,housing,7.59,13.221,4.958,255,95,384,321
+2026,word,Democratic,21,universal,7.47,2.179,0.173,93,8,384,321
+2026,word,Democratic,22,wages,7.31,2.78,0.505,124,21,384,321
+2026,word,Democratic,23,medicaid,7.2,3.918,0.705,136,19,384,321
+2026,word,Democratic,24,equality,7.2,2.61,0.207,105,6,384,321
+2026,word,Democratic,25,corporations,7.11,4.577,0.694,142,24,384,321
+2026,word,Democratic,26,violence,7.05,4.67,0.839,141,29,384,321
+2026,word,Democratic,27,pay,7.02,6.634,2.808,201,90,384,321
+2026,word,Democratic,28,labor,6.82,5.498,1.465,155,41,384,321
+2026,word,Democratic,29,afl-cio,6.81,1.733,0.049,68,3,384,321
+2026,word,Democratic,30,prescription,6.67,3.238,0.832,135,29,384,321
+2026,word,Democratic,31,public,6.66,23.409,14.234,332,219,384,321
+2026,word,Democratic,32,childcare,6.65,2.705,0.311,92,12,384,321
+2026,word,Democratic,33,wealthy,6.64,1.744,0.163,92,8,384,321
+2026,word,Democratic,34,schools,6.61,8.361,3.859,218,108,384,321
+2026,word,Democratic,35,clean,6.6,4.562,1.345,157,45,384,321
+2026,word,Democratic,36,progressive,6.51,3.042,0.297,82,13,384,321
+2026,word,Democratic,37,civil,6.5,3.113,0.673,114,29,384,321
+2026,word,Democratic,38,protections,6.49,3.562,1.018,144,35,384,321
+2026,word,Democratic,39,medicare,6.38,6.794,2.635,196,62,384,321
+2026,word,Democratic,40,fund,6.32,5.836,2.088,179,70,384,321
+2026,word,Republican,1,border,-10.87,2.123,13.035,82,187,384,321
+2026,word,Republican,2,conservative,-10.77,0.093,15.916,10,171,384,321
+2026,word,Republican,3,spending,-10.75,1.251,8.819,66,172,384,321
+2026,word,Republican,4,republican,-8.7,3.057,13.546,113,183,384,321
+2026,word,Republican,5,regulations,-8.65,0.603,3.853,43,119,384,321
+2026,word,Republican,6,amendment,-8.39,1.377,7.478,72,137,384,321
+2026,word,Republican,7,america,-8.36,9.654,23.364,236,238,384,321
+2026,word,Republican,8,enforcement,-7.85,3.066,9.132,124,176,384,321
+2026,word,Republican,9,borders,-7.74,0.714,3.561,46,112,384,321
+2026,word,Republican,10,taxes,-7.68,2.478,10.066,97,180,384,321
+2026,word,Republican,11,business,-7.36,7.261,15.625,200,222,384,321
+2026,word,Republican,12,policies,-7.22,5.356,11.78,207,204,384,321
+2026,word,Republican,13,pro-life,-6.9,0.041,2.252,3,63,384,321
+2026,word,Republican,14,bureaucrats,-6.87,0.015,1.459,1,59,384,321
+2026,word,Republican,15,wife,-6.86,1.977,6.04,89,147,384,321
+2026,word,Republican,16,secure,-6.77,4.086,8.578,165,188,384,321
+2026,word,Republican,17,fiscal,-6.64,0.585,3.37,30,93,384,321
+2026,word,Republican,18,president,-6.62,7.711,19.878,200,189,384,321
+2026,word,Republican,19,illegal,-6.61,0.989,5.102,59,105,384,321
+2026,word,Republican,20,unborn,-6.43,0.0,1.515,0,52,384,321
+2026,word,Republican,21,parental,-6.35,0.137,1.707,12,56,384,321
+2026,word,Republican,22,chairman,-6.28,0.939,5.531,36,98,384,321
+2026,word,Republican,23,sports,-6.26,0.26,2.163,16,61,384,321
+2026,word,Republican,24,radical,-6.22,0.194,3.817,12,82,384,321
+2026,word,Republican,25,wasteful,-6.14,0.248,2.125,15,70,384,321
+2026,word,Republican,26,mandates,-5.97,0.054,1.388,7,52,384,321
+2026,word,Republican,27,american,-5.94,13.75,23.092,281,234,384,321
+2026,word,Republican,28,law,-5.88,10.888,18.748,235,235,384,321
+2026,word,Republican,29,values,-5.77,5.404,12.047,180,188,384,321
+2026,word,Republican,30,principles,-5.76,0.332,2.253,25,69,384,321
+2026,word,Republican,31,independence,-5.73,0.579,2.505,40,81,384,321
+2026,word,Republican,32,criminals,-5.72,0.5,2.708,33,71,384,321
+2026,word,Republican,33,liberty,-5.7,0.356,2.667,25,71,384,321
+2026,word,Republican,34,second,-5.63,2.387,6.392,107,132,384,321
+2026,word,Republican,35,taxpayers,-5.58,0.646,3.205,48,79,384,321
+2026,word,Republican,36,strong,-5.55,6.989,12.438,213,205,384,321
+2026,word,Republican,37,government,-5.54,13.348,21.786,274,244,384,321
+2026,word,Republican,38,overreach,-5.22,0.195,1.476,15,48,384,321
+2026,word,Republican,39,burdensome,-5.21,0.086,1.072,5,41,384,321
+2026,word,Republican,40,nation,-5.21,5.475,9.751,169,194,384,321
+2026,phrase,Democratic,1,access to,9.8,11.692,3.725,259,98,384,321
+2026,phrase,Democratic,2,for all,9.17,9.174,2.483,239,83,384,321
+2026,phrase,Democratic,3,health care,8.74,10.555,2.658,212,65,384,321
+2026,phrase,Democratic,4,affordable housing,8.5,3.059,0.254,124,10,384,321
+2026,phrase,Democratic,5,citizens united,8.0,1.676,0.023,85,1,384,321
+2026,phrase,Democratic,6,gun violence,7.95,2.784,0.034,88,2,384,321
+2026,phrase,Democratic,7,reproductive freedom,7.86,1.897,0.0,85,0,384,321
+2026,phrase,Democratic,8,public schools,7.58,3.429,0.632,129,21,384,321
+2026,phrase,Democratic,9,climate change,7.42,2.85,0.082,96,5,384,321
+2026,phrase,Democratic,10,voting rights,7.34,3.09,0.0,94,0,384,321
+2026,phrase,Democratic,11,our democracy,7.32,3.261,0.104,111,8,384,321
+2026,phrase,Democratic,12,affordable care,7.2,1.46,0.123,78,10,384,321
+2026,phrase,Democratic,13,civil rights,6.95,1.984,0.155,84,9,384,321
+2026,phrase,Democratic,14,working people,6.81,2.769,0.286,98,10,384,321
+2026,phrase,Democratic,15,parenthood action,6.78,1.169,0.0,57,0,384,321
+2026,phrase,Democratic,16,healthcare and,6.72,2.79,0.608,117,26,384,321
+2026,phrase,Democratic,17,minimum wage,6.72,1.663,0.108,74,4,384,321
+2026,phrase,Democratic,18,affordable care act,6.72,1.41,0.121,71,9,384,321
+2026,phrase,Democratic,19,planned parenthood action,6.66,1.269,0.0,56,0,384,321
+2026,phrase,Democratic,20,the affordable,6.59,1.217,0.096,66,7,384,321
+2026,phrase,Democratic,21,parenthood action fund,6.58,1.244,0.0,55,0,384,321
+2026,phrase,Democratic,22,reproductive rights,6.57,1.102,0.009,58,1,384,321
+2026,phrase,Democratic,23,action fund,6.51,3.05,0.0,75,0,384,321
+2026,phrase,Democratic,24,healthcare is,6.34,1.016,0.041,56,4,384,321
+2026,phrase,Democratic,25,investment in,6.33,1.37,0.208,78,14,384,321
+2026,phrase,Democratic,26,medicare for all,6.3,1.607,0.079,58,6,384,321
+2026,phrase,Democratic,27,clean energy,6.29,1.882,0.065,76,3,384,321
+2026,phrase,Democratic,28,to choose,6.25,2.03,0.526,106,27,384,321
+2026,phrase,Democratic,29,the affordable care,6.16,1.127,0.1,60,7,384,321
+2026,phrase,Democratic,30,care act,6.15,1.391,0.207,74,11,384,321
+2026,phrase,Democratic,31,no one should,6.14,0.967,0.032,51,2,384,321
+2026,phrase,Democratic,32,one should,6.08,0.922,0.041,52,3,384,321
+2026,phrase,Democratic,33,investing in,6.06,2.432,0.597,104,21,384,321
+2026,phrase,Democratic,34,planned parenthood,6.03,1.953,0.346,83,11,384,321
+2026,phrase,Democratic,35,to affordable,5.97,1.554,0.113,68,7,384,321
+2026,phrase,Democratic,36,care is,5.96,0.609,0.024,47,3,384,321
+2026,phrase,Democratic,37,gun safety,5.93,1.313,0.009,50,1,384,321
+2026,phrase,Democratic,38,no one,5.91,2.343,0.644,104,28,384,321
+2026,phrase,Democratic,39,for everyone,5.9,2.468,0.504,102,21,384,321
+2026,phrase,Democratic,40,conservation voters,5.86,0.92,0.0,48,0,384,321
+2026,phrase,Republican,1,president trump,-8.91,0.688,10.299,37,129,384,321
+2026,phrase,Republican,2,law enforcement,-8.48,1.894,8.125,83,155,384,321
+2026,phrase,Republican,3,america first,-8.11,0.03,5.547,2,91,384,321
+2026,phrase,Republican,4,the border,-7.65,0.571,3.51,38,98,384,321
+2026,phrase,Republican,5,american energy,-7.19,0.013,2.606,2,74,384,321
+2026,phrase,Republican,6,conservative values,-6.95,0.0,2.552,0,60,384,321
+2026,phrase,Republican,7,second amendment,-6.82,0.441,4.619,24,94,384,321
+2026,phrase,Republican,8,spending and,-6.52,0.127,1.64,12,61,384,321
+2026,phrase,Republican,9,the republican,-6.25,0.276,2.978,17,65,384,321
+2026,phrase,Republican,10,policies that,-6.22,2.275,6.056,118,132,384,321
+2026,phrase,Republican,11,border security,-6.19,0.562,2.496,27,82,384,321
+2026,phrase,Republican,12,energy independence,-6.1,0.162,1.728,10,58,384,321
+2026,phrase,Republican,13,government spending,-6.07,0.027,1.206,3,46,384,321
+2026,phrase,Republican,14,lower taxes,-5.95,0.191,2.015,6,57,384,321
+2026,phrase,Republican,15,donald j,-5.85,0.021,1.551,2,43,384,321
+2026,phrase,Republican,16,j trump,-5.85,0.021,1.551,2,43,384,321
+2026,phrase,Republican,17,chairman of,-5.8,0.449,3.304,19,69,384,321
+2026,phrase,Republican,18,with president trump,-5.79,0.0,2.396,0,57,384,321
+2026,phrase,Republican,19,trump to,-5.76,0.035,1.486,3,46,384,321
+2026,phrase,Republican,20,secure our,-5.75,0.309,2.129,24,68,384,321
+2026,phrase,Republican,21,our border,-5.75,0.103,1.978,11,56,384,321
+2026,phrase,Republican,22,southern border,-5.73,0.104,2.26,6,58,384,321
+2026,phrase,Republican,23,enforcement and,-5.71,0.416,2.168,30,67,384,321
+2026,phrase,Republican,24,donald j trump,-5.69,0.022,1.702,2,43,384,321
+2026,phrase,Republican,25,his wife,-5.65,1.592,4.843,69,112,384,321
+2026,phrase,Republican,26,national security,-5.65,1.339,4.214,58,104,384,321
+2026,phrase,Republican,27,and his wife,-5.61,0.665,3.267,31,79,384,321
+2026,phrase,Republican,28,law enforcement and,-5.61,0.328,2.034,23,59,384,321
+2026,phrase,Republican,29,wasteful spending,-5.58,0.088,1.317,7,47,384,321
+2026,phrase,Republican,30,america first agenda,-5.58,0.0,1.752,0,38,384,321
+2026,phrase,Republican,31,the unborn,-5.58,0.0,1.158,0,43,384,321
+2026,phrase,Republican,32,our military,-5.57,0.278,2.21,23,61,384,321
+2026,phrase,Republican,33,parental rights,-5.56,0.0,1.167,0,39,384,321
+2026,phrase,Republican,34,with president,-5.55,0.144,2.432,6,62,384,321
+2026,phrase,Republican,35,president trump to,-5.54,0.013,1.428,2,41,384,321
+2026,phrase,Republican,36,to life,-5.51,0.022,1.635,2,43,384,321
+2026,phrase,Republican,37,taxes and,-5.51,0.531,2.737,30,77,384,321
+2026,phrase,Republican,38,chairman of the,-5.48,0.359,3.162,15,60,384,321
+2026,phrase,Republican,39,the wall,-5.41,0.042,0.951,2,37,384,321
+2026,phrase,Republican,40,right to life,-5.4,0.014,1.661,1,42,384,321

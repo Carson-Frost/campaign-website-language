@@ -26,11 +26,10 @@ from collections import Counter, defaultdict
 
 import numpy as np
 
-import context
 from common import ROOT, DATA
 from match_fec import toks
 from sites import MAX_PAGES, main_host, norm_site
-from terms import ADDED_TERMS, ENDORSEMENT_GROUPS, TERMS
+from terms import ADDED_TERMS, TERMS
 
 MIN_WORDS = 100
 WINDOW = "year"  # the Common Crawl collection the main analysis reads (cc.py --window)
@@ -90,25 +89,6 @@ def para_kind(p):
     return "not English" if es >= 2 and es > en else ""
 
 
-class SiteText(str):
-    """A candidate-year's kept text (the str itself, which sets its length and screening), split in two.
-
-    language is the text every term is counted in, and endorsements holds the endorsement and rating
-    passages that context.split_page() took out of it. language_pages and endorsement_pages hold the
-    same paragraphs as (page URL, paragraph) pairs, and boilerplate_pages the legal boilerplate taken out
-    of both.
-    """
-
-    def __new__(cls, text, language_pages, endorsement_pages, boilerplate_pages=()):
-        s = super().__new__(cls, text)
-        s.language_pages, s.endorsement_pages = language_pages, endorsement_pages
-        s.boilerplate_pages = list(boilerplate_pages)
-        s.boilerplate = "\n".join(p for _, p in s.boilerplate_pages)
-        s.language = "\n".join(p for _, p in language_pages)
-        s.endorsements = "\n".join(p for _, p in endorsement_pages)
-        return s
-
-
 def load_texts(live2026=False, paras_out=None, window=WINDOW):
     """meta, texts, source, status and dropped: words removed per candidate-year by para_kind().
 
@@ -144,11 +124,10 @@ def load_texts(live2026=False, paras_out=None, window=WINDOW):
         mode = "live" if (live2026 and k[0] == "2026") else "pool"
         if not by_mode.get(mode):
             continue
-        paras, lang, endo, boiler, seen = [], [], [], [], set()
+        paras, seen = [], set()
         docs = by_mode[mode]
         docs = [d for d in docs if d["kind"] == "home"][:1] + [d for d in docs if d["kind"] != "home"][:MAX_PAGES]
         for d in docs:
-            page = []
             for para in d["text"].split("\n"):
                 para = strip_css(normalize(para)).strip()
                 if not para or para.lower() in seen:
@@ -160,14 +139,8 @@ def load_texts(live2026=False, paras_out=None, window=WINDOW):
                 if kind:
                     dropped[k][kind] += len(para.split())
                 else:
-                    page.append(para)
-            paras += page
-            legal = []
-            l, e = context.split_page(d["url"], page, legal)
-            lang += [(d["url"], x) for x in l]
-            endo += [(d["url"], x) for x in e]
-            boiler += [(d["url"], x) for x in legal]
-        texts[k] = SiteText("\n".join(paras), lang, endo, boiler)
+                    paras.append(para)
+        texts[k] = "\n".join(paras)
         source[k] = mode if mode == "live" else "+".join(sorted({d["mode"] for d in by_mode[mode]}))
     return meta, texts, source, status, dropped
 
@@ -277,8 +250,7 @@ DISTINCT_HEADER = ["year", "kind", "favors", "rank", "term", "welch_t", "dem_mea
                    "dem_candidates_using", "rep_candidates_using", "dem_analyzed", "rep_analyzed"]
 
 
-def share_rows(analyzed, meta, pats, find=context.search):
-    """Users, analyzed and share per term and cell. find(pattern, text) is the counting match (context.py)."""
+def share_rows(analyzed, meta, pats):
     hits, denom = defaultdict(Counter), Counter()
     for k, t in analyzed.items():
         r = meta[k]
@@ -286,7 +258,7 @@ def share_rows(analyzed, meta, pats, find=context.search):
             cell = (k[0], office, r["party_group"])
             denom[cell] += 1
             for th, lab, p in pats:
-                if find(p, t):
+                if p.search(t):
                     hits[cell][lab] += 1
     return [[th, lab, *cell, hits[cell][lab], denom[cell], round(hits[cell][lab] / denom[cell], 4)]
             for th, lab, _ in pats for cell in sorted(denom)]
@@ -314,59 +286,15 @@ def match_sample(analyzed, meta, pats, n=20):
     rows = []
     for _, lab, p in pats:
         rng = random.Random(f"precision {lab}")
-        users = [k for k in sorted(analyzed) if context.search(p, analyzed[k])]
+        users = [k for k in sorted(analyzed) if p.search(analyzed[k])]
         for k in rng.sample(users, min(n, len(users))):
-            m = rng.choice(context.matches(p, analyzed[k]))  # on the text with its line breaks, as counted
             t = analyzed[k].replace("\n", " ")
+            m = rng.choice(list(p.finditer(t)))
             a = t.rfind(" ", 0, max(0, m.start() - 160)) + 1
             b = t.find(" ", m.end() + 160)
             r = meta[k]
             rows.append([lab, k[0], r["party_group"], k[1], r["name"], t[a:m.start()], m.group(0), t[m.end():b if b > 0 else None]])
     return rows
-
-
-# Endorsers with a chart of their own: the interest groups of terms.ENDORSEMENT_GROUPS, and Donald Trump,
-# whose endorsement fills many Republican sites (Carson ruled endorsements a separate category, 2026-11-28).
-# Trump is also named in endorsement passages that are not his endorsement ("the contrast with Donald Trump" in a
-# Democrat's endorsement news), so his counts only on a line that is a short list entry or speaks of an endorsement.
-TRUMP_ENDORSED = (r"(?im)^(?=[^\n]*\btrump\b)(?:[^\n]*\b(?:endors\w*|backed|backing|support\w*)\b[^\n]*"
-                  r"|[ \t]*(?:\S+[ \t]+){0,11}\S+[ \t]*)$")
-ENDORSERS = [(lab, rx) for _, lab, rx in ENDORSEMENT_GROUPS] + [("Donald Trump", TRUMP_ENDORSED)]
-ANY_ENDORSEMENT = ("Any endorsement or rating", r"\S")
-
-
-def endorser_patterns():
-    return [("Endorsed or rated by", lab, re.compile(rx, re.I)) for lab, rx in [ANY_ENDORSEMENT] + ENDORSERS]
-
-
-def endorsement_texts(texts, analyzed):
-    """Each analyzed candidate-year's endorsement and rating passages (context.py, rule 1)."""
-    return {k: texts[k].endorsements for k in analyzed}
-
-
-def all_mentions(texts, analyzed):
-    """Each analyzed candidate-year's two layers together: its own language, then its endorsement and rating
-    passages. A term's all-mentions rate counts both; its headline rate counts the own language alone. A
-    proper name never spans the line break between them, so the name rule applies to both alike."""
-    return {k: analyzed[k] + "\n" + texts[k].endorsements for k in analyzed}
-
-
-LAYER_HEADER = ["theme", "term", "year", "party_group", "candidates_analyzed", "using_own_language", "using_all_mentions",
-                "share_own_language", "share_all_mentions", "endorsement_only_share_of_users"]
-
-
-def layer_rows(own_rows, all_rows):
-    """Both layers of every term by year and party (office All), with the share of the term's users whose only
-    use of it sits in endorsement passages."""
-    allv = {tuple(r[1:5]): r for r in all_rows}
-    out = []
-    for r in own_rows:
-        if r[3] != "All":
-            continue
-        a = allv[tuple(r[1:5])]
-        out.append([r[0], r[1], r[2], r[4], r[6], r[5], a[5], r[7], a[7],
-                    round((a[5] - r[5]) / a[5], 4) if a[5] else ""])
-    return out
 
 
 def close(dem_share):
@@ -405,9 +333,6 @@ SELECTION_HEADER = ["year", "party_group", "group", "candidates", "incumbent_sha
 def analyzed_texts(min_words=MIN_WORDS, loaded=None):
     """meta, texts, source, dropped, words, excluded (key: reason) and analyzed (key: screened text).
 
-    texts holds SiteText values. analyzed holds each one's language, the text terms are counted in, so the
-    endorsement and rating passages are already out of it (context.py, rule 1).
-
     Every dict is in sorted key order, so outputs do not depend on the order of the page files.
     loaded reuses a load_texts() result; min_words other than MIN_WORDS serves the sensitivity check.
     """
@@ -425,7 +350,7 @@ def analyzed_texts(min_words=MIN_WORDS, loaded=None):
         elif words[k] + sum(v for why, v in dropped[k].items() if why != "page code") >= min_words:
             excluded[k] = max(sorted(why for why in dropped[k] if why != "page code"), key=dropped[k].get)
     excluded = {k: why for k, why in excluded.items() if why}
-    analyzed = {k: getattr(t, "language", t) for k, t in texts.items() if words[k] >= min_words and k not in excluded}
+    analyzed = {k: t for k, t in texts.items() if words[k] >= min_words and k not in excluded}
     return meta, texts, source, dropped, words, excluded, analyzed
 
 
@@ -444,7 +369,7 @@ def main():
                         words[k] + sum(dropped[k].values()), words[k], t[:300].replace("\n", " | ")])
     pats = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in TERMS]
     _, live_texts, _, _, _ = load_texts(live2026=True)
-    live = {k: t.language for k, t in live_texts.items() if k[0] == "2026" and len(t.split()) >= MIN_WORDS and k in meta
+    live = {k: t for k, t in live_texts.items() if k[0] == "2026" and len(t.split()) >= MIN_WORDS and k in meta
             and not screen(t, meta[k], k)}
 
     with open(RESULTS / "term_matches_sample.csv", "w", newline="", encoding="utf-8") as f:
@@ -504,34 +429,16 @@ def main():
             q = lambda p: v[min(len(v) - 1, int(p * len(v)))]
             w.writerow([y, g, len(v), q(0.25), q(0.5), q(0.75), round(sum(v) / len(v))])
 
-    own_rows = share_rows(analyzed, meta, pats)
     with open(RESULTS / "term_shares.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SHARE_HEADER)
-        w.writerows(own_rows)
-    # The second layer: every term counted in the candidate's own language and its endorsement passages together.
-    all_rows = share_rows(all_mentions(texts, analyzed), meta, pats)
-    with open(RESULTS / "term_shares_all_mentions.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(SHARE_HEADER)
-        w.writerows(all_rows)
-    with open(RESULTS / "term_layers.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(LAYER_HEADER)
-        w.writerows(layer_rows(own_rows, all_rows))
+        w.writerows(share_rows(analyzed, meta, pats))
 
     added = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in ADDED_TERMS]
     with open(RESULTS / "term_shares_added.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SHARE_HEADER)
         w.writerows(share_rows(analyzed, meta, added))
-
-    # The endorsement category: the share of candidates whose endorsement and rating passages name each
-    # endorser. Every name counts here, so the plain pattern is matched (no proper-name rule).
-    with open(RESULTS / "endorsements.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(SHARE_HEADER)
-        w.writerows(share_rows(endorsement_texts(texts, analyzed), meta, endorser_patterns(), lambda p, t: p.search(t)))
 
     with open(RESULTS / "distinctive_terms.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -552,7 +459,7 @@ def main():
             slot = kwic[(lab, k[0], r["party_group"])]
             if len(slot) >= 4:
                 continue
-            m = context.search(p, analyzed[k])  # same offsets in t, which only flattens the line breaks
+            m = p.search(t)
             if not m:
                 continue
             a, b = max(0, m.start() - 110), min(len(t), m.end() + 110)
@@ -567,7 +474,7 @@ def main():
              "min_words_met": len(long_enough), "excluded_not_campaign": len(excluded), "analyzed": len(analyzed),
              "panel_candidates": sum(len(v) >= 2 for v in years_of.values()), "panel_candidate_years": len(panel),
              "min_words": MIN_WORDS, "source_counts": Counter(source[k] for k in analyzed),
-             "median_words": sorted(words[k] for k in analyzed)[len(analyzed) // 2] if analyzed else 0}
+             "median_words": sorted(len(t.split()) for t in analyzed.values())[len(analyzed) // 2] if analyzed else 0}
     json.dump(stats, open(RESULTS / "corpus_stats.json", "w"), indent=1, default=dict)
     print(json.dumps(stats, default=dict))
 

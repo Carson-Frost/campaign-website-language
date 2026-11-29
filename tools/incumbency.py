@@ -17,9 +17,7 @@ Hypotheses H4, H5 and H6 are tested as the plan states them. H5 and H6 compare t
 site uses within terciles of site length (split within each year), averaged across terciles with equal
 weights, by a permutation test that shuffles group labels within strata. 2026 results are exploratory.
 
-Writes results/incumbency_coverage.csv, results/incumbency_terms.csv, results/incumbency_hypotheses.csv and
-results/group_layers.csv (every group comparison, party included, in both layers: own language and all
-mentions, so a difference that rests on endorsement passages shows as a gap between the two).
+Writes results/incumbency_coverage.csv, results/incumbency_terms.csv and results/incumbency_hypotheses.csv.
 
   python incumbency.py
 """
@@ -31,7 +29,6 @@ import numpy as np
 
 import analyze
 import inference as inf
-import context
 import terms
 import terms_prespecified
 from common import DATA, ROOT
@@ -131,8 +128,7 @@ def _share(x):
 
 def load():
     """One dict per analyzed Democratic or Republican candidate-year, with the terms its site uses."""
-    meta, texts, _, _, words, _, analyzed = analyze.analyzed_texts()
-    both = analyze.all_mentions(texts, analyzed)
+    meta, _, _, _, words, _, analyzed = analyze.analyzed_texts()
     pres = {(r["year"], r["bp_url"]): _share(r["pres_dem_two_party"])
             for r in csv.DictReader(open(DATA / "seat_pres.csv", encoding="utf-8"))}
     race = {(r["year"], r["bp_url"]): _share(r["dem_two_party"])
@@ -148,8 +144,7 @@ def load():
                            race=f'{r["state"]}-{r["district"]}', words=words[k], terc=terc[k],
                            seat=seat, seat_class=seat_class(seat, r["party_group"]),
                            race_share=res, race_class=seat_class(res, r["party_group"]),
-                           uses={lab for lab, p in pats.items() if context.search(p, t)},
-                           uses_all={lab for lab, p in pats.items() if context.search(p, both[k])}))
+                           uses={lab for lab, p in pats.items() if p.search(t)}))
     for c, ch in zip(people, challenger_flags(people)):
         c["challenger"] = ch
     return people
@@ -212,39 +207,6 @@ def term_rows(people):
         for r, b, yv in zip(sub, inf.benjamini_hochberg(ps), inf.benjamini_yekutieli(ps)):
             r["q_bh"], r["q_by"] = b, yv
     return rows
-
-
-LAYER_HEADER = ["comparison", "theme", "term", "year", "party_group", "group_a", "group_b", "a_analyzed", "b_analyzed",
-                "a_share_own_language", "b_share_own_language", "difference_own_language",
-                "a_share_all_mentions", "b_share_all_mentions", "difference_all_mentions",
-                "difference_from_endorsement_passages"]
-
-
-def layer_rows(people):
-    """Every group comparison of every current-list term in both layers: the share using the term in its own
-    language and the share mentioning it at all (own language or endorsement passages), and how much of the
-    difference between the groups the endorsement passages add. A comparison whose all-mentions difference
-    is far from its own-language difference rests on endorsements, not on how the candidates write."""
-    years = {"incumbent": YEARS, "close seat": seat_years(people), "close race": YEARS}
-    groups = [("party", y, "All", "Democratic", "Republican",
-               [c for c in people if c["year"] == y and c["party"] == "Democratic"],
-               [c for c in people if c["year"] == y and c["party"] == "Republican"]) for y in YEARS]
-    for comp, (la, lb, split) in COMPARISONS.items():
-        for y in years[comp]:
-            for g in PARTIES:
-                cell = [c for c in people if c["year"] == y and c["party"] == g]
-                groups.append((comp, y, g, la, lb, [c for c in cell if split(c) is True],
-                               [c for c in cell if split(c) is False]))
-    share = lambda cs, lab, f: sum(lab in c[f] for c in cs) / len(cs)
-    out = []
-    for comp, y, g, la, lb, a, b in groups:
-        if not a or not b:
-            continue
-        for th, lab, _ in terms.TERMS:
-            ao, bo, aa, ba = share(a, lab, "uses"), share(b, lab, "uses"), share(a, lab, "uses_all"), share(b, lab, "uses_all")
-            out.append([comp, th, lab, y, g, la, lb, len(a), len(b), round(ao, 4), round(bo, 4), round(ao - bo, 4),
-                        round(aa, 4), round(ba, 4), round(aa - ba, 4), round((aa - ba) - (ao - bo), 4)])
-    return out
 
 
 TERM_HEADER = ["list", "family", "status", "theme", "term", "hidden_on_site", "year", "party_group", "comparison",
@@ -399,10 +361,6 @@ def main():
         w = csv.writer(f)
         w.writerow(TERM_HEADER)
         w.writerows(_term_line(r) for r in rows)
-    with open(RESULTS / "group_layers.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(LAYER_HEADER)
-        w.writerows(layer_rows(people))
     hyp, tens = hypotheses(people)
     with open(RESULTS / "incumbency_hypotheses.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
