@@ -5,12 +5,17 @@ Two rules apply to every term, in this order:
 1. Endorsement and rating passages are not the candidate's language. A passage is every paragraph of an
    endorsements page, a list of endorsers under an endorsement heading, and any sentence that reports an
    endorsement or a group's rating of the candidate. These passages are removed before any term is
-   matched, and the outside groups they name form the endorsement measure instead (endorsements()).
+   matched, and the outside groups they name form the endorsement measure instead. A sentence of more
+   than 12 words that reports an endorsement, outside an endorsements page, feeds the endorsement
+   measure and also stays language (split_page).
 2. A match inside a proper name is not the term: the title of a bill or law, the name of an outside
    organization (an interest group, a union, a PAC, a party other than the two major ones), a caucus,
    or an award. "inflation" does not count in "Inflation Reduction Act", nor "freedom" in "Freedom
    Caucus", nor "human rights" in "Human Rights Campaign". A match that covers the whole name still
    counts, so the term "Affordable Care Act" counts the law's name.
+
+Legal boilerplate (the "Paid for by" line, FEC contribution notices, text-message consent terms) leaves
+term counts on every page, before either rule (strip_boilerplate).
 
 A candidate's own sentences about the record stay language: "I passed bipartisan bills" and "I voted
 to defund Planned Parenthood" both count for their terms (the group's name itself is masked by rule 2).
@@ -39,6 +44,18 @@ LIST_END = re.compile(
 
 SENTENCE = re.compile(r"(?<=[.!?])\s+(?=[\"'“A-Z0-9])")
 
+# Legal boilerplate is not the candidate's language either, on any page: the "Paid for by" line, the FEC
+# contribution notices of a donation form, and text-message consent terms. A sentence that holds one leaves the
+# text every term is counted in, and the endorsement measure too ("labor unions" in "Contributions from
+# corporations, labor unions ... are prohibited" is not about unions; the owner's ruling, 2026-11-29).
+BOILERPLATE = re.compile(
+    r"\bpaid for by (?:the )?(?-i:[A-Z])|\bauthorized by (?:any|the|this) candidate\b|"  # not "paid for by cutting"
+    r"\bcontributions?\b.{0,120}\b(?:not (?:tax[- ])?deductible|prohibited|federal law|fec\b|federal election commission)|"
+    r"\b(?:corporations|labor unions|federal contractors|foreign nationals)\b.{0,80}\b(?:prohibited|may not contribute)|"
+    r"\bfederal law requires\b.{0,80}\b(?:best efforts|collect|report)\b|"
+    r"\b(?:msg|message) (?:&|and) data rates\b|\breply stop\b|\bconsent to receive\b.{0,80}\b(?:texts?|messages|calls)\b|"
+    r"\bby providing your (?:phone|mobile|cell)\b", re.I | re.S)
+
 
 def is_endorsement(sentence):
     """True when one sentence reports an endorsement or a group's rating."""
@@ -47,12 +64,31 @@ def is_endorsement(sentence):
     return bool(RATING_WORD.search(sentence) and RATING_MARK.search(sentence))
 
 
-def split_page(url, paragraphs):
+def strip_boilerplate(paragraphs, out=None):
+    """paragraphs without their legal boilerplate sentences, which go to the list out when one is given."""
+    kept = []
+    for para in paragraphs:
+        sents = SENTENCE.split(para)
+        legal = [s for s in sents if BOILERPLATE.search(s)]
+        if out is not None and legal:
+            out.append(" ".join(legal))
+        rest = [s for s in sents if not BOILERPLATE.search(s)]
+        if rest:
+            kept.append(" ".join(rest) if legal else para)
+    return kept
+
+
+def split_page(url, paragraphs, boilerplate=None):
     """(language, endorsement) paragraph lists for one page's paragraphs, in order.
 
-    Sentences that report an endorsement or a rating go to the endorsement side; the rest of their
-    paragraph stays language. On an endorsements page every paragraph is endorsement content.
+    Sentences that report an endorsement or a rating go to the endorsement side. STAYS: one longer than
+    LIST_LINE_WORDS words also stays language, because the owner ruled that a candidate's own stance in a
+    sentence that also reports an endorsement ("I have a 100% pro-choice record and have been endorsed by
+    ...") is the candidate's language (2026-11-29); the group's name in it is still masked by rule 2. A
+    short line (a list entry, an "Endorsed By" heading) and every paragraph of an endorsements page leave.
+    Legal boilerplate leaves both sides first, into the list boilerplate when one is given.
     """
+    paragraphs = strip_boilerplate(paragraphs, boilerplate)
     if ENDORSE_PAGE.search(url or ""):
         return [], list(paragraphs)
     lang, endo, in_list = [], [], False
@@ -64,7 +100,12 @@ def split_page(url, paragraphs):
         in_list = False
         kept, cut = [], []
         for s in SENTENCE.split(para):
-            (cut if is_endorsement(s) else kept).append(s)
+            if is_endorsement(s):
+                cut.append(s)
+                if len(s.split()) > LIST_LINE_WORDS:
+                    kept.append(s)  # a full sentence also states the candidate's own words (STAYS, above)
+            else:
+                kept.append(s)
         if cut:
             endo.append(" ".join(cut))
             in_list = words <= LIST_LINE_WORDS  # a short endorsement line is a heading over a list
@@ -98,6 +139,7 @@ NAMED = [  # names the patterns above miss: no designator word, or a lowercase s
 ]
 CASED = [  # names that are also everyday phrases, so they count only when capitalized as a name
     r"Reproductive Freedom [Ff]or All", r"REPRODUCTIVE FREEDOM FOR ALL",
+    r"(?:[A-Z][\w.'’-]* )+Right [Tt]o Life",  # a state group ("Texas Right to Life"), as "National Right to Life"
 ]
 NAME = re.compile("|".join([LAW, ORG, ORG_START] + [rf"(?i:\b{n}\b)" for n in NAMED] + [rf"\b{n}\b" for n in CASED]))
 # The two major parties and their own bodies (the Texas Republican Party, the House Democratic Caucus) are not

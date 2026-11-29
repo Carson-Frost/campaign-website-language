@@ -25,6 +25,11 @@ class ProperNameTest(unittest.TestCase):
         self.assertEqual(counted(r"\bcitizens united\b", "End Citizens United backs her"), [])
         self.assertEqual(counted(r"\bright to life\b", "National Right to Life"), [])
 
+    def test_a_state_right_to_life_group_is_a_name(self):
+        self.assertEqual(counted(r"\bright to life\b", "endorsed by Texas Right to Life and Ohio Right To Life"), [])
+        self.assertEqual(counted(r"\bright to life\b", "Protecting The Right to Life"), ["Right to Life"])
+        self.assertEqual(counted(r"\bright to life\b", "every child has a right to life"), ["right to life"])
+
     def test_the_same_words_outside_a_name_count(self):
         text = "Inflation is crushing families. The Inflation Reduction Act made it worse."
         self.assertEqual(counted(r"\binflation\b", text), ["Inflation"])
@@ -67,6 +72,27 @@ class EndorsementTest(unittest.TestCase):
         lang, endo = context.split_page("https://x.com/issues", [para])
         self.assertEqual(lang, ["I will fight for working families."])
         self.assertEqual(endo, ["I am proud to be endorsed by the Sierra Club."])
+
+    def test_a_full_sentence_with_a_stance_and_an_endorsement_counts_both_ways(self):  # Carson's ruling
+        s = "I have a 100% pro-choice lifetime voting record and have been endorsed by Planned Parenthood."
+        self.assertEqual(context.split_page("https://x.com/issues", [s]), ([s], [s]))
+        self.assertEqual(counted(r"\bpro-?choice\b", s), ["pro-choice"])
+        self.assertEqual(counted(r"\bparenthood\b", s), [])
+
+    def test_legal_boilerplate_leaves_both_sides(self):  # Carson's ruling on line 1289
+        fec = ("Contributions from corporations, labor unions, federal contractors, and foreign nationals are "
+               "prohibited.")
+        paid = "Paid for by Smith for Congress."
+        own = "Unions built the middle class."
+        out = []
+        self.assertEqual(context.split_page("https://x.com/donate", [own + " " + fec, paid], out), ([own], []))
+        self.assertEqual(out, [fec, paid])
+        sms = "By providing your phone number, you are consenting to receive calls and texts. Msg & data rates may apply."
+        self.assertEqual(context.split_page("https://x.com/", [sms]), ([], []))
+
+    def test_policy_prose_about_paying_is_not_boilerplate(self):
+        para = "The tax cuts were paid for by cutting Medicare for working families."
+        self.assertEqual(context.split_page("https://x.com/issues", [para]), ([para], []))
 
     def test_a_rating_sentence_is_endorsement(self):
         lang, endo = context.split_page("https://x.com/about", ["I have an A+ rating from the NRA."])
