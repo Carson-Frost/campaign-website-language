@@ -215,7 +215,8 @@ def main():
                 b = flat.find(" ", b) if flat.find(" ", b) > 0 else len(t)
                 a, b = max(a, spans[lo][0]), min(b, spans[hi][1])
                 page = spans[j][2]
-                e = [flat[a:m.start()], m.group(0), flat[m.end():b], day]
+                # cut on flat's spaces, but keep the line breaks, which mark paragraph and list-entry boundaries
+                e = [t[a:m.start()], m.group(0), t[m.end():b], day]
                 if page["mode"] != "cc":
                     e.append(page["mode"])
                 excerpts[i][c["id"]] = e

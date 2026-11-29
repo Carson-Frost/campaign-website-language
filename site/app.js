@@ -645,7 +645,9 @@ async function renderPanel(anchor = null) {
     if (!e) return "";
     const before = trimText(e[0], 100, true), after = trimText(e[2], 100, false);
     const lead = before.startsWith("…") ? before : "…" + before, tail = after.endsWith("…") ? after : after + "…";
-    return `<div class="exc" id="exc"><p class="ex">${esc(lead)}<mark>${esc(e[1])}</mark>${esc(tail)}</p>
+    /* A line break in the excerpt is a paragraph or list-entry boundary on the page; it shows as a dot between the two. */
+    const sep = s => esc(s).replace(/\s*\n\s*/g, " · ");
+    return `<div class="exc" id="exc"><p class="ex">${sep(lead)}<mark>${esc(e[1])}</mark>${sep(tail)}</p>
       <p class="src">Saved ${e[3] ? INS.fmtDate(e[3], true) + " " : ""}from ${esc(x.site)}${e[4] === "archived" ? ` by the Wayback Machine` : ""}</p></div>`;
   };
   /* A name that opens a sentence has a chevron; the names in the other lists are plain text. */

@@ -268,7 +268,7 @@ The share of kept matches coded as the term's intended sense in the candidate's 
 
 ### coder_a, coder_b, lines, agreement, krippendorff_alpha
 
-Two coders, the lines both coded (all of them, or Carson's random lines and hard cases apart), the share they coded the same, and Krippendorff's alpha for two coders, where 1 is perfect agreement and 0.80 is the usual floor for relying on the coding.
+Two coders, which lines both coded (`all` for the two agents; `hard` for each agent against Carson), the share they coded the same, and Krippendorff's alpha for two coders, where 1 is perfect agreement and 0.80 is the usual floor for relying on the coding. Carson decided only hard cases: matches where the agents disagreed or one was unsure, less those whose answer is plain from the text (`results/context_carson_lines.csv`). His agreement with the agents describes those calls, not the sample as a whole. No random sample was hand-coded by a person, so the precision and false-exclusion rates rest on the two agents.
 
 ### challengers
 
