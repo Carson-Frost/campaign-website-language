@@ -25,6 +25,7 @@ OUT = PROJECT / "site" / "data"
 sys.path.insert(0, str(PROJECT / "tools"))
 
 import analyze  # noqa: E402
+import context  # noqa: E402
 from common import DATA  # noqa: E402
 from sites import main_host, norm_site  # noqa: E402
 from terms import TERMS, TOPIC_MAP, TOPICS_ORDER  # noqa: E402
@@ -78,13 +79,16 @@ def page_provenance(meta):
         docs = [d for d in pool if d["kind"] == "home"][:1] + [d for d in pool if d["kind"] != "home"][:analyze.MAX_PAGES]
         seen, paras = set(), []
         for d in docs:
+            page = []
             for para in d["text"].split("\n"):
                 para = analyze.strip_css(analyze.normalize(para)).strip()
                 if not para or para.lower() in seen:
                     continue
                 seen.add(para.lower())
                 if not analyze.para_kind(para):
-                    paras.append((para, d))
+                    page.append(para)
+            # the language paragraphs only, as analyze.load_texts keeps them, so offsets match analyzed text
+            paras += [(para, d) for para in context.split_page(d["url"], page)[0]]
         out[k] = paras
     return out
 
@@ -129,10 +133,17 @@ def search_index(analyzed, meta):
     return out
 
 
+ENDORSED = "endorsed or rated by "  # the label prefix of an endorser's chart; "of" names the group it belongs to
+
+
 def main():
     loaded = analyze.load_texts()
     meta, texts, _, dropped, words, excluded, analyzed = analyze.analyzed_texts(loaded=loaded)
     pats = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in TERMS]
+    # The endorsement category (analyze.ENDORSERS): one more chart per endorser, counted in the endorsement and
+    # rating passages, with every name matched in full. A group's card draws it beside the group's own-text chart.
+    endorsers = [("Endorsements", ENDORSED + lab, re.compile(rx, re.I)) for lab, rx in analyze.ENDORSERS]
+    first_twin = len(pats)
     prov = page_provenance(meta)
 
     site = {k: norm_site(r["website"])[0] for k, r in meta.items() if r["website"]}
@@ -188,7 +199,7 @@ def main():
             starts = [s for s, _, _ in spans]
             used = []
             for i, pat in enumerate(pats_only):
-                m = pat.search(t)
+                m = context.search(pat, t)
                 if not m:
                     continue
                 used.append(i)
@@ -208,10 +219,21 @@ def main():
                 if page["mode"] != "cc":
                     e.append(page["mode"])
                 excerpts[i][c["id"]] = e
+            endo = texts[k].endorsements
+            for i, (_, _, pat) in enumerate(endorsers, first_twin):
+                m = pat.search(endo)
+                if not m:
+                    continue
+                used.append(i)
+                a = endo.rfind("\n", 0, m.start()) + 1  # the endorsement passage that holds the match
+                b = endo.find("\n", m.end())
+                a, b = max(a, m.start() - 90), min(b if b >= 0 else len(endo), m.end() + 90)
+                excerpts[i][c["id"]] = [endo[a:m.start()], m.group(0), endo[m.end():b], ""]
             c["terms"] = used
         cands.append(c)
 
-    shares_rows = analyze.share_rows(analyzed, meta, pats)
+    shares_rows = analyze.share_rows(analyzed, meta, pats) + analyze.share_rows(
+        analyze.endorsement_texts(texts, analyzed), meta, endorsers, lambda p, t: p.search(t))
     shares_json = [
         dict(theme=r[0], term=r[1], year=int(r[2]), office=r[3], party_group=r[4],
              candidates_using=r[5], candidates_analyzed=r[6], share=r[7])
@@ -238,7 +260,10 @@ def main():
     index = search_index(analyzed, meta)
 
     out = dict(
-        terms=[dict(theme=th, term=lab, topics=TOPIC_MAP.get(lab, ["Other"])) for th, lab, _ in TERMS],
+        terms=[dict(theme=th, term=lab, topics=TOPIC_MAP.get(lab, ["Other"])) for th, lab, _ in TERMS]
+        + [dict(theme=th, term=lab, of=lab[len(ENDORSED):],
+                topics=TOPIC_MAP.get(lab[len(ENDORSED):], TOPIC_MAP.get("Trump", ["Other"])))
+           for th, lab, _ in endorsers],
         topics_list=TOPICS_ORDER,
         candidates=cands,
         shares=shares_json,
@@ -264,12 +289,16 @@ def main():
     OUT.mkdir(parents=True, exist_ok=True)
     (OUT / "excerpts").mkdir(exist_ok=True)
     json.dump(out, open(OUT / "site.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    for i in range(len(TERMS)):
+    for i in range(len(TERMS) + len(endorsers)):
         json.dump(excerpts[i], open(OUT / "excerpts" / f"{i}.json", "w", encoding="utf-8"),
                   ensure_ascii=False, separators=(",", ":"))
 
-    # Regenerate display names so every TERM has a chart title ready: quoted title-cased label.
+    # Regenerate display names so every TERM has a chart title ready: quoted title-cased label. An endorser's
+    # chart is named for its group; Donald Trump's, which has no own-text twin among the groups, says what it counts.
     display = {"terms": {lab: f"“{title_case(lab)}”" for _, lab, _ in TERMS}}
+    for _, lab, _ in endorsers:
+        name = lab[len(ENDORSED):]
+        display["terms"][lab] = f"“{title_case(name)}”" if name in display["terms"] else f"Endorsed By {name}"
     DISPLAY_PATH.write_text(json.dumps(display, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
 
     print(f"TERMS: {len(TERMS)}")
