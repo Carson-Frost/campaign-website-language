@@ -3239,3 +3239,54 @@ id,coder,intended,note
 2686,agent-b,1,
 2690,agent-b,1,
 2700,agent-b,1,
+101,carson,0,
+260,carson,0,
+280,carson,1,
+413,carson,1,
+644,carson,1,
+732,carson,1,
+859,carson,0,
+895,carson,1,
+1129,carson,0,
+1576,carson,1,
+1694,carson,1,
+1808,carson,1,
+48,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
+364,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+547,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
+555,triage,1,"cleared by precedent: campaign prose on an endorsements page is language (Carson, lines 644 and 895)"
+705,triage,0,"cleared by precedent: third-person text on an endorsements page is an endorser's, not the candidate's (Carson, line 859)"
+712,triage,1,"cleared by precedent: campaign prose on an endorsements page is language (Carson, lines 644 and 895)"
+869,triage,0,"cleared by precedent: a local party club is an outside group (Carson, line 101 and 260)"
+1005,triage,1,"cleared by precedent: the candidate's own echo of the Declaration of Independence is language (Carson, lines 413 and 1576)"
+1009,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+1052,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
+1167,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+1180,triage,1,"cleared by precedent: the candidate's own echo of the Declaration of Independence is language (Carson, lines 413 and 1576)"
+1313,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
+1337,triage,1,"cleared by precedent: the candidate's own echo of the Declaration of Independence is language (Carson, lines 413 and 1576)"
+1453,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
+1468,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+1501,triage,1,"cleared by precedent: 'Working Families Tax Cut(s)' used as a description is language (Carson, line 1808)"
+1568,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+1744,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+1824,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+1887,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
+2023,triage,0,"cleared by precedent: a local party club is an outside group (Carson, line 101 and 260)"
+2141,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+2176,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+2203,triage,1,"cleared by precedent: the candidate's own echo of the Declaration of Independence is language (Carson, lines 413 and 1576)"
+2250,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
+2341,triage,0,"cleared by precedent: third-person text on an endorsements page is an endorser's, not the candidate's (Carson, line 859)"
+2475,triage,1,"cleared by precedent: 'Working Families Tax Cut(s)' used as a description is language (Carson, line 1808)"
+2496,triage,1,"cleared by precedent: the candidate's own echo of the Declaration of Independence is language (Carson, lines 413 and 1576)"
+2625,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
+55,triage,0,"cleared as plain: 'semi-arid climate' means the local weather, not the climate topic"
+232,triage,0,cleared as plain: a news headline in a list of media links: someone else's words
+330,triage,1,"cleared as plain: 'End Citizens United:' heads the candidate's own issue item, not the PAC"
+637,triage,0,"cleared as plain: an outside group's pledge terms in the third person on an endorsements page (Carson, line 859)"
+683,triage,1,"cleared as plain: the candidate's own quote in his own press release (Carson, lines 1694 and 732)"
+872,triage,0,cleared as plain: 'Climate' inside the proper name 'Paris Climate Accord'
+1081,triage,0,cleared as plain: 'Climate' inside the proper name 'Paris Climate Accords'
+2490,triage,0,"cleared as plain: a position list on the NRA endorsement page, the NRA's text (Carson, line 859)"
+2515,triage,0,cleared as plain: 'Climate' inside the proper name 'Paris Climate Agreement'
