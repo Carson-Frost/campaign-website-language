@@ -15,7 +15,8 @@ Each row is one match of a term on a candidate's campaign website: the term, the
 
 ## Rules For Hard Cases
 
-- A sentence where the candidate reports an endorsement ("I am proud to be endorsed by the AFL-CIO") is 0, even though the candidate wrote it, unless the term is the candidate's own stance in that sentence ("I have a 100% pro-choice record and have been endorsed by Planned Parenthood" is 1 for "pro-choice"; Carson's ruling, 2026-11-29). The candidate's own quote inside an endorsement press release is 1.
+- A sentence where the candidate reports an endorsement ("I am proud to be endorsed by the AFL-CIO") is 0, even though the candidate wrote it, and so is one that also states the candidate's stance ("I have a 100% pro-choice record and have been endorsed by Planned Parenthood"). Such a sentence is an endorsement passage: its terms are counted in the all-mentions rate, not lost. The candidate's own quote inside an endorsement press release is 1.
+- A paraphrase of the opponent is the candidate's own language: in "My opponent claimed the border is secure", "border" is 1. Only words inside quotation marks that the sentence attributes to the opponent are someone else's words, 0 (Carson's ruling, 2026-11-29).
 - Legal boilerplate is 0: the "Paid for by" line, FEC contribution notices ("Contributions from corporations, labor unions ... are prohibited"), and text-message consent terms.
 - A local party club (a county Republican club, a Democratic women's club) is an outside group, and the name of the candidate's own program ("Freedom Dividend") is a proper name: a term inside either is 0.
 - A candidate's own record sentence is 1: "I passed bipartisan bills", "I voted to defund Planned Parenthood", "I fought for working families".

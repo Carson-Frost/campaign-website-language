@@ -64,15 +64,24 @@ window as of November 17, 2026.
 
 ## What a term counts
 
-A term counts only the candidate's own language. Two rules in `tools/context.py` apply to every term,
-replacing the hand-written exclusions single patterns once carried:
+A term's headline rate counts only the candidate's own language. Rules in `tools/context.py` apply to
+every term, replacing the hand-written exclusions single patterns once carried:
 
-1. **Endorsements and ratings are their own category.** Every paragraph of an endorsements page, a
-   list of endorsers under an "Endorsed By" heading, and any sentence that reports an endorsement or a
-   group's rating of the candidate are taken out of the text terms are counted in. They feed the
-   endorsement measure instead (`results/endorsements.csv`): the share of candidates whose endorsement
-   and rating passages name each interest group, and Donald Trump. On the site, each interest group's
-   card shows both measures, "Endorsed Or Rated By" and "Named In Their Own Text".
+1. **Endorsements and ratings are their own layer.** Every paragraph of an endorsements page, a list
+   of endorsers under an "Endorsed By" heading, and any sentence that reports an endorsement or a
+   group's rating of the candidate (even one that also states the candidate's stance) form the
+   endorsement layer. The headline rate leaves it out; a second rate, all mentions, counts both layers
+   (`results/term_shares_all_mentions.csv`, `results/term_layers.csv`), so a term named mostly in
+   endorsements is measured, not lost. Every group comparison (party, incumbency, close seat, close
+   race) is reported in both layers with the gap between them (`results/group_layers.csv`): a
+   difference between groups that rests on endorsements, which incumbents collect more of, shows as a
+   large gap. The endorsement measure (`results/endorsements.csv`) gives the share of candidates whose
+   endorsement and rating passages name each interest group, and Donald Trump. On the site every term
+   card says what share of the candidates who mention it do so only in endorsement passages, a switch
+   redraws the cards counting all mentions, and each interest group's card shows "Endorsed Or Rated By"
+   and "Named In Their Own Text".
+1. **Legal boilerplate leaves every count**: the "Paid for by" line, FEC contribution notices ("labor
+   unions ... are prohibited"), and text-message consent terms.
 2. **A term does not count inside a proper name**: a bill or law title ("inflation" in "Inflation
    Reduction Act"), an outside organization, union or PAC ("unions" in "American Conservative Union"),
    a caucus, or an award. A match that is the whole name still counts, so "Affordable Care Act" counts
@@ -80,6 +89,8 @@ replacing the hand-written exclusions single patterns once carried:
    not outside groups.
 
 A candidate's own record sentences stay language: "I passed bipartisan bills" counts for "bipartisan".
+So does a paraphrase of the opponent ("my opponent claimed the border is secure"); only words in
+quotation marks attributed to the opponent are someone else's.
 This follows Druckman, Kifer and Parkin (2009), who coded endorsements on congressional campaign sites
 as their own variable, and the practice of keeping proper nouns out of dictionary counts (the
 Lexicoder dictionary; Gentzkow and Shapiro 2010).

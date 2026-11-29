@@ -467,6 +467,12 @@ button.crow:hover { background: var(--faint); }
 .nochart { color: var(--muted); font-size: 14px; text-align: center; margin: 24px 14px; }
 /* The two measures inside an interest group's card, each named over its own chart. */
 .multiple .measure { margin: 10px 0 0; font-size: 13px; font-weight: 600; color: var(--sec); }
+/* How much of a term's use sits in endorsement passages, under its chart; and the own-language or all-mentions switch. */
+.multiple .endo-line { margin: 6px 0 0; font-size: 13px; color: var(--sec); text-align: center; }
+.layer-toggle { display: inline-flex; align-items: center; gap: 6px; margin: 8px 0 18px 12px; flex-wrap: wrap; }
+.layer-btn { font: inherit; font-size: 14px; padding: 6px 12px; min-height: 36px; border: 1px solid var(--rule); border-radius: 4px; background: transparent; color: inherit; cursor: pointer; }
+.layer-btn[aria-pressed="true"] { border-color: currentColor; font-weight: 600; }
+@media (max-width: 760px) { .layer-toggle { margin-left: 0; } }
 
 /* Topic chips above the grid: plain text with a 2px underline on active chips. Multi-select; the All
    chip is the default state when none of the others are on. No fills, no bright colors. */

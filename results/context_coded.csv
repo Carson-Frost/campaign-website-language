@@ -3239,18 +3239,6 @@ id,coder,intended,note
 2686,agent-b,1,
 2690,agent-b,1,
 2700,agent-b,1,
-101,carson,0,
-260,carson,0,
-280,carson,1,
-413,carson,1,
-644,carson,1,
-732,carson,1,
-859,carson,0,
-895,carson,1,
-1129,carson,0,
-1576,carson,1,
-1694,carson,1,
-1808,carson,1,
 48,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
 364,triage,1,"cleared by precedent: the candidate's own stance in a sentence that also reports an endorsement or rating is language (Carson, line 280)"
 547,triage,1,"cleared by precedent: the candidate's own quote inside an endorsement release is language (Carson, lines 1694 and 732)"
@@ -3291,4 +3279,23 @@ id,coder,intended,note
 2490,triage,0,"cleared as plain: a position list on the NRA endorsement page, the NRA's text (Carson, line 859)"
 2515,triage,0,cleared as plain: 'Climate' inside the proper name 'Paris Climate Agreement'
 1289,triage,0,"cleared by rule: an FEC contribution disclaimer is legal boilerplate, which leaves term counts (Carson's ruling)"
-436,triage,0,"cleared as plain: a Bernie Sanders quote the campaign displays, credited on the next line, is someone else's words"
+101,carson,0,
+260,carson,0,
+280,carson,1,"endorsement-passage use, counted in the all-mentions layer"
+413,carson,1,
+436,carson,1,
+644,carson,1,
+699,carson,1,
+732,carson,1,
+758,carson,1,
+836,carson,1,
+859,carson,0,
+895,carson,1,
+1129,carson,0,
+1576,carson,1,
+1692,carson,1,
+1694,carson,1,
+1808,carson,1,
+2173,carson,1,
+2306,carson,1,
+462,triage,1,cleared by Carson's ruling: a campaign's paraphrase of its opponent is its own language

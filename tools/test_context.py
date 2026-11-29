@@ -73,10 +73,10 @@ class EndorsementTest(unittest.TestCase):
         self.assertEqual(lang, ["I will fight for working families."])
         self.assertEqual(endo, ["I am proud to be endorsed by the Sierra Club."])
 
-    def test_a_full_sentence_with_a_stance_and_an_endorsement_counts_both_ways(self):  # Carson's ruling
+    def test_a_sentence_with_a_stance_and_an_endorsement_is_an_endorsement_passage(self):
         s = "I have a 100% pro-choice lifetime voting record and have been endorsed by Planned Parenthood."
-        self.assertEqual(context.split_page("https://x.com/issues", [s]), ([s], [s]))
-        self.assertEqual(counted(r"\bpro-?choice\b", s), ["pro-choice"])
+        self.assertEqual(context.split_page("https://x.com/issues", [s]), ([], [s]))
+        self.assertEqual(counted(r"\bpro-?choice\b", s), ["pro-choice"])  # counted in the all-mentions layer
         self.assertEqual(counted(r"\bparenthood\b", s), [])
 
     def test_legal_boilerplate_leaves_both_sides(self):  # Carson's ruling on line 1289

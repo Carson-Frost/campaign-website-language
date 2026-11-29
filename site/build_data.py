@@ -230,6 +230,9 @@ def main():
                 b = endo.find("\n", m.end())
                 a, b = max(a, m.start() - 90), min(b if b >= 0 else len(endo), m.end() + 90)
                 excerpts[i][c["id"]] = [endo[a:m.start()], m.group(0), endo[m.end():b], ""]
+            # The all-mentions layer: terms the candidate names only in endorsement passages.
+            own = set(used)
+            c["terms_endo"] = [i for i, pat in enumerate(pats_only) if i not in own and context.search(pat, endo)]
             c["terms"] = used
         cands.append(c)
 

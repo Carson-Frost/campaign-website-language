@@ -2,7 +2,7 @@
 
   python context_check.py change   # results/term_context_change.csv
   python context_check.py sample   # the same, and draws results/context_sample.csv again (round 2's draw)
-  python context_check.py stays    # results/context_stays_sample.csv, the check of the STAYS ruling
+  python context_check.py stays    # results/context_stays_sample.csv: the check of a withdrawn rule (below)
   python context_check.py score    # results/context_validation.csv, from results/context_coded.csv
 
 change: for every term, year and party, the candidates whose full text matches the term (the rate before
@@ -10,8 +10,11 @@ the rules), those whose language counts it (after), and how many of the differen
 the proper-name rule and the boilerplate rule each removed. A candidate whose matches several rules remove
 counts once, under the first of endorsement, boilerplate and name.
 
-The round 2 sample was drawn and coded before two later rulings (STAYS and boilerplate, context.py), so it
-is kept as drawn: those rulings have their own checks (stays, and the change table's boilerplate column).
+The round 2 sample was drawn and coded before the boilerplate rule (context.py), so it is kept as drawn;
+the change table's boilerplate column shows that rule's effect. stays checked a rule, since withdrawn, that
+kept a sentence of more than 12 words reporting an endorsement in the own-language layer: run against that
+version of context.split_page (commit 4878281), it sampled 300 of the matches the rule returned, and two
+coders judged 35% the candidate's own use. Such sentences now count in the all-mentions layer only.
 
 The validation sample covers every term whose pooled share moves by at least CHANGED points in either
 party. For each, up to N candidate-years with a removed match and up to N with a kept match, each shown

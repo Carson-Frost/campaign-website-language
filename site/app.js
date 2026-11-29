@@ -372,6 +372,21 @@ function termPickerHTML() {
     </div>
   </div>`;
 }
+/* Which layer of text the term charts count: the candidate's own language (the default), or all mentions, which
+   adds the endorsement and rating passages (endorser lists, "endorsed by" sentences, endorsements pages). */
+function layerToggleHTML() {
+  const b = (k, lab) => `<button type="button" class="layer-btn" data-layer="${k}" aria-pressed="${S.layer === k}">${lab}</button>`;
+  return `<div class="layer-toggle" role="group" aria-label="Which mentions to count"><span class="cat-prefix">Count:</span>${b("own", "Own Language")}${b("all", "All Mentions")}</div>`;
+}
+/* Pooled over the four cycles, the share of a party's candidates mentioning a term who do so only in endorsement passages. */
+function endoLine(ti) {
+  const parts = INS.PARTIES.map(p => {
+    let own = 0, endo = 0;
+    YEARS.forEach(y => { const g = INS.group(y, p); if (g) { own += g.counts[ti]; endo += g.countsEndo[ti]; } });
+    return own + endo ? `${PNAME[p]} ${Math.round(100 * endo / (own + endo))}%` : null;
+  }).filter(Boolean);
+  return parts.length ? `<p class="endo-line">Only In Endorsement Passages: ${esc(parts.join(", "))} of the candidates who mention it</p>` : "";
+}
 function sortPickerHTML() {
   const opts = [["category", "By Category"], ["alpha", "Alphabetical"], ["prom", "Most Used (2026)"], ["change", "Largest Change (2026)"]];
   const current = opts.find(([k]) => k === S.gridSort) || opts[0];
@@ -443,10 +458,10 @@ function themesWithFoot() {
     if (tw !== undefined) {
       return `<figure class="multiple"><figcaption>${esc(INS.dn(ti))}${has ? markFor(ti) : ""}</figcaption>
         <p class="measure">Endorsed Or Rated By</p>${chart(tw)}
-        <p class="measure">Named In Their Own Text</p>${chart(ti)}</figure>`;
+        <p class="measure">${S.layer === "all" ? "Named Anywhere (Own Text Or Endorsements)" : "Named In Their Own Text"}</p>${chart(ti)}${endoLine(ti)}</figure>`;
     }
     return `<figure class="multiple"><figcaption>${esc(INS.dn(ti))}${has ? markFor(ti) : ""}</figcaption>
-      ${chart(ti)}</figure>`;
+      ${chart(ti)}${INS.D.terms[ti].of ? "" : endoLine(ti)}</figure>`;
   };
   let secs;
   const byName = (a, b) => INS.dn(a).localeCompare(INS.dn(b));
@@ -498,7 +513,7 @@ function renderTable(host) {
     ${none ? "" : `<p class="sub">${shareDef(f.counts ? "count" : smallCell(S.year) ? "mixed" : "share")}</p>`}
     <div class="toprow">
       <div id="topicshost">${showTabs ? topicChipsHTML() : ""}</div>
-      <div id="sorthost">${showTabs ? sortPickerHTML() : ""}</div>
+      <div id="sorthost">${showTabs ? sortPickerHTML() + layerToggleHTML() : ""}</div>
       ${controlsTable(f, none)}
       <div class="chartkey parties" aria-label="Party key"><span><i class="psw d" aria-hidden="true"></i>Democratic</span><span><i class="psw r" aria-hidden="true"></i>Republican</span></div>
     </div>
@@ -822,6 +837,17 @@ function setup() {
       if (!open) {
         const cur = m.querySelector(".cat-opt.on") || m.querySelector(".cat-opt");
         if (cur) cur.focus();
+      }
+      return;
+    }
+    const lb = e.target.closest(".layer-btn");
+    if (lb) {
+      e.preventDefault();
+      if (S.layer !== lb.dataset.layer) {
+        S.layer = lb.dataset.layer;
+        S.panel = null; S.cand = null;
+        INS.setScaleTop();
+        INS.commit({ push: true });
       }
       return;
     }
