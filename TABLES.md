@@ -2,6 +2,8 @@
 
 A reference for the result tables in `results/`. `results/` holds 37 files in all; the 17 described here are the ones the study's results rest on. Every term rate counts only the candidate's own language, under the two rules in the README's "What a term counts".
 
+Five unit tests fail against these tables, on `main` as well as here, and are unrelated to them: they still expect the original 57-term list (two in `test_terms`, two in `test_inference`, one in `test_questions`), while the term list now holds 111 entries.
+
 Each file is a CSV, a plain-text table that opens in a spreadsheet. They hold counts, shares, gaps, p-values and words per site, never a site's full text, and cover Democratic and Republican candidates only. Rows for 2026 will change until election day. Every column name is written as it appears in the file and is explained under [Column names](#column-names).
 
 ## Files
