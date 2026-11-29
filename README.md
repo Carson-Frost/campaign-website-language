@@ -92,7 +92,8 @@ Coders decide each match from `tools/context_codebook.md` without seeing what th
 a law title, which were fixed; the reported check is a fresh second round. 5.6% of 1,350 removed matches were the
 candidate's own use of the term (most of them candidate prose inside an endorsement announcement);
 and 90.7% of 1,350 kept matches are the term's intended sense, the rest mostly a pattern's other
-meanings (such as "Union County"). `context_check.py score` writes `results/context_validation.csv`.
+meanings (such as "Union County").
+`context_check.py score` writes `results/context_validation.csv`.
 
 ## How the data was collected
 

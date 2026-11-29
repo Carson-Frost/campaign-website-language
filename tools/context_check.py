@@ -44,10 +44,11 @@ MAIN_CODER = "a"
 
 
 def snippet(text, m):
-    a = text.rfind(" ", 0, max(0, m.start() - WIDTH)) + 1
-    b = text.find(" ", m.end() + WIDTH)
+    """The words around match m, cut at a space; line breaks between paragraphs and list entries are kept."""
     flat = text.replace("\n", " ")
-    return flat[a:m.start()], m.group(0), flat[m.end():b if b > 0 else None]
+    a = flat.rfind(" ", 0, max(0, m.start() - WIDTH)) + 1
+    b = flat.find(" ", m.end() + WIDTH)
+    return text[a:m.start()], m.group(0), text[m.end():b if b > 0 else None]
 
 
 def located(pages, text, m):
