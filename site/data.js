@@ -71,7 +71,6 @@ const S = INS.S = {
   terms: [], year: INS.DEFAULT_YEAR, f: {}, range: false,
   sort: "prom", dir: "desc", panel: null, cand: null,
   topics: new Set(),  // selected topic slugs; empty set means the All chip is on
-  layer: "own",  // "own": a term's own-language rate (the default); "all": all mentions, endorsement passages included
   gridSort: "prom",  // "prom" most used in 2026 (default); "category" groups by user-facing topic; "alpha" flat A-Z; "change" biggest 2020→2026 shift
 };
 INS.D = null;
@@ -136,7 +135,6 @@ INS.readAddress = () => {
   S.topics = new Set(topicsQ.filter(t => known.has(t)));
   const gs = q.get("gridSort");
   S.gridSort = ["category", "alpha", "prom", "change"].includes(gs) ? gs : "prom";
-  S.layer = q.get("layer") === "all" ? "all" : "own";
 };
 /* The top of the scale every chart shares: the highest share or interval drawn anywhere under the filters in force,
    rounded up to a tenth, so the charts stay comparable with one another while none is mostly empty. Recomputed
@@ -147,23 +145,11 @@ let scaleTop = 1;
    but every render path and the shared Y-axis skip them. */
 INS.HIDE = new Set(["pro-abortion", "partial-birth / late-term abortion", "Susan B. Anthony List"]);
 INS.hidden = ti => INS.HIDE.has(INS.D.terms[ti].term);
-/* An endorser's chart (a term with "of", counted in endorsements and ratings) is drawn inside its group's card, under
-   the group's own-text chart, so it is listed on its own only when no group term carries its name (Donald Trump). */
-INS.twin = ti => {
-  if (!INS.TWIN) {
-    const byTerm = {};
-    INS.D.terms.forEach((t, i) => { if (!t.of) byTerm[t.term] = i; });
-    INS.TWIN = {};
-    INS.D.terms.forEach((t, i) => { if (t.of && byTerm[t.of] !== undefined) { INS.TWIN[byTerm[t.of]] = i; INS.TWIN["of" + i] = byTerm[t.of]; } });
-  }
-  return INS.TWIN[ti];
-};
-const listed = (t, i) => !INS.HIDE.has(t.term) && !(t.of && (INS.HIDE.has(t.of) || INS.twin("of" + i) !== undefined));
-INS.visibleTermIds = () => { const out = []; INS.D.terms.forEach((t, i) => { if (listed(t, i)) out.push(i); }); return out; };
+INS.visibleTermIds = () => { const out = []; INS.D.terms.forEach((t, i) => { if (!INS.HIDE.has(t.term)) out.push(i); }); return out; };
 INS.setScaleTop = () => {
   let m = 0;
   INS.D.terms.forEach((t, ti) => {
-    if (INS.HIDE.has(t.term) || INS.HIDE.has(t.of)) return;
+    if (INS.HIDE.has(t.term)) return;
     INS.YEARS.forEach(y => INS.PARTIES.forEach(p => {
       const c = INS.cell(ti, y, p);
       if (c.n < INS.TINY) return;
@@ -203,8 +189,6 @@ INS.addressFor = (o = {}) => {
     if (topics && topics.size) q.set("topics", [...topics].join(","));
     const gs = o.gridSort !== undefined ? o.gridSort : S.gridSort;
     if (gs && gs !== "prom") q.set("gridSort", gs);
-    const ly = o.layer !== undefined ? o.layer : S.layer;
-    if (ly === "all") q.set("layer", "all");
   }
   const s = q.toString().replace(/%2C/g, ",");
   return "#" + path + (s ? "?" + s : "");
@@ -216,29 +200,23 @@ let CELLS = {}, GAPQ = {};
 /* Candidates by year and party under every filter. */
 INS.buildCells = () => {
   CELLS = {};
-  INS.YEARS.forEach(y => INS.PARTIES.forEach(p => { CELLS[y + p] = { n: 0, K: 0, B: 0, counts: new Int32Array(INS.D.terms.length), countsEndo: new Int32Array(INS.D.terms.length), an: [], all: [] }; }));
+  INS.YEARS.forEach(y => INS.PARTIES.forEach(p => { CELLS[y + p] = { n: 0, K: 0, B: 0, counts: new Int32Array(INS.D.terms.length), an: [], all: [] }; }));
   INS.D.candidates.forEach(c => {
     if (!INS.match(c)) return;
     const g = CELLS[c.year + c.party];
     g.B++; g.all.push(c);
     if (c.status !== "no website") g.K++;
-    if (c.status === "analyzed") { g.n++; g.an.push(c); c.terms.forEach(t => g.counts[t]++); (c.terms_endo || []).forEach(t => g.countsEndo[t]++); }
+    if (c.status === "analyzed") { g.n++; g.an.push(c); c.terms.forEach(t => g.counts[t]++); }
   });
   INS.setScaleTop();
 };
 INS.group = (y, p) => CELLS[y + p];
-/* Of the candidates who mention a term at all, the share who mention it only in endorsement passages. */
-INS.endoOnly = (ti, y, p) => {
-  const g = CELLS[y + p], own = g.counts[ti], endo = g.countsEndo[ti];
-  return own + endo ? endo / (own + endo) : null;
-};
 
 /* One term, year and party: the share, its 95% interval, and the possible range among candidates with a known website,
    with the range's ends as whole percentages rounded once from the counts. */
 INS.cell = (ti, y, p) => {
   const g = CELLS[y + p];
-  /* In the all-mentions layer a term also counts the candidates who name it only in endorsement passages. */
-  const n = g.n, k = g.counts[ti] + (S.layer === "all" ? g.countsEndo[ti] : 0);
+  const n = g.n, k = g.counts[ti];
   const K = g.K, B = g.B;
   const share = n ? k / n : null;
   return { ti, y, p, n, k, K, B, share, ci: n ? wilson(k, n) : null, range: n && K ? [k / K, (k + K - n) / K] : null, rangePct: n && K ? [INS.pctN(k, K), INS.pctN(k + K - n, K)] : null };

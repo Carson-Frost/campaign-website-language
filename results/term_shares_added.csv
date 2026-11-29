@@ -1,33 +1,33 @@
 theme,term,year,office,party_group,candidates_using,candidates_analyzed,share
-Abortion,pro-choice,2020,All,Democratic,11,370,0.0297
+Abortion,pro-choice,2020,All,Democratic,39,370,0.1054
 Abortion,pro-choice,2020,All,Independent,0,33,0.0
 Abortion,pro-choice,2020,All,Republican,2,353,0.0057
 Abortion,pro-choice,2020,All,Third party,2,89,0.0225
-Abortion,pro-choice,2020,House,Democratic,9,332,0.0271
+Abortion,pro-choice,2020,House,Democratic,35,332,0.1054
 Abortion,pro-choice,2020,House,Independent,0,19,0.0
 Abortion,pro-choice,2020,House,Republican,2,315,0.0063
 Abortion,pro-choice,2020,House,Third party,2,67,0.0299
-Abortion,pro-choice,2020,Senate,Democratic,2,38,0.0526
+Abortion,pro-choice,2020,Senate,Democratic,4,38,0.1053
 Abortion,pro-choice,2020,Senate,Independent,0,14,0.0
 Abortion,pro-choice,2020,Senate,Republican,0,38,0.0
 Abortion,pro-choice,2020,Senate,Third party,0,22,0.0
-Abortion,pro-choice,2022,All,Democratic,24,317,0.0757
+Abortion,pro-choice,2022,All,Democratic,51,317,0.1609
 Abortion,pro-choice,2022,All,Independent,1,28,0.0357
-Abortion,pro-choice,2022,All,Republican,1,322,0.0031
+Abortion,pro-choice,2022,All,Republican,2,322,0.0062
 Abortion,pro-choice,2022,All,Third party,2,61,0.0328
-Abortion,pro-choice,2022,House,Democratic,21,289,0.0727
+Abortion,pro-choice,2022,House,Democratic,46,289,0.1592
 Abortion,pro-choice,2022,House,Independent,1,21,0.0476
 Abortion,pro-choice,2022,House,Republican,1,294,0.0034
 Abortion,pro-choice,2022,House,Third party,2,43,0.0465
-Abortion,pro-choice,2022,Senate,Democratic,3,28,0.1071
+Abortion,pro-choice,2022,Senate,Democratic,5,28,0.1786
 Abortion,pro-choice,2022,Senate,Independent,0,7,0.0
-Abortion,pro-choice,2022,Senate,Republican,0,28,0.0
+Abortion,pro-choice,2022,Senate,Republican,1,28,0.0357
 Abortion,pro-choice,2022,Senate,Third party,0,18,0.0
-Abortion,pro-choice,2024,All,Democratic,16,316,0.0506
+Abortion,pro-choice,2024,All,Democratic,36,316,0.1139
 Abortion,pro-choice,2024,All,Independent,0,18,0.0
 Abortion,pro-choice,2024,All,Republican,1,335,0.003
 Abortion,pro-choice,2024,All,Third party,2,69,0.029
-Abortion,pro-choice,2024,House,Democratic,15,287,0.0523
+Abortion,pro-choice,2024,House,Democratic,35,287,0.122
 Abortion,pro-choice,2024,House,Independent,0,13,0.0
 Abortion,pro-choice,2024,House,Republican,1,309,0.0032
 Abortion,pro-choice,2024,House,Third party,1,48,0.0208
@@ -35,16 +35,16 @@ Abortion,pro-choice,2024,Senate,Democratic,1,29,0.0345
 Abortion,pro-choice,2024,Senate,Independent,0,5,0.0
 Abortion,pro-choice,2024,Senate,Republican,0,26,0.0
 Abortion,pro-choice,2024,Senate,Third party,1,21,0.0476
-Abortion,pro-choice,2026,All,Democratic,15,384,0.0391
-Abortion,pro-choice,2026,All,Independent,3,63,0.0476
+Abortion,pro-choice,2026,All,Democratic,35,384,0.0911
+Abortion,pro-choice,2026,All,Independent,4,63,0.0635
 Abortion,pro-choice,2026,All,Republican,0,321,0.0
 Abortion,pro-choice,2026,All,Third party,4,77,0.0519
-Abortion,pro-choice,2026,House,Democratic,15,358,0.0419
+Abortion,pro-choice,2026,House,Democratic,35,358,0.0978
 Abortion,pro-choice,2026,House,Independent,3,50,0.06
 Abortion,pro-choice,2026,House,Republican,0,295,0.0
 Abortion,pro-choice,2026,House,Third party,4,60,0.0667
 Abortion,pro-choice,2026,Senate,Democratic,0,26,0.0
-Abortion,pro-choice,2026,Senate,Independent,0,13,0.0
+Abortion,pro-choice,2026,Senate,Independent,1,13,0.0769
 Abortion,pro-choice,2026,Senate,Republican,0,26,0.0
 Abortion,pro-choice,2026,Senate,Third party,0,17,0.0
 Abortion,a woman's right to choose,2020,All,Democratic,24,370,0.0649
@@ -59,7 +59,7 @@ Abortion,a woman's right to choose,2020,Senate,Democratic,4,38,0.1053
 Abortion,a woman's right to choose,2020,Senate,Independent,1,14,0.0714
 Abortion,a woman's right to choose,2020,Senate,Republican,0,38,0.0
 Abortion,a woman's right to choose,2020,Senate,Third party,0,22,0.0
-Abortion,a woman's right to choose,2022,All,Democratic,31,317,0.0978
+Abortion,a woman's right to choose,2022,All,Democratic,32,317,0.1009
 Abortion,a woman's right to choose,2022,All,Independent,0,28,0.0
 Abortion,a woman's right to choose,2022,All,Republican,0,322,0.0
 Abortion,a woman's right to choose,2022,All,Third party,1,61,0.0164
@@ -67,15 +67,15 @@ Abortion,a woman's right to choose,2022,House,Democratic,29,289,0.1003
 Abortion,a woman's right to choose,2022,House,Independent,0,21,0.0
 Abortion,a woman's right to choose,2022,House,Republican,0,294,0.0
 Abortion,a woman's right to choose,2022,House,Third party,0,43,0.0
-Abortion,a woman's right to choose,2022,Senate,Democratic,2,28,0.0714
+Abortion,a woman's right to choose,2022,Senate,Democratic,3,28,0.1071
 Abortion,a woman's right to choose,2022,Senate,Independent,0,7,0.0
 Abortion,a woman's right to choose,2022,Senate,Republican,0,28,0.0
 Abortion,a woman's right to choose,2022,Senate,Third party,1,18,0.0556
-Abortion,a woman's right to choose,2024,All,Democratic,34,316,0.1076
+Abortion,a woman's right to choose,2024,All,Democratic,37,316,0.1171
 Abortion,a woman's right to choose,2024,All,Independent,1,18,0.0556
 Abortion,a woman's right to choose,2024,All,Republican,1,335,0.003
 Abortion,a woman's right to choose,2024,All,Third party,1,69,0.0145
-Abortion,a woman's right to choose,2024,House,Democratic,33,287,0.115
+Abortion,a woman's right to choose,2024,House,Democratic,36,287,0.1254
 Abortion,a woman's right to choose,2024,House,Independent,1,13,0.0769
 Abortion,a woman's right to choose,2024,House,Republican,1,309,0.0032
 Abortion,a woman's right to choose,2024,House,Third party,1,48,0.0208
@@ -83,11 +83,11 @@ Abortion,a woman's right to choose,2024,Senate,Democratic,1,29,0.0345
 Abortion,a woman's right to choose,2024,Senate,Independent,0,5,0.0
 Abortion,a woman's right to choose,2024,Senate,Republican,0,26,0.0
 Abortion,a woman's right to choose,2024,Senate,Third party,0,21,0.0
-Abortion,a woman's right to choose,2026,All,Democratic,30,384,0.0781
+Abortion,a woman's right to choose,2026,All,Democratic,32,384,0.0833
 Abortion,a woman's right to choose,2026,All,Independent,3,63,0.0476
 Abortion,a woman's right to choose,2026,All,Republican,0,321,0.0
 Abortion,a woman's right to choose,2026,All,Third party,0,77,0.0
-Abortion,a woman's right to choose,2026,House,Democratic,27,358,0.0754
+Abortion,a woman's right to choose,2026,House,Democratic,29,358,0.081
 Abortion,a woman's right to choose,2026,House,Independent,3,50,0.06
 Abortion,a woman's right to choose,2026,House,Republican,0,295,0.0
 Abortion,a woman's right to choose,2026,House,Third party,0,60,0.0
@@ -119,11 +119,11 @@ Abortion,bodily autonomy,2022,Senate,Democratic,0,28,0.0
 Abortion,bodily autonomy,2022,Senate,Independent,0,7,0.0
 Abortion,bodily autonomy,2022,Senate,Republican,0,28,0.0
 Abortion,bodily autonomy,2022,Senate,Third party,1,18,0.0556
-Abortion,bodily autonomy,2024,All,Democratic,12,316,0.038
+Abortion,bodily autonomy,2024,All,Democratic,13,316,0.0411
 Abortion,bodily autonomy,2024,All,Independent,0,18,0.0
 Abortion,bodily autonomy,2024,All,Republican,1,335,0.003
 Abortion,bodily autonomy,2024,All,Third party,1,69,0.0145
-Abortion,bodily autonomy,2024,House,Democratic,10,287,0.0348
+Abortion,bodily autonomy,2024,House,Democratic,11,287,0.0383
 Abortion,bodily autonomy,2024,House,Independent,0,13,0.0
 Abortion,bodily autonomy,2024,House,Republican,1,309,0.0032
 Abortion,bodily autonomy,2024,House,Third party,0,48,0.0
@@ -131,11 +131,11 @@ Abortion,bodily autonomy,2024,Senate,Democratic,2,29,0.069
 Abortion,bodily autonomy,2024,Senate,Independent,0,5,0.0
 Abortion,bodily autonomy,2024,Senate,Republican,0,26,0.0
 Abortion,bodily autonomy,2024,Senate,Third party,1,21,0.0476
-Abortion,bodily autonomy,2026,All,Democratic,10,384,0.026
+Abortion,bodily autonomy,2026,All,Democratic,11,384,0.0286
 Abortion,bodily autonomy,2026,All,Independent,0,63,0.0
 Abortion,bodily autonomy,2026,All,Republican,1,321,0.0031
 Abortion,bodily autonomy,2026,All,Third party,3,77,0.039
-Abortion,bodily autonomy,2026,House,Democratic,10,358,0.0279
+Abortion,bodily autonomy,2026,House,Democratic,11,358,0.0307
 Abortion,bodily autonomy,2026,House,Independent,0,50,0.0
 Abortion,bodily autonomy,2026,House,Republican,1,295,0.0034
 Abortion,bodily autonomy,2026,House,Third party,3,60,0.05
@@ -143,11 +143,11 @@ Abortion,bodily autonomy,2026,Senate,Democratic,0,26,0.0
 Abortion,bodily autonomy,2026,Senate,Independent,0,13,0.0
 Abortion,bodily autonomy,2026,Senate,Republican,0,26,0.0
 Abortion,bodily autonomy,2026,Senate,Third party,0,17,0.0
-Abortion,Roe v. Wade / Dobbs,2020,All,Democratic,14,370,0.0378
+Abortion,Roe v. Wade / Dobbs,2020,All,Democratic,15,370,0.0405
 Abortion,Roe v. Wade / Dobbs,2020,All,Independent,0,33,0.0
 Abortion,Roe v. Wade / Dobbs,2020,All,Republican,5,353,0.0142
 Abortion,Roe v. Wade / Dobbs,2020,All,Third party,0,89,0.0
-Abortion,Roe v. Wade / Dobbs,2020,House,Democratic,9,332,0.0271
+Abortion,Roe v. Wade / Dobbs,2020,House,Democratic,10,332,0.0301
 Abortion,Roe v. Wade / Dobbs,2020,House,Independent,0,19,0.0
 Abortion,Roe v. Wade / Dobbs,2020,House,Republican,5,315,0.0159
 Abortion,Roe v. Wade / Dobbs,2020,House,Third party,0,67,0.0
@@ -155,35 +155,35 @@ Abortion,Roe v. Wade / Dobbs,2020,Senate,Democratic,5,38,0.1316
 Abortion,Roe v. Wade / Dobbs,2020,Senate,Independent,0,14,0.0
 Abortion,Roe v. Wade / Dobbs,2020,Senate,Republican,0,38,0.0
 Abortion,Roe v. Wade / Dobbs,2020,Senate,Third party,0,22,0.0
-Abortion,Roe v. Wade / Dobbs,2022,All,Democratic,57,317,0.1798
+Abortion,Roe v. Wade / Dobbs,2022,All,Democratic,61,317,0.1924
 Abortion,Roe v. Wade / Dobbs,2022,All,Independent,1,28,0.0357
 Abortion,Roe v. Wade / Dobbs,2022,All,Republican,16,322,0.0497
 Abortion,Roe v. Wade / Dobbs,2022,All,Third party,2,61,0.0328
-Abortion,Roe v. Wade / Dobbs,2022,House,Democratic,49,289,0.1696
+Abortion,Roe v. Wade / Dobbs,2022,House,Democratic,52,289,0.1799
 Abortion,Roe v. Wade / Dobbs,2022,House,Independent,0,21,0.0
 Abortion,Roe v. Wade / Dobbs,2022,House,Republican,13,294,0.0442
 Abortion,Roe v. Wade / Dobbs,2022,House,Third party,0,43,0.0
-Abortion,Roe v. Wade / Dobbs,2022,Senate,Democratic,8,28,0.2857
+Abortion,Roe v. Wade / Dobbs,2022,Senate,Democratic,9,28,0.3214
 Abortion,Roe v. Wade / Dobbs,2022,Senate,Independent,1,7,0.1429
 Abortion,Roe v. Wade / Dobbs,2022,Senate,Republican,3,28,0.1071
 Abortion,Roe v. Wade / Dobbs,2022,Senate,Third party,2,18,0.1111
 Abortion,Roe v. Wade / Dobbs,2024,All,Democratic,68,316,0.2152
 Abortion,Roe v. Wade / Dobbs,2024,All,Independent,2,18,0.1111
-Abortion,Roe v. Wade / Dobbs,2024,All,Republican,6,335,0.0179
+Abortion,Roe v. Wade / Dobbs,2024,All,Republican,7,335,0.0209
 Abortion,Roe v. Wade / Dobbs,2024,All,Third party,3,69,0.0435
 Abortion,Roe v. Wade / Dobbs,2024,House,Democratic,62,287,0.216
 Abortion,Roe v. Wade / Dobbs,2024,House,Independent,0,13,0.0
-Abortion,Roe v. Wade / Dobbs,2024,House,Republican,6,309,0.0194
+Abortion,Roe v. Wade / Dobbs,2024,House,Republican,7,309,0.0227
 Abortion,Roe v. Wade / Dobbs,2024,House,Third party,2,48,0.0417
 Abortion,Roe v. Wade / Dobbs,2024,Senate,Democratic,6,29,0.2069
 Abortion,Roe v. Wade / Dobbs,2024,Senate,Independent,2,5,0.4
 Abortion,Roe v. Wade / Dobbs,2024,Senate,Republican,0,26,0.0
 Abortion,Roe v. Wade / Dobbs,2024,Senate,Third party,1,21,0.0476
-Abortion,Roe v. Wade / Dobbs,2026,All,Democratic,55,384,0.1432
+Abortion,Roe v. Wade / Dobbs,2026,All,Democratic,57,384,0.1484
 Abortion,Roe v. Wade / Dobbs,2026,All,Independent,4,63,0.0635
 Abortion,Roe v. Wade / Dobbs,2026,All,Republican,4,321,0.0125
 Abortion,Roe v. Wade / Dobbs,2026,All,Third party,5,77,0.0649
-Abortion,Roe v. Wade / Dobbs,2026,House,Democratic,49,358,0.1369
+Abortion,Roe v. Wade / Dobbs,2026,House,Democratic,51,358,0.1425
 Abortion,Roe v. Wade / Dobbs,2026,House,Independent,4,50,0.08
 Abortion,Roe v. Wade / Dobbs,2026,House,Republican,3,295,0.0102
 Abortion,Roe v. Wade / Dobbs,2026,House,Third party,3,60,0.05
@@ -215,11 +215,11 @@ Abortion,abortion ban,2022,Senate,Democratic,4,28,0.1429
 Abortion,abortion ban,2022,Senate,Independent,0,7,0.0
 Abortion,abortion ban,2022,Senate,Republican,0,28,0.0
 Abortion,abortion ban,2022,Senate,Third party,2,18,0.1111
-Abortion,abortion ban,2024,All,Democratic,44,316,0.1392
+Abortion,abortion ban,2024,All,Democratic,45,316,0.1424
 Abortion,abortion ban,2024,All,Independent,0,18,0.0
 Abortion,abortion ban,2024,All,Republican,7,335,0.0209
 Abortion,abortion ban,2024,All,Third party,1,69,0.0145
-Abortion,abortion ban,2024,House,Democratic,37,287,0.1289
+Abortion,abortion ban,2024,House,Democratic,38,287,0.1324
 Abortion,abortion ban,2024,House,Independent,0,13,0.0
 Abortion,abortion ban,2024,House,Republican,5,309,0.0162
 Abortion,abortion ban,2024,House,Third party,0,48,0.0
@@ -241,11 +241,11 @@ Abortion,abortion ban,2026,Senate,Republican,0,26,0.0
 Abortion,abortion ban,2026,Senate,Third party,0,17,0.0
 Abortion,pro-abortion,2020,All,Democratic,1,370,0.0027
 Abortion,pro-abortion,2020,All,Independent,0,33,0.0
-Abortion,pro-abortion,2020,All,Republican,2,353,0.0057
+Abortion,pro-abortion,2020,All,Republican,3,353,0.0085
 Abortion,pro-abortion,2020,All,Third party,0,89,0.0
 Abortion,pro-abortion,2020,House,Democratic,1,332,0.003
 Abortion,pro-abortion,2020,House,Independent,0,19,0.0
-Abortion,pro-abortion,2020,House,Republican,2,315,0.0063
+Abortion,pro-abortion,2020,House,Republican,3,315,0.0095
 Abortion,pro-abortion,2020,House,Third party,0,67,0.0
 Abortion,pro-abortion,2020,Senate,Democratic,0,38,0.0
 Abortion,pro-abortion,2020,Senate,Independent,0,14,0.0
@@ -253,7 +253,7 @@ Abortion,pro-abortion,2020,Senate,Republican,0,38,0.0
 Abortion,pro-abortion,2020,Senate,Third party,0,22,0.0
 Abortion,pro-abortion,2022,All,Democratic,1,317,0.0032
 Abortion,pro-abortion,2022,All,Independent,0,28,0.0
-Abortion,pro-abortion,2022,All,Republican,3,322,0.0093
+Abortion,pro-abortion,2022,All,Republican,4,322,0.0124
 Abortion,pro-abortion,2022,All,Third party,0,61,0.0
 Abortion,pro-abortion,2022,House,Democratic,1,289,0.0035
 Abortion,pro-abortion,2022,House,Independent,0,21,0.0
@@ -261,7 +261,7 @@ Abortion,pro-abortion,2022,House,Republican,3,294,0.0102
 Abortion,pro-abortion,2022,House,Third party,0,43,0.0
 Abortion,pro-abortion,2022,Senate,Democratic,0,28,0.0
 Abortion,pro-abortion,2022,Senate,Independent,0,7,0.0
-Abortion,pro-abortion,2022,Senate,Republican,0,28,0.0
+Abortion,pro-abortion,2022,Senate,Republican,1,28,0.0357
 Abortion,pro-abortion,2022,Senate,Third party,0,18,0.0
 Abortion,pro-abortion,2024,All,Democratic,1,316,0.0032
 Abortion,pro-abortion,2024,All,Independent,0,18,0.0
@@ -289,11 +289,11 @@ Abortion,pro-abortion,2026,Senate,Republican,0,26,0.0
 Abortion,pro-abortion,2026,Senate,Third party,1,17,0.0588
 Abortion,partial-birth / late-term abortion,2020,All,Democratic,0,370,0.0
 Abortion,partial-birth / late-term abortion,2020,All,Independent,0,33,0.0
-Abortion,partial-birth / late-term abortion,2020,All,Republican,15,353,0.0425
+Abortion,partial-birth / late-term abortion,2020,All,Republican,17,353,0.0482
 Abortion,partial-birth / late-term abortion,2020,All,Third party,0,89,0.0
 Abortion,partial-birth / late-term abortion,2020,House,Democratic,0,332,0.0
 Abortion,partial-birth / late-term abortion,2020,House,Independent,0,19,0.0
-Abortion,partial-birth / late-term abortion,2020,House,Republican,14,315,0.0444
+Abortion,partial-birth / late-term abortion,2020,House,Republican,16,315,0.0508
 Abortion,partial-birth / late-term abortion,2020,House,Third party,0,67,0.0
 Abortion,partial-birth / late-term abortion,2020,Senate,Democratic,0,38,0.0
 Abortion,partial-birth / late-term abortion,2020,Senate,Independent,0,14,0.0
@@ -301,11 +301,11 @@ Abortion,partial-birth / late-term abortion,2020,Senate,Republican,1,38,0.0263
 Abortion,partial-birth / late-term abortion,2020,Senate,Third party,0,22,0.0
 Abortion,partial-birth / late-term abortion,2022,All,Democratic,0,317,0.0
 Abortion,partial-birth / late-term abortion,2022,All,Independent,0,28,0.0
-Abortion,partial-birth / late-term abortion,2022,All,Republican,11,322,0.0342
+Abortion,partial-birth / late-term abortion,2022,All,Republican,12,322,0.0373
 Abortion,partial-birth / late-term abortion,2022,All,Third party,0,61,0.0
 Abortion,partial-birth / late-term abortion,2022,House,Democratic,0,289,0.0
 Abortion,partial-birth / late-term abortion,2022,House,Independent,0,21,0.0
-Abortion,partial-birth / late-term abortion,2022,House,Republican,10,294,0.034
+Abortion,partial-birth / late-term abortion,2022,House,Republican,11,294,0.0374
 Abortion,partial-birth / late-term abortion,2022,House,Third party,0,43,0.0
 Abortion,partial-birth / late-term abortion,2022,Senate,Democratic,0,28,0.0
 Abortion,partial-birth / late-term abortion,2022,Senate,Independent,0,7,0.0
@@ -313,11 +313,11 @@ Abortion,partial-birth / late-term abortion,2022,Senate,Republican,1,28,0.0357
 Abortion,partial-birth / late-term abortion,2022,Senate,Third party,0,18,0.0
 Abortion,partial-birth / late-term abortion,2024,All,Democratic,0,316,0.0
 Abortion,partial-birth / late-term abortion,2024,All,Independent,0,18,0.0
-Abortion,partial-birth / late-term abortion,2024,All,Republican,11,335,0.0328
+Abortion,partial-birth / late-term abortion,2024,All,Republican,12,335,0.0358
 Abortion,partial-birth / late-term abortion,2024,All,Third party,0,69,0.0
 Abortion,partial-birth / late-term abortion,2024,House,Democratic,0,287,0.0
 Abortion,partial-birth / late-term abortion,2024,House,Independent,0,13,0.0
-Abortion,partial-birth / late-term abortion,2024,House,Republican,7,309,0.0227
+Abortion,partial-birth / late-term abortion,2024,House,Republican,8,309,0.0259
 Abortion,partial-birth / late-term abortion,2024,House,Third party,0,48,0.0
 Abortion,partial-birth / late-term abortion,2024,Senate,Democratic,0,29,0.0
 Abortion,partial-birth / late-term abortion,2024,Senate,Independent,0,5,0.0
@@ -325,11 +325,11 @@ Abortion,partial-birth / late-term abortion,2024,Senate,Republican,4,26,0.1538
 Abortion,partial-birth / late-term abortion,2024,Senate,Third party,0,21,0.0
 Abortion,partial-birth / late-term abortion,2026,All,Democratic,0,384,0.0
 Abortion,partial-birth / late-term abortion,2026,All,Independent,0,63,0.0
-Abortion,partial-birth / late-term abortion,2026,All,Republican,6,321,0.0187
+Abortion,partial-birth / late-term abortion,2026,All,Republican,7,321,0.0218
 Abortion,partial-birth / late-term abortion,2026,All,Third party,0,77,0.0
 Abortion,partial-birth / late-term abortion,2026,House,Democratic,0,358,0.0
 Abortion,partial-birth / late-term abortion,2026,House,Independent,0,50,0.0
-Abortion,partial-birth / late-term abortion,2026,House,Republican,5,295,0.0169
+Abortion,partial-birth / late-term abortion,2026,House,Republican,6,295,0.0203
 Abortion,partial-birth / late-term abortion,2026,House,Third party,0,60,0.0
 Abortion,partial-birth / late-term abortion,2026,Senate,Democratic,0,26,0.0
 Abortion,partial-birth / late-term abortion,2026,Senate,Independent,0,13,0.0
@@ -337,49 +337,49 @@ Abortion,partial-birth / late-term abortion,2026,Senate,Republican,1,26,0.0385
 Abortion,partial-birth / late-term abortion,2026,Senate,Third party,0,17,0.0
 Abortion,right to life / sanctity of life,2020,All,Democratic,1,370,0.0027
 Abortion,right to life / sanctity of life,2020,All,Independent,1,33,0.0303
-Abortion,right to life / sanctity of life,2020,All,Republican,61,353,0.1728
-Abortion,right to life / sanctity of life,2020,All,Third party,5,89,0.0562
+Abortion,right to life / sanctity of life,2020,All,Republican,104,353,0.2946
+Abortion,right to life / sanctity of life,2020,All,Third party,6,89,0.0674
 Abortion,right to life / sanctity of life,2020,House,Democratic,0,332,0.0
 Abortion,right to life / sanctity of life,2020,House,Independent,0,19,0.0
-Abortion,right to life / sanctity of life,2020,House,Republican,56,315,0.1778
-Abortion,right to life / sanctity of life,2020,House,Third party,4,67,0.0597
+Abortion,right to life / sanctity of life,2020,House,Republican,96,315,0.3048
+Abortion,right to life / sanctity of life,2020,House,Third party,5,67,0.0746
 Abortion,right to life / sanctity of life,2020,Senate,Democratic,1,38,0.0263
 Abortion,right to life / sanctity of life,2020,Senate,Independent,1,14,0.0714
-Abortion,right to life / sanctity of life,2020,Senate,Republican,5,38,0.1316
+Abortion,right to life / sanctity of life,2020,Senate,Republican,8,38,0.2105
 Abortion,right to life / sanctity of life,2020,Senate,Third party,1,22,0.0455
-Abortion,right to life / sanctity of life,2022,All,Democratic,1,317,0.0032
+Abortion,right to life / sanctity of life,2022,All,Democratic,2,317,0.0063
 Abortion,right to life / sanctity of life,2022,All,Independent,1,28,0.0357
-Abortion,right to life / sanctity of life,2022,All,Republican,47,322,0.146
-Abortion,right to life / sanctity of life,2022,All,Third party,4,61,0.0656
-Abortion,right to life / sanctity of life,2022,House,Democratic,1,289,0.0035
+Abortion,right to life / sanctity of life,2022,All,Republican,80,322,0.2484
+Abortion,right to life / sanctity of life,2022,All,Third party,5,61,0.082
+Abortion,right to life / sanctity of life,2022,House,Democratic,2,289,0.0069
 Abortion,right to life / sanctity of life,2022,House,Independent,1,21,0.0476
-Abortion,right to life / sanctity of life,2022,House,Republican,42,294,0.1429
+Abortion,right to life / sanctity of life,2022,House,Republican,72,294,0.2449
 Abortion,right to life / sanctity of life,2022,House,Third party,4,43,0.093
 Abortion,right to life / sanctity of life,2022,Senate,Democratic,0,28,0.0
 Abortion,right to life / sanctity of life,2022,Senate,Independent,0,7,0.0
-Abortion,right to life / sanctity of life,2022,Senate,Republican,5,28,0.1786
-Abortion,right to life / sanctity of life,2022,Senate,Third party,0,18,0.0
-Abortion,right to life / sanctity of life,2024,All,Democratic,4,316,0.0127
+Abortion,right to life / sanctity of life,2022,Senate,Republican,8,28,0.2857
+Abortion,right to life / sanctity of life,2022,Senate,Third party,1,18,0.0556
+Abortion,right to life / sanctity of life,2024,All,Democratic,6,316,0.019
 Abortion,right to life / sanctity of life,2024,All,Independent,0,18,0.0
-Abortion,right to life / sanctity of life,2024,All,Republican,43,335,0.1284
+Abortion,right to life / sanctity of life,2024,All,Republican,68,335,0.203
 Abortion,right to life / sanctity of life,2024,All,Third party,2,69,0.029
-Abortion,right to life / sanctity of life,2024,House,Democratic,4,287,0.0139
+Abortion,right to life / sanctity of life,2024,House,Democratic,6,287,0.0209
 Abortion,right to life / sanctity of life,2024,House,Independent,0,13,0.0
-Abortion,right to life / sanctity of life,2024,House,Republican,42,309,0.1359
+Abortion,right to life / sanctity of life,2024,House,Republican,66,309,0.2136
 Abortion,right to life / sanctity of life,2024,House,Third party,1,48,0.0208
 Abortion,right to life / sanctity of life,2024,Senate,Democratic,0,29,0.0
 Abortion,right to life / sanctity of life,2024,Senate,Independent,0,5,0.0
-Abortion,right to life / sanctity of life,2024,Senate,Republican,1,26,0.0385
+Abortion,right to life / sanctity of life,2024,Senate,Republican,2,26,0.0769
 Abortion,right to life / sanctity of life,2024,Senate,Third party,1,21,0.0476
 Abortion,right to life / sanctity of life,2026,All,Democratic,1,384,0.0026
 Abortion,right to life / sanctity of life,2026,All,Independent,2,63,0.0317
-Abortion,right to life / sanctity of life,2026,All,Republican,39,321,0.1215
+Abortion,right to life / sanctity of life,2026,All,Republican,54,321,0.1682
 Abortion,right to life / sanctity of life,2026,All,Third party,4,77,0.0519
 Abortion,right to life / sanctity of life,2026,House,Democratic,1,358,0.0028
 Abortion,right to life / sanctity of life,2026,House,Independent,2,50,0.04
-Abortion,right to life / sanctity of life,2026,House,Republican,37,295,0.1254
+Abortion,right to life / sanctity of life,2026,House,Republican,51,295,0.1729
 Abortion,right to life / sanctity of life,2026,House,Third party,4,60,0.0667
 Abortion,right to life / sanctity of life,2026,Senate,Democratic,0,26,0.0
 Abortion,right to life / sanctity of life,2026,Senate,Independent,0,13,0.0
-Abortion,right to life / sanctity of life,2026,Senate,Republican,2,26,0.0769
+Abortion,right to life / sanctity of life,2026,Senate,Republican,3,26,0.1154
 Abortion,right to life / sanctity of life,2026,Senate,Third party,0,17,0.0
