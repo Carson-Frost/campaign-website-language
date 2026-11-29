@@ -344,6 +344,31 @@ def endorsement_texts(texts, analyzed):
     return {k: texts[k].endorsements for k in analyzed}
 
 
+def all_mentions(texts, analyzed):
+    """Each analyzed candidate-year's two layers together: its own language, then its endorsement and rating
+    passages. A term's all-mentions rate counts both; its headline rate counts the own language alone. A
+    proper name never spans the line break between them, so the name rule applies to both alike."""
+    return {k: analyzed[k] + "\n" + texts[k].endorsements for k in analyzed}
+
+
+LAYER_HEADER = ["theme", "term", "year", "party_group", "candidates_analyzed", "using_own_language", "using_all_mentions",
+                "share_own_language", "share_all_mentions", "endorsement_only_share_of_users"]
+
+
+def layer_rows(own_rows, all_rows):
+    """Both layers of every term by year and party (office All), with the share of the term's users whose only
+    use of it sits in endorsement passages."""
+    allv = {tuple(r[1:5]): r for r in all_rows}
+    out = []
+    for r in own_rows:
+        if r[3] != "All":
+            continue
+        a = allv[tuple(r[1:5])]
+        out.append([r[0], r[1], r[2], r[4], r[6], r[5], a[5], r[7], a[7],
+                    round((a[5] - r[5]) / a[5], 4) if a[5] else ""])
+    return out
+
+
 def close(dem_share):
     """Mayhew's narrow marginality band: 45 to under 55 percent Democratic of the two-party vote (Polity 1974)."""
     return 0.45 <= dem_share < 0.55
@@ -479,10 +504,21 @@ def main():
             q = lambda p: v[min(len(v) - 1, int(p * len(v)))]
             w.writerow([y, g, len(v), q(0.25), q(0.5), q(0.75), round(sum(v) / len(v))])
 
+    own_rows = share_rows(analyzed, meta, pats)
     with open(RESULTS / "term_shares.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SHARE_HEADER)
-        w.writerows(share_rows(analyzed, meta, pats))
+        w.writerows(own_rows)
+    # The second layer: every term counted in the candidate's own language and its endorsement passages together.
+    all_rows = share_rows(all_mentions(texts, analyzed), meta, pats)
+    with open(RESULTS / "term_shares_all_mentions.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(SHARE_HEADER)
+        w.writerows(all_rows)
+    with open(RESULTS / "term_layers.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.writer(f)
+        w.writerow(LAYER_HEADER)
+        w.writerows(layer_rows(own_rows, all_rows))
 
     added = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in ADDED_TERMS]
     with open(RESULTS / "term_shares_added.csv", "w", newline="", encoding="utf-8") as f:

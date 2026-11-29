@@ -2,12 +2,11 @@
 
 Two rules apply to every term, in this order:
 
-1. Endorsement and rating passages are not the candidate's language. A passage is every paragraph of an
+1. Endorsement and rating passages are their own layer of text. A passage is every paragraph of an
    endorsements page, a list of endorsers under an endorsement heading, and any sentence that reports an
-   endorsement or a group's rating of the candidate. These passages are removed before any term is
-   matched, and the outside groups they name form the endorsement measure instead. A sentence of more
-   than 12 words that reports an endorsement, outside an endorsements page, feeds the endorsement
-   measure and also stays language (split_page).
+   endorsement or a group's rating of the candidate. The headline rate of a term counts only the other
+   layer, the candidate's own language; a second rate counts all mentions, both layers; and the outside
+   groups the passages name form the endorsement measure (analyze.py).
 2. A match inside a proper name is not the term: the title of a bill or law, the name of an outside
    organization (an interest group, a union, a PAC, a party other than the two major ones), a caucus,
    or an award. "inflation" does not count in "Inflation Reduction Act", nor "freedom" in "Freedom
@@ -81,11 +80,12 @@ def strip_boilerplate(paragraphs, out=None):
 def split_page(url, paragraphs, boilerplate=None):
     """(language, endorsement) paragraph lists for one page's paragraphs, in order.
 
-    Sentences that report an endorsement or a rating go to the endorsement side. STAYS: one longer than
-    LIST_LINE_WORDS words also stays language, because the owner ruled that a candidate's own stance in a
-    sentence that also reports an endorsement ("I have a 100% pro-choice record and have been endorsed by
-    ...") is the candidate's language (2026-11-29); the group's name in it is still masked by rule 2. A
-    short line (a list entry, an "Endorsed By" heading) and every paragraph of an endorsements page leave.
+    Sentences that report an endorsement or a rating go to the endorsement side whole, the rest of their
+    paragraph to the language side; every paragraph of an endorsements page is endorsement content. A
+    sentence that states a stance and reports an endorsement ("I have a 100% pro-choice record and have
+    been endorsed by ...") is an endorsement passage: its terms are counted in the all-mentions rate, not
+    lost. Keeping such sentences in the own-language rate was tried and checked: of 300 matches it brought
+    back, two coders judged 35% the candidate's own use (results/context_stays_*.csv), so it was reverted.
     Legal boilerplate leaves both sides first, into the list boilerplate when one is given.
     """
     paragraphs = strip_boilerplate(paragraphs, boilerplate)
@@ -100,12 +100,7 @@ def split_page(url, paragraphs, boilerplate=None):
         in_list = False
         kept, cut = [], []
         for s in SENTENCE.split(para):
-            if is_endorsement(s):
-                cut.append(s)
-                if len(s.split()) > LIST_LINE_WORDS:
-                    kept.append(s)  # a full sentence also states the candidate's own words (STAYS, above)
-            else:
-                kept.append(s)
+            (cut if is_endorsement(s) else kept).append(s)
         if cut:
             endo.append(" ".join(cut))
             in_list = words <= LIST_LINE_WORDS  # a short endorsement line is a heading over a list

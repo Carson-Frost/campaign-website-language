@@ -1,112 +1,112 @@
 theme,term,class,favors,gap_2020,gap_2022,gap_2024,gap_q_2020,gap_q_2022,gap_q_2024,significant_changes
-Endorsements,AFL-CIO,"not consistently split, still",,0.0162,0.0126,0.0316,0.0437,0.0819,0.00119,
-Endorsements,AFSCME,"not consistently split, still",,0.0054,0.0063,0.0095,0.566,0.301,0.147,
-Endorsements,AIPAC,"not consistently split, still",,-0.0028,0.0,0.0002,0.557,1,1,
-Rights / Values,American dream,"not consistently split, still",,-0.0252,-0.0596,-0.1268,0.458,0.0798,0.000108,
-Opponents / Politics,Biden,"not consistently split, moving",,-0.0003,-0.2269,-0.2279,1,1.6e-09,1.06e-09,Dem. 2020 to 2022; Rep. 2020 to 2022
-Economy / Class,Big Pharma,"not consistently split, still",,0.0075,0.0319,0.0612,0.654,0.064,0.000591,
-Endorsements,Chamber of Commerce,"not consistently split, still",,-0.0443,-0.0369,-0.0275,0.0256,0.045,0.213,
-Security / Immigration,China,"split, still",Republican,-0.1274,-0.1353,-0.1214,3.63e-07,4.42e-06,0.00016,
+Endorsements,AFL-CIO,"not consistently split, still",,0.0162,0.0095,0.0253,0.0445,0.161,0.00508,
+Endorsements,AFSCME,"not consistently split, still",,0.0054,0.0063,0.0032,0.578,0.311,0.57,
+Endorsements,AIPAC,"not consistently split, still",,-0.0028,0.0,0.0002,0.57,1,1,
+Rights / Values,American dream,"not consistently split, still",,-0.0252,-0.0596,-0.1268,0.47,0.0818,0.00011,
+Opponents / Politics,Biden,"not consistently split, moving",,-0.003,-0.2269,-0.2279,0.939,1.61e-09,1.06e-09,Dem. 2020 to 2022; Rep. 2020 to 2022
+Economy / Class,Big Pharma,"not consistently split, still",,0.0075,0.0319,0.0612,0.66,0.0653,0.000601,
+Endorsements,Chamber of Commerce,"not consistently split, still",,-0.0414,-0.0338,-0.0247,0.0326,0.0561,0.206,
+Security / Immigration,China,"split, still",Republican,-0.1274,-0.1353,-0.1214,3.6e-07,4.52e-06,0.000163,
 Economy / Class,Citizens United,"split, still",Democratic,0.1,0.0789,0.0633,3.76e-11,4.6e-08,1.02e-06,
-Rights / Values,Constitution,"split, still",Republican,-0.3114,-0.2447,-0.2314,1.91e-18,4.68e-10,4.62e-10,
-Opponents / Politics,Democratic Party,"split, still",Democratic,0.1471,0.2216,0.1936,0.000165,6.52e-08,2.63e-06,
-Endorsements,Giffords,"not consistently split, still",,0.0107,0.0063,0.0,0.27,0.301,1,
-Endorsements,Human Rights Campaign,"not consistently split, still",,0.0135,0.0063,0.0127,0.0839,0.301,0.076,
-Endorsements,League of Conservation Voters,"split, still",Democratic,0.027,0.0158,0.0253,0.00318,0.0421,0.00481,
-Opponents / Politics,MAGA,"not consistently split, moving",,-0.017,0.0033,0.0765,0.0202,0.774,4.42e-06,Dem. 2022 to 2024
-Programs / Policy,Medicare,"split, still",Democratic,0.2242,0.2769,0.2924,9.55e-10,6.97e-14,8.45e-15,
-Economy / Class,Minimum wage,"split, still",Democratic,0.2073,0.1833,0.1748,9.92e-19,8.67e-14,6.88e-15,
-Endorsements,Moms Demand Action,"split, still",Democratic,0.0189,0.0347,0.0222,0.0229,0.000762,0.00973,
-Endorsements,NARAL,"not consistently split, still",,0.0107,0.0189,0.0316,0.27,0.0219,0.00119,
-Endorsements,NRA,"split, still",Republican,-0.1066,-0.083,-0.0632,1.08e-06,0.000747,0.00481,
-Endorsements,National Right to Life,"split, still",Republican,-0.0567,-0.0559,-0.0295,1.17e-06,6.78e-05,0.0193,
-Endorsements,Planned Parenthood,"not consistently split, still",,-0.0131,-0.0016,0.0351,0.686,1,0.131,
-Programs / Policy,Prescription drugs,"split, still",Democratic,0.1886,0.2223,0.2662,3.73e-09,1.03e-11,4.06e-18,
-Opponents / Politics,Republican Party,"split, still",Republican,-0.1778,-0.1233,-0.106,4.45e-06,0.00338,0.0114,
-Abortion,Roe v. Wade / Dobbs,"not consistently split, moving",,0.0237,0.1301,0.1943,0.0836,4.89e-07,3.06e-15,Dem. 2020 to 2022
-Programs / Policy,Rural communities,"split, still",Democratic,0.1484,0.1165,0.109,1.34e-05,0.00117,0.00205,
-Endorsements,SEIU,"not consistently split, still",,0.0053,0.0095,-0.003,0.686,0.156,1,
-Rights / Values,Second Amendment,"split, still",Republican,-0.3197,-0.3496,-0.3671,5.07e-22,1.58e-23,7.62e-29,
-Endorsements,Sierra Club,"not consistently split, still",,0.0161,0.0189,0.0253,0.0932,0.0219,0.00481,
-Programs / Policy,Social Security,"split, still",Democratic,0.2034,0.1852,0.2276,2.02e-09,7.46e-08,2.02e-09,
-Rights / Values,Supreme Court,"not consistently split, still",,-0.0032,0.1087,0.107,0.957,0.000226,0.000301,
-Endorsements,Susan B. Anthony List,"not consistently split, still",,-0.0028,-0.0124,-0.003,0.557,0.158,1,
-Endorsements,Teachers unions (NEA/AFT),"not consistently split, still",,0.0081,0.0032,0.019,0.304,0.686,0.0196,
-Endorsements,Teamsters,"not consistently split, still",,-0.0001,0.0063,0.0002,1,0.301,1,
-Opponents / Politics,Trump,"split, moving",Republican,-0.1325,-0.1486,-0.111,0.000684,0.000109,0.00385,Dem. 2020 to 2022
-Endorsements,UAW,"not consistently split, still",,0.0189,0.0221,0.0193,0.0229,0.0112,0.0784,
-Abortion,a woman's right to choose,"split, still",Democratic,0.0649,0.0978,0.1046,2.69e-07,6.9e-10,7.71e-10,
-Rights / Values,abortion,"not consistently split, moving",,-0.149,0.0104,0.1812,2.51e-07,0.836,2.05e-06,Dem. 2020 to 2022; Dem. 2022 to 2024
-Abortion,abortion ban,"not consistently split, moving",,-0.0003,0.0317,0.1215,1,0.025,1.22e-08,Dem. 2020 to 2022; Dem. 2022 to 2024
-Economy / Class,affordable / affordability,"split, still",Democratic,0.2696,0.4199,0.4455,1.56e-12,3.83e-26,5.05e-29,
-Programs / Policy,artificial intelligence,"not consistently split, moving",,-0.0031,-0.0062,0.0174,0.737,0.686,0.35,Dem. 2022 to 2024
-Security / Immigration,background checks,"split, still",Democratic,0.1331,0.1139,0.1748,2.54e-08,4.74e-08,6.88e-15,
-Rights / Values,bear arms,"split, still",Republican,-0.2217,-0.1736,-0.1786,8.6e-21,9.34e-13,2.3e-15,
-Economy / Class,billionaires,"split, still",Democratic,0.0429,0.0568,0.0797,0.00136,6.09e-06,2.39e-06,
-Opponents / Politics,bipartisan,"split, still",Democratic,0.1334,0.2137,0.2493,0.000153,1.51e-09,3.38e-12,
-Abortion,bodily autonomy,"not consistently split, still",,0.0054,0.0095,0.035,0.566,0.156,0.00219,
-Security / Immigration,border,"split, moving",Republican,-0.3501,-0.4322,-0.3747,2.19e-21,9.45e-29,9.21e-21,Dem. 2022 to 2024
-Opponents / Politics,career politicians,"split, still",Republican,-0.0651,-0.0863,-0.0723,0.00404,0.000251,0.00119,
-Security / Immigration,cartels,"split, still",Republican,-0.0316,-0.0807,-0.1034,0.00937,3.66e-07,4.73e-07,
-Programs / Policy,child care,"split, moving",Democratic,0.1264,0.2148,0.2013,1.74e-10,6.78e-18,2.97e-14,Dem. 2020 to 2022
-Rights / Values,civil rights,"split, still",Democratic,0.1435,0.1898,0.1414,1.1e-08,2.96e-13,7.4e-09,
-Programs / Policy,clean energy,"split, still",Democratic,0.1556,0.1834,0.1887,5.38e-12,2.15e-13,3.98e-13,
+Rights / Values,Constitution,"split, still",Republican,-0.3086,-0.2479,-0.2314,3.49e-18,2.62e-10,4.62e-10,
+Opponents / Politics,Democratic Party,"split, still",Democratic,0.1531,0.2184,0.1902,9.18e-05,1.06e-07,3.96e-06,
+Endorsements,Giffords,"not consistently split, still",,0.0081,0.0063,0.0,0.315,0.311,1,
+Endorsements,Human Rights Campaign,"not consistently split, still",,0.0108,0.0,0.0032,0.164,1,0.57,
+Endorsements,League of Conservation Voters,"not consistently split, still",,0.0216,0.0126,0.0158,0.0124,0.0839,0.0389,
+Opponents / Politics,MAGA,"not consistently split, moving",,-0.017,0.0033,0.0795,0.0209,0.784,8.08e-07,Dem. 2022 to 2024
+Programs / Policy,Medicare,"split, still",Democratic,0.2242,0.2769,0.2924,9.55e-10,7.11e-14,8.62e-15,
+Economy / Class,Minimum wage,"split, still",Democratic,0.2073,0.1833,0.1748,1.06e-18,8.83e-14,7.03e-15,
+Endorsements,Moms Demand Action,"split, still",Democratic,0.0162,0.0252,0.0158,0.0445,0.00596,0.0389,
+Endorsements,NARAL,"not consistently split, still",,0.008,0.0189,0.019,0.454,0.0227,0.0203,
+Endorsements,NRA,"split, still",Republican,-0.0611,-0.049,-0.0461,0.00182,0.0282,0.0133,
+Endorsements,National Right to Life,"not consistently split, still",,-0.0198,-0.0093,-0.0028,0.0106,0.454,1,
+Endorsements,Planned Parenthood,"not consistently split, still",,-0.0129,-0.0142,0.0066,0.693,0.666,0.804,
+Programs / Policy,Prescription drugs,"split, still",Democratic,0.1886,0.2223,0.2662,3.77e-09,1.03e-11,4.06e-18,
+Opponents / Politics,Republican Party,"split, still",Republican,-0.1693,-0.114,-0.1,1.29e-05,0.00732,0.0187,
+Abortion,Roe v. Wade / Dobbs,"not consistently split, moving",,0.0237,0.1301,0.1973,0.0857,4.89e-07,4.97e-16,Dem. 2020 to 2022
+Programs / Policy,Rural communities,"split, still",Democratic,0.1484,0.1165,0.109,1.35e-05,0.0012,0.00211,
+Endorsements,SEIU,"not consistently split, still",,0.0053,0.0063,-0.003,0.693,0.311,1,
+Rights / Values,Second Amendment,"split, still",Republican,-0.314,-0.3402,-0.3611,2.17e-21,1.6e-22,3.51e-28,
+Endorsements,Sierra Club,"not consistently split, still",,0.0134,0.0158,0.019,0.164,0.043,0.0203,
+Programs / Policy,Social Security,"split, still",Democratic,0.2034,0.1852,0.2276,2.04e-09,7.6e-08,2.04e-09,
+Rights / Values,Supreme Court,"not consistently split, still",,-0.0003,0.1055,0.11,1,0.000333,0.000183,
+Endorsements,Susan B. Anthony List,"not consistently split, still",,-0.0028,-0.0031,0.0,0.57,1,1,
+Endorsements,Teachers unions (NEA/AFT),"not consistently split, still",,0.0027,-0.0031,0.0063,1,1,0.302,
+Endorsements,Teamsters,"not consistently split, still",,-0.0001,0.0032,0.0,1,0.578,1,
+Opponents / Politics,Trump,"split, moving",Republican,-0.1296,-0.1486,-0.1052,0.000882,0.000111,0.00638,Dem. 2020 to 2022
+Endorsements,UAW,"not consistently split, still",,0.0189,0.0221,0.0193,0.0239,0.0117,0.0804,
+Abortion,a woman's right to choose,"split, still",Democratic,0.0649,0.0978,0.1046,2.67e-07,6.99e-10,7.8e-10,
+Rights / Values,abortion,"not consistently split, moving",,-0.149,0.0073,0.1812,2.48e-07,0.919,2.08e-06,Dem. 2020 to 2022; Dem. 2022 to 2024
+Abortion,abortion ban,"not consistently split, moving",,-0.0003,0.0317,0.1183,1,0.026,2.24e-08,Dem. 2020 to 2022; Dem. 2022 to 2024
+Economy / Class,affordable / affordability,"split, still",Democratic,0.2696,0.4199,0.4455,1.59e-12,3.83e-26,5.05e-29,
+Programs / Policy,artificial intelligence,"not consistently split, moving",,-0.0031,-0.0062,0.0174,0.747,0.693,0.363,Dem. 2022 to 2024
+Security / Immigration,background checks,"split, still",Democratic,0.1331,0.1139,0.1748,2.52e-08,4.74e-08,7.03e-15,
+Rights / Values,bear arms,"split, still",Republican,-0.2189,-0.1705,-0.1756,1.88e-20,1.8e-12,4.78e-15,
+Economy / Class,billionaires,"split, still",Democratic,0.0429,0.0568,0.0797,0.00141,6.22e-06,2.43e-06,
+Opponents / Politics,bipartisan,"split, still",Democratic,0.1334,0.2168,0.2491,0.000156,8.06e-10,2.78e-12,
+Abortion,bodily autonomy,"not consistently split, still",,0.0054,0.0095,0.035,0.578,0.161,0.00226,
+Security / Immigration,border,"split, moving",Republican,-0.3473,-0.4322,-0.3747,4.7e-21,1.06e-28,9.98e-21,Dem. 2022 to 2024
+Opponents / Politics,career politicians,"split, still",Republican,-0.0651,-0.0863,-0.0723,0.00424,0.000256,0.00123,
+Security / Immigration,cartels,"split, still",Republican,-0.0316,-0.0807,-0.1034,0.00974,3.63e-07,4.73e-07,
+Programs / Policy,child care,"split, moving",Democratic,0.1264,0.2148,0.2013,1.74e-10,6.95e-18,3.03e-14,Dem. 2020 to 2022
+Rights / Values,civil rights,"split, still",Democratic,0.1435,0.1898,0.1414,1.09e-08,3.02e-13,7.4e-09,
+Programs / Policy,clean energy,"split, still",Democratic,0.1556,0.1834,0.1887,5.38e-12,2.19e-13,3.98e-13,
 Programs / Policy,climate,"split, still",Democratic,0.3931,0.3708,0.3853,2.58e-31,1.25e-24,1.14e-27,
-Opponents / Politics,common sense,"not consistently split, still",,0.0231,-0.0149,0.0276,0.544,0.769,0.548,
-Economy / Class,corporations / corporate,"split, still",Democratic,0.2778,0.2285,0.2765,7.03e-20,1.68e-12,4.06e-18,
-Opponents / Politics,corruption,"not consistently split, still",,0.0434,0.0239,-0.0104,0.134,0.477,0.784,
-Economy / Class,cost of living,"not consistently split, still",,0.0341,0.0231,0.0339,0.0325,0.362,0.208,
-Security / Immigration,criminal justice,"split, still",Democratic,0.1484,0.1493,0.0961,2.35e-08,1.69e-07,0.000303,
+Opponents / Politics,common sense,"not consistently split, still",,0.0259,-0.015,0.0276,0.499,0.778,0.565,
+Economy / Class,corporations / corporate,"split, still",Democratic,0.2751,0.2253,0.2765,1.46e-19,3.04e-12,4.06e-18,
+Opponents / Politics,corruption,"not consistently split, still",,0.0434,0.0239,-0.0135,0.139,0.49,0.716,
+Economy / Class,cost of living,"not consistently split, still",,0.0341,0.0231,0.0339,0.0335,0.376,0.213,
+Security / Immigration,criminal justice,"split, still",Democratic,0.1484,0.1493,0.0961,2.35e-08,1.69e-07,0.000311,
 Programs / Policy,data centers,"not consistently split, still",,0.0,-0.0031,-0.003,1,1,1,
-Rights / Values,democracy,"split, moving",Democratic,0.2056,0.2667,0.3138,4.78e-14,8.12e-15,4.54e-19,Dem. 2020 to 2022
-Economy / Class,economic growth,"not consistently split, still",,-0.0585,-0.0262,-0.0466,0.0273,0.403,0.132,
-Opponents / Politics,elected officials,"not consistently split, still",,0.0206,0.0806,0.0478,0.541,0.00841,0.112,
-Rights / Values,election integrity,"not consistently split, moving",,-0.0115,-0.0837,-0.0713,0.149,2.05e-06,5.85e-06,Rep. 2020 to 2022
-Opponents / Politics,elites,"split, still",Republican,-0.0321,-0.0679,-0.0495,0.0342,0.00085,0.00488,
-Programs / Policy,energy independence / dominance,"split, moving",Republican,-0.0777,-0.2261,-0.1673,4.03e-05,7.6e-16,8.83e-10,Rep. 2020 to 2022
-Opponents / Politics,extreme / extremist,"not consistently split, moving",,-0.033,0.0743,0.2638,0.246,0.016,6.39e-17,Dem. 2020 to 2022; Dem. 2022 to 2024
-Rights / Values,faith / God,"split, still",Republican,-0.1821,-0.2057,-0.1895,1.51e-08,1e-08,2.9e-08,
-Security / Immigration,fentanyl,"not consistently split, moving",,-0.0032,-0.0618,-0.0933,0.773,0.00074,0.00117,Dem. 2022 to 2024; Rep. 2020 to 2022; Rep. 2022 to 2024
-Programs / Policy,foreign policy,"not consistently split, still",,0.0526,-0.0261,-0.0316,0.0411,0.412,0.321,
-Rights / Values,freedom,"not consistently split, moving",,-0.3158,-0.1907,-0.0419,6.27e-18,3.33e-06,0.37,Dem. 2020 to 2022; Dem. 2022 to 2024
-Economy / Class,future generations,"not consistently split, still",,0.0004,-0.0449,-0.0225,1,0.131,0.503,
-Security / Immigration,gun violence,"split, still",Democratic,0.2176,0.2401,0.2645,4.06e-18,2.48e-19,4.1e-21,
-Economy / Class,hardworking,"not consistently split, still",,0.0534,-0.003,-0.0184,0.115,1,0.692,
-Programs / Policy,health care,"split, moving",Democratic,0.2035,0.3858,0.4125,2.2e-09,3.36e-24,1.52e-27,Rep. 2020 to 2022
-Programs / Policy,health insurance,"not consistently split, moving",,0.0159,0.0864,0.0579,0.693,0.00188,0.0244,Rep. 2020 to 2022
-Programs / Policy,housing,"split, still",Democratic,0.2232,0.3241,0.3685,2.4e-11,2.28e-18,8.14e-22,
-Rights / Values,human rights,"split, still",Democratic,0.0458,0.0734,0.0628,0.0466,0.00261,0.00455,
+Rights / Values,democracy,"split, moving",Democratic,0.2056,0.2667,0.3138,4.88e-14,8.29e-15,4.85e-19,Dem. 2020 to 2022
+Economy / Class,economic growth,"not consistently split, still",,-0.0585,-0.0262,-0.0466,0.0284,0.418,0.137,
+Opponents / Politics,elected officials,"not consistently split, still",,0.0263,0.0774,0.0478,0.423,0.0117,0.115,
+Rights / Values,election integrity,"not consistently split, moving",,-0.0115,-0.0837,-0.0713,0.155,2.08e-06,5.98e-06,Rep. 2020 to 2022
+Opponents / Politics,elites,"split, still",Republican,-0.0321,-0.0679,-0.0495,0.0352,0.000874,0.00516,
+Programs / Policy,energy independence / dominance,"split, moving",Republican,-0.0777,-0.2261,-0.1673,4.06e-05,7.6e-16,8.83e-10,Rep. 2020 to 2022
+Opponents / Politics,extreme / extremist,"not consistently split, moving",,-0.0302,0.0712,0.2638,0.305,0.0216,6.39e-17,Dem. 2020 to 2022; Dem. 2022 to 2024
+Rights / Values,faith / God,"split, still",Republican,-0.1821,-0.2057,-0.1897,1.51e-08,9.92e-09,2.45e-08,
+Security / Immigration,fentanyl,"not consistently split, moving",,-0.0032,-0.0618,-0.0965,0.783,0.000757,0.000757,Dem. 2022 to 2024; Rep. 2020 to 2022; Rep. 2022 to 2024
+Programs / Policy,foreign policy,"not consistently split, still",,0.0526,-0.0261,-0.0348,0.042,0.426,0.28,
+Rights / Values,freedom,"not consistently split, moving",,-0.313,-0.1876,-0.0419,1.17e-17,4.85e-06,0.384,Dem. 2020 to 2022; Dem. 2022 to 2024
+Economy / Class,future generations,"not consistently split, still",,0.0004,-0.0449,-0.0225,1,0.136,0.516,
+Security / Immigration,gun violence,"split, still",Democratic,0.2177,0.2306,0.2613,1.75e-18,2.24e-18,9.44e-21,
+Economy / Class,hardworking,"not consistently split, still",,0.0534,-0.003,-0.0185,0.119,1,0.648,
+Programs / Policy,health care,"split, moving",Democratic,0.2035,0.3858,0.4125,2.22e-09,3.36e-24,1.52e-27,Rep. 2020 to 2022
+Programs / Policy,health insurance,"not consistently split, moving",,0.0159,0.0864,0.0579,0.705,0.00194,0.0255,Rep. 2020 to 2022
+Programs / Policy,housing,"split, still",Democratic,0.2232,0.3241,0.3685,2.4e-11,2.35e-18,9e-22,
+Rights / Values,human rights,"split, still",Democratic,0.0458,0.0734,0.0628,0.0476,0.00271,0.00476,
 Security / Immigration,illegal immigration / aliens,"split, still",Republican,-0.281,-0.2856,-0.3034,4.76e-29,1.48e-26,1.17e-26,
-Economy / Class,inflation,"not consistently split, moving",,0.0041,-0.2398,-0.2207,0.878,5.3e-11,1.14e-09,Dem. 2020 to 2022; Rep. 2020 to 2022
-Security / Immigration,law enforcement / police,"split, still",Republican,-0.163,-0.1749,-0.106,1.26e-05,2.26e-05,0.0101,
-Rights / Values,liberty,"split, still",Republican,-0.1392,-0.1353,-0.1386,1.01e-07,4.42e-06,1.93e-06,
-Programs / Policy,mental health,"split, still",Democratic,0.1248,0.1504,0.1549,1.8e-05,6.22e-06,6.72e-06,
-Economy / Class,middle class,"split, still",Democratic,0.1554,0.0814,0.1283,1.48e-06,0.0199,0.0001,
-Security / Immigration,national security,"split, still",Republican,-0.1019,-0.0809,-0.1474,0.00224,0.0273,4.38e-05,
-Security / Immigration,open borders,"split, moving",Republican,-0.0428,-0.118,-0.1041,0.000509,1.07e-10,6.04e-09,Rep. 2020 to 2022
-Rights / Values,parental rights,"split, still",Republican,-0.0171,-0.0559,-0.0774,0.0478,6.78e-05,4.67e-07,
-Abortion,partial-birth / late-term abortion,"split, still",Republican,-0.0425,-0.0342,-0.0328,4.03e-05,0.00157,0.00164,
-Abortion,pro-abortion,"not consistently split, still",,-0.003,-0.0062,-0.0058,0.686,0.686,0.686,
-Abortion,pro-choice,"split, still",Democratic,0.0268,0.0758,0.054,0.0193,5.94e-07,4.52e-05,
-Rights / Values,pro-life / unborn,"split, still",Republican,-0.3711,-0.3446,-0.2551,6.46e-46,4.47e-33,6e-20,
-Security / Immigration,public safety,"not consistently split, moving",,0.0166,0.0019,0.0518,0.503,1,0.106,Rep. 2020 to 2022
-Programs / Policy,public schools,"split, still",Democratic,0.2405,0.2105,0.2045,1.1e-13,2.39e-09,2.69e-09,
-Opponents / Politics,radical left,"split, moving",Republican,-0.037,-0.1118,-0.1075,0.000676,4.94e-11,7.79e-11,Rep. 2020 to 2022
-Programs / Policy,renewable energy,"split, still",Democratic,0.1194,0.0952,0.0987,4.67e-07,2.96e-05,0.000175,
+Economy / Class,inflation,"not consistently split, moving",,0.0041,-0.2398,-0.2207,0.892,5.3e-11,1.14e-09,Dem. 2020 to 2022; Rep. 2020 to 2022
+Security / Immigration,law enforcement / police,"split, still",Republican,-0.1657,-0.1781,-0.1092,8.64e-06,1.56e-05,0.00829,
+Rights / Values,liberty,"split, still",Republican,-0.1392,-0.1353,-0.1356,1.03e-07,4.52e-06,3.03e-06,
+Programs / Policy,mental health,"split, still",Democratic,0.1248,0.1504,0.1549,1.81e-05,6.35e-06,6.87e-06,
+Economy / Class,middle class,"split, still",Democratic,0.1554,0.0814,0.1343,1.49e-06,0.0206,3.89e-05,
+Security / Immigration,national security,"split, still",Republican,-0.0991,-0.0809,-0.1474,0.00306,0.0284,4.41e-05,
+Security / Immigration,open borders,"split, moving",Republican,-0.0428,-0.118,-0.1041,0.000518,1.07e-10,6.1e-09,Rep. 2020 to 2022
+Rights / Values,parental rights,"split, still",Republican,-0.0171,-0.0559,-0.0774,0.0488,6.91e-05,4.67e-07,
+Abortion,partial-birth / late-term abortion,"split, still",Republican,-0.0425,-0.0342,-0.0328,4.06e-05,0.00163,0.0017,
+Abortion,pro-abortion,"not consistently split, still",,-0.003,-0.0062,-0.0058,0.693,0.693,0.693,
+Abortion,pro-choice,"split, still",Democratic,0.0241,0.0726,0.0476,0.0327,1.18e-06,0.000176,
+Rights / Values,pro-life / unborn,"split, still",Republican,-0.3569,-0.3353,-0.2551,8.36e-44,6.47e-32,6.22e-20,
+Security / Immigration,public safety,"not consistently split, moving",,0.0139,-0.0012,0.0455,0.605,1,0.161,Rep. 2020 to 2022
+Programs / Policy,public schools,"split, still",Democratic,0.2405,0.2105,0.2045,1.12e-13,2.42e-09,2.72e-09,
+Opponents / Politics,radical left,"split, moving",Republican,-0.037,-0.1118,-0.1075,0.000688,4.94e-11,7.79e-11,Rep. 2020 to 2022
+Programs / Policy,renewable energy,"split, still",Democratic,0.1194,0.0952,0.0987,4.67e-07,3e-05,0.000179,
 Rights / Values,reproductive freedom / rights,"split, moving",Democratic,0.1242,0.2808,0.4685,7.31e-13,3.75e-29,2.67e-53,Dem. 2020 to 2022; Dem. 2022 to 2024
-Abortion,right to life / sanctity of life,"split, still",Republican,-0.2041,-0.1708,-0.1306,2.96e-22,5.52e-16,3.92e-10,
-Programs / Policy,school choice,"split, still",Republican,-0.0823,-0.1366,-0.1192,1.49e-08,1.56e-12,4.71e-11,
-Economy / Class,small business,"not consistently split, still",,-0.0794,-0.0082,0.016,0.0506,0.921,0.749,
-Opponents / Politics,socialism / socialist,"split, still",Republican,-0.1929,-0.1956,-0.134,6e-20,1.38e-18,8.93e-12,
-Economy / Class,special interests,"split, still",Democratic,0.0885,0.0548,0.0546,0.000435,0.0342,0.03,
-Economy / Class,tariffs,"not consistently split, still",,0.0149,-0.0123,-0.011,0.385,0.404,0.494,
-Economy / Class,tax cuts,"not consistently split, still",,-0.0893,-0.0329,-0.0166,0.000794,0.225,0.554,
-Opponents / Politics,term limits,"split, still",Republican,-0.1026,-0.068,-0.0753,1.84e-08,0.00042,0.000794,
-Opponents / Politics,the swamp,"not consistently split, still",,-0.0399,-0.0216,-0.0327,0.000903,0.0853,0.00531,
-Economy / Class,unions,"split, still",Democratic,0.1444,0.1374,0.1803,4.56e-07,1.78e-05,1.55e-08,
-Programs / Policy,veterans,"not consistently split, still",,-0.0567,-0.0197,0.0137,0.171,0.693,0.801,
-Rights / Values,voting rights,"split, moving",Democratic,0.1077,0.2367,0.2407,8.83e-10,2.14e-21,2.83e-24,Dem. 2020 to 2022
-Opponents / Politics,woke,"not consistently split, moving",,-0.003,-0.0527,-0.0864,0.686,0.000352,6.52e-08,Rep. 2020 to 2022
-Economy / Class,working class,"not consistently split, still",,0.0713,0.0389,0.0922,0.000548,0.123,0.000326,
-Economy / Class,working families,"split, still",Democratic,0.2066,0.2164,0.2503,7.89e-12,1.66e-10,1.19e-13,
-Economy / Class,working people,"split, still",Democratic,0.0984,0.0827,0.0632,3.74e-06,0.00027,0.00622,
+Abortion,right to life / sanctity of life,"split, still",Republican,-0.1701,-0.1428,-0.1157,2.43e-18,3.79e-13,8.8e-09,
+Programs / Policy,school choice,"split, still",Republican,-0.0823,-0.1366,-0.1192,1.49e-08,1.59e-12,4.71e-11,
+Economy / Class,small business,"not consistently split, still",,-0.0681,-0.0051,0.016,0.1,0.997,0.759,
+Opponents / Politics,socialism / socialist,"split, still",Republican,-0.1929,-0.1956,-0.134,6.22e-20,1.47e-18,8.93e-12,
+Economy / Class,special interests,"split, still",Democratic,0.0885,0.0548,0.0546,0.000443,0.0352,0.0312,
+Economy / Class,tariffs,"not consistently split, still",,0.0149,-0.0123,-0.011,0.4,0.419,0.505,
+Economy / Class,tax cuts,"not consistently split, still",,-0.0893,-0.0329,-0.0166,0.000816,0.232,0.57,
+Opponents / Politics,term limits,"split, still",Republican,-0.1026,-0.068,-0.0753,1.86e-08,0.000428,0.000816,
+Opponents / Politics,the swamp,"not consistently split, still",,-0.0399,-0.0216,-0.0327,0.000923,0.0878,0.00561,
+Economy / Class,unions,"split, still",Democratic,0.1473,0.1405,0.1831,1.9e-07,1.02e-05,6.21e-09,
+Programs / Policy,veterans,"not consistently split, still",,-0.0538,-0.0229,0.0137,0.203,0.66,0.811,
+Rights / Values,voting rights,"split, moving",Democratic,0.1077,0.2367,0.2407,8.83e-10,2.24e-21,2.83e-24,Dem. 2020 to 2022
+Opponents / Politics,woke,"not consistently split, moving",,-0.003,-0.0527,-0.0834,0.693,0.000359,1.27e-07,Rep. 2020 to 2022
+Economy / Class,working class,"not consistently split, still",,0.0713,0.0389,0.0922,0.000558,0.128,0.000333,
+Economy / Class,working families,"split, still",Democratic,0.2066,0.2164,0.2503,7.89e-12,1.66e-10,1.21e-13,
+Economy / Class,working people,"split, still",Democratic,0.0984,0.0827,0.0632,3.83e-06,0.000275,0.0065,

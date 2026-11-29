@@ -1,5 +1,5 @@
 theme,term,year,office,party_group,candidates_using,candidates_analyzed,share
-Economy / Class,working people,2026,All,Democratic,114,438,0.2603
+Economy / Class,working people,2026,All,Democratic,113,438,0.258
 Economy / Class,working people,2026,All,Independent,18,80,0.225
 Economy / Class,working people,2026,All,Republican,17,407,0.0418
 Economy / Class,working people,2026,All,Third party,13,100,0.13
@@ -7,7 +7,7 @@ Economy / Class,working people,2026,House,Democratic,105,410,0.2561
 Economy / Class,working people,2026,House,Independent,14,63,0.2222
 Economy / Class,working people,2026,House,Republican,17,376,0.0452
 Economy / Class,working people,2026,House,Third party,9,81,0.1111
-Economy / Class,working people,2026,Senate,Democratic,9,28,0.3214
+Economy / Class,working people,2026,Senate,Democratic,8,28,0.2857
 Economy / Class,working people,2026,Senate,Independent,4,17,0.2353
 Economy / Class,working people,2026,Senate,Republican,0,31,0.0
 Economy / Class,working people,2026,Senate,Third party,4,19,0.2105
@@ -107,11 +107,11 @@ Economy / Class,affordable / affordability,2026,Senate,Democratic,20,28,0.7143
 Economy / Class,affordable / affordability,2026,Senate,Independent,8,17,0.4706
 Economy / Class,affordable / affordability,2026,Senate,Republican,13,31,0.4194
 Economy / Class,affordable / affordability,2026,Senate,Third party,6,19,0.3158
-Economy / Class,unions,2026,All,Democratic,163,438,0.3721
+Economy / Class,unions,2026,All,Democratic,159,438,0.363
 Economy / Class,unions,2026,All,Independent,16,80,0.2
 Economy / Class,unions,2026,All,Republican,32,407,0.0786
 Economy / Class,unions,2026,All,Third party,17,100,0.17
-Economy / Class,unions,2026,House,Democratic,153,410,0.3732
+Economy / Class,unions,2026,House,Democratic,149,410,0.3634
 Economy / Class,unions,2026,House,Independent,12,63,0.1905
 Economy / Class,unions,2026,House,Republican,31,376,0.0824
 Economy / Class,unions,2026,House,Third party,11,81,0.1358
@@ -119,11 +119,11 @@ Economy / Class,unions,2026,Senate,Democratic,10,28,0.3571
 Economy / Class,unions,2026,Senate,Independent,4,17,0.2353
 Economy / Class,unions,2026,Senate,Republican,1,31,0.0323
 Economy / Class,unions,2026,Senate,Third party,6,19,0.3158
-Economy / Class,billionaires,2026,All,Democratic,138,438,0.3151
+Economy / Class,billionaires,2026,All,Democratic,137,438,0.3128
 Economy / Class,billionaires,2026,All,Independent,28,80,0.35
 Economy / Class,billionaires,2026,All,Republican,6,407,0.0147
 Economy / Class,billionaires,2026,All,Third party,18,100,0.18
-Economy / Class,billionaires,2026,House,Democratic,125,410,0.3049
+Economy / Class,billionaires,2026,House,Democratic,124,410,0.3024
 Economy / Class,billionaires,2026,House,Independent,23,63,0.3651
 Economy / Class,billionaires,2026,House,Republican,6,376,0.016
 Economy / Class,billionaires,2026,House,Third party,16,81,0.1975
@@ -193,11 +193,11 @@ Opponents / Politics,radical left,2026,Senate,Republican,6,31,0.1935
 Opponents / Politics,radical left,2026,Senate,Third party,1,19,0.0526
 Opponents / Politics,socialism / socialist,2026,All,Democratic,10,438,0.0228
 Opponents / Politics,socialism / socialist,2026,All,Independent,6,80,0.075
-Opponents / Politics,socialism / socialist,2026,All,Republican,52,407,0.1278
+Opponents / Politics,socialism / socialist,2026,All,Republican,51,407,0.1253
 Opponents / Politics,socialism / socialist,2026,All,Third party,11,100,0.11
 Opponents / Politics,socialism / socialist,2026,House,Democratic,10,410,0.0244
 Opponents / Politics,socialism / socialist,2026,House,Independent,3,63,0.0476
-Opponents / Politics,socialism / socialist,2026,House,Republican,49,376,0.1303
+Opponents / Politics,socialism / socialist,2026,House,Republican,48,376,0.1277
 Opponents / Politics,socialism / socialist,2026,House,Third party,10,81,0.1235
 Opponents / Politics,socialism / socialist,2026,Senate,Democratic,0,28,0.0
 Opponents / Politics,socialism / socialist,2026,Senate,Independent,3,17,0.1765
@@ -217,11 +217,11 @@ Opponents / Politics,woke,2026,Senate,Republican,5,31,0.1613
 Opponents / Politics,woke,2026,Senate,Third party,0,19,0.0
 Opponents / Politics,MAGA,2026,All,Democratic,38,438,0.0868
 Opponents / Politics,MAGA,2026,All,Independent,5,80,0.0625
-Opponents / Politics,MAGA,2026,All,Republican,9,407,0.0221
+Opponents / Politics,MAGA,2026,All,Republican,8,407,0.0197
 Opponents / Politics,MAGA,2026,All,Third party,2,100,0.02
 Opponents / Politics,MAGA,2026,House,Democratic,34,410,0.0829
 Opponents / Politics,MAGA,2026,House,Independent,5,63,0.0794
-Opponents / Politics,MAGA,2026,House,Republican,9,376,0.0239
+Opponents / Politics,MAGA,2026,House,Republican,8,376,0.0213
 Opponents / Politics,MAGA,2026,House,Third party,2,81,0.0247
 Opponents / Politics,MAGA,2026,Senate,Democratic,4,28,0.1429
 Opponents / Politics,MAGA,2026,Senate,Independent,0,17,0.0
@@ -241,11 +241,11 @@ Opponents / Politics,extreme / extremist,2026,Senate,Republican,4,31,0.129
 Opponents / Politics,extreme / extremist,2026,Senate,Third party,3,19,0.1579
 Opponents / Politics,Trump,2026,All,Democratic,191,438,0.4361
 Opponents / Politics,Trump,2026,All,Independent,12,80,0.15
-Opponents / Politics,Trump,2026,All,Republican,170,407,0.4177
+Opponents / Politics,Trump,2026,All,Republican,169,407,0.4152
 Opponents / Politics,Trump,2026,All,Third party,19,100,0.19
 Opponents / Politics,Trump,2026,House,Democratic,176,410,0.4293
 Opponents / Politics,Trump,2026,House,Independent,9,63,0.1429
-Opponents / Politics,Trump,2026,House,Republican,148,376,0.3936
+Opponents / Politics,Trump,2026,House,Republican,147,376,0.391
 Opponents / Politics,Trump,2026,House,Third party,13,81,0.1605
 Opponents / Politics,Trump,2026,Senate,Democratic,15,28,0.5357
 Opponents / Politics,Trump,2026,Senate,Independent,3,17,0.1765
@@ -299,15 +299,15 @@ Opponents / Politics,elites,2026,Senate,Democratic,1,28,0.0357
 Opponents / Politics,elites,2026,Senate,Independent,5,17,0.2941
 Opponents / Politics,elites,2026,Senate,Republican,3,31,0.0968
 Opponents / Politics,elites,2026,Senate,Third party,2,19,0.1053
-Opponents / Politics,corruption,2026,All,Democratic,135,438,0.3082
+Opponents / Politics,corruption,2026,All,Democratic,133,438,0.3037
 Opponents / Politics,corruption,2026,All,Independent,34,80,0.425
 Opponents / Politics,corruption,2026,All,Republican,55,407,0.1351
 Opponents / Politics,corruption,2026,All,Third party,21,100,0.21
-Opponents / Politics,corruption,2026,House,Democratic,118,410,0.2878
+Opponents / Politics,corruption,2026,House,Democratic,117,410,0.2854
 Opponents / Politics,corruption,2026,House,Independent,25,63,0.3968
 Opponents / Politics,corruption,2026,House,Republican,49,376,0.1303
 Opponents / Politics,corruption,2026,House,Third party,14,81,0.1728
-Opponents / Politics,corruption,2026,Senate,Democratic,17,28,0.6071
+Opponents / Politics,corruption,2026,Senate,Democratic,16,28,0.5714
 Opponents / Politics,corruption,2026,Senate,Independent,9,17,0.5294
 Opponents / Politics,corruption,2026,Senate,Republican,6,31,0.1935
 Opponents / Politics,corruption,2026,Senate,Third party,7,19,0.3684
@@ -349,11 +349,11 @@ Opponents / Politics,term limits,2026,Senate,Republican,1,31,0.0323
 Opponents / Politics,term limits,2026,Senate,Third party,2,19,0.1053
 Rights / Values,freedom,2026,All,Democratic,190,438,0.4338
 Rights / Values,freedom,2026,All,Independent,37,80,0.4625
-Rights / Values,freedom,2026,All,Republican,201,407,0.4939
+Rights / Values,freedom,2026,All,Republican,200,407,0.4914
 Rights / Values,freedom,2026,All,Third party,52,100,0.52
 Rights / Values,freedom,2026,House,Democratic,178,410,0.4341
 Rights / Values,freedom,2026,House,Independent,29,63,0.4603
-Rights / Values,freedom,2026,House,Republican,186,376,0.4947
+Rights / Values,freedom,2026,House,Republican,185,376,0.492
 Rights / Values,freedom,2026,House,Third party,42,81,0.5185
 Rights / Values,freedom,2026,Senate,Democratic,12,28,0.4286
 Rights / Values,freedom,2026,Senate,Independent,8,17,0.4706
@@ -361,11 +361,11 @@ Rights / Values,freedom,2026,Senate,Republican,15,31,0.4839
 Rights / Values,freedom,2026,Senate,Third party,10,19,0.5263
 Rights / Values,liberty,2026,All,Democratic,28,438,0.0639
 Rights / Values,liberty,2026,All,Independent,27,80,0.3375
-Rights / Values,liberty,2026,All,Republican,86,407,0.2113
+Rights / Values,liberty,2026,All,Republican,85,407,0.2088
 Rights / Values,liberty,2026,All,Third party,45,100,0.45
 Rights / Values,liberty,2026,House,Democratic,27,410,0.0659
 Rights / Values,liberty,2026,House,Independent,19,63,0.3016
-Rights / Values,liberty,2026,House,Republican,78,376,0.2074
+Rights / Values,liberty,2026,House,Republican,77,376,0.2048
 Rights / Values,liberty,2026,House,Third party,39,81,0.4815
 Rights / Values,liberty,2026,Senate,Democratic,1,28,0.0357
 Rights / Values,liberty,2026,Senate,Independent,8,17,0.4706
@@ -397,11 +397,11 @@ Rights / Values,Constitution,2026,Senate,Republican,12,31,0.3871
 Rights / Values,Constitution,2026,Senate,Third party,12,19,0.6316
 Rights / Values,Second Amendment,2026,All,Democratic,30,438,0.0685
 Rights / Values,Second Amendment,2026,All,Independent,15,80,0.1875
-Rights / Values,Second Amendment,2026,All,Republican,142,407,0.3489
+Rights / Values,Second Amendment,2026,All,Republican,140,407,0.344
 Rights / Values,Second Amendment,2026,All,Third party,16,100,0.16
 Rights / Values,Second Amendment,2026,House,Democratic,29,410,0.0707
 Rights / Values,Second Amendment,2026,House,Independent,13,63,0.2063
-Rights / Values,Second Amendment,2026,House,Republican,130,376,0.3457
+Rights / Values,Second Amendment,2026,House,Republican,128,376,0.3404
 Rights / Values,Second Amendment,2026,House,Third party,11,81,0.1358
 Rights / Values,Second Amendment,2026,Senate,Democratic,1,28,0.0357
 Rights / Values,Second Amendment,2026,Senate,Independent,2,17,0.1176
@@ -431,11 +431,11 @@ Rights / Values,parental rights,2026,Senate,Democratic,0,28,0.0
 Rights / Values,parental rights,2026,Senate,Independent,2,17,0.1176
 Rights / Values,parental rights,2026,Senate,Republican,8,31,0.2581
 Rights / Values,parental rights,2026,Senate,Third party,0,19,0.0
-Rights / Values,abortion,2026,All,Democratic,106,438,0.242
+Rights / Values,abortion,2026,All,Democratic,105,438,0.2397
 Rights / Values,abortion,2026,All,Independent,14,80,0.175
 Rights / Values,abortion,2026,All,Republican,57,407,0.14
 Rights / Values,abortion,2026,All,Third party,15,100,0.15
-Rights / Values,abortion,2026,House,Democratic,99,410,0.2415
+Rights / Values,abortion,2026,House,Democratic,98,410,0.239
 Rights / Values,abortion,2026,House,Independent,12,63,0.1905
 Rights / Values,abortion,2026,House,Republican,52,376,0.1383
 Rights / Values,abortion,2026,House,Third party,12,81,0.1481
@@ -443,7 +443,7 @@ Rights / Values,abortion,2026,Senate,Democratic,7,28,0.25
 Rights / Values,abortion,2026,Senate,Independent,2,17,0.1176
 Rights / Values,abortion,2026,Senate,Republican,5,31,0.1613
 Rights / Values,abortion,2026,Senate,Third party,3,19,0.1579
-Rights / Values,reproductive freedom / rights,2026,All,Democratic,133,438,0.3037
+Rights / Values,reproductive freedom / rights,2026,All,Democratic,132,438,0.3014
 Rights / Values,reproductive freedom / rights,2026,All,Independent,4,80,0.05
 Rights / Values,reproductive freedom / rights,2026,All,Republican,2,407,0.0049
 Rights / Values,reproductive freedom / rights,2026,All,Third party,7,100,0.07
@@ -451,17 +451,17 @@ Rights / Values,reproductive freedom / rights,2026,House,Democratic,123,410,0.3
 Rights / Values,reproductive freedom / rights,2026,House,Independent,4,63,0.0635
 Rights / Values,reproductive freedom / rights,2026,House,Republican,2,376,0.0053
 Rights / Values,reproductive freedom / rights,2026,House,Third party,6,81,0.0741
-Rights / Values,reproductive freedom / rights,2026,Senate,Democratic,10,28,0.3571
+Rights / Values,reproductive freedom / rights,2026,Senate,Democratic,9,28,0.3214
 Rights / Values,reproductive freedom / rights,2026,Senate,Independent,0,17,0.0
 Rights / Values,reproductive freedom / rights,2026,Senate,Republican,0,31,0.0
 Rights / Values,reproductive freedom / rights,2026,Senate,Third party,1,19,0.0526
 Rights / Values,pro-life / unborn,2026,All,Democratic,3,438,0.0068
 Rights / Values,pro-life / unborn,2026,All,Independent,8,80,0.1
-Rights / Values,pro-life / unborn,2026,All,Republican,99,407,0.2432
+Rights / Values,pro-life / unborn,2026,All,Republican,97,407,0.2383
 Rights / Values,pro-life / unborn,2026,All,Third party,6,100,0.06
 Rights / Values,pro-life / unborn,2026,House,Democratic,3,410,0.0073
 Rights / Values,pro-life / unborn,2026,House,Independent,7,63,0.1111
-Rights / Values,pro-life / unborn,2026,House,Republican,93,376,0.2473
+Rights / Values,pro-life / unborn,2026,House,Republican,91,376,0.242
 Rights / Values,pro-life / unborn,2026,House,Third party,6,81,0.0741
 Rights / Values,pro-life / unborn,2026,Senate,Democratic,0,28,0.0
 Rights / Values,pro-life / unborn,2026,Senate,Independent,1,17,0.0588
@@ -469,11 +469,11 @@ Rights / Values,pro-life / unborn,2026,Senate,Republican,6,31,0.1935
 Rights / Values,pro-life / unborn,2026,Senate,Third party,0,19,0.0
 Rights / Values,election integrity,2026,All,Democratic,4,438,0.0091
 Rights / Values,election integrity,2026,All,Independent,3,80,0.0375
-Rights / Values,election integrity,2026,All,Republican,36,407,0.0885
+Rights / Values,election integrity,2026,All,Republican,35,407,0.086
 Rights / Values,election integrity,2026,All,Third party,3,100,0.03
 Rights / Values,election integrity,2026,House,Democratic,4,410,0.0098
 Rights / Values,election integrity,2026,House,Independent,3,63,0.0476
-Rights / Values,election integrity,2026,House,Republican,31,376,0.0824
+Rights / Values,election integrity,2026,House,Republican,30,376,0.0798
 Rights / Values,election integrity,2026,House,Third party,2,81,0.0247
 Rights / Values,election integrity,2026,Senate,Democratic,0,28,0.0
 Rights / Values,election integrity,2026,Senate,Independent,0,17,0.0
@@ -493,11 +493,11 @@ Security / Immigration,border,2026,Senate,Republican,19,31,0.6129
 Security / Immigration,border,2026,Senate,Third party,6,19,0.3158
 Security / Immigration,illegal immigration / aliens,2026,All,Democratic,9,438,0.0205
 Security / Immigration,illegal immigration / aliens,2026,All,Independent,5,80,0.0625
-Security / Immigration,illegal immigration / aliens,2026,All,Republican,109,407,0.2678
+Security / Immigration,illegal immigration / aliens,2026,All,Republican,108,407,0.2654
 Security / Immigration,illegal immigration / aliens,2026,All,Third party,5,100,0.05
 Security / Immigration,illegal immigration / aliens,2026,House,Democratic,9,410,0.022
 Security / Immigration,illegal immigration / aliens,2026,House,Independent,4,63,0.0635
-Security / Immigration,illegal immigration / aliens,2026,House,Republican,97,376,0.258
+Security / Immigration,illegal immigration / aliens,2026,House,Republican,96,376,0.2553
 Security / Immigration,illegal immigration / aliens,2026,House,Third party,5,81,0.0617
 Security / Immigration,illegal immigration / aliens,2026,Senate,Democratic,0,28,0.0
 Security / Immigration,illegal immigration / aliens,2026,Senate,Independent,1,17,0.0588
@@ -539,13 +539,13 @@ Security / Immigration,cartels,2026,Senate,Democratic,0,28,0.0
 Security / Immigration,cartels,2026,Senate,Independent,0,17,0.0
 Security / Immigration,cartels,2026,Senate,Republican,5,31,0.1613
 Security / Immigration,cartels,2026,Senate,Third party,3,19,0.1579
-Security / Immigration,law enforcement / police,2026,All,Democratic,135,438,0.3082
+Security / Immigration,law enforcement / police,2026,All,Democratic,133,438,0.3037
 Security / Immigration,law enforcement / police,2026,All,Independent,22,80,0.275
-Security / Immigration,law enforcement / police,2026,All,Republican,201,407,0.4939
+Security / Immigration,law enforcement / police,2026,All,Republican,198,407,0.4865
 Security / Immigration,law enforcement / police,2026,All,Third party,30,100,0.3
-Security / Immigration,law enforcement / police,2026,House,Democratic,125,410,0.3049
+Security / Immigration,law enforcement / police,2026,House,Democratic,123,410,0.3
 Security / Immigration,law enforcement / police,2026,House,Independent,16,63,0.254
-Security / Immigration,law enforcement / police,2026,House,Republican,182,376,0.484
+Security / Immigration,law enforcement / police,2026,House,Republican,179,376,0.4761
 Security / Immigration,law enforcement / police,2026,House,Third party,24,81,0.2963
 Security / Immigration,law enforcement / police,2026,Senate,Democratic,10,28,0.3571
 Security / Immigration,law enforcement / police,2026,Senate,Independent,6,17,0.3529
@@ -553,11 +553,11 @@ Security / Immigration,law enforcement / police,2026,Senate,Republican,19,31,0.6
 Security / Immigration,law enforcement / police,2026,Senate,Third party,6,19,0.3158
 Security / Immigration,China,2026,All,Democratic,38,438,0.0868
 Security / Immigration,China,2026,All,Independent,12,80,0.15
-Security / Immigration,China,2026,All,Republican,77,407,0.1892
+Security / Immigration,China,2026,All,Republican,76,407,0.1867
 Security / Immigration,China,2026,All,Third party,10,100,0.1
 Security / Immigration,China,2026,House,Democratic,32,410,0.078
 Security / Immigration,China,2026,House,Independent,12,63,0.1905
-Security / Immigration,China,2026,House,Republican,70,376,0.1862
+Security / Immigration,China,2026,House,Republican,69,376,0.1835
 Security / Immigration,China,2026,House,Third party,7,81,0.0864
 Security / Immigration,China,2026,Senate,Democratic,6,28,0.2143
 Security / Immigration,China,2026,Senate,Independent,0,17,0.0
@@ -589,11 +589,11 @@ Programs / Policy,Medicare,2026,Senate,Republican,7,31,0.2258
 Programs / Policy,Medicare,2026,Senate,Third party,5,19,0.2632
 Programs / Policy,veterans,2026,All,Democratic,241,438,0.5502
 Programs / Policy,veterans,2026,All,Independent,27,80,0.3375
-Programs / Policy,veterans,2026,All,Republican,197,407,0.484
+Programs / Policy,veterans,2026,All,Republican,196,407,0.4816
 Programs / Policy,veterans,2026,All,Third party,34,100,0.34
 Programs / Policy,veterans,2026,House,Democratic,228,410,0.5561
 Programs / Policy,veterans,2026,House,Independent,22,63,0.3492
-Programs / Policy,veterans,2026,House,Republican,182,376,0.484
+Programs / Policy,veterans,2026,House,Republican,181,376,0.4814
 Programs / Policy,veterans,2026,House,Third party,24,81,0.2963
 Programs / Policy,veterans,2026,Senate,Democratic,13,28,0.4643
 Programs / Policy,veterans,2026,Senate,Independent,5,17,0.2941
@@ -623,11 +623,11 @@ Programs / Policy,climate,2026,Senate,Democratic,10,28,0.3571
 Programs / Policy,climate,2026,Senate,Independent,3,17,0.1765
 Programs / Policy,climate,2026,Senate,Republican,0,31,0.0
 Programs / Policy,climate,2026,Senate,Third party,4,19,0.2105
-Programs / Policy,clean energy,2026,All,Democratic,96,438,0.2192
+Programs / Policy,clean energy,2026,All,Democratic,95,438,0.2169
 Programs / Policy,clean energy,2026,All,Independent,6,80,0.075
 Programs / Policy,clean energy,2026,All,Republican,7,407,0.0172
 Programs / Policy,clean energy,2026,All,Third party,6,100,0.06
-Programs / Policy,clean energy,2026,House,Democratic,91,410,0.222
+Programs / Policy,clean energy,2026,House,Democratic,90,410,0.2195
 Programs / Policy,clean energy,2026,House,Independent,6,63,0.0952
 Programs / Policy,clean energy,2026,House,Republican,7,376,0.0186
 Programs / Policy,clean energy,2026,House,Third party,4,81,0.0494
@@ -659,11 +659,11 @@ Programs / Policy,housing,2026,Senate,Democratic,21,28,0.75
 Programs / Policy,housing,2026,Senate,Independent,7,17,0.4118
 Programs / Policy,housing,2026,Senate,Republican,8,31,0.2581
 Programs / Policy,housing,2026,Senate,Third party,8,19,0.4211
-Programs / Policy,child care,2026,All,Democratic,139,438,0.3174
+Programs / Policy,child care,2026,All,Democratic,138,438,0.3151
 Programs / Policy,child care,2026,All,Independent,12,80,0.15
 Programs / Policy,child care,2026,All,Republican,20,407,0.0491
 Programs / Policy,child care,2026,All,Third party,13,100,0.13
-Programs / Policy,child care,2026,House,Democratic,129,410,0.3146
+Programs / Policy,child care,2026,House,Democratic,128,410,0.3122
 Programs / Policy,child care,2026,House,Independent,12,63,0.1905
 Programs / Policy,child care,2026,House,Republican,17,376,0.0452
 Programs / Policy,child care,2026,House,Third party,10,81,0.1235
@@ -683,11 +683,11 @@ Programs / Policy,artificial intelligence,2026,Senate,Democratic,10,28,0.3571
 Programs / Policy,artificial intelligence,2026,Senate,Independent,6,17,0.3529
 Programs / Policy,artificial intelligence,2026,Senate,Republican,2,31,0.0645
 Programs / Policy,artificial intelligence,2026,Senate,Third party,2,19,0.1053
-Abortion,pro-choice,2026,All,Democratic,13,438,0.0297
+Abortion,pro-choice,2026,All,Democratic,11,438,0.0251
 Abortion,pro-choice,2026,All,Independent,4,80,0.05
 Abortion,pro-choice,2026,All,Republican,0,407,0.0
 Abortion,pro-choice,2026,All,Third party,4,100,0.04
-Abortion,pro-choice,2026,House,Democratic,13,410,0.0317
+Abortion,pro-choice,2026,House,Democratic,11,410,0.0268
 Abortion,pro-choice,2026,House,Independent,4,63,0.0635
 Abortion,pro-choice,2026,House,Republican,0,376,0.0
 Abortion,pro-choice,2026,House,Third party,4,81,0.0494
@@ -719,11 +719,11 @@ Abortion,bodily autonomy,2026,Senate,Democratic,0,28,0.0
 Abortion,bodily autonomy,2026,Senate,Independent,0,17,0.0
 Abortion,bodily autonomy,2026,Senate,Republican,0,31,0.0
 Abortion,bodily autonomy,2026,Senate,Third party,0,19,0.0
-Abortion,Roe v. Wade / Dobbs,2026,All,Democratic,71,438,0.1621
+Abortion,Roe v. Wade / Dobbs,2026,All,Democratic,70,438,0.1598
 Abortion,Roe v. Wade / Dobbs,2026,All,Independent,5,80,0.0625
 Abortion,Roe v. Wade / Dobbs,2026,All,Republican,6,407,0.0147
 Abortion,Roe v. Wade / Dobbs,2026,All,Third party,6,100,0.06
-Abortion,Roe v. Wade / Dobbs,2026,House,Democratic,65,410,0.1585
+Abortion,Roe v. Wade / Dobbs,2026,House,Democratic,64,410,0.1561
 Abortion,Roe v. Wade / Dobbs,2026,House,Independent,5,63,0.0794
 Abortion,Roe v. Wade / Dobbs,2026,House,Republican,5,376,0.0133
 Abortion,Roe v. Wade / Dobbs,2026,House,Third party,4,81,0.0494
@@ -769,11 +769,11 @@ Abortion,partial-birth / late-term abortion,2026,Senate,Republican,1,31,0.0323
 Abortion,partial-birth / late-term abortion,2026,Senate,Third party,0,19,0.0
 Abortion,right to life / sanctity of life,2026,All,Democratic,2,438,0.0046
 Abortion,right to life / sanctity of life,2026,All,Independent,2,80,0.025
-Abortion,right to life / sanctity of life,2026,All,Republican,56,407,0.1376
+Abortion,right to life / sanctity of life,2026,All,Republican,51,407,0.1253
 Abortion,right to life / sanctity of life,2026,All,Third party,5,100,0.05
 Abortion,right to life / sanctity of life,2026,House,Democratic,2,410,0.0049
 Abortion,right to life / sanctity of life,2026,House,Independent,2,63,0.0317
-Abortion,right to life / sanctity of life,2026,House,Republican,54,376,0.1436
+Abortion,right to life / sanctity of life,2026,House,Republican,49,376,0.1303
 Abortion,right to life / sanctity of life,2026,House,Third party,5,81,0.0617
 Abortion,right to life / sanctity of life,2026,Senate,Democratic,0,28,0.0
 Abortion,right to life / sanctity of life,2026,Senate,Independent,0,17,0.0
@@ -817,11 +817,11 @@ Programs / Policy,Rural communities,2026,Senate,Republican,11,31,0.3548
 Programs / Policy,Rural communities,2026,Senate,Third party,5,19,0.2632
 Opponents / Politics,Republican Party,2026,All,Democratic,197,438,0.4498
 Opponents / Politics,Republican Party,2026,All,Independent,34,80,0.425
-Opponents / Politics,Republican Party,2026,All,Republican,206,407,0.5061
+Opponents / Politics,Republican Party,2026,All,Republican,201,407,0.4939
 Opponents / Politics,Republican Party,2026,All,Third party,38,100,0.38
 Opponents / Politics,Republican Party,2026,House,Democratic,185,410,0.4512
 Opponents / Politics,Republican Party,2026,House,Independent,26,63,0.4127
-Opponents / Politics,Republican Party,2026,House,Republican,187,376,0.4973
+Opponents / Politics,Republican Party,2026,House,Republican,182,376,0.484
 Opponents / Politics,Republican Party,2026,House,Third party,29,81,0.358
 Opponents / Politics,Republican Party,2026,Senate,Democratic,12,28,0.4286
 Opponents / Politics,Republican Party,2026,Senate,Independent,8,17,0.4706
@@ -829,11 +829,11 @@ Opponents / Politics,Republican Party,2026,Senate,Republican,19,31,0.6129
 Opponents / Politics,Republican Party,2026,Senate,Third party,9,19,0.4737
 Opponents / Politics,Democratic Party,2026,All,Democratic,291,438,0.6644
 Opponents / Politics,Democratic Party,2026,All,Independent,34,80,0.425
-Opponents / Politics,Democratic Party,2026,All,Republican,140,407,0.344
+Opponents / Politics,Democratic Party,2026,All,Republican,139,407,0.3415
 Opponents / Politics,Democratic Party,2026,All,Third party,48,100,0.48
 Opponents / Politics,Democratic Party,2026,House,Democratic,272,410,0.6634
 Opponents / Politics,Democratic Party,2026,House,Independent,25,63,0.3968
-Opponents / Politics,Democratic Party,2026,House,Republican,126,376,0.3351
+Opponents / Politics,Democratic Party,2026,House,Republican,125,376,0.3324
 Opponents / Politics,Democratic Party,2026,House,Third party,39,81,0.4815
 Opponents / Politics,Democratic Party,2026,Senate,Democratic,19,28,0.6786
 Opponents / Politics,Democratic Party,2026,Senate,Independent,9,17,0.5294
@@ -887,23 +887,23 @@ Economy / Class,future generations,2026,Senate,Democratic,2,28,0.0714
 Economy / Class,future generations,2026,Senate,Independent,2,17,0.1176
 Economy / Class,future generations,2026,Senate,Republican,3,31,0.0968
 Economy / Class,future generations,2026,Senate,Third party,4,19,0.2105
-Opponents / Politics,elected officials,2026,All,Democratic,81,438,0.1849
+Opponents / Politics,elected officials,2026,All,Democratic,78,438,0.1781
 Opponents / Politics,elected officials,2026,All,Independent,18,80,0.225
-Opponents / Politics,elected officials,2026,All,Republican,34,407,0.0835
+Opponents / Politics,elected officials,2026,All,Republican,32,407,0.0786
 Opponents / Politics,elected officials,2026,All,Third party,9,100,0.09
-Opponents / Politics,elected officials,2026,House,Democratic,77,410,0.1878
+Opponents / Politics,elected officials,2026,House,Democratic,74,410,0.1805
 Opponents / Politics,elected officials,2026,House,Independent,17,63,0.2698
-Opponents / Politics,elected officials,2026,House,Republican,33,376,0.0878
+Opponents / Politics,elected officials,2026,House,Republican,31,376,0.0824
 Opponents / Politics,elected officials,2026,House,Third party,7,81,0.0864
 Opponents / Politics,elected officials,2026,Senate,Democratic,4,28,0.1429
 Opponents / Politics,elected officials,2026,Senate,Independent,1,17,0.0588
 Opponents / Politics,elected officials,2026,Senate,Republican,1,31,0.0323
 Opponents / Politics,elected officials,2026,Senate,Third party,2,19,0.1053
-Rights / Values,civil rights,2026,All,Democratic,87,438,0.1986
+Rights / Values,civil rights,2026,All,Democratic,86,438,0.1963
 Rights / Values,civil rights,2026,All,Independent,11,80,0.1375
 Rights / Values,civil rights,2026,All,Republican,7,407,0.0172
 Rights / Values,civil rights,2026,All,Third party,9,100,0.09
-Rights / Values,civil rights,2026,House,Democratic,80,410,0.1951
+Rights / Values,civil rights,2026,House,Democratic,79,410,0.1927
 Rights / Values,civil rights,2026,House,Independent,10,63,0.1587
 Rights / Values,civil rights,2026,House,Republican,6,376,0.016
 Rights / Values,civil rights,2026,House,Third party,7,81,0.0864
@@ -1055,7 +1055,7 @@ Programs / Policy,health insurance,2026,Senate,Democratic,4,28,0.1429
 Programs / Policy,health insurance,2026,Senate,Independent,1,17,0.0588
 Programs / Policy,health insurance,2026,Senate,Republican,2,31,0.0645
 Programs / Policy,health insurance,2026,Senate,Third party,2,19,0.1053
-Programs / Policy,public schools,2026,All,Democratic,186,438,0.4247
+Programs / Policy,public schools,2026,All,Democratic,185,438,0.4224
 Programs / Policy,public schools,2026,All,Independent,17,80,0.2125
 Programs / Policy,public schools,2026,All,Republican,40,407,0.0983
 Programs / Policy,public schools,2026,All,Third party,15,100,0.15
@@ -1063,7 +1063,7 @@ Programs / Policy,public schools,2026,House,Democratic,173,410,0.422
 Programs / Policy,public schools,2026,House,Independent,13,63,0.2063
 Programs / Policy,public schools,2026,House,Republican,38,376,0.1011
 Programs / Policy,public schools,2026,House,Third party,10,81,0.1235
-Programs / Policy,public schools,2026,Senate,Democratic,13,28,0.4643
+Programs / Policy,public schools,2026,Senate,Democratic,12,28,0.4286
 Programs / Policy,public schools,2026,Senate,Independent,4,17,0.2353
 Programs / Policy,public schools,2026,Senate,Republican,2,31,0.0645
 Programs / Policy,public schools,2026,Senate,Third party,5,19,0.2632
@@ -1115,47 +1115,47 @@ Programs / Policy,data centers,2026,Senate,Democratic,7,28,0.25
 Programs / Policy,data centers,2026,Senate,Independent,5,17,0.2941
 Programs / Policy,data centers,2026,Senate,Republican,1,31,0.0323
 Programs / Policy,data centers,2026,Senate,Third party,3,19,0.1579
-Endorsements,Planned Parenthood,2026,All,Democratic,35,438,0.0799
+Endorsements,Planned Parenthood,2026,All,Democratic,29,438,0.0662
 Endorsements,Planned Parenthood,2026,All,Independent,3,80,0.0375
 Endorsements,Planned Parenthood,2026,All,Republican,10,407,0.0246
 Endorsements,Planned Parenthood,2026,All,Third party,1,100,0.01
-Endorsements,Planned Parenthood,2026,House,Democratic,31,410,0.0756
+Endorsements,Planned Parenthood,2026,House,Democratic,26,410,0.0634
 Endorsements,Planned Parenthood,2026,House,Independent,3,63,0.0476
 Endorsements,Planned Parenthood,2026,House,Republican,10,376,0.0266
 Endorsements,Planned Parenthood,2026,House,Third party,1,81,0.0123
-Endorsements,Planned Parenthood,2026,Senate,Democratic,4,28,0.1429
+Endorsements,Planned Parenthood,2026,Senate,Democratic,3,28,0.1071
 Endorsements,Planned Parenthood,2026,Senate,Independent,0,17,0.0
 Endorsements,Planned Parenthood,2026,Senate,Republican,0,31,0.0
 Endorsements,Planned Parenthood,2026,Senate,Third party,0,19,0.0
-Endorsements,NRA,2026,All,Democratic,14,438,0.032
+Endorsements,NRA,2026,All,Democratic,13,438,0.0297
 Endorsements,NRA,2026,All,Independent,1,80,0.0125
-Endorsements,NRA,2026,All,Republican,36,407,0.0885
+Endorsements,NRA,2026,All,Republican,21,407,0.0516
 Endorsements,NRA,2026,All,Third party,2,100,0.02
-Endorsements,NRA,2026,House,Democratic,13,410,0.0317
+Endorsements,NRA,2026,House,Democratic,12,410,0.0293
 Endorsements,NRA,2026,House,Independent,1,63,0.0159
-Endorsements,NRA,2026,House,Republican,32,376,0.0851
+Endorsements,NRA,2026,House,Republican,19,376,0.0505
 Endorsements,NRA,2026,House,Third party,2,81,0.0247
 Endorsements,NRA,2026,Senate,Democratic,1,28,0.0357
 Endorsements,NRA,2026,Senate,Independent,0,17,0.0
-Endorsements,NRA,2026,Senate,Republican,4,31,0.129
+Endorsements,NRA,2026,Senate,Republican,2,31,0.0645
 Endorsements,NRA,2026,Senate,Third party,0,19,0.0
-Endorsements,AFL-CIO,2026,All,Democratic,11,438,0.0251
+Endorsements,AFL-CIO,2026,All,Democratic,9,438,0.0205
 Endorsements,AFL-CIO,2026,All,Independent,0,80,0.0
-Endorsements,AFL-CIO,2026,All,Republican,2,407,0.0049
+Endorsements,AFL-CIO,2026,All,Republican,0,407,0.0
 Endorsements,AFL-CIO,2026,All,Third party,0,100,0.0
-Endorsements,AFL-CIO,2026,House,Democratic,10,410,0.0244
+Endorsements,AFL-CIO,2026,House,Democratic,8,410,0.0195
 Endorsements,AFL-CIO,2026,House,Independent,0,63,0.0
-Endorsements,AFL-CIO,2026,House,Republican,2,376,0.0053
+Endorsements,AFL-CIO,2026,House,Republican,0,376,0.0
 Endorsements,AFL-CIO,2026,House,Third party,0,81,0.0
 Endorsements,AFL-CIO,2026,Senate,Democratic,1,28,0.0357
 Endorsements,AFL-CIO,2026,Senate,Independent,0,17,0.0
 Endorsements,AFL-CIO,2026,Senate,Republican,0,31,0.0
 Endorsements,AFL-CIO,2026,Senate,Third party,0,19,0.0
-Endorsements,Chamber of Commerce,2026,All,Democratic,12,438,0.0274
+Endorsements,Chamber of Commerce,2026,All,Democratic,10,438,0.0228
 Endorsements,Chamber of Commerce,2026,All,Independent,2,80,0.025
 Endorsements,Chamber of Commerce,2026,All,Republican,16,407,0.0393
 Endorsements,Chamber of Commerce,2026,All,Third party,0,100,0.0
-Endorsements,Chamber of Commerce,2026,House,Democratic,12,410,0.0293
+Endorsements,Chamber of Commerce,2026,House,Democratic,10,410,0.0244
 Endorsements,Chamber of Commerce,2026,House,Independent,1,63,0.0159
 Endorsements,Chamber of Commerce,2026,House,Republican,12,376,0.0319
 Endorsements,Chamber of Commerce,2026,House,Third party,0,81,0.0
@@ -1163,11 +1163,11 @@ Endorsements,Chamber of Commerce,2026,Senate,Democratic,0,28,0.0
 Endorsements,Chamber of Commerce,2026,Senate,Independent,1,17,0.0588
 Endorsements,Chamber of Commerce,2026,Senate,Republican,4,31,0.129
 Endorsements,Chamber of Commerce,2026,Senate,Third party,0,19,0.0
-Endorsements,Sierra Club,2026,All,Democratic,10,438,0.0228
+Endorsements,Sierra Club,2026,All,Democratic,8,438,0.0183
 Endorsements,Sierra Club,2026,All,Independent,1,80,0.0125
 Endorsements,Sierra Club,2026,All,Republican,0,407,0.0
 Endorsements,Sierra Club,2026,All,Third party,1,100,0.01
-Endorsements,Sierra Club,2026,House,Democratic,10,410,0.0244
+Endorsements,Sierra Club,2026,House,Democratic,8,410,0.0195
 Endorsements,Sierra Club,2026,House,Independent,1,63,0.0159
 Endorsements,Sierra Club,2026,House,Republican,0,376,0.0
 Endorsements,Sierra Club,2026,House,Third party,1,81,0.0123
@@ -1175,11 +1175,11 @@ Endorsements,Sierra Club,2026,Senate,Democratic,0,28,0.0
 Endorsements,Sierra Club,2026,Senate,Independent,0,17,0.0
 Endorsements,Sierra Club,2026,Senate,Republican,0,31,0.0
 Endorsements,Sierra Club,2026,Senate,Third party,0,19,0.0
-Endorsements,League of Conservation Voters,2026,All,Democratic,6,438,0.0137
+Endorsements,League of Conservation Voters,2026,All,Democratic,3,438,0.0068
 Endorsements,League of Conservation Voters,2026,All,Independent,0,80,0.0
 Endorsements,League of Conservation Voters,2026,All,Republican,0,407,0.0
 Endorsements,League of Conservation Voters,2026,All,Third party,0,100,0.0
-Endorsements,League of Conservation Voters,2026,House,Democratic,6,410,0.0146
+Endorsements,League of Conservation Voters,2026,House,Democratic,3,410,0.0073
 Endorsements,League of Conservation Voters,2026,House,Independent,0,63,0.0
 Endorsements,League of Conservation Voters,2026,House,Republican,0,376,0.0
 Endorsements,League of Conservation Voters,2026,House,Third party,0,81,0.0
@@ -1187,11 +1187,11 @@ Endorsements,League of Conservation Voters,2026,Senate,Democratic,0,28,0.0
 Endorsements,League of Conservation Voters,2026,Senate,Independent,0,17,0.0
 Endorsements,League of Conservation Voters,2026,Senate,Republican,0,31,0.0
 Endorsements,League of Conservation Voters,2026,Senate,Third party,0,19,0.0
-Endorsements,NARAL,2026,All,Democratic,7,438,0.016
+Endorsements,NARAL,2026,All,Democratic,6,438,0.0137
 Endorsements,NARAL,2026,All,Independent,0,80,0.0
 Endorsements,NARAL,2026,All,Republican,0,407,0.0
 Endorsements,NARAL,2026,All,Third party,0,100,0.0
-Endorsements,NARAL,2026,House,Democratic,6,410,0.0146
+Endorsements,NARAL,2026,House,Democratic,5,410,0.0122
 Endorsements,NARAL,2026,House,Independent,0,63,0.0
 Endorsements,NARAL,2026,House,Republican,0,376,0.0
 Endorsements,NARAL,2026,House,Third party,0,81,0.0
@@ -1211,7 +1211,7 @@ Endorsements,Moms Demand Action,2026,Senate,Democratic,0,28,0.0
 Endorsements,Moms Demand Action,2026,Senate,Independent,0,17,0.0
 Endorsements,Moms Demand Action,2026,Senate,Republican,0,31,0.0
 Endorsements,Moms Demand Action,2026,Senate,Third party,0,19,0.0
-Endorsements,Teamsters,2026,All,Democratic,2,438,0.0046
+Endorsements,Teamsters,2026,All,Democratic,1,438,0.0023
 Endorsements,Teamsters,2026,All,Independent,1,80,0.0125
 Endorsements,Teamsters,2026,All,Republican,0,407,0.0
 Endorsements,Teamsters,2026,All,Third party,0,100,0.0
@@ -1219,15 +1219,15 @@ Endorsements,Teamsters,2026,House,Democratic,1,410,0.0024
 Endorsements,Teamsters,2026,House,Independent,1,63,0.0159
 Endorsements,Teamsters,2026,House,Republican,0,376,0.0
 Endorsements,Teamsters,2026,House,Third party,0,81,0.0
-Endorsements,Teamsters,2026,Senate,Democratic,1,28,0.0357
+Endorsements,Teamsters,2026,Senate,Democratic,0,28,0.0
 Endorsements,Teamsters,2026,Senate,Independent,0,17,0.0
 Endorsements,Teamsters,2026,Senate,Republican,0,31,0.0
 Endorsements,Teamsters,2026,Senate,Third party,0,19,0.0
-Endorsements,Teachers unions (NEA/AFT),2026,All,Democratic,6,438,0.0137
+Endorsements,Teachers unions (NEA/AFT),2026,All,Democratic,5,438,0.0114
 Endorsements,Teachers unions (NEA/AFT),2026,All,Independent,0,80,0.0
 Endorsements,Teachers unions (NEA/AFT),2026,All,Republican,0,407,0.0
 Endorsements,Teachers unions (NEA/AFT),2026,All,Third party,0,100,0.0
-Endorsements,Teachers unions (NEA/AFT),2026,House,Democratic,4,410,0.0098
+Endorsements,Teachers unions (NEA/AFT),2026,House,Democratic,3,410,0.0073
 Endorsements,Teachers unions (NEA/AFT),2026,House,Independent,0,63,0.0
 Endorsements,Teachers unions (NEA/AFT),2026,House,Republican,0,376,0.0
 Endorsements,Teachers unions (NEA/AFT),2026,House,Third party,0,81,0.0
@@ -1235,7 +1235,7 @@ Endorsements,Teachers unions (NEA/AFT),2026,Senate,Democratic,2,28,0.0714
 Endorsements,Teachers unions (NEA/AFT),2026,Senate,Independent,0,17,0.0
 Endorsements,Teachers unions (NEA/AFT),2026,Senate,Republican,0,31,0.0
 Endorsements,Teachers unions (NEA/AFT),2026,Senate,Third party,0,19,0.0
-Endorsements,SEIU,2026,All,Democratic,6,438,0.0137
+Endorsements,SEIU,2026,All,Democratic,5,438,0.0114
 Endorsements,SEIU,2026,All,Independent,0,80,0.0
 Endorsements,SEIU,2026,All,Republican,1,407,0.0025
 Endorsements,SEIU,2026,All,Third party,0,100,0.0
@@ -1243,7 +1243,7 @@ Endorsements,SEIU,2026,House,Democratic,4,410,0.0098
 Endorsements,SEIU,2026,House,Independent,0,63,0.0
 Endorsements,SEIU,2026,House,Republican,1,376,0.0027
 Endorsements,SEIU,2026,House,Third party,0,81,0.0
-Endorsements,SEIU,2026,Senate,Democratic,2,28,0.0714
+Endorsements,SEIU,2026,Senate,Democratic,1,28,0.0357
 Endorsements,SEIU,2026,Senate,Independent,0,17,0.0
 Endorsements,SEIU,2026,Senate,Republican,0,31,0.0
 Endorsements,SEIU,2026,Senate,Third party,0,19,0.0
@@ -1259,11 +1259,11 @@ Endorsements,Giffords,2026,Senate,Democratic,0,28,0.0
 Endorsements,Giffords,2026,Senate,Independent,0,17,0.0
 Endorsements,Giffords,2026,Senate,Republican,0,31,0.0
 Endorsements,Giffords,2026,Senate,Third party,0,19,0.0
-Endorsements,AFSCME,2026,All,Democratic,3,438,0.0068
+Endorsements,AFSCME,2026,All,Democratic,2,438,0.0046
 Endorsements,AFSCME,2026,All,Independent,0,80,0.0
 Endorsements,AFSCME,2026,All,Republican,0,407,0.0
 Endorsements,AFSCME,2026,All,Third party,1,100,0.01
-Endorsements,AFSCME,2026,House,Democratic,3,410,0.0073
+Endorsements,AFSCME,2026,House,Democratic,2,410,0.0049
 Endorsements,AFSCME,2026,House,Independent,0,63,0.0
 Endorsements,AFSCME,2026,House,Republican,0,376,0.0
 Endorsements,AFSCME,2026,House,Third party,0,81,0.0
@@ -1271,11 +1271,11 @@ Endorsements,AFSCME,2026,Senate,Democratic,0,28,0.0
 Endorsements,AFSCME,2026,Senate,Independent,0,17,0.0
 Endorsements,AFSCME,2026,Senate,Republican,0,31,0.0
 Endorsements,AFSCME,2026,Senate,Third party,1,19,0.0526
-Endorsements,UAW,2026,All,Democratic,10,438,0.0228
+Endorsements,UAW,2026,All,Democratic,8,438,0.0183
 Endorsements,UAW,2026,All,Independent,0,80,0.0
 Endorsements,UAW,2026,All,Republican,0,407,0.0
 Endorsements,UAW,2026,All,Third party,0,100,0.0
-Endorsements,UAW,2026,House,Democratic,10,410,0.0244
+Endorsements,UAW,2026,House,Democratic,8,410,0.0195
 Endorsements,UAW,2026,House,Independent,0,63,0.0
 Endorsements,UAW,2026,House,Republican,0,376,0.0
 Endorsements,UAW,2026,House,Third party,0,81,0.0
@@ -1283,25 +1283,25 @@ Endorsements,UAW,2026,Senate,Democratic,0,28,0.0
 Endorsements,UAW,2026,Senate,Independent,0,17,0.0
 Endorsements,UAW,2026,Senate,Republican,0,31,0.0
 Endorsements,UAW,2026,Senate,Third party,0,19,0.0
-Endorsements,Human Rights Campaign,2026,All,Democratic,5,438,0.0114
+Endorsements,Human Rights Campaign,2026,All,Democratic,3,438,0.0068
 Endorsements,Human Rights Campaign,2026,All,Independent,0,80,0.0
 Endorsements,Human Rights Campaign,2026,All,Republican,0,407,0.0
 Endorsements,Human Rights Campaign,2026,All,Third party,0,100,0.0
-Endorsements,Human Rights Campaign,2026,House,Democratic,4,410,0.0098
+Endorsements,Human Rights Campaign,2026,House,Democratic,3,410,0.0073
 Endorsements,Human Rights Campaign,2026,House,Independent,0,63,0.0
 Endorsements,Human Rights Campaign,2026,House,Republican,0,376,0.0
 Endorsements,Human Rights Campaign,2026,House,Third party,0,81,0.0
-Endorsements,Human Rights Campaign,2026,Senate,Democratic,1,28,0.0357
+Endorsements,Human Rights Campaign,2026,Senate,Democratic,0,28,0.0
 Endorsements,Human Rights Campaign,2026,Senate,Independent,0,17,0.0
 Endorsements,Human Rights Campaign,2026,Senate,Republican,0,31,0.0
 Endorsements,Human Rights Campaign,2026,Senate,Third party,0,19,0.0
 Endorsements,National Right to Life,2026,All,Democratic,0,438,0.0
 Endorsements,National Right to Life,2026,All,Independent,0,80,0.0
-Endorsements,National Right to Life,2026,All,Republican,10,407,0.0246
+Endorsements,National Right to Life,2026,All,Republican,3,407,0.0074
 Endorsements,National Right to Life,2026,All,Third party,0,100,0.0
 Endorsements,National Right to Life,2026,House,Democratic,0,410,0.0
 Endorsements,National Right to Life,2026,House,Independent,0,63,0.0
-Endorsements,National Right to Life,2026,House,Republican,10,376,0.0266
+Endorsements,National Right to Life,2026,House,Republican,3,376,0.008
 Endorsements,National Right to Life,2026,House,Third party,0,81,0.0
 Endorsements,National Right to Life,2026,Senate,Democratic,0,28,0.0
 Endorsements,National Right to Life,2026,Senate,Independent,0,17,0.0
@@ -1309,11 +1309,11 @@ Endorsements,National Right to Life,2026,Senate,Republican,0,31,0.0
 Endorsements,National Right to Life,2026,Senate,Third party,0,19,0.0
 Endorsements,Susan B. Anthony List,2026,All,Democratic,1,438,0.0023
 Endorsements,Susan B. Anthony List,2026,All,Independent,0,80,0.0
-Endorsements,Susan B. Anthony List,2026,All,Republican,2,407,0.0049
+Endorsements,Susan B. Anthony List,2026,All,Republican,0,407,0.0
 Endorsements,Susan B. Anthony List,2026,All,Third party,0,100,0.0
 Endorsements,Susan B. Anthony List,2026,House,Democratic,1,410,0.0024
 Endorsements,Susan B. Anthony List,2026,House,Independent,0,63,0.0
-Endorsements,Susan B. Anthony List,2026,House,Republican,2,376,0.0053
+Endorsements,Susan B. Anthony List,2026,House,Republican,0,376,0.0
 Endorsements,Susan B. Anthony List,2026,House,Third party,0,81,0.0
 Endorsements,Susan B. Anthony List,2026,Senate,Democratic,0,28,0.0
 Endorsements,Susan B. Anthony List,2026,Senate,Independent,0,17,0.0
