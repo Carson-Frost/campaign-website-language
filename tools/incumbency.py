@@ -29,6 +29,7 @@ import numpy as np
 
 import analyze
 import inference as inf
+import context
 import terms
 import terms_prespecified
 from common import DATA, ROOT
@@ -144,7 +145,7 @@ def load():
                            race=f'{r["state"]}-{r["district"]}', words=words[k], terc=terc[k],
                            seat=seat, seat_class=seat_class(seat, r["party_group"]),
                            race_share=res, race_class=seat_class(res, r["party_group"]),
-                           uses={lab for lab, p in pats.items() if p.search(t)}))
+                           uses={lab for lab, p in pats.items() if context.search(p, t)}))
     for c, ch in zip(people, challenger_flags(people)):
         c["challenger"] = ch
     return people

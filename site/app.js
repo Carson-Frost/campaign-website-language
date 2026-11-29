@@ -434,10 +434,19 @@ function themesWithFoot() {
   const card = ti => {
     const has = INS.lineHasData(INS.lineData(ti));
     const cv = caveat(ti);
-    const isIg = INS.D.terms[ti].theme === "Endorsements";
     if (cv && cv.dagger && has && YEARS.some(yy => INS.PARTIES.some(p => cv.dagger({ y: yy, p })))) fn.mark(cv.mark, cv.long(esc(INS.dn(ti))));
+    const chart = i => INS.lineHasData(INS.lineData(i)) ? INS.lineChart(i, w, Object.assign(mo(i), { h: hhAll, oneLine }))
+      : `<p class="nochart">Fewer than ten analyzed candidates in every group</p>`;
+    /* An interest group's card draws its two measures: the candidates whose endorsements or ratings name it, and
+       those who name it anywhere in their own text. */
+    const tw = INS.twin(ti);
+    if (tw !== undefined) {
+      return `<figure class="multiple"><figcaption>${esc(INS.dn(ti))}${has ? markFor(ti) : ""}</figcaption>
+        <p class="measure">Endorsed Or Rated By</p>${chart(tw)}
+        <p class="measure">Named In Their Own Text</p>${chart(ti)}</figure>`;
+    }
     return `<figure class="multiple"><figcaption>${esc(INS.dn(ti))}${has ? markFor(ti) : ""}</figcaption>
-      ${has ? INS.lineChart(ti, w, Object.assign(mo(ti), { h: hhAll, oneLine })) : `<p class="nochart">Fewer than ten analyzed candidates in every group</p>`}</figure>`;
+      ${chart(ti)}</figure>`;
   };
   let secs;
   const byName = (a, b) => INS.dn(a).localeCompare(INS.dn(b));

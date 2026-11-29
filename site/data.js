@@ -145,11 +145,23 @@ let scaleTop = 1;
    but every render path and the shared Y-axis skip them. */
 INS.HIDE = new Set(["pro-abortion", "partial-birth / late-term abortion", "Susan B. Anthony List"]);
 INS.hidden = ti => INS.HIDE.has(INS.D.terms[ti].term);
-INS.visibleTermIds = () => { const out = []; INS.D.terms.forEach((t, i) => { if (!INS.HIDE.has(t.term)) out.push(i); }); return out; };
+/* An endorser's chart (a term with "of", counted in endorsements and ratings) is drawn inside its group's card, under
+   the group's own-text chart, so it is listed on its own only when no group term carries its name (Donald Trump). */
+INS.twin = ti => {
+  if (!INS.TWIN) {
+    const byTerm = {};
+    INS.D.terms.forEach((t, i) => { if (!t.of) byTerm[t.term] = i; });
+    INS.TWIN = {};
+    INS.D.terms.forEach((t, i) => { if (t.of && byTerm[t.of] !== undefined) { INS.TWIN[byTerm[t.of]] = i; INS.TWIN["of" + i] = byTerm[t.of]; } });
+  }
+  return INS.TWIN[ti];
+};
+const listed = (t, i) => !INS.HIDE.has(t.term) && !(t.of && (INS.HIDE.has(t.of) || INS.twin("of" + i) !== undefined));
+INS.visibleTermIds = () => { const out = []; INS.D.terms.forEach((t, i) => { if (listed(t, i)) out.push(i); }); return out; };
 INS.setScaleTop = () => {
   let m = 0;
   INS.D.terms.forEach((t, ti) => {
-    if (INS.HIDE.has(t.term)) return;
+    if (INS.HIDE.has(t.term) || INS.HIDE.has(t.of)) return;
     INS.YEARS.forEach(y => INS.PARTIES.forEach(p => {
       const c = INS.cell(ti, y, p);
       if (c.n < INS.TINY) return;
