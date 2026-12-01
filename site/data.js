@@ -113,6 +113,9 @@ INS.readAddress = () => {
   const q = new URLSearchParams(qs || "");
   const seg = path.split("/").filter(Boolean);
   S.tab = "explorer"; S.sub = null; S.terms = [];
+  /* Prototype: the Terms tab names its term in the address; the Method tab has none. */
+  if (seg[0] === "t") { S.tab = "howoften"; const t = INS.TERM_BY_SLUG[seg[1] || ""]; S.hoTerm = t !== undefined ? t : INS.TERM_BY_SLUG["health-care"]; }
+  else if (seg[0] === "method") S.tab = "method";
   if (seg[0] === "term" || seg[0] === "terms") {
     S.terms = (seg[1] || "").split(",").map(s => INS.TERM_BY_SLUG[s]).filter(i => i !== undefined);
   }
@@ -164,6 +167,8 @@ INS.scaleTop = () => scaleTop;
 INS.showRange = () => S.range;
 
 INS.addressFor = (o = {}) => {
+  if (S.tab === "howoften") return "#/t/" + INS.tslug(S.hoTerm);
+  if (S.tab === "method") return "#/method";
   const terms = o.terms !== undefined ? o.terms : S.terms;
   const q = new URLSearchParams();
   let path = "";
@@ -278,6 +283,8 @@ INS.init = async () => {
   const [site, disp] = await Promise.all([fetch("data/site.json").then(r => r.json()), fetch("terms-display.json").then(r => r.json())]);
   INS.D = site;
   INS.DN = disp.terms;
+  /* Prototype: mention counts per term, cycle and party, from artifacts/how-often (not yet a results table). */
+  try { INS.HO = await (await fetch("data/how-often.json")).json(); } catch (e) { INS.HO = {}; }
   /* The newest saved copy among the 2026 sites analyzed is how far the 2026 figures reach. */
   INS.through2026 = site.candidates.filter(c => c.year === 2026 && c.status === "analyzed").reduce((m, c) => (c.latest > m ? c.latest : m), "");
   site.terms.forEach((t, i) => { if (!INS.HIDE.has(t.term)) INS.TERM_BY_SLUG[INS.slug(t.term)] = i; });

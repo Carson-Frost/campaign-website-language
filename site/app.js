@@ -352,13 +352,18 @@ function searchChartBlock(entry) {
 function topicsList() {
   return INS.D.topics_list || [];
 }
-function termPickerHTML() {
-  const picked = query.trim();
-  const names = INS.D.terms.filter(t => !INS.HIDE.has(t.term)).map(t => INS.DN[t.term]).slice().sort((a, b) => a.localeCompare(b));
+function termPickerHTML(o = {}) {
+  const picked = o.name !== undefined ? o.name : query.trim();
+  const shown = INS.D.terms.filter(t => !INS.HIDE.has(t.term));
+  const names = shown.map(t => INS.DN[t.term]).slice().sort((a, b) => a.localeCompare(b));
+  /* Prototype: in the Terms tab the menu also narrows by category; each term carries its categories' slugs. */
+  const catsOf = {};
+  shown.forEach(t => { catsOf[INS.DN[t.term]] = (t.topics || []).map(INS.slug).concat(t.theme === "Endorsements" ? ["interest-group"] : []).join(" "); });
+  const catList = [["", "All"]].concat(topicsList().map(t => [INS.slug(t), t])).concat([["interest-group", "Interest Group"]]);
   const allItem = `<li role="option" aria-selected="${!picked}" data-term="" tabindex="-1" class="cat-opt term-opt${!picked ? " on" : ""}">All Terms${!picked ? `<svg width="12" height="12" aria-hidden="true" class="cat-check"><path d="M1 6 L5 10 L11 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>` : ""}</li>`;
-  const items = [allItem].concat(names.map(nm => {
+  const items = (o.all === false ? [] : [allItem]).concat(names.map(nm => {
     const on = nm === picked;
-    return `<li role="option" aria-selected="${on}" data-term="${esc(nm)}" tabindex="-1" class="cat-opt term-opt${on ? " on" : ""}">${esc(nm)}${on ? `<svg width="12" height="12" aria-hidden="true" class="cat-check"><path d="M1 6 L5 10 L11 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>` : ""}</li>`;
+    return `<li role="option" aria-selected="${on}" data-term="${esc(nm)}" data-cats="${esc(catsOf[nm] || "")}" tabindex="-1" class="cat-opt term-opt${on ? " on" : ""}">${esc(nm)}${on ? `<svg width="12" height="12" aria-hidden="true" class="cat-check"><path d="M1 6 L5 10 L11 2" stroke="currentColor" stroke-width="2" fill="none"/></svg>` : ""}</li>`;
   })).join("");
   const label = picked || "All Terms";
   return `<div class="cat-picker term-picker">
@@ -368,7 +373,8 @@ function termPickerHTML() {
     </button>
     <div class="cat-menu term-menu" id="termMenu" hidden>
       <input type="search" id="termFilterInput" class="term-filter" placeholder="Search terms" autocomplete="off">
-      <ul class="term-list" role="listbox" aria-label="Term">${items}</ul>
+      ${o.cats ? `<div class="term-body"><ul class="term-cats" aria-label="Category">${catList.map(([v, lab], i) => `<li><button type="button" class="tcat${i ? "" : " on"}" data-tcat="${esc(v)}" aria-pressed="${!i}">${esc(lab)}</button></li>`).join("")}</ul>
+      <ul class="term-list" role="listbox" aria-label="Term">${items}</ul></div>` : `<ul class="term-list" role="listbox" aria-label="Term">${items}</ul>`}
     </div>
   </div>`;
 }
@@ -424,7 +430,7 @@ function themesWithFoot() {
   }
   const vw = $("#view").clientWidth || innerWidth - 64;
   const cols = innerWidth <= 760 ? 1 : innerWidth <= 980 ? 2 : 3;
-  const w = cols === 1 ? Math.max(260, vw) : Math.floor(vw / cols - 14);
+  const w = Math.floor((vw - (cols - 1) * 16) / cols - 40);
   const mo = ti => ({ mini: true, range: false, ci: false, dagger: (caveat(ti) || {}).dagger });
   const drawnAll = shownIdx.filter(ti => INS.lineHasData(INS.lineData(ti)));
   /* One layout for the page, so a value sits in the same place in every chart. */
@@ -436,8 +442,12 @@ function themesWithFoot() {
     const cv = caveat(ti);
     const isIg = INS.D.terms[ti].theme === "Endorsements";
     if (cv && cv.dagger && has && YEARS.some(yy => INS.PARTIES.some(p => cv.dagger({ y: yy, p })))) fn.mark(cv.mark, cv.long(esc(INS.dn(ti))));
-    return `<figure class="multiple"><figcaption>${esc(INS.dn(ti))}${has ? markFor(ti) : ""}</figcaption>
+    /* Each term is one outlined card: the name is plain text, the whole card opens the term in the Terms tab, and an arrow after the name appears under the mouse. */
+    const go = `<svg class="go" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true"><path d="M3 8 H12 M8.5 4.5 L12 8 L8.5 11.5" stroke="currentColor" stroke-width="1.8" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>`;
+    const open = has ? ` data-pick="${ti}" tabindex="0" role="link" aria-label="${esc(INS.dn(ti).replace(/[“”]/g, ""))}: open in the Terms tab"` : "";
+    const fig = `<figure class="multiple card${has ? " live" : ""}"${open}><figcaption><span class="nm">${esc(INS.dn(ti))}${has ? go : ""}</span>${has ? markFor(ti) : ""}</figcaption>
       ${has ? INS.lineChart(ti, w, Object.assign(mo(ti), { h: hhAll, oneLine })) : `<p class="nochart">Fewer than ten analyzed candidates in every group</p>`}</figure>`;
+    return fig;
   };
   let secs;
   const byName = (a, b) => INS.dn(a).localeCompare(INS.dn(b));
@@ -477,6 +487,22 @@ function themesWithFoot() {
   return secs + fn.html();
 }
 
+/* How many times sites used one term: a small table per cycle, so the reader never chooses a cycle. Each party's share is
+   of its analyzed candidates in that cycle, so each column adds up to 100%. */
+function howOftenHTML(ti) {
+  const ho = INS.HO && INS.HO[INS.D.terms[ti].term];
+  if (!ho) return "";
+  const spans = [[0, 0], [1, 3], [4, 9], [10, 19], [20, Infinity]];
+  const label = ([a, b]) => a === 0 ? "0" : b === Infinity ? `${a}+` : `${a}–${b}`;
+  const share = (y, p, [a, b]) => { const c = ho[y][p]; if (c.n < TINY) return null;
+    const used = c.h.reduce((s, h) => s + h[1], 0);
+    return (a === 0 ? c.n - used : c.h.filter(h => h[0] >= a && h[0] <= b).reduce((s, h) => s + h[1], 0)) / c.n; };
+  const fmt = v => v === null ? "" : v > 0 && v < 0.005 ? "<1%" : `${Math.round(100 * v)}%`;
+  const panel = y => `<div class="hopanel"><h3 class="hoyear">${yl(y)}</h3><table class="hocount"><thead><tr><th scope="col">Times</th><th scope="col">Democratic</th><th scope="col">Republican</th></tr></thead>
+      <tbody>${spans.map(sp => `<tr><th scope="row">${label(sp)}</th><td>${fmt(share(y, "D", sp))}</td><td>${fmt(share(y, "R", sp))}</td></tr>`).join("")}</tbody></table></div>`;
+  return `<div class="hogrid">${YEARS.map(panel).join("")}</div>`;
+}
+
 function controlsTable(f, none) {
   return `<div class="controls">${termPickerHTML()}</div>`;
 }
@@ -486,7 +512,7 @@ function renderTable(host) {
   const none = INS.PARTIES.every(p => !INS.group(S.year, p).n);
   const showTabs = !query.trim();
   host.innerHTML = `<h1 class="title">How has the language of congressional campaigns shifted across cycles?</h1>
-    ${none ? "" : `<p class="sub">${shareDef(f.counts ? "count" : smallCell(S.year) ? "mixed" : "share")}</p>`}
+    ${none ? "" : `<p class="sub">${shareDef(f.counts ? "count" : smallCell(S.year) ? "mixed" : "share")} <span class="sub-hint">Click any term to see how many times each site used it.</span></p>`}
     <div class="toprow">
       <div id="topicshost">${showTabs ? topicChipsHTML() : ""}</div>
       <div id="sorthost">${showTabs ? sortPickerHTML() : ""}</div>
@@ -495,6 +521,26 @@ function renderTable(host) {
     </div>
     <div id="groupline">${groupLine()}</div>
     <div id="tablehost">${themesWithFoot()}</div>`;
+}
+
+/* Prototype: the Terms tab, one term at a time, picked in the Term menu or by a click on a chart in Overview. */
+function renderHowOften(host) {
+  INS.buildCells();
+  const ti = S.hoTerm;
+  const vw = $("#view").clientWidth || innerWidth - 64;
+  const w = Math.min(vw, 820);
+  host.innerHTML = `<h1 class="title">${esc(INS.dn(ti))}</h1>
+    <div class="toprow"><div class="controls">${termPickerHTML({ name: INS.DN[INS.D.terms[ti].term], all: false, cats: true })}</div>
+      <div class="chartkey parties" aria-label="Party key"><span><i class="psw d" aria-hidden="true"></i>Democratic</span><span><i class="psw r" aria-hidden="true"></i>Republican</span></div></div>
+    <section class="onesec"><h2 class="onehead">Used at Least Once</h2>
+      <p class="secsub">Share of analyzed House and Senate candidates whose campaign website used the term at least once.</p>
+      <div class="onechart">${INS.lineChart(ti, w, { range: false, ci: false })}</div></section>
+    <section class="onesec"><h2 class="onehead">Times Each Site Used It</h2>
+      <p class="secsub">Share of analyzed candidates, by how many times their campaign website used the term.</p>
+      ${howOftenHTML(ti)}</section>`;
+}
+function renderMethod(host) {
+  host.innerHTML = `<h1 class="title">Method</h1>`;
 }
 
 /* ---------- one word ---------- */
@@ -827,7 +873,8 @@ function setup() {
         return;
       }
       if (opt.dataset.term !== undefined) {
-        query = opt.dataset.term;
+        if (S.tab === "howoften") { const ti = INS.D.terms.findIndex(t => INS.DN[t.term] === opt.dataset.term); if (ti >= 0) S.hoTerm = ti; }
+        else query = opt.dataset.term;
         S.panel = null; S.cand = null;
         const m = $("#termMenu"), b = $("#termBtn");
         if (m) m.hidden = true;
@@ -921,15 +968,21 @@ function setup() {
       if (t.value) INS.go(INS.addressFor({ terms: S.terms.concat([+t.value]), panel: null }));
     }
   });
-  document.addEventListener("input", e => {
-    if (e.target.id !== "termFilterInput") return;
-    const v = e.target.value.trim().toLowerCase();
-    const list = $("#termMenu .term-list");
-    if (!list) return;
+  const narrowTerms = () => {
+    const inp = $("#termFilterInput"), on = $("#termMenu .tcat.on"), list = $("#termMenu .term-list");
+    if (!inp || !list) return;
+    const v = inp.value.trim().toLowerCase(), c = on ? on.dataset.tcat : "";
     [...list.querySelectorAll(".term-opt")].forEach(li => {
       const label = li.textContent.toLowerCase();
-      li.hidden = !!v && !label.includes(v);
+      li.hidden = (!!v && !label.includes(v)) || (!!c && !(li.dataset.cats || "").split(" ").includes(c));
     });
+  };
+  document.addEventListener("input", e => { if (e.target.id === "termFilterInput") narrowTerms(); });
+  /* A category in the Term menu's left column narrows its list; the menu stays open. */
+  document.addEventListener("click", e => {
+    const b = e.target.closest("[data-tcat]"); if (!b) return;
+    $$("#termMenu .tcat").forEach(x => { const on = x === b; x.classList.toggle("on", on); x.setAttribute("aria-pressed", String(on)); });
+    narrowTerms();
   });
 }
 
@@ -951,11 +1004,21 @@ function titleFocus() { const h = $("#view h1"); if (h) { h.tabIndex = -1; h.foc
 
 INS.render = (o = {}) => {
   lastKey = INS.addressFor({ panel: null });
-  document.title = (S.terms.length === 1 ? INS.dn(S.terms[0]).replace(/[“”]/g, "") + " · " : "") + "Campaign Website Language";
+  document.title = S.tab === "howoften" && S.hoTerm !== undefined ? INS.dn(S.hoTerm).replace(/[“”]/g, "") + " · Campaign Website Language" : (S.terms.length === 1 ? INS.dn(S.terms[0]).replace(/[“”]/g, "") + " · " : "") + "Campaign Website Language";
+  const tabs = [["explorer", "Overview", "#/"], ["howoften", "Terms", "#/t/" + INS.tslug(S.hoTerm !== undefined ? S.hoTerm : INS.TERM_BY_SLUG["health-care"])], ["method", "Method", "#/method"]];
+  $("#tabs").innerHTML = tabs.map(([id, lab, href]) => `<a class="tab" href="${href}"${id === S.tab ? ' aria-current="page"' : ""}>${lab}</a>`).join("");
+  if (S.tab === "howoften") { renderHowOften($("#view")); if (o.focus) { const el = $(o.focus); if (el) el.focus(); } return; }
+  if (S.tab === "method") { renderMethod($("#view")); return; }
   INS.renderExplorer(o);
 };
 
 function wire() {
+  /* A chart in the grid opens its term, as the Term menu does. */
+  const pick = el => { S.tab = "howoften"; S.hoTerm = +el.dataset.pick; S.panel = null; S.cand = null; INS.commit({ push: true }); scrollTo(0, 0); };
+  document.addEventListener("click", e => {
+    const f = e.target.closest("[data-pick]"); if (f) { e.preventDefault(); pick(f); return; }
+  });
+  document.addEventListener("keydown", e => { const f = e.target.closest && e.target.closest("[data-pick]"); if (f && (e.key === "Enter" || e.key === " ")) { e.preventDefault(); pick(f); } });
   $("#skip").addEventListener("click", e => {
     e.preventDefault();
     const h = $("#view h1"); if (h) { h.tabIndex = -1; h.focus(); }
