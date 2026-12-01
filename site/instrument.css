@@ -539,3 +539,26 @@ table.hocount { width: 100%; table-layout: fixed; border-collapse: collapse; fon
 .multiple.card.live:hover .go, .multiple.card.live:focus-visible .go { opacity: 1; transform: translate(0, -50%); }
 .multiple.card.live:focus-visible { outline: 2px solid var(--focus); outline-offset: 2px; }
 @media (max-width: 760px) { .multiple.card, .multiple.card:nth-child(n) { padding: 16px 16px 10px; } }
+/* Method tab: reading-width prose and two small tables. */
+.msec p, .msec .mlist { max-width: 72ch; margin: 12px 0 0; }
+.msec .onehead + p { margin-top: 10px; }
+.mlist { padding-left: 20px; }
+.mlist li + li { margin-top: 8px; }
+.msec a { text-decoration: underline; text-underline-offset: 2px; }
+table.mtable { max-width: 560px; margin-top: 24px; }
+table.mtable caption { text-align: left; font-size: 16px; font-weight: 600; padding-bottom: 8px; }
+table.mreasons { max-width: 860px; }
+.mreasons th:first-child { width: 26%; }
+.mreasons th:nth-child(2), .mreasons td:nth-child(2) { width: 14%; }
+.mreasons td:last-child { white-space: normal; text-align: left; padding-left: 20px; line-height: 22px; }
+.mreasons thead th:last-child { text-align: left; padding-left: 20px; }
+.mreasons tbody th, .mreasons td { vertical-align: top; }
+@media (max-width: 760px) {
+  .mreasons thead { display: none; }
+  .mreasons tbody tr { display: grid; grid-template-columns: minmax(0, 1fr) auto; border-bottom: 1px solid var(--rule); padding: 8px 0; }
+  .mreasons tbody tr:last-child { border-bottom: 0; }
+  .mreasons tbody th, .mreasons td { width: auto !important; border-bottom: 0; padding: 0; }
+  .mreasons tbody th { font-weight: 600; }
+  .mreasons td:last-child { grid-column: 1 / -1; padding: 4px 0 0; color: var(--sec); }
+  .mreasons td:nth-child(2)::after { content: " candidates"; }
+}
