@@ -101,14 +101,15 @@ sites and Ballotpedia change.
 From `tools/`:
 
 ```text
-python -m unittest test_terms test_pipeline test_inference test_questions test_incumbency
+python -m unittest test_terms test_pipeline test_inference test_questions test_incumbency test_readme
 ```
 
 `test_terms` checks the 57 patterns against every hand-coded match. `test_pipeline` checks party
 grouping, website handling, page choice, screening and exclusion rules, and share counting.
 `test_inference` checks intervals, the exact test, adjusted p-values and bounds against published or
 hand-worked values. `test_incumbency` checks seat classes, site-length terciles, the stratified
-difference, the permutation test and the per-term test on made-up candidates. None needs collected data.
+difference, the permutation test and the per-term test on made-up candidates. None of those needs collected
+data. `test_readme` checks every coverage number in this README against `results/coverage.csv`.
 
 The term list is `tools/terms.py`. It was fixed before any results were examined, and six patterns
 were narrowed after the precision check.
@@ -116,7 +117,7 @@ were narrowed after the precision check.
 ## Limitations
 
 Findings are exploratory: they were chosen after looking at all 57 terms, so the site labels them so.
-Coverage is 66% to 77% of the ballot depending on year and party, and the missing candidate-years are
+Coverage is 69% to 81% of the ballot depending on year and party, and the missing candidate-years are
 not missing at random, since smaller campaigns are archived less. One text source means one source's
 crawl schedule.
 
