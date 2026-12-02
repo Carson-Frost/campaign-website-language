@@ -153,7 +153,6 @@ def main():
         years_of[meta[k]["bp_url"]].add(k[0])
 
     cands, excerpts = [], defaultdict(dict)
-    pats_only = [p for _, _, p in pats]
     for k in sorted(meta):
         r = meta[k]
         if r["party_group"] not in PARTIES:
@@ -187,8 +186,8 @@ def main():
                 at += len(para) + 1
             starts = [s for s, _, _ in spans]
             used = []
-            for i, pat in enumerate(pats_only):
-                m = pat.search(t)
+            for i, (_, lab, pat) in enumerate(pats):
+                m = analyze.first_match(lab, pat, k, t)
                 if not m:
                     continue
                 used.append(i)
