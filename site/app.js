@@ -565,7 +565,7 @@ function renderMethod(host) {
         <thead><tr><th scope="col">Reason</th><th scope="col">Candidates</th><th scope="col">Definition</th></tr></thead>
         <tbody>${reasons.map(([s, lab, def]) => `<tr><th scope="row">${lab}</th><td>${nf(count(s))}</td><td>${def}</td></tr>`).join("")}</tbody></table>`)}
     ${sec("Where the Text Comes From", `<p>Site text comes from Common Crawl, a public archive of the web. For each page, the newest copy saved between Jan. 1 of the election year and election day is used. From each site, the home page and up to three other pages are read, favoring pages about the candidate and their issues.</p>
-      <p>Text repeated across pages, such as a footer, is kept once. Leftover page code, spam, placeholder text, and Spanish-language text are removed.</p>`)}
+      <p>Text repeated across pages, such as a footer, is kept once. Leftover page code, spam, and placeholder text are removed.</p>`)}
     ${sec("Where the Terms Come From", `<p>The researcher chose the terms: a starting list set before any results were examined, then phrases and interest groups that appear often on candidate sites. Each term is assigned to a category, such as Guns, Economy, or Immigration.</p>`)}
     ${sec("When a Site Uses a Term", `<p>Each term is found with a search pattern that covers its common forms. For example, “Unions” also matches union and labor unions. A site uses a term when the pattern appears at least once anywhere in its text.</p>
       <p>To check the patterns, 20 random matches for each of 17 terms were read by hand. For each term, 85% to 100% used it in the intended sense.</p>`)}
