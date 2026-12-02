@@ -19,6 +19,7 @@ term_shares_min_words.csv (shares at 50, 100 and 200 words), site_length.csv (wo
 term_shares_added.csv (shares for the added abortion wordings in terms.ADDED_TERMS).
 """
 import csv
+import functools
 import json
 import random
 import re
@@ -250,6 +251,58 @@ DISTINCT_HEADER = ["year", "kind", "favors", "rank", "term", "welch_t", "dem_mea
                    "dem_candidates_using", "rep_candidates_using", "dem_analyzed", "rep_analyzed"]
 
 
+MATCH_CODES = RESULTS / "match_codes.csv"
+CONTEXT = 40  # characters each side that identify a judged match in any text of the same site
+
+
+def _context(t, a, b):
+    return re.sub(r"\s+", " ", t[max(0, a - CONTEXT):b + CONTEXT])
+
+
+@functools.cache
+def wrong_meaning():
+    """{(year, cand_key, term): contexts} of the matches read in full and coded 0 (another meaning).
+
+    results/match_codes.csv holds every judged match; sources auto and read cover every match of their
+    terms, so only those drop matches (the 20-match samples of the other terms do not). Its positions are
+    in the main analyzed text; each match is kept as its surrounding text, so the same match is found in
+    another text of the site (another collection window, the live crawl).
+    """
+    rows = [r for r in csv.DictReader(open(MATCH_CODES, encoding="utf-8"))
+            if r["source"] in ("auto", "read") and r["code"] == "0"]
+    texts = analyzed_texts()[-1]
+    out = defaultdict(set)
+    for r in rows:
+        t, a, b = texts[(r["year"], r["cand_key"])], int(r["start"]), int(r["end"])
+        assert t[a:b] == r["match"], r["match_id"]
+        out[(r["year"], r["cand_key"], r["term"])].add(_context(t, a, b))
+    return out
+
+
+def right_matches(lab, p, k, t, wrong=None):
+    """Matches of term lab's pattern p in candidate-year k's text t, less those coded as another meaning."""
+    if lab not in coded_terms():
+        return list(p.finditer(t))
+    drop = (wrong if wrong is not None else wrong_meaning()).get((k[0], k[1], lab))
+    return [m for m in p.finditer(t) if not drop or _context(t, m.start(), m.end()) not in drop]
+
+
+def first_match(lab, p, k, t, wrong=None):
+    """The first right-meaning match, or None: a site uses a term when this is not None."""
+    m = p.search(t)
+    if m is None or lab not in coded_terms():
+        return m
+    ms = right_matches(lab, p, k, t, wrong)
+    return ms[0] if ms else None
+
+
+@functools.cache
+def coded_terms():
+    """Terms whose every match was judged (sources auto and read in results/match_codes.csv)."""
+    return frozenset(r["term"] for r in csv.DictReader(open(MATCH_CODES, encoding="utf-8"))
+                     if r["source"] in ("auto", "read"))
+
+
 def share_rows(analyzed, meta, pats):
     hits, denom = defaultdict(Counter), Counter()
     for k, t in analyzed.items():
@@ -258,7 +311,7 @@ def share_rows(analyzed, meta, pats):
             cell = (k[0], office, r["party_group"])
             denom[cell] += 1
             for th, lab, p in pats:
-                if p.search(t):
+                if first_match(lab, p, k, t):
                     hits[cell][lab] += 1
     return [[th, lab, *cell, hits[cell][lab], denom[cell], round(hits[cell][lab] / denom[cell], 4)]
             for th, lab, _ in pats for cell in sorted(denom)]
@@ -459,7 +512,7 @@ def main():
             slot = kwic[(lab, k[0], r["party_group"])]
             if len(slot) >= 4:
                 continue
-            m = p.search(t)
+            m = first_match(lab, p, k, t)
             if not m:
                 continue
             a, b = max(0, m.start() - 110), min(len(t), m.end() + 110)
