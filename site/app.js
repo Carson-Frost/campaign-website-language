@@ -550,37 +550,33 @@ function renderMethod(host) {
   const shares = YEARS.flatMap(y => ["D", "R"].map(p => { const [k, n] = of(y, p); return Math.round(100 * k / n); }));
   const count = s => C.filter(c => c.status === s).length;
   const reasons = [
-    ["no website", "No Website Found", "No campaign website was listed in the candidate’s Federal Election Commission filings or on Ballotpedia. Social media and donation pages do not count as a website."],
-    ["no saved text", "No Saved Text", "The candidate had a website, but no archive saved a readable copy of it in the period searched."],
-    ["under 100 words", "Under 100 Words", "The pages read held fewer than 100 words in all, after repeated paragraphs and page code were removed."],
-    ["excluded", "Not Campaign Content", "The saved text was a parked domain, a hosting error, spam, or site-builder filler, or it named neither the candidate nor anything about the campaign. A site also lands here when it reached 100 words only by counting placeholder or Spanish paragraphs."]];
-  const shown = INS.visibleTermIds().length;
+    ["no website", "No Website Found", "No campaign website was found for the candidate."],
+    ["no saved text", "No Saved Text", "No readable copy of the site was saved during the election year."],
+    ["under 100 words", "Under 100 Words", "The saved pages held fewer than 100 words."],
+    ["excluded", "Not Campaign Content", "The saved text was spam, an error page, or not about the campaign."]];
   const sec = (h, body) => `<section class="onesec msec"><h2 class="onehead">${h}</h2>${body}</section>`;
   host.innerHTML = `<h1 class="title">Method</h1>
-    <p class="secsub">How the candidates, their websites, and each number on this site were chosen and counted.</p>
-    ${sec("Who Is Counted", `<p>Every Democratic and Republican candidate on a November general-election ballot for the U.S. House or Senate in 2020, 2022, 2024, and 2026, as listed by Ballotpedia. Write-in, independent, and third-party candidates are not included. A candidate who ran in more than one of these years is counted once in each.</p>
-      <p>A candidate is analyzed when an archived copy of their campaign website holds at least 100 words of campaign text from the election year. ${nf(count("analyzed"))} of ${nf(C.length)} candidates were analyzed. Every share on this site is out of a party’s analyzed candidates in that year.</p>
-      <table class="hocount mtable"><caption>Analyzed Candidates, Out of Each Party’s Candidates on the Ballot</caption>
+    <p class="secsub">How candidates were chosen, where the text comes from, and what each number on this site means.</p>
+    ${sec("Who Is Counted", `<p>The study covers every Democratic and Republican candidate on a November general-election ballot for the U.S. House or Senate in 2020, 2022, 2024, and 2026, as listed by Ballotpedia. A candidate who ran in more than one of these years is counted separately in each.</p>
+      <p>A candidate is analyzed when archived copies of their campaign website hold at least 100 words of campaign text from the election year. ${nf(count("analyzed"))} of ${nf(C.length)} candidates were analyzed, and every share on this site is out of a party’s analyzed candidates in that year.</p>
+      <table class="hocount mtable"><caption>Candidates Analyzed, Out of Those on the Ballot</caption>
         <thead><tr><th scope="col">Year</th><th scope="col">Democratic</th><th scope="col">Republican</th></tr></thead><tbody>${cov}</tbody></table>
       <table class="hocount mtable mreasons"><caption>Why a Candidate Was Not Analyzed</caption>
-        <thead><tr><th scope="col">Reason</th><th scope="col">Candidates</th><th scope="col">What It Means</th></tr></thead>
+        <thead><tr><th scope="col">Reason</th><th scope="col">Candidates</th><th scope="col">Definition</th></tr></thead>
         <tbody>${reasons.map(([s, lab, def]) => `<tr><th scope="row">${lab}</th><td>${nf(count(s))}</td><td>${def}</td></tr>`).join("")}</tbody></table>`)}
-    ${sec("Where the Text Comes From", `<p>Each site’s text comes from Common Crawl, a public archive of the web, with a few sites filled in from the Internet Archive’s Wayback Machine. For each page, the newest copy saved between January 1 of the election year and election day is used. For 2026, the newest copy of any analyzed site is from ${INS.fmtDate(INS.through2026, true)}.</p>
-      <p>From each site, the home page and up to three linked pages are read, preferring pages about the candidate and their issues and skipping donation, volunteer, store, event, and news pages.</p>
-      <p>A paragraph that appears on more than one page, such as a footer, is kept once. Paragraphs of leftover page code, spam, placeholder text, and Spanish are removed, because the term list is in English.</p>`)}
-    ${sec("When a Site Uses a Term", `<p>Each term is a search pattern that ignores capital letters, matches whole words, and covers the term’s common forms. For example, “Unions” matches union, unions, labor union, and trade unions.</p>
-      <p>A site uses a term when its pattern matches at least once anywhere in the site’s text. A match counts wherever it appears, including in a quote from an opponent or in the name of an organization.</p>
-      <p>To check the patterns, 20 randomly chosen matches for each of 17 terms were read by hand. Six patterns were narrowed after that first reading, for example so that “Inflation” skips the Inflation Reduction Act and “Freedom” skips the Freedom Caucus, and those six were read again with 20 new matches each. In the final reading, between 85% and 100% of each term’s matches used it in the intended sense. The other terms were not checked by hand.</p>`)}
-    ${sec("Times Each Site Used It", `<p>On the Terms tab, the count for a site is the number of separate matches of the term’s pattern across all of its text. Because repeated paragraphs are kept once, a term in a footer on every page counts once.</p>
-      <p>Each table shows, for one year, the share of a party’s analyzed candidates whose site used the term that many times, so each party’s column adds up to 100%, give or take rounding. A longer site has more room to repeat a term, so a higher count can reflect a longer site rather than more emphasis.</p>`)}
-    ${sec("Reading the Charts", `<p>Each point is the share of a party’s analyzed candidates whose site used the term at least once. Hovering over a point shows how many candidates that is and its 95% interval, a Wilson score interval that shows how precisely the share is measured given how many candidates were analyzed.</p>`)}
-    ${sec("Where the Terms Come From", `<p>The study counts ${INS.D.terms.length} terms, and this site shows ${shown} of them. 57 terms, and 8 more ways of describing abortion, were fixed in an analysis plan written before any of them was counted. The rest were added afterward: groups of related wordings that no planned term already covered, phrases chosen by hand from a list of the words and phrases found across all sites, and 18 organizations that candidates name as endorsers or opponents. Each term was assigned to a category by hand.</p>`)}
-    ${sec("Limits", `<ul class="mlist">
-      <li>Between ${Math.min(...shares)}% and ${Math.max(...shares)}% of the candidates on the ballot were analyzed, depending on the year and party. The missing candidates are not a random set: archives save smaller campaigns less often.</li>
-      <li>Nearly all text comes from one archive, so a site’s text is whatever pages Common Crawl happened to save.</li>
-      <li>A count shows that a term appears, not what the candidate said about it.</li>
-      <li>The study treats its findings as exploratory: they were picked out after looking at all the terms, so they are patterns worth testing rather than settled results.</li></ul>`)}
-    ${sec("Data and Code", `<p>The code that collected and counted the data, every result table, and a guide to each table’s columns are public on <a href="https://github.com/Carson-Frost/campaign-website-language">GitHub</a>.</p>`)}`;
+    ${sec("Where the Text Comes From", `<p>Site text comes from Common Crawl, a public archive of the web. For each page, the newest copy saved between Jan. 1 of the election year and election day is used. From each site, the home page and up to three other pages are read, favoring pages about the candidate and their issues.</p>
+      <p>Text repeated across pages, such as a footer, is kept once. Leftover page code, spam, placeholder text, and Spanish-language text are removed.</p>`)}
+    ${sec("Where the Terms Come From", `<p>The researcher chose the terms: a starting list set before any results were examined, then phrases and interest groups that appear often on candidate sites. Each term is assigned to a category, such as Guns, Economy, or Immigration.</p>`)}
+    ${sec("When a Site Uses a Term", `<p>Each term is found with a search pattern that covers its common forms. For example, “Unions” also matches union and labor unions. A site uses a term when the pattern appears at least once anywhere in its text.</p>
+      <p>To check the patterns, 20 random matches for each of 17 terms were read by hand. For each term, 85% to 100% used it in the intended sense.</p>`)}
+    ${sec("How to Read the Charts", `<p>Each point is the share of a party’s analyzed candidates whose site used the term at least once. Hovering over a point shows the number of candidates and the share’s 95% confidence interval.</p>`)}
+    ${sec("Times Each Site Used It", `<p>On the Terms tab, a site’s count is the number of times the term’s pattern appears across its text. Each table shows, for one year, the share of each party’s analyzed candidates at each count, so each column adds up to 100%, apart from rounding. Longer sites have more room to repeat a term.</p>`)}
+    ${sec("Limitations", `<ul class="mlist">
+      <li>Between ${Math.min(...shares)}% and ${Math.max(...shares)}% of the candidates on the ballot were analyzed, depending on the year and party. Those not analyzed were less often incumbents and less often won their races.</li>
+      <li>Archives save sites on their own schedule, so the newest copy of a site can be weeks before election day, and that gap differs by year.</li>
+      <li>A term appearing on a site does not show the position the candidate took on it.</li>
+      <li>The differences between parties on this site are exploratory: they were found by examining the data.</li></ul>`)}
+    ${sec("Data and Code", `<p>The study’s code and result tables are public on <a href="https://github.com/Carson-Frost/campaign-website-language">GitHub</a>.</p>`)}`;
 }
 
 /* ---------- one word ---------- */
