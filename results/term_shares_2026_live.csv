@@ -107,17 +107,17 @@ Economy / Class,affordable / affordability,2026,Senate,Democratic,20,28,0.7143
 Economy / Class,affordable / affordability,2026,Senate,Independent,8,17,0.4706
 Economy / Class,affordable / affordability,2026,Senate,Republican,13,31,0.4194
 Economy / Class,affordable / affordability,2026,Senate,Third party,6,19,0.3158
-Economy / Class,unions,2026,All,Democratic,218,438,0.4977
+Economy / Class,unions,2026,All,Democratic,208,438,0.4749
 Economy / Class,unions,2026,All,Independent,20,80,0.25
-Economy / Class,unions,2026,All,Republican,71,407,0.1744
+Economy / Class,unions,2026,All,Republican,43,407,0.1057
 Economy / Class,unions,2026,All,Third party,21,100,0.21
-Economy / Class,unions,2026,House,Democratic,206,410,0.5024
+Economy / Class,unions,2026,House,Democratic,197,410,0.4805
 Economy / Class,unions,2026,House,Independent,15,63,0.2381
-Economy / Class,unions,2026,House,Republican,65,376,0.1729
+Economy / Class,unions,2026,House,Republican,39,376,0.1037
 Economy / Class,unions,2026,House,Third party,15,81,0.1852
-Economy / Class,unions,2026,Senate,Democratic,12,28,0.4286
+Economy / Class,unions,2026,Senate,Democratic,11,28,0.3929
 Economy / Class,unions,2026,Senate,Independent,5,17,0.2941
-Economy / Class,unions,2026,Senate,Republican,6,31,0.1935
+Economy / Class,unions,2026,Senate,Republican,4,31,0.129
 Economy / Class,unions,2026,Senate,Third party,6,19,0.3158
 Economy / Class,billionaires,2026,All,Democratic,139,438,0.3174
 Economy / Class,billionaires,2026,All,Independent,28,80,0.35
@@ -227,15 +227,15 @@ Opponents / Politics,MAGA,2026,Senate,Democratic,4,28,0.1429
 Opponents / Politics,MAGA,2026,Senate,Independent,0,17,0.0
 Opponents / Politics,MAGA,2026,Senate,Republican,0,31,0.0
 Opponents / Politics,MAGA,2026,Senate,Third party,0,19,0.0
-Opponents / Politics,extreme / extremist,2026,All,Democratic,120,438,0.274
+Opponents / Politics,extreme / extremist,2026,All,Democratic,101,438,0.2306
 Opponents / Politics,extreme / extremist,2026,All,Independent,14,80,0.175
-Opponents / Politics,extreme / extremist,2026,All,Republican,34,407,0.0835
+Opponents / Politics,extreme / extremist,2026,All,Republican,29,407,0.0713
 Opponents / Politics,extreme / extremist,2026,All,Third party,8,100,0.08
-Opponents / Politics,extreme / extremist,2026,House,Democratic,112,410,0.2732
+Opponents / Politics,extreme / extremist,2026,House,Democratic,95,410,0.2317
 Opponents / Politics,extreme / extremist,2026,House,Independent,10,63,0.1587
-Opponents / Politics,extreme / extremist,2026,House,Republican,30,376,0.0798
+Opponents / Politics,extreme / extremist,2026,House,Republican,25,376,0.0665
 Opponents / Politics,extreme / extremist,2026,House,Third party,5,81,0.0617
-Opponents / Politics,extreme / extremist,2026,Senate,Democratic,8,28,0.2857
+Opponents / Politics,extreme / extremist,2026,Senate,Democratic,6,28,0.2143
 Opponents / Politics,extreme / extremist,2026,Senate,Independent,4,17,0.2353
 Opponents / Politics,extreme / extremist,2026,Senate,Republican,4,31,0.129
 Opponents / Politics,extreme / extremist,2026,Senate,Third party,3,19,0.1579
@@ -287,13 +287,13 @@ Opponents / Politics,the swamp,2026,Senate,Democratic,1,28,0.0357
 Opponents / Politics,the swamp,2026,Senate,Independent,1,17,0.0588
 Opponents / Politics,the swamp,2026,Senate,Republican,3,31,0.0968
 Opponents / Politics,the swamp,2026,Senate,Third party,0,19,0.0
-Opponents / Politics,elites,2026,All,Democratic,12,438,0.0274
+Opponents / Politics,elites,2026,All,Democratic,10,438,0.0228
 Opponents / Politics,elites,2026,All,Independent,12,80,0.15
-Opponents / Politics,elites,2026,All,Republican,27,407,0.0663
+Opponents / Politics,elites,2026,All,Republican,24,407,0.059
 Opponents / Politics,elites,2026,All,Third party,7,100,0.07
-Opponents / Politics,elites,2026,House,Democratic,11,410,0.0268
+Opponents / Politics,elites,2026,House,Democratic,9,410,0.022
 Opponents / Politics,elites,2026,House,Independent,7,63,0.1111
-Opponents / Politics,elites,2026,House,Republican,24,376,0.0638
+Opponents / Politics,elites,2026,House,Republican,21,376,0.0559
 Opponents / Politics,elites,2026,House,Third party,5,81,0.0617
 Opponents / Politics,elites,2026,Senate,Democratic,1,28,0.0357
 Opponents / Politics,elites,2026,Senate,Independent,5,17,0.2941
@@ -407,13 +407,13 @@ Rights / Values,Second Amendment,2026,Senate,Democratic,1,28,0.0357
 Rights / Values,Second Amendment,2026,Senate,Independent,2,17,0.1176
 Rights / Values,Second Amendment,2026,Senate,Republican,12,31,0.3871
 Rights / Values,Second Amendment,2026,Senate,Third party,5,19,0.2632
-Rights / Values,faith / God,2026,All,Democratic,86,438,0.1963
+Rights / Values,faith / God,2026,All,Democratic,65,438,0.1484
 Rights / Values,faith / God,2026,All,Independent,27,80,0.3375
-Rights / Values,faith / God,2026,All,Republican,170,407,0.4177
+Rights / Values,faith / God,2026,All,Republican,162,407,0.398
 Rights / Values,faith / God,2026,All,Third party,22,100,0.22
-Rights / Values,faith / God,2026,House,Democratic,81,410,0.1976
+Rights / Values,faith / God,2026,House,Democratic,60,410,0.1463
 Rights / Values,faith / God,2026,House,Independent,22,63,0.3492
-Rights / Values,faith / God,2026,House,Republican,159,376,0.4229
+Rights / Values,faith / God,2026,House,Republican,151,376,0.4016
 Rights / Values,faith / God,2026,House,Third party,18,81,0.2222
 Rights / Values,faith / God,2026,Senate,Democratic,5,28,0.1786
 Rights / Values,faith / God,2026,Senate,Independent,5,17,0.2941
@@ -827,17 +827,17 @@ Opponents / Politics,Republican Party,2026,Senate,Democratic,13,28,0.4643
 Opponents / Politics,Republican Party,2026,Senate,Independent,8,17,0.4706
 Opponents / Politics,Republican Party,2026,Senate,Republican,19,31,0.6129
 Opponents / Politics,Republican Party,2026,Senate,Third party,9,19,0.4737
-Opponents / Politics,Democratic Party,2026,All,Democratic,329,438,0.7511
+Opponents / Politics,Democratic Party,2026,All,Democratic,319,438,0.7283
 Opponents / Politics,Democratic Party,2026,All,Independent,35,80,0.4375
-Opponents / Politics,Democratic Party,2026,All,Republican,145,407,0.3563
+Opponents / Politics,Democratic Party,2026,All,Republican,139,407,0.3415
 Opponents / Politics,Democratic Party,2026,All,Third party,48,100,0.48
-Opponents / Politics,Democratic Party,2026,House,Democratic,308,410,0.7512
+Opponents / Politics,Democratic Party,2026,House,Democratic,299,410,0.7293
 Opponents / Politics,Democratic Party,2026,House,Independent,26,63,0.4127
-Opponents / Politics,Democratic Party,2026,House,Republican,130,376,0.3457
+Opponents / Politics,Democratic Party,2026,House,Republican,125,376,0.3324
 Opponents / Politics,Democratic Party,2026,House,Third party,39,81,0.4815
-Opponents / Politics,Democratic Party,2026,Senate,Democratic,21,28,0.75
+Opponents / Politics,Democratic Party,2026,Senate,Democratic,20,28,0.7143
 Opponents / Politics,Democratic Party,2026,Senate,Independent,9,17,0.5294
-Opponents / Politics,Democratic Party,2026,Senate,Republican,15,31,0.4839
+Opponents / Politics,Democratic Party,2026,Senate,Republican,14,31,0.4516
 Opponents / Politics,Democratic Party,2026,Senate,Third party,9,19,0.4737
 Economy / Class,economic growth,2026,All,Democratic,44,438,0.1005
 Economy / Class,economic growth,2026,All,Independent,8,80,0.1
@@ -959,17 +959,17 @@ Rights / Values,American dream,2026,Senate,Democratic,3,28,0.1071
 Rights / Values,American dream,2026,Senate,Independent,3,17,0.1765
 Rights / Values,American dream,2026,Senate,Republican,10,31,0.3226
 Rights / Values,American dream,2026,Senate,Third party,2,19,0.1053
-Rights / Values,Supreme Court,2026,All,Democratic,88,438,0.2009
+Rights / Values,Supreme Court,2026,All,Democratic,85,438,0.1941
 Rights / Values,Supreme Court,2026,All,Independent,17,80,0.2125
-Rights / Values,Supreme Court,2026,All,Republican,28,407,0.0688
+Rights / Values,Supreme Court,2026,All,Republican,24,407,0.059
 Rights / Values,Supreme Court,2026,All,Third party,12,100,0.12
-Rights / Values,Supreme Court,2026,House,Democratic,81,410,0.1976
+Rights / Values,Supreme Court,2026,House,Democratic,78,410,0.1902
 Rights / Values,Supreme Court,2026,House,Independent,13,63,0.2063
-Rights / Values,Supreme Court,2026,House,Republican,24,376,0.0638
+Rights / Values,Supreme Court,2026,House,Republican,21,376,0.0559
 Rights / Values,Supreme Court,2026,House,Third party,9,81,0.1111
 Rights / Values,Supreme Court,2026,Senate,Democratic,7,28,0.25
 Rights / Values,Supreme Court,2026,Senate,Independent,4,17,0.2353
-Rights / Values,Supreme Court,2026,Senate,Republican,4,31,0.129
+Rights / Values,Supreme Court,2026,Senate,Republican,3,31,0.0968
 Rights / Values,Supreme Court,2026,Senate,Third party,3,19,0.1579
 Security / Immigration,national security,2026,All,Democratic,71,438,0.1621
 Security / Immigration,national security,2026,All,Independent,14,80,0.175

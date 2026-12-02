@@ -71,14 +71,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,all,Economy / Class,affordable / affordability,2024,All,Republican,80,297,0.2694
 60,all,Economy / Class,affordable / affordability,2026,All,Democratic,261,366,0.7131
 60,all,Economy / Class,affordable / affordability,2026,All,Republican,120,289,0.4152
-60,all,Economy / Class,unions,2020,All,Democratic,130,344,0.3779
-60,all,Economy / Class,unions,2020,All,Republican,66,319,0.2069
-60,all,Economy / Class,unions,2022,All,Democratic,103,286,0.3601
-60,all,Economy / Class,unions,2022,All,Republican,55,290,0.1897
-60,all,Economy / Class,unions,2024,All,Democratic,124,292,0.4247
-60,all,Economy / Class,unions,2024,All,Republican,60,297,0.202
-60,all,Economy / Class,unions,2026,All,Democratic,172,366,0.4699
-60,all,Economy / Class,unions,2026,All,Republican,48,289,0.1661
+60,all,Economy / Class,unions,2020,All,Democratic,108,344,0.314
+60,all,Economy / Class,unions,2020,All,Republican,32,319,0.1003
+60,all,Economy / Class,unions,2022,All,Democratic,98,286,0.3427
+60,all,Economy / Class,unions,2022,All,Republican,29,290,0.1
+60,all,Economy / Class,unions,2024,All,Democratic,113,292,0.387
+60,all,Economy / Class,unions,2024,All,Republican,38,297,0.1279
+60,all,Economy / Class,unions,2026,All,Democratic,165,366,0.4508
+60,all,Economy / Class,unions,2026,All,Republican,24,289,0.083
 60,all,Economy / Class,billionaires,2020,All,Democratic,18,344,0.0523
 60,all,Economy / Class,billionaires,2020,All,Republican,3,319,0.0094
 60,all,Economy / Class,billionaires,2022,All,Democratic,15,286,0.0524
@@ -151,14 +151,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,all,Opponents / Politics,MAGA,2024,All,Republican,6,297,0.0202
 60,all,Opponents / Politics,MAGA,2026,All,Democratic,33,366,0.0902
 60,all,Opponents / Politics,MAGA,2026,All,Republican,10,289,0.0346
-60,all,Opponents / Politics,extreme / extremist,2020,All,Democratic,39,344,0.1134
-60,all,Opponents / Politics,extreme / extremist,2020,All,Republican,44,319,0.1379
-60,all,Opponents / Politics,extreme / extremist,2022,All,Democratic,58,286,0.2028
-60,all,Opponents / Politics,extreme / extremist,2022,All,Republican,33,290,0.1138
-60,all,Opponents / Politics,extreme / extremist,2024,All,Democratic,90,292,0.3082
-60,all,Opponents / Politics,extreme / extremist,2024,All,Republican,27,297,0.0909
-60,all,Opponents / Politics,extreme / extremist,2026,All,Democratic,98,366,0.2678
-60,all,Opponents / Politics,extreme / extremist,2026,All,Republican,28,289,0.0969
+60,all,Opponents / Politics,extreme / extremist,2020,All,Democratic,23,344,0.0669
+60,all,Opponents / Politics,extreme / extremist,2020,All,Republican,37,319,0.116
+60,all,Opponents / Politics,extreme / extremist,2022,All,Democratic,48,286,0.1678
+60,all,Opponents / Politics,extreme / extremist,2022,All,Republican,31,290,0.1069
+60,all,Opponents / Politics,extreme / extremist,2024,All,Democratic,75,292,0.2568
+60,all,Opponents / Politics,extreme / extremist,2024,All,Republican,24,297,0.0808
+60,all,Opponents / Politics,extreme / extremist,2026,All,Democratic,80,366,0.2186
+60,all,Opponents / Politics,extreme / extremist,2026,All,Republican,25,289,0.0865
 60,all,Opponents / Politics,Trump,2020,All,Democratic,124,344,0.3605
 60,all,Opponents / Politics,Trump,2020,All,Republican,164,319,0.5141
 60,all,Opponents / Politics,Trump,2022,All,Democratic,68,286,0.2378
@@ -191,14 +191,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,all,Opponents / Politics,the swamp,2024,All,Republican,12,297,0.0404
 60,all,Opponents / Politics,the swamp,2026,All,Democratic,3,366,0.0082
 60,all,Opponents / Politics,the swamp,2026,All,Republican,7,289,0.0242
-60,all,Opponents / Politics,elites,2020,All,Democratic,6,344,0.0174
-60,all,Opponents / Politics,elites,2020,All,Republican,18,319,0.0564
-60,all,Opponents / Politics,elites,2022,All,Democratic,7,286,0.0245
-60,all,Opponents / Politics,elites,2022,All,Republican,24,290,0.0828
-60,all,Opponents / Politics,elites,2024,All,Democratic,5,292,0.0171
-60,all,Opponents / Politics,elites,2024,All,Republican,21,297,0.0707
-60,all,Opponents / Politics,elites,2026,All,Democratic,12,366,0.0328
-60,all,Opponents / Politics,elites,2026,All,Republican,14,289,0.0484
+60,all,Opponents / Politics,elites,2020,All,Democratic,5,344,0.0145
+60,all,Opponents / Politics,elites,2020,All,Republican,14,319,0.0439
+60,all,Opponents / Politics,elites,2022,All,Democratic,5,286,0.0175
+60,all,Opponents / Politics,elites,2022,All,Republican,20,290,0.069
+60,all,Opponents / Politics,elites,2024,All,Democratic,4,292,0.0137
+60,all,Opponents / Politics,elites,2024,All,Republican,16,297,0.0539
+60,all,Opponents / Politics,elites,2026,All,Democratic,10,366,0.0273
+60,all,Opponents / Politics,elites,2026,All,Republican,11,289,0.0381
 60,all,Opponents / Politics,corruption,2020,All,Democratic,57,344,0.1657
 60,all,Opponents / Politics,corruption,2020,All,Republican,37,319,0.116
 60,all,Opponents / Politics,corruption,2022,All,Democratic,41,286,0.1434
@@ -271,14 +271,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,all,Rights / Values,Second Amendment,2024,All,Republican,118,297,0.3973
 60,all,Rights / Values,Second Amendment,2026,All,Democratic,21,366,0.0574
 60,all,Rights / Values,Second Amendment,2026,All,Republican,104,289,0.3599
-60,all,Rights / Values,faith / God,2020,All,Democratic,46,344,0.1337
-60,all,Rights / Values,faith / God,2020,All,Republican,105,319,0.3292
-60,all,Rights / Values,faith / God,2022,All,Democratic,42,286,0.1469
-60,all,Rights / Values,faith / God,2022,All,Republican,91,290,0.3138
-60,all,Rights / Values,faith / God,2024,All,Democratic,44,292,0.1507
-60,all,Rights / Values,faith / God,2024,All,Republican,98,297,0.33
-60,all,Rights / Values,faith / God,2026,All,Democratic,64,366,0.1749
-60,all,Rights / Values,faith / God,2026,All,Republican,105,289,0.3633
+60,all,Rights / Values,faith / God,2020,All,Democratic,33,344,0.0959
+60,all,Rights / Values,faith / God,2020,All,Republican,101,319,0.3166
+60,all,Rights / Values,faith / God,2022,All,Democratic,33,286,0.1154
+60,all,Rights / Values,faith / God,2022,All,Republican,82,290,0.2828
+60,all,Rights / Values,faith / God,2024,All,Democratic,29,292,0.0993
+60,all,Rights / Values,faith / God,2024,All,Republican,89,297,0.2997
+60,all,Rights / Values,faith / God,2026,All,Democratic,45,366,0.123
+60,all,Rights / Values,faith / God,2026,All,Republican,96,289,0.3322
 60,all,Rights / Values,parental rights,2020,All,Democratic,1,344,0.0029
 60,all,Rights / Values,parental rights,2020,All,Republican,7,319,0.0219
 60,all,Rights / Values,parental rights,2022,All,Democratic,0,286,0.0
@@ -551,14 +551,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,all,Opponents / Politics,Republican Party,2024,All,Republican,194,297,0.6532
 60,all,Opponents / Politics,Republican Party,2026,All,Democratic,166,366,0.4536
 60,all,Opponents / Politics,Republican Party,2026,All,Republican,181,289,0.6263
-60,all,Opponents / Politics,Democratic Party,2020,All,Democratic,229,344,0.6657
-60,all,Opponents / Politics,Democratic Party,2020,All,Republican,163,319,0.511
+60,all,Opponents / Politics,Democratic Party,2020,All,Democratic,225,344,0.6541
+60,all,Opponents / Politics,Democratic Party,2020,All,Republican,158,319,0.4953
 60,all,Opponents / Politics,Democratic Party,2022,All,Democratic,208,286,0.7273
-60,all,Opponents / Politics,Democratic Party,2022,All,Republican,141,290,0.4862
-60,all,Opponents / Politics,Democratic Party,2024,All,Democratic,203,292,0.6952
-60,all,Opponents / Politics,Democratic Party,2024,All,Republican,120,297,0.404
-60,all,Opponents / Politics,Democratic Party,2026,All,Democratic,277,366,0.7568
-60,all,Opponents / Politics,Democratic Party,2026,All,Republican,109,289,0.3772
+60,all,Opponents / Politics,Democratic Party,2022,All,Republican,137,290,0.4724
+60,all,Opponents / Politics,Democratic Party,2024,All,Democratic,197,292,0.6747
+60,all,Opponents / Politics,Democratic Party,2024,All,Republican,117,297,0.3939
+60,all,Opponents / Politics,Democratic Party,2026,All,Democratic,269,366,0.735
+60,all,Opponents / Politics,Democratic Party,2026,All,Republican,103,289,0.3564
 60,all,Economy / Class,economic growth,2020,All,Democratic,37,344,0.1076
 60,all,Economy / Class,economic growth,2020,All,Republican,52,319,0.163
 60,all,Economy / Class,economic growth,2022,All,Democratic,31,286,0.1084
@@ -639,14 +639,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,all,Rights / Values,American dream,2024,All,Republican,66,297,0.2222
 60,all,Rights / Values,American dream,2026,All,Democratic,65,366,0.1776
 60,all,Rights / Values,American dream,2026,All,Republican,62,289,0.2145
-60,all,Rights / Values,Supreme Court,2020,All,Democratic,41,344,0.1192
-60,all,Rights / Values,Supreme Court,2020,All,Republican,45,319,0.1411
-60,all,Rights / Values,Supreme Court,2022,All,Democratic,61,286,0.2133
-60,all,Rights / Values,Supreme Court,2022,All,Republican,26,290,0.0897
-60,all,Rights / Values,Supreme Court,2024,All,Democratic,55,292,0.1884
-60,all,Rights / Values,Supreme Court,2024,All,Republican,29,297,0.0976
-60,all,Rights / Values,Supreme Court,2026,All,Democratic,70,366,0.1913
-60,all,Rights / Values,Supreme Court,2026,All,Republican,16,289,0.0554
+60,all,Rights / Values,Supreme Court,2020,All,Democratic,33,344,0.0959
+60,all,Rights / Values,Supreme Court,2020,All,Republican,39,319,0.1223
+60,all,Rights / Values,Supreme Court,2022,All,Democratic,59,286,0.2063
+60,all,Rights / Values,Supreme Court,2022,All,Republican,21,290,0.0724
+60,all,Rights / Values,Supreme Court,2024,All,Democratic,48,292,0.1644
+60,all,Rights / Values,Supreme Court,2024,All,Republican,22,297,0.0741
+60,all,Rights / Values,Supreme Court,2026,All,Democratic,66,366,0.1803
+60,all,Rights / Values,Supreme Court,2026,All,Republican,13,289,0.045
 60,all,Security / Immigration,national security,2020,All,Democratic,62,344,0.1802
 60,all,Security / Immigration,national security,2020,All,Republican,91,319,0.2853
 60,all,Security / Immigration,national security,2022,All,Democratic,52,286,0.1818
@@ -959,14 +959,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,common,Economy / Class,affordable / affordability,2024,All,Republican,80,297,0.2694
 60,common,Economy / Class,affordable / affordability,2026,All,Democratic,261,366,0.7131
 60,common,Economy / Class,affordable / affordability,2026,All,Republican,120,289,0.4152
-60,common,Economy / Class,unions,2020,All,Democratic,130,344,0.3779
-60,common,Economy / Class,unions,2020,All,Republican,66,319,0.2069
-60,common,Economy / Class,unions,2022,All,Democratic,103,286,0.3601
-60,common,Economy / Class,unions,2022,All,Republican,55,290,0.1897
-60,common,Economy / Class,unions,2024,All,Democratic,124,292,0.4247
-60,common,Economy / Class,unions,2024,All,Republican,60,297,0.202
-60,common,Economy / Class,unions,2026,All,Democratic,172,366,0.4699
-60,common,Economy / Class,unions,2026,All,Republican,48,289,0.1661
+60,common,Economy / Class,unions,2020,All,Democratic,108,344,0.314
+60,common,Economy / Class,unions,2020,All,Republican,32,319,0.1003
+60,common,Economy / Class,unions,2022,All,Democratic,98,286,0.3427
+60,common,Economy / Class,unions,2022,All,Republican,29,290,0.1
+60,common,Economy / Class,unions,2024,All,Democratic,113,292,0.387
+60,common,Economy / Class,unions,2024,All,Republican,38,297,0.1279
+60,common,Economy / Class,unions,2026,All,Democratic,165,366,0.4508
+60,common,Economy / Class,unions,2026,All,Republican,24,289,0.083
 60,common,Economy / Class,billionaires,2020,All,Democratic,18,344,0.0523
 60,common,Economy / Class,billionaires,2020,All,Republican,3,319,0.0094
 60,common,Economy / Class,billionaires,2022,All,Democratic,15,286,0.0524
@@ -1039,14 +1039,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,common,Opponents / Politics,MAGA,2024,All,Republican,6,297,0.0202
 60,common,Opponents / Politics,MAGA,2026,All,Democratic,33,366,0.0902
 60,common,Opponents / Politics,MAGA,2026,All,Republican,10,289,0.0346
-60,common,Opponents / Politics,extreme / extremist,2020,All,Democratic,39,344,0.1134
-60,common,Opponents / Politics,extreme / extremist,2020,All,Republican,44,319,0.1379
-60,common,Opponents / Politics,extreme / extremist,2022,All,Democratic,58,286,0.2028
-60,common,Opponents / Politics,extreme / extremist,2022,All,Republican,33,290,0.1138
-60,common,Opponents / Politics,extreme / extremist,2024,All,Democratic,90,292,0.3082
-60,common,Opponents / Politics,extreme / extremist,2024,All,Republican,27,297,0.0909
-60,common,Opponents / Politics,extreme / extremist,2026,All,Democratic,98,366,0.2678
-60,common,Opponents / Politics,extreme / extremist,2026,All,Republican,28,289,0.0969
+60,common,Opponents / Politics,extreme / extremist,2020,All,Democratic,23,344,0.0669
+60,common,Opponents / Politics,extreme / extremist,2020,All,Republican,37,319,0.116
+60,common,Opponents / Politics,extreme / extremist,2022,All,Democratic,48,286,0.1678
+60,common,Opponents / Politics,extreme / extremist,2022,All,Republican,31,290,0.1069
+60,common,Opponents / Politics,extreme / extremist,2024,All,Democratic,75,292,0.2568
+60,common,Opponents / Politics,extreme / extremist,2024,All,Republican,24,297,0.0808
+60,common,Opponents / Politics,extreme / extremist,2026,All,Democratic,80,366,0.2186
+60,common,Opponents / Politics,extreme / extremist,2026,All,Republican,25,289,0.0865
 60,common,Opponents / Politics,Trump,2020,All,Democratic,124,344,0.3605
 60,common,Opponents / Politics,Trump,2020,All,Republican,164,319,0.5141
 60,common,Opponents / Politics,Trump,2022,All,Democratic,68,286,0.2378
@@ -1079,14 +1079,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,common,Opponents / Politics,the swamp,2024,All,Republican,12,297,0.0404
 60,common,Opponents / Politics,the swamp,2026,All,Democratic,3,366,0.0082
 60,common,Opponents / Politics,the swamp,2026,All,Republican,7,289,0.0242
-60,common,Opponents / Politics,elites,2020,All,Democratic,6,344,0.0174
-60,common,Opponents / Politics,elites,2020,All,Republican,18,319,0.0564
-60,common,Opponents / Politics,elites,2022,All,Democratic,7,286,0.0245
-60,common,Opponents / Politics,elites,2022,All,Republican,24,290,0.0828
-60,common,Opponents / Politics,elites,2024,All,Democratic,5,292,0.0171
-60,common,Opponents / Politics,elites,2024,All,Republican,21,297,0.0707
-60,common,Opponents / Politics,elites,2026,All,Democratic,12,366,0.0328
-60,common,Opponents / Politics,elites,2026,All,Republican,14,289,0.0484
+60,common,Opponents / Politics,elites,2020,All,Democratic,5,344,0.0145
+60,common,Opponents / Politics,elites,2020,All,Republican,14,319,0.0439
+60,common,Opponents / Politics,elites,2022,All,Democratic,5,286,0.0175
+60,common,Opponents / Politics,elites,2022,All,Republican,20,290,0.069
+60,common,Opponents / Politics,elites,2024,All,Democratic,4,292,0.0137
+60,common,Opponents / Politics,elites,2024,All,Republican,16,297,0.0539
+60,common,Opponents / Politics,elites,2026,All,Democratic,10,366,0.0273
+60,common,Opponents / Politics,elites,2026,All,Republican,11,289,0.0381
 60,common,Opponents / Politics,corruption,2020,All,Democratic,57,344,0.1657
 60,common,Opponents / Politics,corruption,2020,All,Republican,37,319,0.116
 60,common,Opponents / Politics,corruption,2022,All,Democratic,41,286,0.1434
@@ -1159,14 +1159,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,common,Rights / Values,Second Amendment,2024,All,Republican,118,297,0.3973
 60,common,Rights / Values,Second Amendment,2026,All,Democratic,21,366,0.0574
 60,common,Rights / Values,Second Amendment,2026,All,Republican,104,289,0.3599
-60,common,Rights / Values,faith / God,2020,All,Democratic,46,344,0.1337
-60,common,Rights / Values,faith / God,2020,All,Republican,105,319,0.3292
-60,common,Rights / Values,faith / God,2022,All,Democratic,42,286,0.1469
-60,common,Rights / Values,faith / God,2022,All,Republican,91,290,0.3138
-60,common,Rights / Values,faith / God,2024,All,Democratic,44,292,0.1507
-60,common,Rights / Values,faith / God,2024,All,Republican,98,297,0.33
-60,common,Rights / Values,faith / God,2026,All,Democratic,64,366,0.1749
-60,common,Rights / Values,faith / God,2026,All,Republican,105,289,0.3633
+60,common,Rights / Values,faith / God,2020,All,Democratic,33,344,0.0959
+60,common,Rights / Values,faith / God,2020,All,Republican,101,319,0.3166
+60,common,Rights / Values,faith / God,2022,All,Democratic,33,286,0.1154
+60,common,Rights / Values,faith / God,2022,All,Republican,82,290,0.2828
+60,common,Rights / Values,faith / God,2024,All,Democratic,29,292,0.0993
+60,common,Rights / Values,faith / God,2024,All,Republican,89,297,0.2997
+60,common,Rights / Values,faith / God,2026,All,Democratic,45,366,0.123
+60,common,Rights / Values,faith / God,2026,All,Republican,96,289,0.3322
 60,common,Rights / Values,parental rights,2020,All,Democratic,1,344,0.0029
 60,common,Rights / Values,parental rights,2020,All,Republican,7,319,0.0219
 60,common,Rights / Values,parental rights,2022,All,Democratic,0,286,0.0
@@ -1439,14 +1439,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,common,Opponents / Politics,Republican Party,2024,All,Republican,194,297,0.6532
 60,common,Opponents / Politics,Republican Party,2026,All,Democratic,166,366,0.4536
 60,common,Opponents / Politics,Republican Party,2026,All,Republican,181,289,0.6263
-60,common,Opponents / Politics,Democratic Party,2020,All,Democratic,229,344,0.6657
-60,common,Opponents / Politics,Democratic Party,2020,All,Republican,163,319,0.511
+60,common,Opponents / Politics,Democratic Party,2020,All,Democratic,225,344,0.6541
+60,common,Opponents / Politics,Democratic Party,2020,All,Republican,158,319,0.4953
 60,common,Opponents / Politics,Democratic Party,2022,All,Democratic,208,286,0.7273
-60,common,Opponents / Politics,Democratic Party,2022,All,Republican,141,290,0.4862
-60,common,Opponents / Politics,Democratic Party,2024,All,Democratic,203,292,0.6952
-60,common,Opponents / Politics,Democratic Party,2024,All,Republican,120,297,0.404
-60,common,Opponents / Politics,Democratic Party,2026,All,Democratic,277,366,0.7568
-60,common,Opponents / Politics,Democratic Party,2026,All,Republican,109,289,0.3772
+60,common,Opponents / Politics,Democratic Party,2022,All,Republican,137,290,0.4724
+60,common,Opponents / Politics,Democratic Party,2024,All,Democratic,197,292,0.6747
+60,common,Opponents / Politics,Democratic Party,2024,All,Republican,117,297,0.3939
+60,common,Opponents / Politics,Democratic Party,2026,All,Democratic,269,366,0.735
+60,common,Opponents / Politics,Democratic Party,2026,All,Republican,103,289,0.3564
 60,common,Economy / Class,economic growth,2020,All,Democratic,37,344,0.1076
 60,common,Economy / Class,economic growth,2020,All,Republican,52,319,0.163
 60,common,Economy / Class,economic growth,2022,All,Democratic,31,286,0.1084
@@ -1527,14 +1527,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 60,common,Rights / Values,American dream,2024,All,Republican,66,297,0.2222
 60,common,Rights / Values,American dream,2026,All,Democratic,65,366,0.1776
 60,common,Rights / Values,American dream,2026,All,Republican,62,289,0.2145
-60,common,Rights / Values,Supreme Court,2020,All,Democratic,41,344,0.1192
-60,common,Rights / Values,Supreme Court,2020,All,Republican,45,319,0.1411
-60,common,Rights / Values,Supreme Court,2022,All,Democratic,61,286,0.2133
-60,common,Rights / Values,Supreme Court,2022,All,Republican,26,290,0.0897
-60,common,Rights / Values,Supreme Court,2024,All,Democratic,55,292,0.1884
-60,common,Rights / Values,Supreme Court,2024,All,Republican,29,297,0.0976
-60,common,Rights / Values,Supreme Court,2026,All,Democratic,70,366,0.1913
-60,common,Rights / Values,Supreme Court,2026,All,Republican,16,289,0.0554
+60,common,Rights / Values,Supreme Court,2020,All,Democratic,33,344,0.0959
+60,common,Rights / Values,Supreme Court,2020,All,Republican,39,319,0.1223
+60,common,Rights / Values,Supreme Court,2022,All,Democratic,59,286,0.2063
+60,common,Rights / Values,Supreme Court,2022,All,Republican,21,290,0.0724
+60,common,Rights / Values,Supreme Court,2024,All,Democratic,48,292,0.1644
+60,common,Rights / Values,Supreme Court,2024,All,Republican,22,297,0.0741
+60,common,Rights / Values,Supreme Court,2026,All,Democratic,66,366,0.1803
+60,common,Rights / Values,Supreme Court,2026,All,Republican,13,289,0.045
 60,common,Security / Immigration,national security,2020,All,Democratic,62,344,0.1802
 60,common,Security / Immigration,national security,2020,All,Republican,91,319,0.2853
 60,common,Security / Immigration,national security,2022,All,Democratic,52,286,0.1818
@@ -1847,14 +1847,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,all,Economy / Class,affordable / affordability,2024,All,Republican,86,320,0.2687
 120,all,Economy / Class,affordable / affordability,2026,All,Democratic,275,372,0.7392
 120,all,Economy / Class,affordable / affordability,2026,All,Republican,143,306,0.4673
-120,all,Economy / Class,unions,2020,All,Democratic,140,360,0.3889
-120,all,Economy / Class,unions,2020,All,Republican,69,332,0.2078
-120,all,Economy / Class,unions,2022,All,Democratic,124,298,0.4161
-120,all,Economy / Class,unions,2022,All,Republican,67,309,0.2168
-120,all,Economy / Class,unions,2024,All,Democratic,133,304,0.4375
-120,all,Economy / Class,unions,2024,All,Republican,59,320,0.1844
-120,all,Economy / Class,unions,2026,All,Democratic,184,372,0.4946
-120,all,Economy / Class,unions,2026,All,Republican,54,306,0.1765
+120,all,Economy / Class,unions,2020,All,Democratic,114,360,0.3167
+120,all,Economy / Class,unions,2020,All,Republican,33,332,0.0994
+120,all,Economy / Class,unions,2022,All,Democratic,116,298,0.3893
+120,all,Economy / Class,unions,2022,All,Republican,36,309,0.1165
+120,all,Economy / Class,unions,2024,All,Democratic,121,304,0.398
+120,all,Economy / Class,unions,2024,All,Republican,34,320,0.1062
+120,all,Economy / Class,unions,2026,All,Democratic,172,372,0.4624
+120,all,Economy / Class,unions,2026,All,Republican,26,306,0.085
 120,all,Economy / Class,billionaires,2020,All,Democratic,18,360,0.05
 120,all,Economy / Class,billionaires,2020,All,Republican,3,332,0.009
 120,all,Economy / Class,billionaires,2022,All,Democratic,18,298,0.0604
@@ -1927,14 +1927,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,all,Opponents / Politics,MAGA,2024,All,Republican,6,320,0.0187
 120,all,Opponents / Politics,MAGA,2026,All,Democratic,38,372,0.1022
 120,all,Opponents / Politics,MAGA,2026,All,Republican,11,306,0.0359
-120,all,Opponents / Politics,extreme / extremist,2020,All,Democratic,40,360,0.1111
-120,all,Opponents / Politics,extreme / extremist,2020,All,Republican,43,332,0.1295
-120,all,Opponents / Politics,extreme / extremist,2022,All,Democratic,60,298,0.2013
-120,all,Opponents / Politics,extreme / extremist,2022,All,Republican,37,309,0.1197
-120,all,Opponents / Politics,extreme / extremist,2024,All,Democratic,101,304,0.3322
-120,all,Opponents / Politics,extreme / extremist,2024,All,Republican,29,320,0.0906
-120,all,Opponents / Politics,extreme / extremist,2026,All,Democratic,106,372,0.2849
-120,all,Opponents / Politics,extreme / extremist,2026,All,Republican,31,306,0.1013
+120,all,Opponents / Politics,extreme / extremist,2020,All,Democratic,23,360,0.0639
+120,all,Opponents / Politics,extreme / extremist,2020,All,Republican,34,332,0.1024
+120,all,Opponents / Politics,extreme / extremist,2022,All,Democratic,48,298,0.1611
+120,all,Opponents / Politics,extreme / extremist,2022,All,Republican,34,309,0.11
+120,all,Opponents / Politics,extreme / extremist,2024,All,Democratic,85,304,0.2796
+120,all,Opponents / Politics,extreme / extremist,2024,All,Republican,24,320,0.075
+120,all,Opponents / Politics,extreme / extremist,2026,All,Democratic,85,372,0.2285
+120,all,Opponents / Politics,extreme / extremist,2026,All,Republican,26,306,0.085
 120,all,Opponents / Politics,Trump,2020,All,Democratic,127,360,0.3528
 120,all,Opponents / Politics,Trump,2020,All,Republican,168,332,0.506
 120,all,Opponents / Politics,Trump,2022,All,Democratic,70,298,0.2349
@@ -1967,14 +1967,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,all,Opponents / Politics,the swamp,2024,All,Republican,13,320,0.0406
 120,all,Opponents / Politics,the swamp,2026,All,Democratic,2,372,0.0054
 120,all,Opponents / Politics,the swamp,2026,All,Republican,9,306,0.0294
-120,all,Opponents / Politics,elites,2020,All,Democratic,6,360,0.0167
-120,all,Opponents / Politics,elites,2020,All,Republican,19,332,0.0572
-120,all,Opponents / Politics,elites,2022,All,Democratic,8,298,0.0268
-120,all,Opponents / Politics,elites,2022,All,Republican,31,309,0.1003
-120,all,Opponents / Politics,elites,2024,All,Democratic,6,304,0.0197
-120,all,Opponents / Politics,elites,2024,All,Republican,22,320,0.0688
-120,all,Opponents / Politics,elites,2026,All,Democratic,9,372,0.0242
-120,all,Opponents / Politics,elites,2026,All,Republican,17,306,0.0556
+120,all,Opponents / Politics,elites,2020,All,Democratic,5,360,0.0139
+120,all,Opponents / Politics,elites,2020,All,Republican,14,332,0.0422
+120,all,Opponents / Politics,elites,2022,All,Democratic,6,298,0.0201
+120,all,Opponents / Politics,elites,2022,All,Republican,26,309,0.0841
+120,all,Opponents / Politics,elites,2024,All,Democratic,4,304,0.0132
+120,all,Opponents / Politics,elites,2024,All,Republican,17,320,0.0531
+120,all,Opponents / Politics,elites,2026,All,Democratic,7,372,0.0188
+120,all,Opponents / Politics,elites,2026,All,Republican,14,306,0.0458
 120,all,Opponents / Politics,corruption,2020,All,Democratic,59,360,0.1639
 120,all,Opponents / Politics,corruption,2020,All,Republican,40,332,0.1205
 120,all,Opponents / Politics,corruption,2022,All,Democratic,46,298,0.1544
@@ -2047,14 +2047,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,all,Rights / Values,Second Amendment,2024,All,Republican,128,320,0.4
 120,all,Rights / Values,Second Amendment,2026,All,Democratic,25,372,0.0672
 120,all,Rights / Values,Second Amendment,2026,All,Republican,113,306,0.3693
-120,all,Rights / Values,faith / God,2020,All,Democratic,51,360,0.1417
-120,all,Rights / Values,faith / God,2020,All,Republican,109,332,0.3283
-120,all,Rights / Values,faith / God,2022,All,Democratic,50,298,0.1678
-120,all,Rights / Values,faith / God,2022,All,Republican,113,309,0.3657
-120,all,Rights / Values,faith / God,2024,All,Democratic,42,304,0.1382
-120,all,Rights / Values,faith / God,2024,All,Republican,107,320,0.3344
-120,all,Rights / Values,faith / God,2026,All,Democratic,69,372,0.1855
-120,all,Rights / Values,faith / God,2026,All,Republican,121,306,0.3954
+120,all,Rights / Values,faith / God,2020,All,Democratic,37,360,0.1028
+120,all,Rights / Values,faith / God,2020,All,Republican,105,332,0.3163
+120,all,Rights / Values,faith / God,2022,All,Democratic,39,298,0.1309
+120,all,Rights / Values,faith / God,2022,All,Republican,103,309,0.3333
+120,all,Rights / Values,faith / God,2024,All,Democratic,27,304,0.0888
+120,all,Rights / Values,faith / God,2024,All,Republican,95,320,0.2969
+120,all,Rights / Values,faith / God,2026,All,Democratic,47,372,0.1263
+120,all,Rights / Values,faith / God,2026,All,Republican,111,306,0.3627
 120,all,Rights / Values,parental rights,2020,All,Democratic,1,360,0.0028
 120,all,Rights / Values,parental rights,2020,All,Republican,8,332,0.0241
 120,all,Rights / Values,parental rights,2022,All,Democratic,1,298,0.0034
@@ -2327,14 +2327,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,all,Opponents / Politics,Republican Party,2024,All,Republican,213,320,0.6656
 120,all,Opponents / Politics,Republican Party,2026,All,Democratic,177,372,0.4758
 120,all,Opponents / Politics,Republican Party,2026,All,Republican,197,306,0.6438
-120,all,Opponents / Politics,Democratic Party,2020,All,Democratic,239,360,0.6639
-120,all,Opponents / Politics,Democratic Party,2020,All,Republican,163,332,0.491
-120,all,Opponents / Politics,Democratic Party,2022,All,Democratic,234,298,0.7852
-120,all,Opponents / Politics,Democratic Party,2022,All,Republican,145,309,0.4693
-120,all,Opponents / Politics,Democratic Party,2024,All,Democratic,218,304,0.7171
-120,all,Opponents / Politics,Democratic Party,2024,All,Republican,140,320,0.4375
-120,all,Opponents / Politics,Democratic Party,2026,All,Democratic,290,372,0.7796
-120,all,Opponents / Politics,Democratic Party,2026,All,Republican,121,306,0.3954
+120,all,Opponents / Politics,Democratic Party,2020,All,Democratic,235,360,0.6528
+120,all,Opponents / Politics,Democratic Party,2020,All,Republican,157,332,0.4729
+120,all,Opponents / Politics,Democratic Party,2022,All,Democratic,232,298,0.7785
+120,all,Opponents / Politics,Democratic Party,2022,All,Republican,141,309,0.4563
+120,all,Opponents / Politics,Democratic Party,2024,All,Democratic,213,304,0.7007
+120,all,Opponents / Politics,Democratic Party,2024,All,Republican,136,320,0.425
+120,all,Opponents / Politics,Democratic Party,2026,All,Democratic,280,372,0.7527
+120,all,Opponents / Politics,Democratic Party,2026,All,Republican,112,306,0.366
 120,all,Economy / Class,economic growth,2020,All,Democratic,37,360,0.1028
 120,all,Economy / Class,economic growth,2020,All,Republican,55,332,0.1657
 120,all,Economy / Class,economic growth,2022,All,Democratic,33,298,0.1107
@@ -2415,14 +2415,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,all,Rights / Values,American dream,2024,All,Republican,80,320,0.25
 120,all,Rights / Values,American dream,2026,All,Democratic,67,372,0.1801
 120,all,Rights / Values,American dream,2026,All,Republican,83,306,0.2712
-120,all,Rights / Values,Supreme Court,2020,All,Democratic,43,360,0.1194
-120,all,Rights / Values,Supreme Court,2020,All,Republican,44,332,0.1325
-120,all,Rights / Values,Supreme Court,2022,All,Democratic,66,298,0.2215
-120,all,Rights / Values,Supreme Court,2022,All,Republican,31,309,0.1003
-120,all,Rights / Values,Supreme Court,2024,All,Democratic,59,304,0.1941
-120,all,Rights / Values,Supreme Court,2024,All,Republican,33,320,0.1031
-120,all,Rights / Values,Supreme Court,2026,All,Democratic,73,372,0.1962
-120,all,Rights / Values,Supreme Court,2026,All,Republican,21,306,0.0686
+120,all,Rights / Values,Supreme Court,2020,All,Democratic,34,360,0.0944
+120,all,Rights / Values,Supreme Court,2020,All,Republican,38,332,0.1145
+120,all,Rights / Values,Supreme Court,2022,All,Democratic,61,298,0.2047
+120,all,Rights / Values,Supreme Court,2022,All,Republican,25,309,0.0809
+120,all,Rights / Values,Supreme Court,2024,All,Democratic,52,304,0.1711
+120,all,Rights / Values,Supreme Court,2024,All,Republican,25,320,0.0781
+120,all,Rights / Values,Supreme Court,2026,All,Democratic,69,372,0.1855
+120,all,Rights / Values,Supreme Court,2026,All,Republican,17,306,0.0556
 120,all,Security / Immigration,national security,2020,All,Democratic,67,360,0.1861
 120,all,Security / Immigration,national security,2020,All,Republican,96,332,0.2892
 120,all,Security / Immigration,national security,2022,All,Democratic,60,298,0.2013
@@ -2735,14 +2735,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,common,Economy / Class,affordable / affordability,2024,All,Republican,83,297,0.2795
 120,common,Economy / Class,affordable / affordability,2026,All,Democratic,273,366,0.7459
 120,common,Economy / Class,affordable / affordability,2026,All,Republican,134,289,0.4637
-120,common,Economy / Class,unions,2020,All,Democratic,132,344,0.3837
-120,common,Economy / Class,unions,2020,All,Republican,68,319,0.2132
-120,common,Economy / Class,unions,2022,All,Democratic,119,286,0.4161
-120,common,Economy / Class,unions,2022,All,Republican,65,290,0.2241
-120,common,Economy / Class,unions,2024,All,Democratic,129,292,0.4418
-120,common,Economy / Class,unions,2024,All,Republican,57,297,0.1919
-120,common,Economy / Class,unions,2026,All,Democratic,182,366,0.4973
-120,common,Economy / Class,unions,2026,All,Republican,53,289,0.1834
+120,common,Economy / Class,unions,2020,All,Democratic,110,344,0.3198
+120,common,Economy / Class,unions,2020,All,Republican,32,319,0.1003
+120,common,Economy / Class,unions,2022,All,Democratic,111,286,0.3881
+120,common,Economy / Class,unions,2022,All,Republican,34,290,0.1172
+120,common,Economy / Class,unions,2024,All,Democratic,118,292,0.4041
+120,common,Economy / Class,unions,2024,All,Republican,34,297,0.1145
+120,common,Economy / Class,unions,2026,All,Democratic,170,366,0.4645
+120,common,Economy / Class,unions,2026,All,Republican,25,289,0.0865
 120,common,Economy / Class,billionaires,2020,All,Democratic,18,344,0.0523
 120,common,Economy / Class,billionaires,2020,All,Republican,3,319,0.0094
 120,common,Economy / Class,billionaires,2022,All,Democratic,18,286,0.0629
@@ -2815,14 +2815,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,common,Opponents / Politics,MAGA,2024,All,Republican,6,297,0.0202
 120,common,Opponents / Politics,MAGA,2026,All,Democratic,37,366,0.1011
 120,common,Opponents / Politics,MAGA,2026,All,Republican,11,289,0.0381
-120,common,Opponents / Politics,extreme / extremist,2020,All,Democratic,39,344,0.1134
-120,common,Opponents / Politics,extreme / extremist,2020,All,Republican,43,319,0.1348
-120,common,Opponents / Politics,extreme / extremist,2022,All,Democratic,59,286,0.2063
-120,common,Opponents / Politics,extreme / extremist,2022,All,Republican,35,290,0.1207
-120,common,Opponents / Politics,extreme / extremist,2024,All,Democratic,96,292,0.3288
-120,common,Opponents / Politics,extreme / extremist,2024,All,Republican,28,297,0.0943
-120,common,Opponents / Politics,extreme / extremist,2026,All,Democratic,106,366,0.2896
-120,common,Opponents / Politics,extreme / extremist,2026,All,Republican,29,289,0.1003
+120,common,Opponents / Politics,extreme / extremist,2020,All,Democratic,23,344,0.0669
+120,common,Opponents / Politics,extreme / extremist,2020,All,Republican,34,319,0.1066
+120,common,Opponents / Politics,extreme / extremist,2022,All,Democratic,47,286,0.1643
+120,common,Opponents / Politics,extreme / extremist,2022,All,Republican,33,290,0.1138
+120,common,Opponents / Politics,extreme / extremist,2024,All,Democratic,81,292,0.2774
+120,common,Opponents / Politics,extreme / extremist,2024,All,Republican,24,297,0.0808
+120,common,Opponents / Politics,extreme / extremist,2026,All,Democratic,85,366,0.2322
+120,common,Opponents / Politics,extreme / extremist,2026,All,Republican,24,289,0.083
 120,common,Opponents / Politics,Trump,2020,All,Democratic,124,344,0.3605
 120,common,Opponents / Politics,Trump,2020,All,Republican,166,319,0.5204
 120,common,Opponents / Politics,Trump,2022,All,Democratic,68,286,0.2378
@@ -2855,14 +2855,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,common,Opponents / Politics,the swamp,2024,All,Republican,13,297,0.0438
 120,common,Opponents / Politics,the swamp,2026,All,Democratic,2,366,0.0055
 120,common,Opponents / Politics,the swamp,2026,All,Republican,7,289,0.0242
-120,common,Opponents / Politics,elites,2020,All,Democratic,6,344,0.0174
-120,common,Opponents / Politics,elites,2020,All,Republican,18,319,0.0564
-120,common,Opponents / Politics,elites,2022,All,Democratic,8,286,0.028
-120,common,Opponents / Politics,elites,2022,All,Republican,30,290,0.1034
-120,common,Opponents / Politics,elites,2024,All,Democratic,6,292,0.0205
-120,common,Opponents / Politics,elites,2024,All,Republican,22,297,0.0741
-120,common,Opponents / Politics,elites,2026,All,Democratic,9,366,0.0246
-120,common,Opponents / Politics,elites,2026,All,Republican,17,289,0.0588
+120,common,Opponents / Politics,elites,2020,All,Democratic,5,344,0.0145
+120,common,Opponents / Politics,elites,2020,All,Republican,14,319,0.0439
+120,common,Opponents / Politics,elites,2022,All,Democratic,6,286,0.021
+120,common,Opponents / Politics,elites,2022,All,Republican,25,290,0.0862
+120,common,Opponents / Politics,elites,2024,All,Democratic,4,292,0.0137
+120,common,Opponents / Politics,elites,2024,All,Republican,17,297,0.0572
+120,common,Opponents / Politics,elites,2026,All,Democratic,7,366,0.0191
+120,common,Opponents / Politics,elites,2026,All,Republican,14,289,0.0484
 120,common,Opponents / Politics,corruption,2020,All,Democratic,59,344,0.1715
 120,common,Opponents / Politics,corruption,2020,All,Republican,38,319,0.1191
 120,common,Opponents / Politics,corruption,2022,All,Democratic,45,286,0.1573
@@ -2935,14 +2935,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,common,Rights / Values,Second Amendment,2024,All,Republican,122,297,0.4108
 120,common,Rights / Values,Second Amendment,2026,All,Democratic,25,366,0.0683
 120,common,Rights / Values,Second Amendment,2026,All,Republican,111,289,0.3841
-120,common,Rights / Values,faith / God,2020,All,Democratic,47,344,0.1366
-120,common,Rights / Values,faith / God,2020,All,Republican,106,319,0.3323
-120,common,Rights / Values,faith / God,2022,All,Democratic,48,286,0.1678
-120,common,Rights / Values,faith / God,2022,All,Republican,108,290,0.3724
-120,common,Rights / Values,faith / God,2024,All,Democratic,42,292,0.1438
-120,common,Rights / Values,faith / God,2024,All,Republican,103,297,0.3468
-120,common,Rights / Values,faith / God,2026,All,Democratic,68,366,0.1858
-120,common,Rights / Values,faith / God,2026,All,Republican,113,289,0.391
+120,common,Rights / Values,faith / God,2020,All,Democratic,34,344,0.0988
+120,common,Rights / Values,faith / God,2020,All,Republican,102,319,0.3197
+120,common,Rights / Values,faith / God,2022,All,Democratic,38,286,0.1329
+120,common,Rights / Values,faith / God,2022,All,Republican,98,290,0.3379
+120,common,Rights / Values,faith / God,2024,All,Democratic,27,292,0.0925
+120,common,Rights / Values,faith / God,2024,All,Republican,91,297,0.3064
+120,common,Rights / Values,faith / God,2026,All,Democratic,46,366,0.1257
+120,common,Rights / Values,faith / God,2026,All,Republican,103,289,0.3564
 120,common,Rights / Values,parental rights,2020,All,Democratic,1,344,0.0029
 120,common,Rights / Values,parental rights,2020,All,Republican,8,319,0.0251
 120,common,Rights / Values,parental rights,2022,All,Democratic,1,286,0.0035
@@ -3215,14 +3215,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,common,Opponents / Politics,Republican Party,2024,All,Republican,201,297,0.6768
 120,common,Opponents / Politics,Republican Party,2026,All,Democratic,176,366,0.4809
 120,common,Opponents / Politics,Republican Party,2026,All,Republican,190,289,0.6574
-120,common,Opponents / Politics,Democratic Party,2020,All,Democratic,228,344,0.6628
-120,common,Opponents / Politics,Democratic Party,2020,All,Republican,159,319,0.4984
-120,common,Opponents / Politics,Democratic Party,2022,All,Democratic,226,286,0.7902
-120,common,Opponents / Politics,Democratic Party,2022,All,Republican,141,290,0.4862
-120,common,Opponents / Politics,Democratic Party,2024,All,Democratic,211,292,0.7226
-120,common,Opponents / Politics,Democratic Party,2024,All,Republican,129,297,0.4343
-120,common,Opponents / Politics,Democratic Party,2026,All,Democratic,287,366,0.7842
-120,common,Opponents / Politics,Democratic Party,2026,All,Republican,119,289,0.4118
+120,common,Opponents / Politics,Democratic Party,2020,All,Democratic,224,344,0.6512
+120,common,Opponents / Politics,Democratic Party,2020,All,Republican,154,319,0.4828
+120,common,Opponents / Politics,Democratic Party,2022,All,Democratic,224,286,0.7832
+120,common,Opponents / Politics,Democratic Party,2022,All,Republican,137,290,0.4724
+120,common,Opponents / Politics,Democratic Party,2024,All,Democratic,206,292,0.7055
+120,common,Opponents / Politics,Democratic Party,2024,All,Republican,125,297,0.4209
+120,common,Opponents / Politics,Democratic Party,2026,All,Democratic,277,366,0.7568
+120,common,Opponents / Politics,Democratic Party,2026,All,Republican,110,289,0.3806
 120,common,Economy / Class,economic growth,2020,All,Democratic,36,344,0.1047
 120,common,Economy / Class,economic growth,2020,All,Republican,54,319,0.1693
 120,common,Economy / Class,economic growth,2022,All,Democratic,32,286,0.1119
@@ -3303,14 +3303,14 @@ window,sample,theme,term,year,office,party_group,candidates_using,candidates_ana
 120,common,Rights / Values,American dream,2024,All,Republican,73,297,0.2458
 120,common,Rights / Values,American dream,2026,All,Democratic,67,366,0.1831
 120,common,Rights / Values,American dream,2026,All,Republican,75,289,0.2595
-120,common,Rights / Values,Supreme Court,2020,All,Democratic,42,344,0.1221
-120,common,Rights / Values,Supreme Court,2020,All,Republican,44,319,0.1379
-120,common,Rights / Values,Supreme Court,2022,All,Democratic,64,286,0.2238
-120,common,Rights / Values,Supreme Court,2022,All,Republican,30,290,0.1034
-120,common,Rights / Values,Supreme Court,2024,All,Democratic,56,292,0.1918
-120,common,Rights / Values,Supreme Court,2024,All,Republican,30,297,0.101
-120,common,Rights / Values,Supreme Court,2026,All,Democratic,73,366,0.1995
-120,common,Rights / Values,Supreme Court,2026,All,Republican,21,289,0.0727
+120,common,Rights / Values,Supreme Court,2020,All,Democratic,33,344,0.0959
+120,common,Rights / Values,Supreme Court,2020,All,Republican,38,319,0.1191
+120,common,Rights / Values,Supreme Court,2022,All,Democratic,59,286,0.2063
+120,common,Rights / Values,Supreme Court,2022,All,Republican,24,290,0.0828
+120,common,Rights / Values,Supreme Court,2024,All,Democratic,49,292,0.1678
+120,common,Rights / Values,Supreme Court,2024,All,Republican,23,297,0.0774
+120,common,Rights / Values,Supreme Court,2026,All,Democratic,69,366,0.1885
+120,common,Rights / Values,Supreme Court,2026,All,Republican,17,289,0.0588
 120,common,Security / Immigration,national security,2020,All,Democratic,64,344,0.186
 120,common,Security / Immigration,national security,2020,All,Republican,95,319,0.2978
 120,common,Security / Immigration,national security,2022,All,Democratic,59,286,0.2063
@@ -3623,14 +3623,14 @@ year,all,Economy / Class,affordable / affordability,2024,All,Democratic,225,316,
 year,all,Economy / Class,affordable / affordability,2024,All,Republican,88,335,0.2627
 year,all,Economy / Class,affordable / affordability,2026,All,Democratic,293,384,0.763
 year,all,Economy / Class,affordable / affordability,2026,All,Republican,149,321,0.4642
-year,all,Economy / Class,unions,2020,All,Democratic,143,370,0.3865
-year,all,Economy / Class,unions,2020,All,Republican,77,353,0.2181
-year,all,Economy / Class,unions,2022,All,Democratic,132,317,0.4164
-year,all,Economy / Class,unions,2022,All,Republican,68,322,0.2112
-year,all,Economy / Class,unions,2024,All,Democratic,137,316,0.4335
-year,all,Economy / Class,unions,2024,All,Republican,64,335,0.191
-year,all,Economy / Class,unions,2026,All,Democratic,188,384,0.4896
-year,all,Economy / Class,unions,2026,All,Republican,57,321,0.1776
+year,all,Economy / Class,unions,2020,All,Democratic,115,370,0.3108
+year,all,Economy / Class,unions,2020,All,Republican,33,353,0.0935
+year,all,Economy / Class,unions,2022,All,Democratic,121,317,0.3817
+year,all,Economy / Class,unions,2022,All,Republican,34,322,0.1056
+year,all,Economy / Class,unions,2024,All,Democratic,122,316,0.3861
+year,all,Economy / Class,unions,2024,All,Republican,36,335,0.1075
+year,all,Economy / Class,unions,2026,All,Democratic,174,384,0.4531
+year,all,Economy / Class,unions,2026,All,Republican,26,321,0.081
 year,all,Economy / Class,billionaires,2020,All,Democratic,19,370,0.0514
 year,all,Economy / Class,billionaires,2020,All,Republican,3,353,0.0085
 year,all,Economy / Class,billionaires,2022,All,Democratic,18,317,0.0568
@@ -3703,14 +3703,14 @@ year,all,Opponents / Politics,MAGA,2024,All,Democratic,29,316,0.0918
 year,all,Opponents / Politics,MAGA,2024,All,Republican,7,335,0.0209
 year,all,Opponents / Politics,MAGA,2026,All,Democratic,36,384,0.0938
 year,all,Opponents / Politics,MAGA,2026,All,Republican,11,321,0.0343
-year,all,Opponents / Politics,extreme / extremist,2020,All,Democratic,40,370,0.1081
-year,all,Opponents / Politics,extreme / extremist,2020,All,Republican,49,353,0.1388
-year,all,Opponents / Politics,extreme / extremist,2022,All,Democratic,63,317,0.1987
-year,all,Opponents / Politics,extreme / extremist,2022,All,Republican,40,322,0.1242
-year,all,Opponents / Politics,extreme / extremist,2024,All,Democratic,108,316,0.3418
-year,all,Opponents / Politics,extreme / extremist,2024,All,Republican,28,335,0.0836
-year,all,Opponents / Politics,extreme / extremist,2026,All,Democratic,113,384,0.2943
-year,all,Opponents / Politics,extreme / extremist,2026,All,Republican,33,321,0.1028
+year,all,Opponents / Politics,extreme / extremist,2020,All,Democratic,22,370,0.0595
+year,all,Opponents / Politics,extreme / extremist,2020,All,Republican,38,353,0.1076
+year,all,Opponents / Politics,extreme / extremist,2022,All,Democratic,48,317,0.1514
+year,all,Opponents / Politics,extreme / extremist,2022,All,Republican,36,322,0.1118
+year,all,Opponents / Politics,extreme / extremist,2024,All,Democratic,92,316,0.2911
+year,all,Opponents / Politics,extreme / extremist,2024,All,Republican,23,335,0.0687
+year,all,Opponents / Politics,extreme / extremist,2026,All,Democratic,91,384,0.237
+year,all,Opponents / Politics,extreme / extremist,2026,All,Republican,28,321,0.0872
 year,all,Opponents / Politics,Trump,2020,All,Democratic,131,370,0.3541
 year,all,Opponents / Politics,Trump,2020,All,Republican,179,353,0.5071
 year,all,Opponents / Politics,Trump,2022,All,Democratic,77,317,0.2429
@@ -3743,14 +3743,14 @@ year,all,Opponents / Politics,the swamp,2024,All,Democratic,1,316,0.0032
 year,all,Opponents / Politics,the swamp,2024,All,Republican,13,335,0.0388
 year,all,Opponents / Politics,the swamp,2026,All,Democratic,2,384,0.0052
 year,all,Opponents / Politics,the swamp,2026,All,Republican,9,321,0.028
-year,all,Opponents / Politics,elites,2020,All,Democratic,8,370,0.0216
-year,all,Opponents / Politics,elites,2020,All,Republican,21,353,0.0595
-year,all,Opponents / Politics,elites,2022,All,Democratic,9,317,0.0284
-year,all,Opponents / Politics,elites,2022,All,Republican,33,322,0.1025
-year,all,Opponents / Politics,elites,2024,All,Democratic,7,316,0.0222
-year,all,Opponents / Politics,elites,2024,All,Republican,24,335,0.0716
-year,all,Opponents / Politics,elites,2026,All,Democratic,9,384,0.0234
-year,all,Opponents / Politics,elites,2026,All,Republican,18,321,0.0561
+year,all,Opponents / Politics,elites,2020,All,Democratic,5,370,0.0135
+year,all,Opponents / Politics,elites,2020,All,Republican,15,353,0.0425
+year,all,Opponents / Politics,elites,2022,All,Democratic,7,317,0.0221
+year,all,Opponents / Politics,elites,2022,All,Republican,26,322,0.0807
+year,all,Opponents / Politics,elites,2024,All,Democratic,5,316,0.0158
+year,all,Opponents / Politics,elites,2024,All,Republican,17,335,0.0507
+year,all,Opponents / Politics,elites,2026,All,Democratic,7,384,0.0182
+year,all,Opponents / Politics,elites,2026,All,Republican,14,321,0.0436
 year,all,Opponents / Politics,corruption,2020,All,Democratic,63,370,0.1703
 year,all,Opponents / Politics,corruption,2020,All,Republican,41,353,0.1161
 year,all,Opponents / Politics,corruption,2022,All,Democratic,48,317,0.1514
@@ -3823,14 +3823,14 @@ year,all,Rights / Values,Second Amendment,2024,All,Democratic,17,316,0.0538
 year,all,Rights / Values,Second Amendment,2024,All,Republican,144,335,0.4299
 year,all,Rights / Values,Second Amendment,2026,All,Democratic,28,384,0.0729
 year,all,Rights / Values,Second Amendment,2026,All,Republican,120,321,0.3738
-year,all,Rights / Values,faith / God,2020,All,Democratic,52,370,0.1405
-year,all,Rights / Values,faith / God,2020,All,Republican,118,353,0.3343
-year,all,Rights / Values,faith / God,2022,All,Democratic,53,317,0.1672
-year,all,Rights / Values,faith / God,2022,All,Republican,119,322,0.3696
-year,all,Rights / Values,faith / God,2024,All,Democratic,43,316,0.1361
-year,all,Rights / Values,faith / God,2024,All,Republican,119,335,0.3552
-year,all,Rights / Values,faith / God,2026,All,Democratic,74,384,0.1927
-year,all,Rights / Values,faith / God,2026,All,Republican,130,321,0.405
+year,all,Rights / Values,faith / God,2020,All,Democratic,36,370,0.0973
+year,all,Rights / Values,faith / God,2020,All,Republican,114,353,0.3229
+year,all,Rights / Values,faith / God,2022,All,Democratic,40,317,0.1262
+year,all,Rights / Values,faith / God,2022,All,Republican,108,322,0.3354
+year,all,Rights / Values,faith / God,2024,All,Democratic,28,316,0.0886
+year,all,Rights / Values,faith / God,2024,All,Republican,108,335,0.3224
+year,all,Rights / Values,faith / God,2026,All,Democratic,51,384,0.1328
+year,all,Rights / Values,faith / God,2026,All,Republican,120,321,0.3738
 year,all,Rights / Values,parental rights,2020,All,Democratic,1,370,0.0027
 year,all,Rights / Values,parental rights,2020,All,Republican,8,353,0.0227
 year,all,Rights / Values,parental rights,2022,All,Democratic,1,317,0.0032
@@ -4103,14 +4103,14 @@ year,all,Opponents / Politics,Republican Party,2024,All,Democratic,166,316,0.525
 year,all,Opponents / Politics,Republican Party,2024,All,Republican,228,335,0.6806
 year,all,Opponents / Politics,Republican Party,2026,All,Democratic,181,384,0.4714
 year,all,Opponents / Politics,Republican Party,2026,All,Republican,202,321,0.6293
-year,all,Opponents / Politics,Democratic Party,2020,All,Democratic,255,370,0.6892
-year,all,Opponents / Politics,Democratic Party,2020,All,Republican,170,353,0.4816
-year,all,Opponents / Politics,Democratic Party,2022,All,Democratic,247,317,0.7792
-year,all,Opponents / Politics,Democratic Party,2022,All,Republican,155,322,0.4814
-year,all,Opponents / Politics,Democratic Party,2024,All,Democratic,229,316,0.7247
-year,all,Opponents / Politics,Democratic Party,2024,All,Republican,149,335,0.4448
-year,all,Opponents / Politics,Democratic Party,2026,All,Democratic,299,384,0.7786
-year,all,Opponents / Politics,Democratic Party,2026,All,Republican,128,321,0.3988
+year,all,Opponents / Politics,Democratic Party,2020,All,Democratic,251,370,0.6784
+year,all,Opponents / Politics,Democratic Party,2020,All,Republican,164,353,0.4646
+year,all,Opponents / Politics,Democratic Party,2022,All,Democratic,245,317,0.7729
+year,all,Opponents / Politics,Democratic Party,2022,All,Republican,151,322,0.4689
+year,all,Opponents / Politics,Democratic Party,2024,All,Democratic,223,316,0.7057
+year,all,Opponents / Politics,Democratic Party,2024,All,Republican,145,335,0.4328
+year,all,Opponents / Politics,Democratic Party,2026,All,Democratic,288,384,0.75
+year,all,Opponents / Politics,Democratic Party,2026,All,Republican,119,321,0.3707
 year,all,Economy / Class,economic growth,2020,All,Democratic,37,370,0.1
 year,all,Economy / Class,economic growth,2020,All,Republican,56,353,0.1586
 year,all,Economy / Class,economic growth,2022,All,Democratic,36,317,0.1136
@@ -4191,14 +4191,14 @@ year,all,Rights / Values,American dream,2024,All,Democratic,46,316,0.1456
 year,all,Rights / Values,American dream,2024,All,Republican,91,335,0.2716
 year,all,Rights / Values,American dream,2026,All,Democratic,70,384,0.1823
 year,all,Rights / Values,American dream,2026,All,Republican,91,321,0.2835
-year,all,Rights / Values,Supreme Court,2020,All,Democratic,50,370,0.1351
-year,all,Rights / Values,Supreme Court,2020,All,Republican,48,353,0.136
-year,all,Rights / Values,Supreme Court,2022,All,Democratic,67,317,0.2114
-year,all,Rights / Values,Supreme Court,2022,All,Republican,34,322,0.1056
-year,all,Rights / Values,Supreme Court,2024,All,Democratic,64,316,0.2025
-year,all,Rights / Values,Supreme Court,2024,All,Republican,34,335,0.1015
-year,all,Rights / Values,Supreme Court,2026,All,Democratic,75,384,0.1953
-year,all,Rights / Values,Supreme Court,2026,All,Republican,22,321,0.0685
+year,all,Rights / Values,Supreme Court,2020,All,Democratic,41,370,0.1108
+year,all,Rights / Values,Supreme Court,2020,All,Republican,42,353,0.119
+year,all,Rights / Values,Supreme Court,2022,All,Democratic,62,317,0.1956
+year,all,Rights / Values,Supreme Court,2022,All,Republican,26,322,0.0807
+year,all,Rights / Values,Supreme Court,2024,All,Democratic,56,316,0.1772
+year,all,Rights / Values,Supreme Court,2024,All,Republican,24,335,0.0716
+year,all,Rights / Values,Supreme Court,2026,All,Democratic,71,384,0.1849
+year,all,Rights / Values,Supreme Court,2026,All,Republican,17,321,0.053
 year,all,Security / Immigration,national security,2020,All,Democratic,67,370,0.1811
 year,all,Security / Immigration,national security,2020,All,Republican,103,353,0.2918
 year,all,Security / Immigration,national security,2022,All,Democratic,62,317,0.1956
@@ -4511,14 +4511,14 @@ year,common,Economy / Class,affordable / affordability,2024,All,Democratic,205,2
 year,common,Economy / Class,affordable / affordability,2024,All,Republican,82,297,0.2761
 year,common,Economy / Class,affordable / affordability,2026,All,Democratic,279,366,0.7623
 year,common,Economy / Class,affordable / affordability,2026,All,Republican,134,289,0.4637
-year,common,Economy / Class,unions,2020,All,Democratic,135,344,0.3924
-year,common,Economy / Class,unions,2020,All,Republican,73,319,0.2288
-year,common,Economy / Class,unions,2022,All,Democratic,123,286,0.4301
-year,common,Economy / Class,unions,2022,All,Republican,65,290,0.2241
-year,common,Economy / Class,unions,2024,All,Democratic,130,292,0.4452
-year,common,Economy / Class,unions,2024,All,Republican,57,297,0.1919
-year,common,Economy / Class,unions,2026,All,Democratic,182,366,0.4973
-year,common,Economy / Class,unions,2026,All,Republican,55,289,0.1903
+year,common,Economy / Class,unions,2020,All,Democratic,111,344,0.3227
+year,common,Economy / Class,unions,2020,All,Republican,30,319,0.094
+year,common,Economy / Class,unions,2022,All,Democratic,112,286,0.3916
+year,common,Economy / Class,unions,2022,All,Republican,32,290,0.1103
+year,common,Economy / Class,unions,2024,All,Democratic,117,292,0.4007
+year,common,Economy / Class,unions,2024,All,Republican,34,297,0.1145
+year,common,Economy / Class,unions,2026,All,Democratic,170,366,0.4645
+year,common,Economy / Class,unions,2026,All,Republican,25,289,0.0865
 year,common,Economy / Class,billionaires,2020,All,Democratic,19,344,0.0552
 year,common,Economy / Class,billionaires,2020,All,Republican,3,319,0.0094
 year,common,Economy / Class,billionaires,2022,All,Democratic,18,286,0.0629
@@ -4591,14 +4591,14 @@ year,common,Opponents / Politics,MAGA,2024,All,Democratic,29,292,0.0993
 year,common,Opponents / Politics,MAGA,2024,All,Republican,7,297,0.0236
 year,common,Opponents / Politics,MAGA,2026,All,Democratic,36,366,0.0984
 year,common,Opponents / Politics,MAGA,2026,All,Republican,11,289,0.0381
-year,common,Opponents / Politics,extreme / extremist,2020,All,Democratic,38,344,0.1105
-year,common,Opponents / Politics,extreme / extremist,2020,All,Republican,47,319,0.1473
-year,common,Opponents / Politics,extreme / extremist,2022,All,Democratic,59,286,0.2063
-year,common,Opponents / Politics,extreme / extremist,2022,All,Republican,38,290,0.131
-year,common,Opponents / Politics,extreme / extremist,2024,All,Democratic,100,292,0.3425
-year,common,Opponents / Politics,extreme / extremist,2024,All,Republican,26,297,0.0875
-year,common,Opponents / Politics,extreme / extremist,2026,All,Democratic,108,366,0.2951
-year,common,Opponents / Politics,extreme / extremist,2026,All,Republican,30,289,0.1038
+year,common,Opponents / Politics,extreme / extremist,2020,All,Democratic,22,344,0.064
+year,common,Opponents / Politics,extreme / extremist,2020,All,Republican,37,319,0.116
+year,common,Opponents / Politics,extreme / extremist,2022,All,Democratic,46,286,0.1608
+year,common,Opponents / Politics,extreme / extremist,2022,All,Republican,36,290,0.1241
+year,common,Opponents / Politics,extreme / extremist,2024,All,Democratic,85,292,0.2911
+year,common,Opponents / Politics,extreme / extremist,2024,All,Republican,22,297,0.0741
+year,common,Opponents / Politics,extreme / extremist,2026,All,Democratic,87,366,0.2377
+year,common,Opponents / Politics,extreme / extremist,2026,All,Republican,25,289,0.0865
 year,common,Opponents / Politics,Trump,2020,All,Democratic,125,344,0.3634
 year,common,Opponents / Politics,Trump,2020,All,Republican,169,319,0.5298
 year,common,Opponents / Politics,Trump,2022,All,Democratic,71,286,0.2483
@@ -4631,14 +4631,14 @@ year,common,Opponents / Politics,the swamp,2024,All,Democratic,0,292,0.0
 year,common,Opponents / Politics,the swamp,2024,All,Republican,13,297,0.0438
 year,common,Opponents / Politics,the swamp,2026,All,Democratic,2,366,0.0055
 year,common,Opponents / Politics,the swamp,2026,All,Republican,7,289,0.0242
-year,common,Opponents / Politics,elites,2020,All,Democratic,7,344,0.0203
-year,common,Opponents / Politics,elites,2020,All,Republican,20,319,0.0627
-year,common,Opponents / Politics,elites,2022,All,Democratic,9,286,0.0315
-year,common,Opponents / Politics,elites,2022,All,Republican,32,290,0.1103
-year,common,Opponents / Politics,elites,2024,All,Democratic,6,292,0.0205
-year,common,Opponents / Politics,elites,2024,All,Republican,22,297,0.0741
-year,common,Opponents / Politics,elites,2026,All,Democratic,9,366,0.0246
-year,common,Opponents / Politics,elites,2026,All,Republican,18,289,0.0623
+year,common,Opponents / Politics,elites,2020,All,Democratic,5,344,0.0145
+year,common,Opponents / Politics,elites,2020,All,Republican,15,319,0.047
+year,common,Opponents / Politics,elites,2022,All,Democratic,7,286,0.0245
+year,common,Opponents / Politics,elites,2022,All,Republican,25,290,0.0862
+year,common,Opponents / Politics,elites,2024,All,Democratic,4,292,0.0137
+year,common,Opponents / Politics,elites,2024,All,Republican,17,297,0.0572
+year,common,Opponents / Politics,elites,2026,All,Democratic,7,366,0.0191
+year,common,Opponents / Politics,elites,2026,All,Republican,14,289,0.0484
 year,common,Opponents / Politics,corruption,2020,All,Democratic,61,344,0.1773
 year,common,Opponents / Politics,corruption,2020,All,Republican,37,319,0.116
 year,common,Opponents / Politics,corruption,2022,All,Democratic,46,286,0.1608
@@ -4711,14 +4711,14 @@ year,common,Rights / Values,Second Amendment,2024,All,Democratic,17,292,0.0582
 year,common,Rights / Values,Second Amendment,2024,All,Republican,129,297,0.4343
 year,common,Rights / Values,Second Amendment,2026,All,Democratic,25,366,0.0683
 year,common,Rights / Values,Second Amendment,2026,All,Republican,114,289,0.3945
-year,common,Rights / Values,faith / God,2020,All,Democratic,48,344,0.1395
-year,common,Rights / Values,faith / God,2020,All,Republican,111,319,0.348
-year,common,Rights / Values,faith / God,2022,All,Democratic,48,286,0.1678
-year,common,Rights / Values,faith / God,2022,All,Republican,111,290,0.3828
-year,common,Rights / Values,faith / God,2024,All,Democratic,42,292,0.1438
-year,common,Rights / Values,faith / God,2024,All,Republican,110,297,0.3704
-year,common,Rights / Values,faith / God,2026,All,Democratic,68,366,0.1858
-year,common,Rights / Values,faith / God,2026,All,Republican,116,289,0.4014
+year,common,Rights / Values,faith / God,2020,All,Democratic,33,344,0.0959
+year,common,Rights / Values,faith / God,2020,All,Republican,107,319,0.3354
+year,common,Rights / Values,faith / God,2022,All,Democratic,36,286,0.1259
+year,common,Rights / Values,faith / God,2022,All,Republican,101,290,0.3483
+year,common,Rights / Values,faith / God,2024,All,Democratic,27,292,0.0925
+year,common,Rights / Values,faith / God,2024,All,Republican,99,297,0.3333
+year,common,Rights / Values,faith / God,2026,All,Democratic,46,366,0.1257
+year,common,Rights / Values,faith / God,2026,All,Republican,106,289,0.3668
 year,common,Rights / Values,parental rights,2020,All,Democratic,1,344,0.0029
 year,common,Rights / Values,parental rights,2020,All,Republican,8,319,0.0251
 year,common,Rights / Values,parental rights,2022,All,Democratic,1,286,0.0035
@@ -4991,14 +4991,14 @@ year,common,Opponents / Politics,Republican Party,2024,All,Democratic,152,292,0.
 year,common,Opponents / Politics,Republican Party,2024,All,Republican,204,297,0.6869
 year,common,Opponents / Politics,Republican Party,2026,All,Democratic,177,366,0.4836
 year,common,Opponents / Politics,Republican Party,2026,All,Republican,189,289,0.654
-year,common,Opponents / Politics,Democratic Party,2020,All,Democratic,237,344,0.689
-year,common,Opponents / Politics,Democratic Party,2020,All,Republican,160,319,0.5016
-year,common,Opponents / Politics,Democratic Party,2022,All,Democratic,230,286,0.8042
-year,common,Opponents / Politics,Democratic Party,2022,All,Republican,146,290,0.5034
-year,common,Opponents / Politics,Democratic Party,2024,All,Democratic,213,292,0.7295
-year,common,Opponents / Politics,Democratic Party,2024,All,Republican,133,297,0.4478
-year,common,Opponents / Politics,Democratic Party,2026,All,Democratic,289,366,0.7896
-year,common,Opponents / Politics,Democratic Party,2026,All,Republican,119,289,0.4118
+year,common,Opponents / Politics,Democratic Party,2020,All,Democratic,233,344,0.6773
+year,common,Opponents / Politics,Democratic Party,2020,All,Republican,155,319,0.4859
+year,common,Opponents / Politics,Democratic Party,2022,All,Democratic,228,286,0.7972
+year,common,Opponents / Politics,Democratic Party,2022,All,Republican,142,290,0.4897
+year,common,Opponents / Politics,Democratic Party,2024,All,Democratic,207,292,0.7089
+year,common,Opponents / Politics,Democratic Party,2024,All,Republican,129,297,0.4343
+year,common,Opponents / Politics,Democratic Party,2026,All,Democratic,279,366,0.7623
+year,common,Opponents / Politics,Democratic Party,2026,All,Republican,110,289,0.3806
 year,common,Economy / Class,economic growth,2020,All,Democratic,34,344,0.0988
 year,common,Economy / Class,economic growth,2020,All,Republican,54,319,0.1693
 year,common,Economy / Class,economic growth,2022,All,Democratic,32,286,0.1119
@@ -5079,14 +5079,14 @@ year,common,Rights / Values,American dream,2024,All,Democratic,46,292,0.1575
 year,common,Rights / Values,American dream,2024,All,Republican,76,297,0.2559
 year,common,Rights / Values,American dream,2026,All,Democratic,68,366,0.1858
 year,common,Rights / Values,American dream,2026,All,Republican,78,289,0.2699
-year,common,Rights / Values,Supreme Court,2020,All,Democratic,47,344,0.1366
-year,common,Rights / Values,Supreme Court,2020,All,Republican,45,319,0.1411
-year,common,Rights / Values,Supreme Court,2022,All,Democratic,65,286,0.2273
-year,common,Rights / Values,Supreme Court,2022,All,Republican,31,290,0.1069
-year,common,Rights / Values,Supreme Court,2024,All,Democratic,58,292,0.1986
-year,common,Rights / Values,Supreme Court,2024,All,Republican,31,297,0.1044
-year,common,Rights / Values,Supreme Court,2026,All,Democratic,73,366,0.1995
-year,common,Rights / Values,Supreme Court,2026,All,Republican,22,289,0.0761
+year,common,Rights / Values,Supreme Court,2020,All,Democratic,38,344,0.1105
+year,common,Rights / Values,Supreme Court,2020,All,Republican,39,319,0.1223
+year,common,Rights / Values,Supreme Court,2022,All,Democratic,60,286,0.2098
+year,common,Rights / Values,Supreme Court,2022,All,Republican,24,290,0.0828
+year,common,Rights / Values,Supreme Court,2024,All,Democratic,51,292,0.1747
+year,common,Rights / Values,Supreme Court,2024,All,Republican,22,297,0.0741
+year,common,Rights / Values,Supreme Court,2026,All,Democratic,69,366,0.1885
+year,common,Rights / Values,Supreme Court,2026,All,Republican,17,289,0.0588
 year,common,Security / Immigration,national security,2020,All,Democratic,62,344,0.1802
 year,common,Security / Immigration,national security,2020,All,Republican,99,319,0.3103
 year,common,Security / Immigration,national security,2022,All,Democratic,59,286,0.2063

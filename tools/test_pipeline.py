@@ -184,6 +184,15 @@ class ShareTest(unittest.TestCase):
         rows = analyze.share_rows({("2020", "c0"): "border " * 50}, meta, pats)
         self.assertEqual(rows[0][5], 1)
 
+    def test_a_match_coded_as_another_meaning_is_not_a_use(self):
+        p = re.compile(r"\bunions?\b", re.I)
+        t = "credit union members" + " and more" * 10 + ". We back labor unions."
+        k = ("2020", "c0")
+        wrong = {("2020", "c0", "unions"): {analyze._context(t, 7, 12)}}
+        self.assertEqual([m.group() for m in analyze.right_matches("unions", p, k, t, wrong)], ["unions"])
+        self.assertIsNone(analyze.first_match("unions", p, k, "a credit union", {("2020", "c0", "unions"): {
+            analyze._context("a credit union", 9, 14)}}))
+
 
 class StatisticsTest(unittest.TestCase):
     def test_welch_t_matches_the_formula_by_hand(self):
