@@ -1,6 +1,6 @@
 # Tables
 
-A reference for the result tables in `results/`. `results/` holds 28 files in all; the 14 described here are the ones the study's results rest on.
+A reference for the result tables in `results/`. `results/` holds 29 files in all; the 15 described here are the ones the study's results rest on.
 
 Each file is a CSV, a plain-text table that opens in a spreadsheet. They hold counts, shares, gaps, p-values and words per site, never a site's full text, and cover Democratic and Republican candidates only. Rows for 2026 will change until election day. Every column name is written as it appears in the file and is explained under [Column names](#column-names).
 
@@ -72,6 +72,14 @@ Hand-coded matches used as intended, by term.
 
 Columns: `term, sample, coded, intended, precision, wilson_low, wilson_high`
 
+### match_codes.csv
+
+Every term match judged for meaning. Six terms ("extreme / extremist", "elites", "faith / God", "unions", "Democratic Party", "Supreme Court") had every match judged, on every analyzed Democratic and Republican site, and a match judged as another meaning does not count as a use of the term. The same passage is also dropped where it appears in the 60-day and 120-day windows and the live 2026 sites. Passages found only there were not judged and still count: about 9% of these terms' matches in the 60-day text, 3% in the 120-day text and 28% on the live sites. Independent and third-party sites were not judged. Up to 20 matches of every term were also judged by two separate coder groups; that sample changes no count.
+
+Columns: `match_id, term, year, cand_key, start, end, match, code, tag, source, reason`
+
+`start` and `end` place the match in the candidate-year's analyzed text, and `match` is the text matched. `code` is 1 for the meaning the term measures and 0 for another meaning. `tag` is `group` for an organisation's name, `bill` for a bill's name, and `none` otherwise; for "Democratic Party", the party's own county, state and local clubs, committees and House caucuses are `none`. `source` is `auto` (settled by exact wording, with the rule as the reason), `read` (read in full), or `sample_a` and `sample_b` (the two coder groups of the sample; group a gave no tags).
+
 ### incumbency_coverage.csv
 
 Analyzed candidates by year and party, with how many are incumbents and how many have each measure of how close the seat was.
@@ -104,7 +112,7 @@ The election year; House, Senate, or All offices together; and Democratic or Rep
 
 ### candidates_using, candidates_analyzed
 
-How many analyzed candidates used the term and how many were analyzed. The share is the first divided by the second.
+How many analyzed candidates used the term and how many were analyzed. For the six terms whose every match was judged (see [match_codes.csv](#match_codescsv)), a candidate uses the term only with a match of the right meaning. The share is the first divided by the second.
 
 ### share
 
