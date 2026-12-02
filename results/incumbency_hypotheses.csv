@@ -11,22 +11,22 @@ H4,"Democrats, inflation, race result",2024,exploratory,"Fisher's exact, two-sid
 H4,"Republicans, abortion, race result",2024,exploratory,"Fisher's exact, two-sided",close races,54,16,0.2963,safe races,257,58,0.2257,0.0706,0.2925,-,0,0
 H4,"Democrats, inflation, race result",2026,exploratory,"Fisher's exact, two-sided",close races,98,13,0.1327,safe races,250,26,0.104,0.0287,0.4534,+,1,0
 H4,"Republicans, abortion, race result",2026,exploratory,"Fisher's exact, two-sided",close races,90,18,0.2,safe races,206,29,0.1408,0.0592,0.2269,-,0,0
-H5,challengers use more terms (57 terms),2020+2022+2024,confirmatory,"permutation, tercile-stratified",non-incumbents,1077,,11.281,incumbents,936,,11.193,0.0039,0.9845,+,1,0
-H5,challengers use more terms (57 terms),2020,exploratory (one year),"permutation, tercile-stratified",non-incumbents,393,,10.257,incumbents,330,,10.221,-0.054,0.8686,+,0,0
-H5,challengers use more terms (57 terms),2022,exploratory (one year),"permutation, tercile-stratified",non-incumbents,343,,11.429,incumbents,296,,11.385,0.1443,0.7063,+,1,0
-H5,challengers use more terms (57 terms),2024,exploratory (one year),"permutation, tercile-stratified",non-incumbents,341,,12.314,incumbents,310,,12.045,0.0215,0.9578,+,1,0
-H5,challengers use more terms (57 terms),2026,exploratory (2026),"permutation, tercile-stratified",non-incumbents,392,,13.528,incumbents,313,,12.799,-0.1038,0.7921,+,0,0
-H5,challengers use more terms (current list),2020+2022+2024,exploratory,"permutation, tercile-stratified",non-incumbents,1077,,17.28,incumbents,936,,18.121,-0.9675,0.0044,+,0,0
-H5,"challengers use more terms (57 terms, open seats left out)",2020+2022+2024,exploratory,"permutation, tercile-stratified",challengers,630,,10.906,incumbents,936,,11.193,-0.1814,0.4775,+,0,0
-H5,"challengers use more terms (57 terms, Democrats only)",2020+2022+2024,exploratory,"permutation, tercile-stratified",non-incumbents,526,,11.557,incumbents,477,,11.063,0.387,0.1797,+,1,0
-H5,"challengers use more terms (57 terms, Republicans only)",2020+2022+2024,exploratory,"permutation, tercile-stratified",non-incumbents,551,,11.018,incumbents,459,,11.329,-0.4566,0.1328,+,0,0
-H5,challenger gap smaller in close seats (57 terms),2022,confirmatory,"permutation, tercile-stratified, difference of differences",safe seats: challenger gap,508,,0.215,close seats: challenger gap,131,,-0.355,0.5698,0.5745,+,1,0
-H5,challenger gap smaller in close seats (57 terms),2026,exploratory (2026),"permutation, tercile-stratified, difference of differences",safe seats: challenger gap,561,,0.114,close seats: challenger gap,144,,-0.933,1.0471,0.2712,+,1,0
-H6,"Democrats, own party's ten terms",2022,confirmatory,"permutation, tercile-stratified",safe for own party,152,,5.237,close or safe for other party,165,,4.418,0.6561,0.0043,+,1,1
-H6,"Democrats, own party's ten terms, within incumbency",2022,exploratory,"permutation, tercile-stratified",safe for own party,152,,5.237,close or safe for other party,165,,4.418,1.12,0.0014,+,1,1
-H6,"Republicans, own party's ten terms",2022,confirmatory,"permutation, tercile-stratified",safe for own party,145,,4.559,close or safe for other party,177,,3.87,0.9187,0.0005,+,1,1
-H6,"Republicans, own party's ten terms, within incumbency",2022,exploratory,"permutation, tercile-stratified",safe for own party,145,,4.559,close or safe for other party,177,,3.87,1.07,0.0043,+,1,1
-H6,"Democrats, own party's ten terms",2026,exploratory (2026),"permutation, tercile-stratified",safe for own party,140,,5.814,close or safe for other party,244,,5.533,0.2872,0.1547,+,1,0
-H6,"Democrats, own party's ten terms, within incumbency",2026,exploratory,"permutation, tercile-stratified",safe for own party,140,,5.814,close or safe for other party,244,,5.533,0.4478,0.09099,+,1,0
-H6,"Republicans, own party's ten terms",2026,exploratory (2026),"permutation, tercile-stratified",safe for own party,175,,4.297,close or safe for other party,146,,3.055,1.3048,9.999e-05,+,1,1
-H6,"Republicans, own party's ten terms, within incumbency",2026,exploratory,"permutation, tercile-stratified",safe for own party,175,,4.297,close or safe for other party,146,,3.055,1.1614,0.0005999,+,1,1
+H5,challengers use more terms (57 terms),2020+2022+2024,confirmatory,"permutation, tercile-stratified",non-incumbents,1077,,11.126,incumbents,936,,11.024,0.0197,0.9255,+,1,0
+H5,challengers use more terms (57 terms),2020,exploratory (one year),"permutation, tercile-stratified",non-incumbents,393,,10.094,incumbents,330,,10.021,-0.0165,0.9579,+,0,0
+H5,challengers use more terms (57 terms),2022,exploratory (one year),"permutation, tercile-stratified",non-incumbents,343,,11.28,incumbents,296,,11.23,0.1509,0.6899,+,1,0
+H5,challengers use more terms (57 terms),2024,exploratory (one year),"permutation, tercile-stratified",non-incumbents,341,,12.161,incumbents,310,,11.894,0.0231,0.9494,+,1,0
+H5,challengers use more terms (57 terms),2026,exploratory (2026),"permutation, tercile-stratified",non-incumbents,392,,13.36,incumbents,313,,12.655,-0.1155,0.7658,+,0,0
+H5,challengers use more terms (current list),2020+2022+2024,exploratory,"permutation, tercile-stratified",non-incumbents,1077,,17.085,incumbents,936,,17.92,-0.9604,0.0042,+,0,0
+H5,"challengers use more terms (57 terms, open seats left out)",2020+2022+2024,exploratory,"permutation, tercile-stratified",challengers,630,,10.744,incumbents,936,,11.024,-0.1753,0.486,+,0,0
+H5,"challengers use more terms (57 terms, Democrats only)",2020+2022+2024,exploratory,"permutation, tercile-stratified",non-incumbents,526,,11.397,incumbents,477,,10.916,0.3747,0.1913,+,1,0
+H5,"challengers use more terms (57 terms, Republicans only)",2020+2022+2024,exploratory,"permutation, tercile-stratified",non-incumbents,551,,10.868,incumbents,459,,11.135,-0.4093,0.176,+,0,0
+H5,challenger gap smaller in close seats (57 terms),2022,confirmatory,"permutation, tercile-stratified, difference of differences",safe seats: challenger gap,508,,0.223,close seats: challenger gap,131,,-0.397,0.6204,0.5389,+,1,0
+H5,challenger gap smaller in close seats (57 terms),2026,exploratory (2026),"permutation, tercile-stratified, difference of differences",safe seats: challenger gap,561,,0.104,close seats: challenger gap,144,,-0.954,1.058,0.2599,+,1,0
+H6,"Democrats, own party's ten terms",2022,confirmatory,"permutation, tercile-stratified",safe for own party,152,,5.197,close or safe for other party,165,,4.388,0.6436,0.0046,+,1,1
+H6,"Democrats, own party's ten terms, within incumbency",2022,exploratory,"permutation, tercile-stratified",safe for own party,152,,5.197,close or safe for other party,165,,4.388,1.1254,0.0009999,+,1,1
+H6,"Republicans, own party's ten terms",2022,confirmatory,"permutation, tercile-stratified",safe for own party,145,,4.517,close or safe for other party,177,,3.842,0.8992,0.0005999,+,1,1
+H6,"Republicans, own party's ten terms, within incumbency",2022,exploratory,"permutation, tercile-stratified",safe for own party,145,,4.517,close or safe for other party,177,,3.842,1.0521,0.005499,+,1,1
+H6,"Democrats, own party's ten terms",2026,exploratory (2026),"permutation, tercile-stratified",safe for own party,140,,5.786,close or safe for other party,244,,5.492,0.2999,0.1383,+,1,0
+H6,"Democrats, own party's ten terms, within incumbency",2026,exploratory,"permutation, tercile-stratified",safe for own party,140,,5.786,close or safe for other party,244,,5.492,0.4134,0.1183,+,1,0
+H6,"Republicans, own party's ten terms",2026,exploratory (2026),"permutation, tercile-stratified",safe for own party,175,,4.286,close or safe for other party,146,,3.0,1.3493,9.999e-05,+,1,1
+H6,"Republicans, own party's ten terms, within incumbency",2026,exploratory,"permutation, tercile-stratified",safe for own party,175,,4.286,close or safe for other party,146,,3.0,1.2064,0.0003,+,1,1
