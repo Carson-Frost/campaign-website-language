@@ -25,10 +25,12 @@ jobs:
       url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
+      - name: Check that the Method tab has no blank left
+        run: python3 tools/test_method.py
       - name: Stage
         run: |
           mkdir -p _site/fonts _site/data
-          cp site/index.html site/app.js site/charts.js site/data.js site/instrument.css site/stats.js site/themes.js site/terms-display.json _site/
+          cp site/index.html site/app.js site/charts.js site/data.js site/instrument.css site/stats.js site/terms-display.json _site/
           cp site/fonts/* _site/fonts/
           cp -r site/data/. _site/data/
           touch _site/.nojekyll

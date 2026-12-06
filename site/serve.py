@@ -9,7 +9,7 @@ terminal or agent session that started it ends, waits until http://127.0.0.1:876
 prints the address. If a server already answers on the port it says so and starts nothing. Without
 --detach the server runs in the foreground.
 
-The pages read /data/ from the ignored artifacts/site-data/ (build it first with build_data.py) and
+The pages read /data/ from site/data/ (build it first with build_data.py) and
 offer the tracked results/ tables as downloads under /files/, with the rows for independent and
 third-party candidates removed, because the site shows Democratic and Republican candidates only.
 """

@@ -6,25 +6,19 @@
    scale. */
 (() => {
 "use strict";
-const { C, PCOL, PNAME, YEARS, TINY, SMALL, esc, yl, S } = INS;
+const { PCOL, PNAME, YEARS, TINY, esc, yl } = INS;
 
 /* ---------- the line chart for one word across the cycles ---------- */
 const drawn = c => c && c.n >= TINY;   // only a group with ten or more analyzed candidates is drawn
-INS.lineData = ti => {
+INS.lineData = (ti, less = {}) => {
   const out = {};
-  INS.PARTIES.forEach(p => { out[p] = YEARS.map(y => INS.cell(ti, y, p)); });
+  INS.PARTIES.forEach(p => { out[p] = YEARS.map(y => INS.cell(ti, y, p, less[y + p])); });
   return out;
 };
 INS.lineHasData = data => INS.PARTIES.some(p => data[p].some(drawn));
 
-/* A share from a group of 10 to 29 analyzed candidates carries an asterisk wherever its value is printed. */
-/* Marks on the chart face were removed; the pre-registered patterns carry the data cleaning. */
-INS.starFor = () => "";
-
 /* The size of a mark's target: 44 px, cut at the midpoint toward the other party's mark when that mark is closer. */
 INS.TARGET = 44;
-/* The least distance between cycles at which a party's name is set on one line with its last value. */
-const ONELINE_STEP = 36;
 
 /* The width of a text in the chart's own face, so a label's box is its true width. */
 let measurer = null;
@@ -34,33 +28,28 @@ const textWidth = (t, px) => {
   return measurer.measureText(t).width;
 };
 
-/* One drawing of the chart at height H. `bad` counts the labels that could not be set clear of another party's mark,
+/* o.less, as {"2020D": 3}, is how many candidates to leave out of the count for each year and party. A line that moves is
+   drawn where it was too, dashed. o.mini is a chart in Overview, which prints no party names; o.names = false leaves them to
+   the key beside a larger chart.
+   One drawing of the chart at height H. `bad` counts the labels that could not be set clear of another party's mark,
    another label, a scale label or the edge. */
-const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) => {
-  const data = INS.lineData(ti), mini = !!o.mini, range = !!o.range;
-  /* The interval is drawn where there is room to say what it is. A chart too small for that sentence draws the
-     lines alone, and the term's own view carries the interval, the gap and its test. */
-  const showCI = o.ci !== false;
+const buildChart = (ti, W, o, H, small = false) => {
+  const data = INS.lineData(ti, o.less), mini = !!o.mini, names = o.names !== false;
+  const full = o.less ? INS.lineData(ti) : data, moved = p => data[p].some((c, i) => c.k !== full[p][i].k);
   const narrow = W < 560;
-  let bad = 0, soft = 0, far = 0;   // soft: a label on its own interval outline; far: how far a last value sits from its marker
+  let bad = 0, soft = 0;   // soft: a label on its own line from before names were left out
   const valText = c => INS.pctOf(c.k, c.n);
   const nfs = 13;   // the party's name
-  // the last value of each series is set with the party's name in the right margin, on one line, the value first. Where
-  // the margin that line needs would leave the cycles too close, the name goes over its value, set apart from the other's.
-  let inline = oneLine && !mini && W >= 640;
+  // where there is room, the last value of each series is set with the party's name in the right margin, on one line, the value first
+  const inline = names && !mini && W >= 640;
   const inset = mini ? 14 : W < 310 ? 14 : narrow ? 24 : 26;
-  let m = mini ? { l: 44, r: 32, t: 22, b: 44 } : inline ? { l: 56, r: 148, t: 28, b: 52 } : narrow ? { l: 44, r: 84, t: 28, b: 52 } : { l: 56, r: 84, t: 28, b: 52 };
-  if (oneLine && !inline && !mini) {
-    const lastCells = INS.PARTIES.map(p => { const ds = data[p].filter(drawn); return ds[ds.length - 1]; }).filter(Boolean);
-    const need = lastCells.length ? Math.ceil(7 + 6.5 + 6 + Math.max(...lastCells.map(c => textWidth(valText(c), 13) + textWidth(" " + PNAME[c.p], nfs)))) : 0;
-    const m2 = Object.assign({}, m, { r: Math.max(m.r, need) });
-    if (lastCells.length && (W - m2.l - m2.r - inset * 2) / 3 >= ONELINE_STEP) { inline = true; m = m2; }
-  }
+  const m = mini ? { l: 44, r: 32, t: 22, b: 44 } : inline ? { l: 56, r: 148, t: 28, b: 52 } : narrow ? { l: 44, r: 84, t: 28, b: 52 } : { l: 56, r: 84, t: 28, b: 52 };
+  if (!names) m.r = 64;   // room for the value alone
   const pw = W - m.l - m.r, ph = H - m.t - m.b;
   const X = i => m.l + inset + i * (pw - inset * 2) / 3;
   const base = m.t + ph;
   // every chart on the page is on one scale, which reaches the highest share drawn, and the baseline is its zero
-  const top = range ? 1 : INS.scaleTop();
+  const top = INS.scaleTop();
   const Y = v => base - (v / top) * ph;
   const r = mini ? 4.5 : 6.5, sw = mini ? 3.2 : 4.4;
   const T = INS.TARGET / 2;
@@ -68,14 +57,13 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
   // a value is 16 px where the cycles are 56 px apart or more, and 13 px where they are closer
   const fs = mini || small || (pw - inset * 2) / 3 < 56 ? 13 : 16;
   let s = `<svg class="linechart${mini ? " mini" : ""}${!mini && fs === 13 ? " sm" : ""}" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}" role="img" aria-label="${esc(INS.dn(ti))}: share of analyzed candidates by party and cycle">`;
-  // baseline with a tick and a label at each cycle, the date 2026 runs through under its label, and the scale's two ends
+  // baseline with a tick and a label at each cycle, and the scale's two ends
   s += `<line x1="${m.l}" x2="${m.l + pw}" y1="${base + 0.5}" y2="${base + 0.5}" stroke="#7B848E" stroke-width="1"/>`;
   s += `<text class="ax" x="${m.l - 8}" y="${(Y(top) + 4.5).toFixed(1)}" text-anchor="end">${Math.round(top * 100)}%</text><text class="ax" x="${m.l - 8}" y="${(base + ZY).toFixed(1)}" text-anchor="end">0%</text>`;
   YEARS.forEach((y, i) => {
     s += `<line x1="${X(i)}" x2="${X(i)}" y1="${base}" y2="${base + 5}" stroke="#7B848E"/>`;
     const ty = base + (mini ? 19 : 23);
     s += `<text class="ax" x="${X(i)}" y="${ty}" text-anchor="middle">${yl(y)}</text>`;
-    if (y === 2026 && o.asof) s += `<text class="ax" x="${X(i)}" y="${ty + 16}" text-anchor="middle">${esc(o.asof)}</text>`;
   });
   const runs = p => {
     const rs = []; let cur = [];
@@ -83,38 +71,10 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
     if (cur.length) rs.push(cur);
     return rs;
   };
-  // the possible range first, as a pale band; then the intervals, then the lines
-  if (range) INS.PARTIES.forEach(p => {
-    runs(p).forEach(run => {
-      if (!run.every(({ c }) => c.range)) return;
-      if (run.length > 1) {
-        const up = run.map(({ c, i }) => `${X(i).toFixed(1)},${Y(c.range[1]).toFixed(1)}`);
-        const dn = run.slice().reverse().map(({ c, i }) => `${X(i).toFixed(1)},${Y(c.range[0]).toFixed(1)}`);
-        s += `<polygon points="${up.concat(dn).join(" ")}" fill="${PCOL[p]}" opacity="0.08"/>`;
-      } else {
-        const { c, i } = run[0];
-        s += `<line x1="${X(i)}" x2="${X(i)}" y1="${Y(c.range[0]).toFixed(1)}" y2="${Y(c.range[1]).toFixed(1)}" stroke="${PCOL[p]}" stroke-width="16" opacity="0.08"/>`;
-      }
-    });
+  INS.PARTIES.filter(moved).forEach(p => {
+    s += `<polyline class="was" points="${full[p].map((c, i) => (drawn(c) ? `${X(i).toFixed(1)},${Y(c.share).toFixed(1)}` : "")).join(" ")}" fill="none" stroke="${PCOL[p]}" stroke-width="2" stroke-dasharray="5 5" opacity=".8"/>`;
   });
-  // the 95% interval behind the lines: a pale fill inside two outlines in the party's color (at least 3 to 1 against the page)
-  if (showCI) INS.PARTIES.forEach(p => {
-    runs(p).forEach(run => {
-      if (run.length > 1) {
-        const up = run.map(({ c, i }) => `${X(i).toFixed(1)},${Y(c.ci[1]).toFixed(1)}`);
-        const dn = run.map(({ c, i }) => `${X(i).toFixed(1)},${Y(c.ci[0]).toFixed(1)}`);
-        s += `<polygon points="${up.concat(dn.slice().reverse()).join(" ")}" fill="${PCOL[p]}" opacity="0.10"/>`;
-        if (edges) {
-          s += `<polyline class="ciedge" points="${up.join(" ")}" fill="none" stroke="${PCOL[p]}" stroke-width="1.5" stroke-linejoin="round"/>`;
-          s += `<polyline class="ciedge" points="${dn.join(" ")}" fill="none" stroke="${PCOL[p]}" stroke-width="1.5" stroke-linejoin="round"/>`;
-        }
-      } else {
-        const { c, i } = run[0], x = X(i), y0 = Y(c.ci[0]).toFixed(1), y1 = Y(c.ci[1]).toFixed(1);
-        s += `<path class="ciedge" d="M${x - 6} ${y0} H${x + 6} M${x - 6} ${y1} H${x + 6} M${x} ${y0} V${y1}" fill="none" stroke="${PCOL[p]}" stroke-width="1.5"/>`;
-      }
-    });
-  });
-  // a white keyline under each line stops the other party's interval outline short of it, so no outline crosses a line
+  // a white keyline under each line, so lines stay apart where they cross
   INS.PARTIES.forEach(p => {
     runs(p).forEach(run => {
       if (run.length > 1) s += `<polyline points="${run.map(({ c, i }) => `${X(i).toFixed(1)},${Y(c.share).toFixed(1)}`).join(" ")}" fill="none" stroke="#fff" stroke-width="${sw + 5}" stroke-linejoin="round" stroke-linecap="round"/>`;
@@ -129,10 +89,9 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
 
   /* ----- labels -----
      Every drawn point carries its value. The first point of a series is labelled to its left and the last to its
-     right; every other label goes above the higher party's point and below the lower one, outside the interval.
-     Each label is moved aside, then up or down, until it touches no line, outline, marker, scale label or label
-     already placed. A wide chart prints the party's name after its last value. A narrow one sets the name beside
-     its own line, nearest its end, where it touches none of those and is nearer its own line than the other's. */
+     right; every other label goes above the higher party's point and below the lower one. Each label is moved aside, then up or down,
+     until it touches no line, marker, scale label or label already placed. A wide chart prints the party's name after
+     its last value. */
   const firstI = {}, lastI = {};
   INS.PARTIES.forEach(p => { const ds = data[p].map((c, i) => (drawn(c) ? i : -1)).filter(i => i >= 0); firstI[p] = ds[0]; lastI[p] = ds[ds.length - 1]; });
   const textW = c => Math.ceil(textWidth(valText(c), fs)) + 1;
@@ -145,7 +104,7 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
   // the scale's two end labels keep a clear row above and below them, so a value set at the left edge never stands in their column
   const AXPAD = 9;
   placed.push({ x0: m.l - 8 - 36, x1: m.l - 8, t: Y(top) + 4.5 - 10 - AXPAD, b: Y(top) + 6.5 + AXPAD }, { x0: m.l - 8 - 22, x1: m.l - 8, t: base + ZY - 10 - AXPAD, b: base + ZY + 2 + AXPAD });
-  // the lines, interval outlines and markers a label must not cross, each sampled every 2 px
+  // the lines and markers a label must not cross, each sampled every 2 px
   const obs = [], dots = [];
   const addSeg = (ax, ay, bx, by, hw, kind, party) => {
     const k = Math.max(1, Math.ceil(Math.hypot(bx - ax, by - ay) / 2)), pts = [];
@@ -156,17 +115,16 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
     runs(p).forEach(run => {
       for (let k = 1; k < run.length; k++) {
         addSeg(X(run[k - 1].i), Y(run[k - 1].c.share), X(run[k].i), Y(run[k].c.share), sw / 2, "line", p);
-        if (edges && showCI) for (const e of [1, 0]) addSeg(X(run[k - 1].i), Y(run[k - 1].c.ci[e]), X(run[k].i), Y(run[k].c.ci[e]), 1, "edge", p);
       }
       run.forEach(({ c, i }) => {
+        if (i && moved(p)) addSeg(X(i - 1), Y(full[p][i - 1].share), X(i), Y(full[p][i].share), 1, "edge", p);
         dots.push([X(i), Y(c.share)]);
-        if (run.length === 1 && showCI) { addSeg(X(i), Y(c.ci[0]), X(i), Y(c.ci[1]), 1, "edge", p); addSeg(X(i) - 6, Y(c.ci[0]), X(i) + 6, Y(c.ci[0]), 1, "edge", p); addSeg(X(i) - 6, Y(c.ci[1]), X(i) + 6, Y(c.ci[1]), 1, "edge", p); }
       });
     });
   });
   /* What a label box would cost by what it touches, for a label of party `mine`: the page edge or the baseline 400,
-     another label 200, the other party's interval outline 160, the other party's line or any marker 150, its own line
-     120, its own outline 60. Zero is a free place; 100 or more counts as in the way. */
+     another label 200, the other party's dashed line 160, the other party's line or any marker 150, its own line 120,
+     its own dashed line 60. Zero is a free place; 100 or more counts as in the way. */
   const touches = (b, mine) => {
     let n = 0;
     if (b.x0 < 2 || b.x1 > W - 2 || b.t < 2) n += 400;
@@ -288,16 +246,15 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
   });
   // the last value of a series, with the party's name, to the right of its marker. The lower marker's is set first and
   // the higher one cannot sink below it, so the order of the names is the order of the lines.
-  const named = {}, nameSpec = {};
   let prev = null;   // the block of the lower marker, set first
   INS.PARTIES.filter(p => lastI[p] !== undefined).map(p => [p, lastI[p]])
     .sort((a, b) => Y(data[b[0]][b[1]].share) - Y(data[a[0]][a[1]].share))
     .forEach(([p, i]) => {
-      const c = data[p][i], nw = Math.ceil(textWidth(PNAME[p], nfs)) + 2;
+      const c = data[p][i], nw = names ? Math.ceil(textWidth(PNAME[p], nfs)) + 2 : 0;
       const w = inline ? Math.ceil(textWidth(valText(c), fs) + textWidth(" " + PNAME[p], nfs)) + 1 : Math.max(textW(c), nw);
       const x0 = X(i) + r + 6, y0 = Y(c.share) + fs * 0.31;
-      const lift = inline ? 0 : 4.5 + nfs * 0.78 - fs * 0.04;   // what the stacked name adds above the value, set close over it
-      const GAP = inline ? 1 : 9;   // a stacked name and value are one block: the next block keeps this far clear of it
+      const lift = inline || !names ? 0 : 4.5 + nfs * 0.78 - fs * 0.04;   // what the stacked name adds above the value, set close over it
+      const GAP = inline || !names ? 1 : 9;   // a stacked name and value are one block: the next block keeps this far clear of it
       const boxAt = (yv, x) => ({ x0: x, x1: x + w, t: yv - fs * 0.78 - lift, b: yv + 2 });
       let pick = null, best = Infinity;
       // beside its marker; failing that a little higher or lower, and then a little further right
@@ -319,9 +276,7 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
       }
       if (!pick) { const yv = prev ? Math.min(y0, prev.t - GAP - 2) : y0; pick = { yv, x: x0, box: boxAt(yv, x0) }; }
       if (touches(pick.box, p) >= 100) bad++;
-      { const bx = pick.box, mx = X(i), my = Y(c.share); far += Math.max(0, Math.hypot(Math.max(bx.x0 - mx, 0, mx - bx.x1), Math.max(bx.t - my, 0, my - bx.b)) - 24); }
       labelSpec[p + i] = { x: pick.x, y: pick.yv, anchor: "start" };
-      if (inline) named[p + i] = true; else nameSpec[p] = { x: pick.x, y: pick.yv - fs * 0.74 - 4.5, anchor: "start" };
       placed.push(pick.box);
       prev = pick.box;
     });
@@ -420,24 +375,18 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
     data[p].forEach((c, i) => {
       const sp = labelSpec[p + i];
       if (!drawn(c) || !sp) return;
-      s += `<text class="vl ${p}" x="${sp.x.toFixed(1)}" y="${sp.y.toFixed(1)}" text-anchor="${sp.anchor}">${valText(c)}${!mini && named[p + i] ? ` <tspan class="nm">${PNAME[p]}</tspan>` : ""}</text>`;
+      s += `<text class="vl ${p}" x="${sp.x.toFixed(1)}" y="${sp.y.toFixed(1)}" text-anchor="${sp.anchor}">${valText(c)}${inline && i === lastI[p] ? ` <tspan class="nm">${PNAME[p]}</tspan>` : ""}</text>`;
     });
   });
 
-  if (!mini) INS.PARTIES.forEach(p => {
-    const sp = nameSpec[p];
-    if (sp) s += `<text class="pl ${p}" x="${sp.x.toFixed(1)}" y="${sp.y.toFixed(1)}" text-anchor="${sp.anchor}">${PNAME[p]}</text>`;
-  });
-
-  // marks last so they sit on the lines; each is a button that opens the candidates behind it. Its target is 44 px
+  // marks last so they sit on the lines; each shows its counts when pointed at. Its target is 44 px
   // wide and 44 px tall, cut at the midpoint toward the other party's mark when that mark is nearer than 44 px.
   INS.PARTIES.forEach(p => {
     data[p].forEach((c, i) => {
       if (!drawn(c)) return;
-      const x = X(i), y = Y(c.share), star = INS.starFor(c);
-      const tip = `${PNAME[p]}, ${yl(c.y)}\n${c.k} of ${c.n} analyzed candidates\n95% Interval ${Math.round(c.ci[0] * 100)} to ${Math.round(c.ci[1] * 100)}%` + (range && c.range ? `\nPossible Range ${c.rangePct[0]} to ${c.rangePct[1]}%` : "");
-      const lab = `${PNAME[p]}, ${yl(c.y)}: ${INS.pctOf(c.k, c.n)} of ${c.n} analyzed candidates${star ? ", fewer than 30" : ""}`;
-      const on = S.panel && S.panel.ti === ti && S.panel.y === c.y && S.panel.p === p;
+      const x = X(i), y = Y(c.share);
+      const tip = `${PNAME[p]}, ${yl(c.y)}\n${c.k} of ${c.n} analyzed candidates\n95% Interval ${Math.round(c.ci[0] * 100)} to ${Math.round(c.ci[1] * 100)}%` + (full[p][i].k !== c.k ? `\nWith every name counted: ${full[p][i].k}, ${INS.pctOf(full[p][i].k, c.n)}` : "");
+      const lab = `${PNAME[p]}, ${yl(c.y)}: ${INS.pctOf(c.k, c.n)} of ${c.n} analyzed candidates`;
       const oc = data[INS.PARTIES.find(z => z !== p)][i], oy = drawn(oc) ? Y(oc.share) : null;
       // 44 px tall, cut at the midpoint toward the other party's mark; the part cut off is added on the far side
       let top = y - T, bot = y + T;
@@ -446,40 +395,28 @@ const buildChart = (ti, W, o, H, small = false, edges = true, oneLine = true) =>
         if (oy > y) { bot = y + half; top = bot - INS.TARGET; } else { top = y - half; bot = top + INS.TARGET; }
       }
       top = Math.max(0, top); bot = Math.min(H, bot);
-      s += `<g class="pt${on ? " on" : ""}" role="img" data-tip="${esc(tip)}" aria-label="${esc(lab)}">
+      s += `<g class="pt" role="img"${mini ? "" : ` tabindex="0"`} data-tip="${esc(tip)}" aria-label="${esc(lab)}">
         <rect class="hitc" x="${(x - T).toFixed(1)}" y="${top.toFixed(1)}" width="${INS.TARGET}" height="${(bot - top).toFixed(1)}" fill="transparent"/>
         <circle class="ring" cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r + 6}" fill="transparent"/>
         <circle cx="${x.toFixed(1)}" cy="${y.toFixed(1)}" r="${r}" fill="#fff" stroke="${PCOL[p]}" stroke-width="${mini ? 2.8 : 3.4}"/></g>`;
     });
   });
-  return { svg: s + "</svg>", bad, wrong, soft, far };
+  return { svg: s + "</svg>", bad, wrong, soft };
 };
 
 /* The chart at the least height, from the given steps, at which every label is clear and on its own marker's side of
    the other party's line; failing that the same steps with 13 px values; failing that, the drawing with the fewest
    labels in the way, and where none is in the way the fewest on the wrong side. A narrow chart may grow, because the scale
    is the same 0 to 100% and a taller plot only spreads the marks. o.h fixes the height. */
-const heightsFor = (W, o) => o.h ? [o.h] : o.mini ? [200, 240, 280, 320, 360] : W < 560 ? [290, 330, 370, 410, 450, 500, 560] : [300, 340, 380, 420, 470];
 const fit = (ti, W, o) => {
   let best = null, bestScore = Infinity;
-  /* The interval is a pale fill inside two outlines. Where the labels cannot be set clear of the outlines at any height,
-     the outlines are left off and the fill alone shows the interval. A party's name goes on one line with its last
-     value where there is room; where that line would be set far from its marker, the name goes over its value instead. */
-  for (const edges of [true, false]) {
-    for (const small of o.mini ? [false] : [false, true]) {
-      for (const H of heightsFor(W, o)) {
-        // at one height both settings of the name are drawn; the one whose last values sit nearer their markers is kept
-        let hb = null, hs = Infinity, hbase = 0;
-        for (const oneLine of o.oneLine === undefined ? [true, false] : [o.oneLine]) {
-          const r = buildChart(ti, W, o, H, small, edges, oneLine);
-          // among drawings with the same labels in the way, the side of the line decides only where nothing is in the way
-          const base = r.bad * 100 + (r.bad ? 0 : (r.wrong + r.soft) * 10 + (edges ? 0 : 12) + (small ? 3 : 0));
-          const score = base + r.far * 0.1 + (oneLine ? 0 : 1);
-          if (score < hs) { hs = score; hbase = base; hb = Object.assign(r, { H }); }
-        }
-        if (hbase < bestScore) { bestScore = hbase; best = hb; }
-        if (hb.bad === 0 && hb.wrong === 0 && hb.soft === 0) return best;
-      }
+  for (const small of o.mini ? [false] : [false, true]) {
+    for (const H of o.h ? [o.h] : [200, 240, 280, 320, 360]) {
+      const r = buildChart(ti, W, o, H, small);
+      // among drawings with the same labels in the way, the side of the line decides only where nothing is in the way
+      const score = r.bad * 100 + (r.bad ? 0 : (r.wrong + r.soft) * 10 + (small ? 3 : 0));
+      if (score < bestScore) { bestScore = score; best = Object.assign(r, { H }); }
+      if (r.bad === 0 && r.wrong === 0 && r.soft === 0) return best;
     }
   }
   return best;
@@ -487,7 +424,4 @@ const fit = (ti, W, o) => {
 INS.lineChart = (ti, W, o = {}) => fit(ti, W, o).svg;
 /* The height a chart needs, so several charts in one view can share it. */
 INS.lineChartHeight = (ti, W, o = {}) => fit(ti, W, o).H;
-/* Whether this chart sets each party's name on one line with its last value, and is clear, at the least height. Charts
-   that stand side by side all take one setting, so the row reads alike. */
-INS.lineOneLine = (ti, W, o = {}) => { const r = fit(ti, W, Object.assign({}, o, { oneLine: true })); return r.bad === 0 && r.far === 0; };
 })();
