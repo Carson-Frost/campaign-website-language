@@ -1,70 +1,81 @@
 case,year,cand_key,langid,paragraph
-"rule Spanish, langid not",2024,H6CA44103,en,| Senator Kamala Harris (D-CA) Senator Cory Booker (D-NJ) Senator Bernie Sanders (I-VT) Congressman Pete Aguilar (CA-31) Congresswoman Karen Bass (CA-37) Congresswoman Julia Brownley (CA-26) Congressman André Carson (IN-7) Congresswoman Judy Chu (CA-27) Congresswoman Yvette Clarke (NY-9) Congressman Emanuel Cleaver II (MO-5) Congresswoman Bonnie Watson Coleman (NJ-12) Congresswoman Val Butler Demings (FL-10) Congressman Dwight Evans (PA-2) Congressman Ruben Gallego (AZ-7) Congressman Jimmy Gomez
-"rule Spanish, langid not",2026,S6MA00288,pt,"Joe Tache é um trabalhador juvenil, organizador comunitário e socialista baseado em Boston. Por mais de dez anos, Joe tem sido parte de —e tem sido moldado por— organizações e movimentos em Massachusetts. Joe tem trabalhado ao lado de ativistas dedicados em movimentos contra a exploração de trabalhadores, guerra, brutalidade policial, gentrificação e muitas outras questões. Ele dedica grande parte de seu tempo a escrever e educar sobre a causa raiz desses problemas: o capitalismo."
-"rule Spanish, langid not",2026,S6MA00288,pt,"Após se formar na faculdade em 2018, Joe começou a trabalhar como instrutor de HiSET (Teste de Equivalência do Ensino Médio) e mentor para estudantes universitários de primeira geração. Mais tarde, ele dirigiu um programa extracurricular e de verão de ensino médio focado nos direitos dos trabalhadores. Ele tem uma paixão por criar ambientes nos quais os jovens se sintam seguros, apoiados e empoderados."
-"rule Spanish, langid not",2024,H2CT05222,an,Espero que todo esté bien rezando por ti ❤️🙌🇺🇸❤️🙌
-"rule Spanish, langid not",2026,H6CA44103,en,| Senator Kamala Harris (D-CA) Senator Cory Booker (D-NJ) Senator Bernie Sanders (I-VT) Congressman Pete Aguilar (CA-31) Congresswoman Karen Bass (CA-37) Congresswoman Julia Brownley (CA-26) Congressman André Carson (IN-7) Congresswoman Judy Chu (CA-27) Congresswoman Yvette Clarke (NY-9) Congressman Emanuel Cleaver II (MO-5) Congresswoman Bonnie Watson Coleman (NJ-12) Congresswoman Val Butler Demings (FL-10) Congressman Dwight Evans (PA-2) Congressman Ruben Gallego (AZ-7) Congressman Jimmy Gomez
-"rule Spanish, langid not",2024,H2CT05222,ca,Eso es una mentira descarada.
-"rule Spanish, langid not",2026,H6NJ03192,pt,Por qué me postulo como independiente
-"rule Spanish, langid not",2026,H2TX33248,vi,"- Sự thánh thiện, sự sống. Tôi tin vào việc bảo vệ sự sống con người từ khi thụ thai đến khi chết tự nhiên. Tất cả chúng ta đều là một món quà từ Đức Chúa Trời Toàn Năng. Để tránh mang thai ngoài ý muốn, vui lòng sử dụng bao cao su hoặc đập âm đạo."
-"rule Spanish, langid not",2026,H6CT02196,ug,"EN EL CONGRESO LUCHARÉ POR LOS VALORESDE FAMILIA, LIBERTAD, Y NUESTRO FUTURO"
-"rule Spanish, langid not",2022,S6IL00292,it,Una defensora incansable para Illinois
-"rule Spanish, langid not",2026,H6NJ06278,pt,Quase 200.000 eleitores no 6º Distrito Congressional de Nova Jersey optaram por não se filiar a nenhum dos dois principais partidos políticos. Eles também merecem representação.
-"rule Spanish, langid not",2026,H4FL17060,an,Amy Bennett Williams es reportera sénior. Puede contactarla en awilliams@newspress.com.
-"rule Spanish, langid not",2026,H2TX33248,vi,"Texas, bỏ phiếu sớm bắt đầu từ ngày 17/2/2026 đến ngày 27/2/2026."
-"rule Spanish, langid not",2026,S6MA00288,pt,"Joe se matriculou como estudante de administração de empresas na Northeastern University em 2013. Como um jovem adulto moldado pelas consequências sociais das guerras dos EUA no Iraque, Afeganistão e Líbia, a Grande Recessão e o assassinato de Trayvon Martin, Joe entrou na faculdade buscando respostas sobre como causar um impacto positivo na sociedade. Ele não as encontrou na sala de aula, onde cada curso de negócios ensinava a mesma tese geral: dinheiro é rei e todo o resto é secundário."
-"rule Spanish, langid not",2026,H4FL17060,en,ES UN MIEMBRO ACTIVO DE NUESTRA COMUNIDAD
-"rule Spanish, langid not",2026,H6AZ07121,en,LUCHA POR LA JUSTICIA AMBIENTAL PARA TODOS
-"rule Spanish, langid not",2026,S6MA00288,pt,"Durante este tempo, Joe também organizou e ministrou aulas de educação política sobre tópicos cruciais como a história negra e o movimento pelos direitos dos imigrantes, enfatizando a necessidade de compreendermos nossa história para que possamos moldar nosso futuro coletivo."
-"rule Spanish, langid not",2026,H4FL17060,de,UNA VIDA ENTERA COMO UN DEMÓCRATA QUE CUMPLE LO QUE SE PROPONE
-"rule Spanish, langid not",2026,H6AL04098,en,"HALEYVILLE, AL — Former President Donald J. Trump has endorsed Congressman Robert Aderholt (AL-04) for reelection."
-"rule Spanish, langid not",2022,H6CA44103,en,| Senator Kamala Harris (D-CA) Senator Cory Booker (D-NJ) Senator Bernie Sanders (I-VT) Congressman Pete Aguilar (CA-31) Congresswoman Karen Bass (CA-37) Congresswoman Julia Brownley (CA-26) Congressman André Carson (IN-7) Congresswoman Judy Chu (CA-27) Congresswoman Yvette Clarke (NY-9) Congressman Emanuel Cleaver II (MO-5) Congresswoman Bonnie Watson Coleman (NJ-12) Congresswoman Val Butler Demings (FL-10) Congressman Dwight Evans (PA-2) Congressman Ruben Gallego (AZ-7) Congressman Jimmy Gomez
-"rule Spanish, langid not",2024,H2TX33248,vi,"Texas, bỏ phiếu sớm bắt đầu từ ngày 21/10/2024 đến ngày 1/11/2024."
-"rule Spanish, langid not",2020,H6CA44103,en,| Senator Kamala Harris (D-CA) Senator Cory Booker (D-NJ) Senator Bernie Sanders (I-VT) Congressman Pete Aguilar (CA-31) Congresswoman Karen Bass (CA-37) Congresswoman Julia Brownley (CA-26) Congressman André Carson (IN-7) Congresswoman Judy Chu (CA-27) Congresswoman Yvette Clarke (NY-9) Congressman Emanuel Cleaver II (MO-5) Congresswoman Bonnie Watson Coleman (NJ-12) Congresswoman Val Butler Demings (FL-10) Congressman Dwight Evans (PA-2) Congressman Ruben Gallego (AZ-7) Congressman Jimmy Gomez
-"rule Spanish, langid not",2026,H4CA45170,vi,"Derek tin rằng chăm sóc y tế phải là một quyền chứ không phải một đặc quyền. Là chủ một hiệu thuốc địa phương cùng với vợ, Derek đã giúp mọi người trong cộng đồng của mình tiếp cận được với các loại thuốc cứu sinh và hiểu được những thách thức mà mọi người phải đối mặt khi cố gắng chi trả chi phí y tế cho gia đình mình. Ông sẽ tranh đấu với các công ty bảo hiểm và dược phẩm lớn để kiểm soát chi phí chăm sóc y tế và thuốc theo toa đang ở mức cao, đồng thời mở rộng Medicare để mọi người đều có thể"
-"rule Spanish, langid not",2020,H0CA40138,en,UNA VERDADERA VOZ DE PROGRESO Y DE LAS PERSONAS
-"rule Spanish, langid not",2026,H4FL17060,cs,UNA VIDA CONSTRUÍDA CON TRABAJO DURO
-"rule Spanish, langid not",2026,S6MA00288,pt,"Através de anos de ativismo e trabalho comunitário, Joe aprendeu que os problemas que afetam as pessoas da classe trabalhadora não têm apenas uma causa comum, mas também uma solução comum: o socialismo. Em 2018, Joe se juntou ao Party for Socialism and Liberation para lutar por uma sociedade que priorize as necessidades das pessoas sobre os lucros dos bilionários. Durante todo esse tempo, ele tem vivido em Roxbury e fornecido liderança a inúmeros movimentos por justiça na Grande Boston: por mora"
-"rule Spanish, langid not",2020,H0CA40138,en,LO QUE DELGADO REPRESENTA
+"rule Spanish, langid not",2026,S4MA00028,pt,"Ao longo da sua carreira, Ed tem-se recusado a comprometer os seus valores progressistas na sua luta para construir uma Commonwealth e um país que sejam justos e equitativos para todos. Nunca teve medo de perturbar o status quo e, desde que foi eleito pela primeira vez para o Senado dos Estados Unidos em 2013, Ed tem estado a liderar e a cumprir as questões que mais importam para o povo de Massachusetts."
+"rule Spanish, langid not",2026,H6NJ03192,gl,"Cuando un oponente tenga razón, lo diré. Cuando crea que está equivocado, explicaré por qué."
+"rule Spanish, langid not",2026,H6CA05377,pt,LUCHARÉ POR LO QUE MÁS PREOCUPA A LOS HABITANTES DEL DISTRITO 5
+"rule Spanish, langid not",2026,S4MA00028,pt,"Hoje, o Congressista Ro Khanna endossou o Senador Ed Markey para a reeleição para o lugar no Senado dos EUA no Massachusetts."
+"rule Spanish, langid not",2026,S6MA00288,pt,"O impacto dessa fraude dos bilionários e da crise resultante do custo de vida é especialmente agudo em nossos bairros negros e imigrantes. Massachusetts é um dos estados mais segregados do país quando se trata de habitação e educação. Embora MA seja classificado como um dos estados com educação K-12 de mais alta qualidade, esses números não contam a história completa. Há uma marcante falta de recursos em nossas escolas em bairros predominantemente negros e imigrantes, assim como em cidades rurai"
+"rule Spanish, langid not",2024,H8MA07032,ht,"Setyèm distrik kongrè Massachusetts la divèsifye ak vibran. Li se tou youn nan distrik ki pi inegal nan nasyon an. Ayanna fè sa vinn youn nan travay lavi li poul ranvèse eritaj yon ansanm règleman ki danjre e li vle avanse nan jistis, ekite ak guerizon.Entansyon li se toujou asirel ke sa ki nan lapèn yo se yo ki pwòch pouvwa a pou guide ak enfòme nan règleman lap defann yo."
+"rule Spanish, langid not",2026,H4AZ08082,zh,«NO ME POSTULO PARA SER PARTE DEL CLUB. ME POSTULO PARA PONERME A TRABAJAR.»
+"rule Spanish, langid not",2026,S4MA00028,pt,"The American Prospect: ""Nenhuma destas rondas de financiamento precisava do dinheiro de Moulton. Pelo contrário, foram oportunidades para lhe permitir entrar num bom negócio… Ele já lucrou generosamente, e se ele deve um favor, o favor ainda está por ser pago."""
+"rule Spanish, langid not",2026,S4MA00028,pt,Markey apela a Seth Moulton para assumir responsabilidade por comentários prejudiciais do passado
+"rule Spanish, langid not",2026,S4MA00028,pt,"BOSTON - Apoiada por uma votação unânime do Conselho Executivo do AFSCME 93, a campanha Markey para o Senado anunciou hoje o apoio do Conselho 93 do AFSCME, que representa mais de..."
+"rule Spanish, langid not",2026,S4MA00028,pt,"Esta semana, Markey apresentou planos para investir em estudantes, pacientes, trabalhadores e comunidades, ao mesmo tempo que cria milhões de empregos bem remunerados."
+"rule Spanish, langid not",2026,S4MA00028,pt,O grupo fundado pelo ator galardoado com um Óscar e ativista climático apoia Markey como um campeão que não tem receio de responsabilizar a indústria dos combustíveis fósseis.
+"rule Spanish, langid not",2026,H6TX28108,nl,"Donorbox Live™ Kiosk is ideaal voor evenementen, kerken, musea en meer en moedigt spontane donaties aan door een gebruiksvriendelijke, autonome donatie-ervaring te bieden."
+"rule Spanish, langid not",2026,H6TX28108,nl,"Geniet van toegewijde klantenondersteuning van een Account Ambassador die een zeer persoonlijke service biedt en u helpt de instellingen en functies van Donorbox volledig te benutten, zodat u uw fondsenwerving doelen sneller kunt bereiken."
+"rule Spanish, langid not",2026,H2CA00153,de,"Dafür ist echt es wiederum leicht, dass der Höchsteinsatz 5 Euro beträgt. Ich habe dasjenige Gefühl, GGbet gemacht hat keine halben Sachen und liebt das, mit gewaltigen Angeboten zu strotzen, umgekehrt auch dieser Bonus hat es darüber hinaus sich. Es handelt sich eigentlich mehr um ein Willkommenspaket, denn Neukunden können Prämien für ersten drei Einzahlungen bestellen. Insgesamt kann man jedoch sich sogar 1. 000 Euro Bonusguthaben sowie 175 Freespins absahnen http://ggbet-top.com/de/."
 "rule Spanish, langid not",2024,H2TX33248,vi,"2. Sự thánh thiện, sự sống. Tôi tin vào việc bảo vệ sự sống con người từ khi thụ thai đến khi chết tự nhiên. Tất cả chúng ta đều là một món quà từ Đức Chúa Trời Toàn Năng. Để tránh mang thai ngoài ý muốn, vui lòng sử dụng bao cao su hoặc đập âm đạo."
-"rule Spanish, langid not",2020,H8IA04106,cs,LUCHANDO POR UNA ECONOMÍA QUE TRABAJA PARA TODOS
-"langid Spanish, rule not",2022,H6OR03064,es,A Devastating Loss
-"langid Spanish, rule not",2020,H2TX00015,es,| Jessica AnackerTXDWD Co-Chair |
-"langid Spanish, rule not",2026,S4WV00159,es,- WV Delegate Jeff Eldridge (District 30)
-"langid Spanish, rule not",2024,H2TX15203,es,Veronica Escobar
-"langid Spanish, rule not",2020,H8CA51062,es,"Mario Gutierrez, Latinos For Trump Co-Founder"
-"langid Spanish, rule not",2024,H4MD06340,es,Sierra Club
-"langid Spanish, rule not",2022,H2TN02120,es,Georgiana Vines
-"langid Spanish, rule not",2022,H2NY24127,es,Ontario
-"langid Spanish, rule not",2024,H2FL22171,es,Endorsements
-"langid Spanish, rule not",2020,S0OR00329,es,Agendas
-"langid Spanish, rule not",2024,H2NY10308,es,Combating Hate Crimes
-"langid Spanish, rule not",2022,S2VT00235,es,Aron M
-"langid Spanish, rule not",2020,H8TX29052,es,Endorsements
-"langid Spanish, rule not",2020,S0GA00724,es,Federal Laws & Policies
-"langid Spanish, rule not",2022,H8OH05036,es,Endorsements
-"langid Spanish, rule not",2020,H0CT05200,es,Ansonia Police Officers Endorse
-"langid Spanish, rule not",2024,H2VT01076,es,Endorsements
-"langid Spanish, rule not",2024,H2NY10308,es,Seguridad Pública
-"langid Spanish, rule not",2026,H6MI11191,es,Farmington Hills Councilman
-"langid Spanish, rule not",2022,H2CA07141,es,Laguna West
-"langid Spanish, rule not",2020,H0FL17068,es,President Barack Obama Endorses Congresswoman Frederica S. Wilson
-"langid Spanish, rule not",2020,S0WY00137,es,U.S. Representative & Freedom Caucus Co-Founder Mark Meadows
-"langid Spanish, rule not",2022,S2VT00235,es,Elizabeth B
-"langid Spanish, rule not",2022,S2AK00226,es,General Election Timeline
-"langid Spanish, rule not",2024,H4WA06117,es,- Nicholas Carr
-"langid Spanish, rule not",2020,H6FL13205,es,Florida Sierra Club
-"langid Spanish, rule not",2024,S4CA00803,es,Negative Contrast
-"langid Spanish, rule not",2026,H6CA49128,es,Escondido Firefighters Association
-"langid Spanish, rule not",2024,H0FL13158,es,Endorsements
-"langid Spanish, rule not",2020,H6CO01141,es,Congresswoman Diana DeGette
-"langid Spanish, rule not",2024,H4CA30149,es,Los Feliz Neighborhood Councilmember*
-"langid Spanish, rule not",2026,H6FL06365,es,Arcadia
-"langid Spanish, rule not",2024,H4MO01134,es,Group Endorsements
-"langid Spanish, rule not",2026,H6MI11191,es,Clawson Councilmember
-"langid Spanish, rule not",2026,H2CA39078,es,"Janice Hahn, Supervisor"
-"langid Spanish, rule not",2022,S2OH00402,es,"- Jimmy Julian, Niles Council At-Large"
-"langid Spanish, rule not",2020,H6WA09025,es,Elected Officials
-"langid Spanish, rule not",2026,H6FL06258,es,Former Florida Representatives
-"langid Spanish, rule not",2026,H8TX29052,es,General Election Day
-"langid Spanish, rule not",2024,S4MD00327,es,Councilmember
+"rule Spanish, langid not",2022,H2FL10325,gl,Dr Usha Jain Pro Se Manohar Jain Pro Se
+"rule Spanish, langid not",2026,S4MA00028,pt,"Novos relatórios indicam que o congressista Seth Moulton está a usar o website da campanha para coordenar indiretamente com Super PACs de dinheiro obscuro, uma jogada que permite à sua campanha contornar as leis federais de campanha."
+"rule Spanish, langid not",2026,H6TX28108,nl,"Haal donorgegevens op, maak gerichte communicatiematerialen en verfijn je fondsenwervingsstrategieën. Het is eenvoudig en direct met Donorbox Jay·AI. Ervaar een slimmere manier van fondsenwerven met de kracht van AI."
+"rule Spanish, langid not",2026,S4MA00028,pt,"Hoje, o The American Prospect publicou ""Seth Moulton's Sweetheart Deals"", uma nova investigação que detalha como o congressista Seth Moulton ganhou milhões enquanto servia na Comissão de Serviços Armados da Câmara através de acordos privados exclusivos..."
+"rule Spanish, langid not",2024,H2TX33248,vi,"Texas, bỏ phiếu sớm bắt đầu từ ngày 21/10/2024 đến ngày 1/11/2024."
+"rule Spanish, langid not",2022,H2IL10068,gl,"Producción - Que se fabrique en Illinois, Que sea hecho en América"
+"rule Spanish, langid not",2026,H0CA17193,vi,"Tandon nói, ""Hơn hai thập kỷ trước, tôi đã nhập cư vào đất nước này với tư cách là một sinh viên tìm kiếm Giấc mơ Mỹ. Tôi đã tìm thấy nó ở đây, ngay trong trái tim của khu vực Vịnh của chúng ta. Tôi tin rằng cộng đồng này là tốt nhất trong quốc gia của chúng ta, và tôi cảm thấy tức giận khi thấy giới tinh hoa Washington, D.C. phớt lờ các giá trị về tình thân gia đình mạnh mẽ và làm việc chăm chỉ của chúng ta. Ưu tiên hàng đầu của tôi sẽ là đại diện cho bạn, không phải cho các ông chủ đảng trị sâ"
+"rule Spanish, langid not",2020,S4MA00028,pt,Questões que movem a nossa frente país
+"rule Spanish, langid not",2026,S6MA00288,pt,"Joe Tache é um trabalhador juvenil, organizador comunitário e socialista baseado em Boston. Por mais de dez anos, Joe tem sido parte de —e tem sido moldado por— organizações e movimentos em Massachusetts. Joe tem trabalhado ao lado de ativistas dedicados em movimentos contra a exploração de trabalhadores, guerra, brutalidade policial, gentrificação e muitas outras questões. Ele dedica grande parte de seu tempo a escrever e educar sobre a causa raiz desses problemas: o capitalismo."
+"rule Spanish, langid not",2026,S4MA00028,pt,"Os manuais escolares ensinam os alunos sobre os três ramos do nosso governo federal, criados na Constituição dos EUA como artigos separados que definem os poderes de cada um. O artigo I é o Congresso. Artigo II..."
+"rule Spanish, langid not",2026,S4MA00028,pt,"PARA DIVULGAÇÃO IMEDIATA Terça-feira, 26 de maio de 2026 Contacto de Imprensa: Jonathan Ng Diretor de Comunicações jonathan@edmarkey.org BOSTON, Mass. – Hoje, o Sindicato Internacional de Construtores de Elevadores Local 4 anunciou o seu apoio ao Senador Ed…"
+"rule Spanish, langid not",2024,H2CT05222,ca,Eso es una mentira descarada.
+"rule Spanish, langid not",2020,H6CA44103,en,| Senator Kamala Harris (D-CA) Senator Cory Booker (D-NJ) Senator Bernie Sanders (I-VT) Congressman Pete Aguilar (CA-31) Congresswoman Karen Bass (CA-37) Congresswoman Julia Brownley (CA-26) Congressman André Carson (IN-7) Congresswoman Judy Chu (CA-27) Congresswoman Yvette Clarke (NY-9) Congressman Emanuel Cleaver II (MO-5) Congresswoman Bonnie Watson Coleman (NJ-12) Congresswoman Val Butler Demings (FL-10) Congressman Dwight Evans (PA-2) Congressman Ruben Gallego (AZ-7) Congressman Jimmy Gomez
+"rule Spanish, langid not",2026,H6TX28108,fr,Recevez des dons en ligne en toute sécurité. Automatiquement.
+"rule Spanish, langid not",2026,H2CA00153,de,- Es handelt sich mit diesem Online Gluecksspieltempel Anbieter um die sehr seriöse Postadresse.
+"rule Spanish, langid not",2026,S4MA00028,pt,"Apoiado por eleitores democratas em todo o Massachusetts, o Senador Markey apela por uma maioria democrata progressista pronta para proteger liberdades, combater a corrupção corporativa e entregar resultados para as famílias trabalhadoras"
+"rule Spanish, langid not",2026,S4MA00028,pt,"""Absolutamente patético"": O senador Markey critica Seth Moulton por usar vítimas de tráfico humano para obter pontos políticos"
+"rule Spanish, langid not",2020,H8TX22313,vi,Cha tôi đến đất nước này vì ông biết rằng ông sẽ có cơ hội để làm nên điều gì đó cho riêng mình khi đến đây. Cơ hội kinh tế là nguyên tắc cốt lõi tạo nên bản sắc của nước Mỹ. Đây là một nguyên tắc chúng ta cần bảo vệ và mở rộng.
+"rule Spanish, langid not",2026,H4AZ08082,en,RESPALDADA POR PERSONAS QUE CONOCEN EL VALOR DEL TRABAJO DURO.
+"rule Spanish, langid not",2022,H8MA07032,ht,"Disparite ak inekite ke kominote ki nan 7yèm distrik Massachusetts ap fe fas pa jus rive konsa. Yo se rezulta vizyon pou yon ti bout tan pandan pluzyè deseni, politik eksklizyon, ki anrasinen rasis enstitisyonel, ogmante inegalite nan lajan nou touche e bay plis avantaj a moun ki nan pouvwa."
+"rule Spanish, langid not",2026,S4MA00028,pt,As principais Organizações de Direitos LGBTQ e Reprodutivos da Nação Endossam Ed Markey para o Senado
+"rule Spanish, langid not",2022,H8FL00034,ht,"Nan lavi piblik, kote lòt Demokrat yo te echwe, Annette te soti an tèt. An 2017, Annette te vin premye Demokrat Latino ki te eli nan Sena Eta a nan istwa Florid lè li te ranvèse yon chèz Sena a yon Repibliken te okipe. Annette se yon lidè demokrat tout bon epi se sèl kandida ki te defann valè Demokratik yo pandan tout karyè li. Li te pase karyè li ap goumen pou pwoblèm debaz Demokratik yo tankou yon pi bon salè pou tout abitan Florida yo, defann dwa yon fanm genyen pou l fè chwa sou pwòp kò li, "
+"rule Spanish, langid not",2026,S6MA00288,pt,"Através de anos de ativismo e trabalho comunitário, Joe aprendeu que os problemas que afetam as pessoas da classe trabalhadora não têm apenas uma causa comum, mas também uma solução comum: o socialismo. Em 2018, Joe se juntou ao Party for Socialism and Liberation para lutar por uma sociedade que priorize as necessidades das pessoas sobre os lucros dos bilionários. Durante todo esse tempo, ele tem vivido em Roxbury e fornecido liderança a inúmeros movimentos por justiça na Grande Boston: por mora"
+"rule Spanish, langid not",2026,S6MA00288,pt,"Nosso estado é um exemplo primordial de como a riqueza que nós, como trabalhadores, produzimos sob o capitalismo é acumulada por bilionários, e a economia é estruturada para encher seus bolsos em vez de atender nossas necessidades. O 1% mais rico em MA tem mais riqueza do que os 90% mais pobres de nós combinados. Nosso estado é consistentemente classificado como um dos estados mais caros do país. O preço médio de uma casa unifamiliar aqui é de quase $1 milhão, mais da metade de todas as famílias"
+"langid Spanish, rule not",2022,H0IN08114,es,Barbados
+"langid Spanish, rule not",2024,H6CA24303,es,Endorsements
+"langid Spanish, rule not",2024,H2VT01076,es,Zara Bode – Musician
+"langid Spanish, rule not",2022,H0CA10073,es,"- Rosa DeLauro, United States Representative (CT)"
+"langid Spanish, rule not",2022,H0CA25154,es,Ricardo Lara
+"langid Spanish, rule not",2024,H2CA47188,es,Congresswoman Sara Jacobs
+"langid Spanish, rule not",2020,H0CO05152,es,- Colorado Springs
+"langid Spanish, rule not",2024,H8MN05239,es,Adriana Cerrillo
+"langid Spanish, rule not",2024,H6CO05142,es,- Colorado Springs Police Protective Association
+"langid Spanish, rule not",2022,H2CA52188,es,Immigration Lawyer / Coronado School Board Member
+"langid Spanish, rule not",2020,H0CO05152,es,- May 23 > Colorado Springs Tanner Gun Show
+"langid Spanish, rule not",2022,H0NJ05174,es,Carlos Rendo
+"langid Spanish, rule not",2024,H4AL02170,es,Jones
+"langid Spanish, rule not",2024,H2NY16115,es,- Government agencies;
+"langid Spanish, rule not",2026,H4WA05234,es,Current Officials
+"langid Spanish, rule not",2020,H6OR03064,es,Endorsements
+"langid Spanish, rule not",2026,H6FL11357,es,Florida · Para el Congreso
+"langid Spanish, rule not",2024,H4CA19100,es,Debra A. Frye
+"langid Spanish, rule not",2020,H6NJ08118,es,- Painters & Allied Trades Union
+"langid Spanish, rule not",2026,H0CA35146,es,un tamaño no encaja con la educación
+"langid Spanish, rule not",2026,H2VT01076,es,"Monica Hastings – Sales Management, Cersosimo Lumber Co."
+"langid Spanish, rule not",2026,H6NJ03192,es,Permitir futuros centros de datos solo cuando la evidencia demuestre que pueden operar sosteniblemente sin imponer costos irrazonables a las comunidades
+"langid Spanish, rule not",2024,H2TX23082,es,"- Confederacion Internacional de Migrantes Mexicanos sede Las Vegas Medalla al Mérito Migrante (Migrant Merit Award), Presented by Mexican Senattor Rogelio Israel Zamora Guzman (November 2019)"
+"langid Spanish, rule not",2020,H8CA49058,es,Endorsements
+"langid Spanish, rule not",2026,H6FL15168,es,"1930 E. Seventh Ave. Tampa, Florida 33605"
+"langid Spanish, rule not",2024,H8CA39174,es,Carlos Salcedo
+"langid Spanish, rule not",2020,H4CA33119,es,"Los Angeles Times - October 9, 2014"
+"langid Spanish, rule not",2026,S4MA00028,es,MA Politico Playbook: Un grupo de derechos trans apoya a Markey
+"langid Spanish, rule not",2020,H0KY06104,es,Red River Elementary
+"langid Spanish, rule not",2020,H0WA05133,es,Barbara & Paul Weber
+"langid Spanish, rule not",2024,H4NC12100,es,"Cong. Joe Neguse, Colorado"
+"langid Spanish, rule not",2024,H2VT01076,es,Rebecca Seymour – Realtor
+"langid Spanish, rule not",2024,H4CA16197,es,- Menlo Park
+"langid Spanish, rule not",2022,H4WI06048,es,"H.R 962, Born-Alive Abortion Survivors Protection Act."
+"langid Spanish, rule not",2026,H0CA35146,es,La Frontera
+"langid Spanish, rule not",2024,H0TX13228,es,Congressman Don Bacon (NE-02)
+"langid Spanish, rule not",2026,H6IA03268,es,- Barbara Miller-Maclin
+"langid Spanish, rule not",2022,H4WI04183,es,Montana
+"langid Spanish, rule not",2024,H4WI07129,es,Endorse
+"langid Spanish, rule not",2020,S4MA00028,es,- James Eldridge

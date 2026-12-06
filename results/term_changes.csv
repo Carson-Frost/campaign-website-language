@@ -1,445 +1,1051 @@
 term,party,year_from,year_to,share_from,share_to,change,fisher_p,q_benjamini_hochberg
-AFL-CIO,Democratic,2020,2022,0.1676,0.1798,0.0122,0.687,1
-AFL-CIO,Democratic,2022,2024,0.1798,0.1614,-0.0184,0.597,1
-AFL-CIO,Republican,2020,2022,0.0085,0.0031,-0.0054,0.625,1
-AFL-CIO,Republican,2022,2024,0.0031,0.003,-0.0001,1,1
-AFSCME,Democratic,2020,2022,0.0811,0.0757,-0.0054,0.887,1
-AFSCME,Democratic,2022,2024,0.0757,0.0918,0.0161,0.477,0.989
-AFSCME,Republican,2020,2022,0.0,0.0,0.0,1,1
-AFSCME,Republican,2022,2024,0.0,0.0,0.0,1,1
-AIPAC,Democratic,2020,2022,0.0,0.0126,0.0126,0.0449,0.306
-AIPAC,Democratic,2022,2024,0.0126,0.0127,0.0,1,1
-AIPAC,Republican,2020,2022,0.0057,0.0,-0.0057,0.5,0.989
-AIPAC,Republican,2022,2024,0.0,0.006,0.006,0.499,0.989
-American dream,Democratic,2020,2022,0.1757,0.1703,-0.0053,0.92,1
-American dream,Democratic,2022,2024,0.1703,0.1456,-0.0248,0.446,0.989
-American dream,Republican,2020,2022,0.1955,0.2329,0.0375,0.259,0.757
-American dream,Republican,2022,2024,0.2329,0.2716,0.0387,0.281,0.796
-Biden,Democratic,2020,2022,0.1081,0.2082,0.1001,0.000433,0.00712
-Biden,Democratic,2022,2024,0.2082,0.193,-0.0152,0.692,1
-Biden,Republican,2020,2022,0.0708,0.4441,0.3733,8.77e-31,1.95e-28
-Biden,Republican,2022,2024,0.4441,0.4328,-0.0113,0.814,1
-Big Pharma,Democratic,2020,2022,0.0243,0.0568,0.0325,0.0315,0.241
-Big Pharma,Democratic,2022,2024,0.0568,0.0791,0.0223,0.274,0.779
-Big Pharma,Republican,2020,2022,0.0142,0.0248,0.0107,0.404,0.954
-Big Pharma,Republican,2022,2024,0.0248,0.0179,-0.0069,0.597,1
-Chamber of Commerce,Democratic,2020,2022,0.0541,0.0568,0.0027,1,1
-Chamber of Commerce,Democratic,2022,2024,0.0568,0.0665,0.0097,0.625,1
-Chamber of Commerce,Republican,2020,2022,0.1303,0.0901,-0.0402,0.111,0.512
-Chamber of Commerce,Republican,2022,2024,0.0901,0.1284,0.0383,0.134,0.546
-China,Democratic,2020,2022,0.0595,0.0883,0.0289,0.185,0.641
-China,Democratic,2022,2024,0.0883,0.1329,0.0446,0.0773,0.434
-China,Republican,2020,2022,0.1955,0.2329,0.0375,0.259,0.757
-China,Republican,2022,2024,0.2329,0.2478,0.0148,0.715,1
-Citizens United,Democratic,2020,2022,0.2108,0.1325,-0.0783,0.0086,0.0965
-Citizens United,Democratic,2022,2024,0.1325,0.1203,-0.0122,0.72,1
-Citizens United,Republican,2020,2022,0.0085,0.0,-0.0085,0.25,0.749
+AFL-CIO,Democratic,2020,2022,0.2047,0.1851,-0.0196,0.571,0.928
+AFL-CIO,Democratic,2022,2024,0.1851,0.1829,-0.0022,1,1
+AFL-CIO,Republican,2020,2022,0.0109,0.0059,-0.0051,0.687,0.98
+AFL-CIO,Republican,2022,2024,0.0059,0.0057,-0.0002,1,1
+AFSCME,Democratic,2020,2022,0.1024,0.0925,-0.0098,0.706,0.988
+AFSCME,Democratic,2022,2024,0.0925,0.115,0.0225,0.378,0.87
+AFSCME,Republican,2020,2022,0.0027,0.0029,0.0002,1,1
+AFSCME,Republican,2022,2024,0.0029,0.0028,-0.0001,1,1
+AIPAC,Democratic,2020,2022,0.0,0.0119,0.0119,0.0475,0.332
+AIPAC,Democratic,2022,2024,0.0119,0.0236,0.0117,0.383,0.87
+AIPAC,Republican,2020,2022,0.0055,0.0,-0.0055,0.5,0.882
+AIPAC,Republican,2022,2024,0.0,0.0085,0.0085,0.249,0.766
+Affordable Care Act / Obamacare,Democratic,2020,2022,0.4121,0.3045,-0.1076,0.00306,0.0389
+Affordable Care Act / Obamacare,Democratic,2022,2024,0.3045,0.3009,-0.0036,0.933,1
+Affordable Care Act / Obamacare,Republican,2020,2022,0.3033,0.173,-0.1303,5e-05,0.00113
+Affordable Care Act / Obamacare,Republican,2022,2024,0.173,0.1335,-0.0395,0.17,0.7
+Afghanistan,Democratic,2020,2022,0.1417,0.1343,-0.0074,0.828,1
+Afghanistan,Democratic,2022,2024,0.1343,0.0973,-0.037,0.149,0.652
+Afghanistan,Republican,2020,2022,0.1038,0.1994,0.0956,0.000466,0.00796
+Afghanistan,Republican,2022,2024,0.1994,0.1477,-0.0517,0.0876,0.475
+America First,Democratic,2020,2022,0.0052,0.003,-0.0023,1,1
+America First,Democratic,2022,2024,0.003,0.0059,0.0029,1,1
+America First,Republican,2020,2022,0.1066,0.1965,0.0899,0.00102,0.0152
+America First,Republican,2022,2024,0.1965,0.2045,0.0081,0.85,1
+American Dream,Democratic,2020,2022,0.21,0.2209,0.0109,0.785,1
+American Dream,Democratic,2022,2024,0.2209,0.2035,-0.0174,0.638,0.946
+American Dream,Republican,2020,2022,0.2186,0.2757,0.0571,0.0812,0.455
+American Dream,Republican,2022,2024,0.2757,0.2955,0.0198,0.614,0.945
+Biden,Democratic,2020,2022,0.1785,0.3343,0.1559,1.85e-06,7.63e-05
+Biden,Democratic,2022,2024,0.3343,0.3097,-0.0246,0.51,0.891
+Biden,Republican,2020,2022,0.1038,0.5044,0.4006,1.04e-32,3.64e-30
+Biden,Republican,2022,2024,0.5044,0.5142,0.0098,0.82,1
+Big Pharma,Democratic,2020,2022,0.0472,0.1045,0.0572,0.00404,0.0479
+Big Pharma,Democratic,2022,2024,0.1045,0.0914,-0.013,0.606,0.945
+Big Pharma,Republican,2020,2022,0.0137,0.0235,0.0098,0.407,0.876
+Big Pharma,Republican,2022,2024,0.0235,0.0199,-0.0036,0.799,1
+COVID-19 / coronavirus / pandemic,Democratic,2020,2022,0.6247,0.6239,-0.0008,1,1
+COVID-19 / coronavirus / pandemic,Democratic,2022,2024,0.6239,0.41,-0.2139,2.76e-08,2.14e-06
+COVID-19 / coronavirus / pandemic,Republican,2020,2022,0.4699,0.4311,-0.0389,0.326,0.86
+COVID-19 / coronavirus / pandemic,Republican,2022,2024,0.4311,0.2869,-0.1442,9.93e-05,0.00211
+Chamber of Commerce,Democratic,2020,2022,0.0997,0.0806,-0.0191,0.435,0.882
+Chamber of Commerce,Democratic,2022,2024,0.0806,0.0767,-0.0039,0.887,1
+Chamber of Commerce,Republican,2020,2022,0.1639,0.1202,-0.0437,0.107,0.532
+Chamber of Commerce,Republican,2022,2024,0.1202,0.1477,0.0275,0.317,0.86
+China / CCP,Democratic,2020,2022,0.1286,0.1582,0.0296,0.284,0.809
+China / CCP,Democratic,2022,2024,0.1582,0.1829,0.0247,0.414,0.876
+China / CCP,Republican,2020,2022,0.2787,0.3226,0.0439,0.218,0.739
+China / CCP,Republican,2022,2024,0.3226,0.3324,0.0098,0.808,1
+Citizens United,Democratic,2020,2022,0.252,0.1851,-0.0669,0.0376,0.286
+Citizens United,Democratic,2022,2024,0.1851,0.1622,-0.0228,0.477,0.882
+Citizens United,Republican,2020,2022,0.0137,0.0,-0.0137,0.0624,0.394
 Citizens United,Republican,2022,2024,0.0,0.0,0.0,1,1
-Constitution,Democratic,2020,2022,0.1784,0.2461,0.0677,0.031,0.241
-Constitution,Democratic,2022,2024,0.2461,0.1867,-0.0593,0.0822,0.44
-Constitution,Republican,2020,2022,0.4958,0.5,0.0042,0.939,1
-Constitution,Republican,2022,2024,0.5,0.4328,-0.0672,0.086,0.45
-Democratic Party,Democratic,2020,2022,0.6784,0.7729,0.0945,0.00628,0.0734
-Democratic Party,Democratic,2022,2024,0.7729,0.7057,-0.0672,0.0576,0.351
-Democratic Party,Republican,2020,2022,0.4646,0.4689,0.0044,0.938,1
-Democratic Party,Republican,2022,2024,0.4689,0.4328,-0.0361,0.388,0.946
-Giffords,Democratic,2020,2022,0.0649,0.0883,0.0235,0.251,0.749
-Giffords,Democratic,2022,2024,0.0883,0.0981,0.0098,0.684,1
-Giffords,Republican,2020,2022,0.0057,0.0,-0.0057,0.5,0.989
-Giffords,Republican,2022,2024,0.0,0.0,0.0,1,1
-Human Rights Campaign,Democratic,2020,2022,0.0784,0.0757,-0.0027,1,1
-Human Rights Campaign,Democratic,2022,2024,0.0757,0.0949,0.0192,0.397,0.949
+Constitution,Democratic,2020,2022,0.2887,0.3463,0.0576,0.107,0.532
+Constitution,Democratic,2022,2024,0.3463,0.2832,-0.0631,0.0819,0.455
+Constitution,Republican,2020,2022,0.5574,0.5572,-0.0002,1,1
+Constitution,Republican,2022,2024,0.5572,0.483,-0.0742,0.0573,0.39
+Democrats / Democratic Party,Democratic,2020,2022,0.7953,0.8149,0.0196,0.571,0.928
+Democrats / Democratic Party,Democratic,2022,2024,0.8149,0.8053,-0.0096,0.769,1
+Democrats / Democratic Party,Republican,2020,2022,0.5929,0.5865,-0.0064,0.879,1
+Democrats / Democratic Party,Republican,2022,2024,0.5865,0.5398,-0.0467,0.221,0.739
+Giffords,Democratic,2020,2022,0.0787,0.0985,0.0198,0.358,0.87
+Giffords,Democratic,2022,2024,0.0985,0.115,0.0165,0.534,0.911
+Giffords,Republican,2020,2022,0.0055,0.0,-0.0055,0.5,0.882
+Giffords,Republican,2022,2024,0.0,0.0028,0.0028,1,1
+Green New Deal,Democratic,2020,2022,0.1076,0.1075,-0.0001,1,1
+Green New Deal,Democratic,2022,2024,0.1075,0.0767,-0.0308,0.184,0.707
+Green New Deal,Republican,2020,2022,0.0902,0.1114,0.0213,0.382,0.87
+Green New Deal,Republican,2022,2024,0.1114,0.0739,-0.0376,0.09,0.48
+Human Rights Campaign,Democratic,2020,2022,0.1024,0.0955,-0.0068,0.803,1
+Human Rights Campaign,Democratic,2022,2024,0.0955,0.1268,0.0313,0.221,0.739
 Human Rights Campaign,Republican,2020,2022,0.0,0.0,0.0,1,1
-Human Rights Campaign,Republican,2022,2024,0.0,0.0,0.0,1,1
-League of Conservation Voters,Democratic,2020,2022,0.1135,0.1325,0.019,0.484,0.989
-League of Conservation Voters,Democratic,2022,2024,0.1325,0.1203,-0.0122,0.72,1
-League of Conservation Voters,Republican,2020,2022,0.0,0.0,0.0,1,1
-League of Conservation Voters,Republican,2022,2024,0.0,0.0,0.0,1,1
-MAGA,Democratic,2020,2022,0.0,0.0126,0.0126,0.0449,0.306
-MAGA,Democratic,2022,2024,0.0126,0.0918,0.0792,3.57e-06,0.000144
-MAGA,Republican,2020,2022,0.0227,0.0124,-0.0102,0.39,0.946
-MAGA,Republican,2022,2024,0.0124,0.0209,0.0085,0.546,1
-Medicare,Democratic,2020,2022,0.473,0.4543,-0.0187,0.646,1
-Medicare,Democratic,2022,2024,0.4543,0.4873,0.0331,0.426,0.981
-Medicare,Republican,2020,2022,0.2436,0.1615,-0.0821,0.00976,0.103
-Medicare,Republican,2022,2024,0.1615,0.1791,0.0176,0.604,1
-Minimum wage,Democratic,2020,2022,0.2324,0.2082,-0.0242,0.462,0.989
-Minimum wage,Democratic,2022,2024,0.2082,0.1899,-0.0183,0.619,1
-Minimum wage,Republican,2020,2022,0.017,0.0217,0.0047,0.782,1
-Minimum wage,Republican,2022,2024,0.0217,0.0119,-0.0098,0.375,0.946
-Moms Demand Action,Democratic,2020,2022,0.0919,0.123,0.0311,0.215,0.68
-Moms Demand Action,Democratic,2022,2024,0.123,0.1171,-0.0059,0.903,1
+Human Rights Campaign,Republican,2022,2024,0.0,0.0028,0.0028,1,1
+Israel,Democratic,2020,2022,0.0945,0.1254,0.0309,0.189,0.71
+Israel,Democratic,2022,2024,0.1254,0.1711,0.0457,0.104,0.53
+Israel,Republican,2020,2022,0.1393,0.1144,-0.025,0.367,0.87
+Israel,Republican,2022,2024,0.1144,0.2528,0.1385,2.32e-06,9.02e-05
+LGBTQ,Democratic,2020,2022,0.336,0.3701,0.0342,0.348,0.87
+LGBTQ,Democratic,2022,2024,0.3701,0.3451,-0.025,0.521,0.897
+LGBTQ,Republican,2020,2022,0.0055,0.0235,0.018,0.0559,0.388
+LGBTQ,Republican,2022,2024,0.0235,0.0227,-0.0007,1,1
+League of Conservation Voters,Democratic,2020,2022,0.1601,0.1731,0.013,0.688,0.98
+League of Conservation Voters,Democratic,2022,2024,0.1731,0.1563,-0.0168,0.604,0.945
+League of Conservation Voters,Republican,2020,2022,0.0,0.0059,0.0059,0.232,0.752
+League of Conservation Voters,Republican,2022,2024,0.0059,0.0,-0.0059,0.242,0.761
+MAGA,Democratic,2020,2022,0.0,0.0358,0.0358,9.89e-05,0.00211
+MAGA,Democratic,2022,2024,0.0358,0.1268,0.091,1.57e-05,0.000392
+MAGA,Republican,2020,2022,0.0574,0.0587,0.0013,1,1
+MAGA,Republican,2022,2024,0.0587,0.0597,0.001,1,1
+Medicaid,Democratic,2020,2022,0.3018,0.2836,-0.0183,0.622,0.945
+Medicaid,Democratic,2022,2024,0.2836,0.2537,-0.0299,0.386,0.87
+Medicaid,Republican,2020,2022,0.1202,0.0704,-0.0498,0.0296,0.241
+Medicaid,Republican,2022,2024,0.0704,0.054,-0.0164,0.432,0.882
+Medicare,Democratic,2020,2022,0.5722,0.5881,0.0159,0.705,0.988
+Medicare,Democratic,2022,2024,0.5881,0.6106,0.0226,0.582,0.941
+Medicare,Republican,2020,2022,0.2951,0.1965,-0.0986,0.00297,0.0385
+Medicare,Republican,2022,2024,0.1965,0.233,0.0365,0.267,0.786
+Moms Demand Action,Democratic,2020,2022,0.1207,0.1284,0.0076,0.821,1
+Moms Demand Action,Democratic,2022,2024,0.1284,0.1298,0.0014,1,1
 Moms Demand Action,Republican,2020,2022,0.0,0.0,0.0,1,1
 Moms Demand Action,Republican,2022,2024,0.0,0.0,0.0,1,1
-NARAL,Democratic,2020,2022,0.1189,0.1262,0.0073,0.816,1
-NARAL,Democratic,2022,2024,0.1262,0.1329,0.0067,0.814,1
-NARAL,Republican,2020,2022,0.0028,0.0031,0.0003,1,1
-NARAL,Republican,2022,2024,0.0031,0.0,-0.0031,0.49,0.989
-NRA,Democratic,2020,2022,0.0432,0.0568,0.0135,0.482,0.989
-NRA,Democratic,2022,2024,0.0568,0.0506,-0.0061,0.86,1
-NRA,Republican,2020,2022,0.1926,0.1739,-0.0187,0.552,1
-NRA,Republican,2022,2024,0.1739,0.1463,-0.0276,0.34,0.894
-National Right to Life,Democratic,2020,2022,0.0,0.0032,0.0032,0.461,0.989
-National Right to Life,Democratic,2022,2024,0.0032,0.0063,0.0032,0.624,1
-National Right to Life,Republican,2020,2022,0.102,0.1025,0.0005,1,1
-National Right to Life,Republican,2022,2024,0.1025,0.0567,-0.0458,0.031,0.241
-Planned Parenthood,Democratic,2020,2022,0.2243,0.2303,0.006,0.856,1
-Planned Parenthood,Democratic,2022,2024,0.2303,0.2342,0.0039,0.925,1
-Planned Parenthood,Republican,2020,2022,0.1161,0.0994,-0.0168,0.536,1
-Planned Parenthood,Republican,2022,2024,0.0994,0.0597,-0.0397,0.0619,0.367
-Prescription drugs,Democratic,2020,2022,0.3216,0.3155,-0.0062,0.87,1
-Prescription drugs,Democratic,2022,2024,0.3155,0.3291,0.0137,0.734,1
-Prescription drugs,Republican,2020,2022,0.1331,0.0932,-0.04,0.115,0.513
-Prescription drugs,Republican,2022,2024,0.0932,0.0657,-0.0275,0.197,0.654
-Republican Party,Democratic,2020,2022,0.4108,0.47,0.0592,0.124,0.525
-Republican Party,Democratic,2022,2024,0.47,0.5253,0.0553,0.177,0.635
-Republican Party,Republican,2020,2022,0.6261,0.6491,0.023,0.575,1
-Republican Party,Republican,2022,2024,0.6491,0.6806,0.0315,0.409,0.961
-Roe v. Wade / Dobbs,Democratic,2020,2022,0.0405,0.1924,0.1519,1.37e-10,2.02e-08
-Roe v. Wade / Dobbs,Democratic,2022,2024,0.1924,0.2152,0.0228,0.491,0.989
-Roe v. Wade / Dobbs,Republican,2020,2022,0.0142,0.0497,0.0355,0.0127,0.126
-Roe v. Wade / Dobbs,Republican,2022,2024,0.0497,0.0209,-0.0288,0.0555,0.351
-Rural communities,Democratic,2020,2022,0.3297,0.3155,-0.0143,0.744,1
-Rural communities,Democratic,2022,2024,0.3155,0.2975,-0.018,0.667,1
-Rural communities,Republican,2020,2022,0.1926,0.205,0.0123,0.7,1
-Rural communities,Republican,2022,2024,0.205,0.2,-0.005,0.923,1
-SEIU,Democratic,2020,2022,0.0676,0.1041,0.0365,0.0988,0.483
-SEIU,Democratic,2022,2024,0.1041,0.0759,-0.0282,0.267,0.769
-SEIU,Republican,2020,2022,0.0028,0.0,-0.0028,1,1
-SEIU,Republican,2022,2024,0.0,0.003,0.003,1,1
-Second Amendment,Democratic,2020,2022,0.1081,0.0883,-0.0198,0.443,0.989
-Second Amendment,Democratic,2022,2024,0.0883,0.0538,-0.0345,0.121,0.525
-Second Amendment,Republican,2020,2022,0.4448,0.4534,0.0087,0.877,1
-Second Amendment,Republican,2022,2024,0.4534,0.4299,-0.0236,0.582,1
-Sierra Club,Democratic,2020,2022,0.1595,0.1577,-0.0017,1,1
-Sierra Club,Democratic,2022,2024,0.1577,0.1076,-0.0501,0.0784,0.435
-Sierra Club,Republican,2020,2022,0.0028,0.0,-0.0028,1,1
-Sierra Club,Republican,2022,2024,0.0,0.0,0.0,1,1
-Social Security,Democratic,2020,2022,0.3838,0.3502,-0.0336,0.383,0.946
-Social Security,Democratic,2022,2024,0.3502,0.4525,0.1024,0.00948,0.103
-Social Security,Republican,2020,2022,0.1643,0.1398,-0.0246,0.393,0.948
-Social Security,Republican,2022,2024,0.1398,0.206,0.0662,0.0302,0.241
-Supreme Court,Democratic,2020,2022,0.1108,0.1956,0.0848,0.00257,0.0345
-Supreme Court,Democratic,2022,2024,0.1956,0.1772,-0.0184,0.61,1
-Supreme Court,Republican,2020,2022,0.119,0.0807,-0.0382,0.124,0.525
-Supreme Court,Republican,2022,2024,0.0807,0.0716,-0.0091,0.663,1
-Susan B. Anthony List,Democratic,2020,2022,0.0,0.0,0.0,1,1
-Susan B. Anthony List,Democratic,2022,2024,0.0,0.0,0.0,1,1
-Susan B. Anthony List,Republican,2020,2022,0.0482,0.0621,0.014,0.499,0.989
-Susan B. Anthony List,Republican,2022,2024,0.0621,0.0627,0.0006,1,1
-Teachers unions (NEA/AFT),Democratic,2020,2022,0.0919,0.0978,0.0059,0.795,1
-Teachers unions (NEA/AFT),Democratic,2022,2024,0.0978,0.1076,0.0098,0.697,1
-Teachers unions (NEA/AFT),Republican,2020,2022,0.0,0.0031,0.0031,0.477,0.989
-Teachers unions (NEA/AFT),Republican,2022,2024,0.0031,0.0,-0.0031,0.49,0.989
-Teamsters,Democratic,2020,2022,0.0865,0.1262,0.0397,0.104,0.499
-Teamsters,Democratic,2022,2024,0.1262,0.0728,-0.0534,0.033,0.247
-Teamsters,Republican,2020,2022,0.0057,0.0031,-0.0026,1,1
-Teamsters,Republican,2022,2024,0.0031,0.009,0.0058,0.624,1
-Trump,Democratic,2020,2022,0.3541,0.2429,-0.1112,0.00157,0.0225
-Trump,Democratic,2022,2024,0.2429,0.2595,0.0166,0.648,1
-Trump,Republican,2020,2022,0.5071,0.4099,-0.0971,0.0133,0.129
-Trump,Republican,2022,2024,0.4099,0.406,-0.004,0.937,1
-UAW,Democratic,2020,2022,0.0676,0.0852,0.0176,0.39,0.946
-UAW,Democratic,2022,2024,0.0852,0.0759,-0.0092,0.771,1
-UAW,Republican,2020,2022,0.0,0.0031,0.0031,0.477,0.989
-UAW,Republican,2022,2024,0.0031,0.006,0.0029,1,1
-a woman's right to choose,Democratic,2020,2022,0.0649,0.1009,0.0361,0.094,0.47
-a woman's right to choose,Democratic,2022,2024,0.1009,0.1171,0.0161,0.527,1
+NARAL / Reproductive Freedom for All,Democratic,2020,2022,0.1417,0.1463,0.0045,0.915,1
+NARAL / Reproductive Freedom for All,Democratic,2022,2024,0.1463,0.1593,0.013,0.669,0.97
+NARAL / Reproductive Freedom for All,Republican,2020,2022,0.0027,0.0029,0.0002,1,1
+NARAL / Reproductive Freedom for All,Republican,2022,2024,0.0029,0.0028,-0.0001,1,1
+NRA,Democratic,2020,2022,0.063,0.0955,0.0325,0.125,0.587
+NRA,Democratic,2022,2024,0.0955,0.0767,-0.0188,0.412,0.876
+NRA,Republican,2020,2022,0.2213,0.2199,-0.0014,1,1
+NRA,Republican,2022,2024,0.2199,0.1733,-0.0466,0.127,0.592
+National Education Association / AFT,Democratic,2020,2022,0.1155,0.1075,-0.008,0.812,1
+National Education Association / AFT,Democratic,2022,2024,0.1075,0.1357,0.0282,0.29,0.818
+National Education Association / AFT,Republican,2020,2022,0.0027,0.0117,0.009,0.202,0.739
+National Education Association / AFT,Republican,2022,2024,0.0117,0.0057,-0.006,0.444,0.882
+National Right to Life,Democratic,2020,2022,0.0,0.003,0.003,0.468,0.882
+National Right to Life,Democratic,2022,2024,0.003,0.0029,-0.0,1,1
+National Right to Life,Republican,2020,2022,0.1148,0.1202,0.0055,0.907,1
+National Right to Life,Republican,2022,2024,0.1202,0.0739,-0.0464,0.0405,0.305
+Planned Parenthood,Democratic,2020,2022,0.2703,0.2955,0.0252,0.456,0.882
+Planned Parenthood,Democratic,2022,2024,0.2955,0.2743,-0.0212,0.551,0.926
+Planned Parenthood,Republican,2020,2022,0.1339,0.1056,-0.0283,0.298,0.833
+Planned Parenthood,Republican,2022,2024,0.1056,0.0795,-0.026,0.241,0.761
+Republicans / Republican Party,Democratic,2020,2022,0.5801,0.597,0.017,0.649,0.948
+Republicans / Republican Party,Democratic,2022,2024,0.597,0.6313,0.0343,0.384,0.87
+Republicans / Republican Party,Republican,2020,2022,0.7158,0.7361,0.0202,0.556,0.928
+Republicans / Republican Party,Republican,2022,2024,0.7361,0.7614,0.0253,0.484,0.882
+Roe v. Wade / Dobbs,Democratic,2020,2022,0.0735,0.3343,0.2608,6.23e-19,1.45e-16
+Roe v. Wade / Dobbs,Democratic,2022,2024,0.3343,0.354,0.0197,0.627,0.945
+Roe v. Wade / Dobbs,Republican,2020,2022,0.0246,0.0733,0.0487,0.00261,0.035
+Roe v. Wade / Dobbs,Republican,2022,2024,0.0733,0.0369,-0.0364,0.0444,0.324
+SEIU,Democratic,2020,2022,0.105,0.1284,0.0234,0.351,0.87
+SEIU,Democratic,2022,2024,0.1284,0.1091,-0.0192,0.476,0.882
+SEIU,Republican,2020,2022,0.0055,0.0,-0.0055,0.5,0.882
+SEIU,Republican,2022,2024,0.0,0.0057,0.0057,0.499,0.882
+SNAP / food stamps,Democratic,2020,2022,0.0919,0.0537,-0.0381,0.0625,0.394
+SNAP / food stamps,Democratic,2022,2024,0.0537,0.0678,0.0141,0.52,0.897
+SNAP / food stamps,Republican,2020,2022,0.0355,0.0323,-0.0033,0.839,1
+SNAP / food stamps,Republican,2022,2024,0.0323,0.0199,-0.0124,0.346,0.87
+STEM,Democratic,2020,2022,0.0945,0.0866,-0.0079,0.795,1
+STEM,Democratic,2022,2024,0.0866,0.0855,-0.001,1,1
+STEM,Republican,2020,2022,0.041,0.044,0.003,0.854,1
+STEM,Republican,2022,2024,0.044,0.0227,-0.0213,0.14,0.631
+Second Amendment,Democratic,2020,2022,0.1312,0.1015,-0.0297,0.245,0.762
+Second Amendment,Democratic,2022,2024,0.1015,0.0855,-0.0159,0.51,0.891
+Second Amendment,Republican,2020,2022,0.4809,0.4809,0.0001,1,1
+Second Amendment,Republican,2022,2024,0.4809,0.4602,-0.0207,0.595,0.942
+Sierra Club,Democratic,2020,2022,0.1864,0.1851,-0.0013,1,1
+Sierra Club,Democratic,2022,2024,0.1851,0.1327,-0.0523,0.073,0.43
+Sierra Club,Republican,2020,2022,0.0055,0.0029,-0.0025,1,1
+Sierra Club,Republican,2022,2024,0.0029,0.0,-0.0029,0.492,0.882
+Social Security,Democratic,2020,2022,0.4672,0.4358,-0.0314,0.409,0.876
+Social Security,Democratic,2022,2024,0.4358,0.5133,0.0775,0.0453,0.327
+Social Security,Republican,2020,2022,0.1995,0.173,-0.0264,0.386,0.87
+Social Security,Republican,2022,2024,0.173,0.233,0.0599,0.0589,0.39
+Supreme Court,Democratic,2020,2022,0.21,0.3612,0.1512,9.19e-06,0.000257
+Supreme Court,Democratic,2022,2024,0.3612,0.295,-0.0662,0.0714,0.425
+Supreme Court,Republican,2020,2022,0.1667,0.1554,-0.0112,0.759,1
+Supreme Court,Republican,2022,2024,0.1554,0.1108,-0.0446,0.0932,0.487
+Teamsters,Democratic,2020,2022,0.1102,0.1254,0.0151,0.562,0.928
+Teamsters,Democratic,2022,2024,0.1254,0.0944,-0.031,0.219,0.739
+Teamsters,Republican,2020,2022,0.0055,0.0029,-0.0025,1,1
+Teamsters,Republican,2022,2024,0.0029,0.0114,0.0084,0.374,0.87
+Trump,Democratic,2020,2022,0.5066,0.3701,-0.1364,0.000291,0.0055
+Trump,Democratic,2022,2024,0.3701,0.3422,-0.028,0.47,0.882
+Trump,Republican,2020,2022,0.5956,0.4809,-0.1147,0.00252,0.0346
+Trump,Republican,2022,2024,0.4809,0.4886,0.0077,0.879,1
+UAW,Democratic,2020,2022,0.0814,0.0925,0.0112,0.598,0.942
+UAW,Democratic,2022,2024,0.0925,0.0855,-0.007,0.788,1
+UAW,Republican,2020,2022,0.0,0.0029,0.0029,0.482,0.882
+UAW,Republican,2022,2024,0.0029,0.0057,0.0027,1,1
+Ukraine,Democratic,2020,2022,0.021,0.1134,0.0924,3.6e-07,1.8e-05
+Ukraine,Democratic,2022,2024,0.1134,0.1357,0.0223,0.415,0.876
+Ukraine,Republican,2020,2022,0.0328,0.1496,0.1168,4.52e-08,3.16e-06
+Ukraine,Republican,2022,2024,0.1496,0.1335,-0.016,0.586,0.941
+a woman's right to choose,Democratic,2020,2022,0.0919,0.1403,0.0484,0.0459,0.328
+a woman's right to choose,Democratic,2022,2024,0.1403,0.1622,0.0219,0.453,0.882
 a woman's right to choose,Republican,2020,2022,0.0,0.0,0.0,1,1
-a woman's right to choose,Republican,2022,2024,0.0,0.003,0.003,1,1
-abortion,Democratic,2020,2022,0.1027,0.2839,0.1812,1.2e-09,1.33e-07
-abortion,Democratic,2022,2024,0.2839,0.4209,0.137,0.000343,0.00586
-abortion,Republican,2020,2022,0.2578,0.2671,0.0093,0.793,1
-abortion,Republican,2022,2024,0.2671,0.2358,-0.0313,0.369,0.946
-abortion ban,Democratic,2020,2022,0.0054,0.0442,0.0388,0.000727,0.0111
-abortion ban,Democratic,2022,2024,0.0442,0.1424,0.0982,1.75e-05,0.000554
-abortion ban,Republican,2020,2022,0.0057,0.0124,0.0068,0.432,0.989
-abortion ban,Republican,2022,2024,0.0124,0.0209,0.0085,0.546,1
-affordable / affordability,Democratic,2020,2022,0.6216,0.6656,0.044,0.233,0.727
-affordable / affordability,Democratic,2022,2024,0.6656,0.712,0.0464,0.23,0.723
-affordable / affordability,Republican,2020,2022,0.3343,0.236,-0.0983,0.00501,0.065
-affordable / affordability,Republican,2022,2024,0.236,0.2627,0.0267,0.471,0.989
-artificial intelligence,Democratic,2020,2022,0.0054,0.0032,-0.0023,1,1
-artificial intelligence,Democratic,2022,2024,0.0032,0.0475,0.0443,0.000231,0.00428
-artificial intelligence,Republican,2020,2022,0.0085,0.0093,0.0008,1,1
-artificial intelligence,Republican,2022,2024,0.0093,0.0269,0.0175,0.143,0.563
-background checks,Democratic,2020,2022,0.1784,0.1388,-0.0396,0.175,0.635
-background checks,Democratic,2022,2024,0.1388,0.1962,0.0574,0.056,0.351
-background checks,Republican,2020,2022,0.0482,0.0217,-0.0264,0.0942,0.47
-background checks,Republican,2022,2024,0.0217,0.0119,-0.0098,0.375,0.946
-bear arms,Democratic,2020,2022,0.0162,0.0221,0.0059,0.588,1
-bear arms,Democratic,2022,2024,0.0221,0.0095,-0.0126,0.34,0.894
-bear arms,Republican,2020,2022,0.2408,0.1988,-0.042,0.195,0.654
-bear arms,Republican,2022,2024,0.1988,0.191,-0.0077,0.844,1
-billionaires,Democratic,2020,2022,0.0514,0.0568,0.0054,0.866,1
-billionaires,Democratic,2022,2024,0.0568,0.0886,0.0318,0.129,0.529
-billionaires,Republican,2020,2022,0.0085,0.0,-0.0085,0.25,0.749
-billionaires,Republican,2022,2024,0.0,0.009,0.009,0.249,0.749
-bipartisan,Democratic,2020,2022,0.3595,0.3722,0.0128,0.751,1
-bipartisan,Democratic,2022,2024,0.3722,0.4367,0.0645,0.106,0.499
-bipartisan,Republican,2020,2022,0.2153,0.1491,-0.0662,0.0287,0.238
-bipartisan,Republican,2022,2024,0.1491,0.1552,0.0062,0.829,1
-bodily autonomy,Democratic,2020,2022,0.0054,0.0095,0.0041,0.666,1
-bodily autonomy,Democratic,2022,2024,0.0095,0.0411,0.0317,0.0116,0.118
-bodily autonomy,Republican,2020,2022,0.0,0.0,0.0,1,1
-bodily autonomy,Republican,2022,2024,0.0,0.003,0.003,1,1
-border,Democratic,2020,2022,0.2135,0.1672,-0.0463,0.145,0.565
-border,Democratic,2022,2024,0.1672,0.2943,0.1271,0.000156,0.00329
-border,Republican,2020,2022,0.5666,0.6149,0.0483,0.211,0.675
-border,Republican,2022,2024,0.6149,0.6806,0.0657,0.0862,0.45
-career politicians,Democratic,2020,2022,0.0595,0.0442,-0.0153,0.396,0.949
-career politicians,Democratic,2022,2024,0.0442,0.0411,-0.003,1,1
-career politicians,Republican,2020,2022,0.1275,0.1304,0.003,0.909,1
-career politicians,Republican,2022,2024,0.1304,0.1134,-0.017,0.551,1
-cartels,Democratic,2020,2022,0.0081,0.0032,-0.005,0.628,1
-cartels,Democratic,2022,2024,0.0032,0.019,0.0158,0.0686,0.395
-cartels,Republican,2020,2022,0.0397,0.0839,0.0442,0.0229,0.202
-cartels,Republican,2022,2024,0.0839,0.1224,0.0385,0.124,0.525
-child care,Democratic,2020,2022,0.1405,0.2334,0.0929,0.00211,0.0292
-child care,Democratic,2022,2024,0.2334,0.2437,0.0102,0.78,1
-child care,Republican,2020,2022,0.017,0.0155,-0.0015,1,1
-child care,Republican,2022,2024,0.0155,0.0358,0.0203,0.14,0.553
-civil rights,Democratic,2020,2022,0.2243,0.2492,0.0249,0.471,0.989
-civil rights,Democratic,2022,2024,0.2492,0.1962,-0.053,0.126,0.529
-civil rights,Republican,2020,2022,0.0623,0.0342,-0.0282,0.108,0.505
-civil rights,Republican,2022,2024,0.0342,0.0418,0.0076,0.686,1
-clean energy,Democratic,2020,2022,0.1865,0.2145,0.028,0.389,0.946
-clean energy,Democratic,2022,2024,0.2145,0.2278,0.0133,0.703,1
-clean energy,Republican,2020,2022,0.0312,0.028,-0.0032,0.825,1
-clean energy,Republican,2022,2024,0.028,0.0328,0.0049,0.822,1
-climate,Democratic,2020,2022,0.5081,0.5047,-0.0034,0.939,1
-climate,Democratic,2022,2024,0.5047,0.4968,-0.0079,0.874,1
-climate,Republican,2020,2022,0.0935,0.1118,0.0183,0.448,0.989
-climate,Republican,2022,2024,0.1118,0.0985,-0.0133,0.612,1
-common sense,Democratic,2020,2022,0.2459,0.2524,0.0064,0.86,1
-common sense,Democratic,2022,2024,0.2524,0.288,0.0356,0.326,0.887
-common sense,Republican,2020,2022,0.2266,0.2671,0.0405,0.245,0.749
-common sense,Republican,2022,2024,0.2671,0.2597,-0.0074,0.86,1
-corporations / corporate,Democratic,2020,2022,0.3622,0.3218,-0.0404,0.295,0.813
-corporations / corporate,Democratic,2022,2024,0.3218,0.3481,0.0263,0.501,0.989
-corporations / corporate,Republican,2020,2022,0.085,0.087,0.002,1,1
-corporations / corporate,Republican,2022,2024,0.087,0.0776,-0.0093,0.673,1
-corruption,Democratic,2020,2022,0.1703,0.1514,-0.0189,0.534,1
-corruption,Democratic,2022,2024,0.1514,0.1329,-0.0185,0.57,1
-corruption,Republican,2020,2022,0.1161,0.118,0.0019,1,1
-corruption,Republican,2022,2024,0.118,0.1522,0.0342,0.211,0.675
-cost of living,Democratic,2020,2022,0.0568,0.0883,0.0316,0.137,0.546
-cost of living,Democratic,2022,2024,0.0883,0.1297,0.0414,0.0989,0.483
-cost of living,Republican,2020,2022,0.0255,0.0652,0.0397,0.0146,0.137
-cost of living,Republican,2022,2024,0.0652,0.0985,0.0333,0.155,0.593
-criminal justice,Democratic,2020,2022,0.2216,0.2271,0.0055,0.927,1
-criminal justice,Democratic,2022,2024,0.2271,0.1741,-0.0531,0.112,0.512
-criminal justice,Republican,2020,2022,0.068,0.0683,0.0003,1,1
-criminal justice,Republican,2022,2024,0.0683,0.0716,0.0033,0.88,1
+a woman's right to choose,Republican,2022,2024,0.0,0.0057,0.0057,0.499,0.882
+abortion,Democratic,2020,2022,0.1575,0.4119,0.2545,2.49e-14,3.49e-12
+abortion,Democratic,2022,2024,0.4119,0.528,0.1161,0.00265,0.035
+abortion,Republican,2020,2022,0.3005,0.305,0.0044,0.935,1
+abortion,Republican,2022,2024,0.305,0.2784,-0.0266,0.453,0.882
+abortion ban,Democratic,2020,2022,0.0131,0.0866,0.0734,3.66e-06,0.000114
+abortion ban,Democratic,2022,2024,0.0866,0.174,0.0875,0.000855,0.013
+abortion ban,Republican,2020,2022,0.0082,0.0117,0.0035,0.717,0.988
+abortion ban,Republican,2022,2024,0.0117,0.0284,0.0167,0.176,0.707
+affordable / affordability,Democratic,2020,2022,0.7113,0.7403,0.029,0.403,0.876
+affordable / affordability,Democratic,2022,2024,0.7403,0.7729,0.0326,0.369,0.87
+affordable / affordability,Republican,2020,2022,0.4016,0.2786,-0.123,0.000641,0.0104
+affordable / affordability,Republican,2022,2024,0.2786,0.3097,0.0311,0.405,0.876
+agriculture,Democratic,2020,2022,0.3281,0.2776,-0.0505,0.166,0.698
+agriculture,Democratic,2022,2024,0.2776,0.3068,0.0292,0.446,0.882
+agriculture,Republican,2020,2022,0.276,0.261,-0.015,0.672,0.972
+agriculture,Republican,2022,2024,0.261,0.2784,0.0174,0.609,0.945
+artificial intelligence,Democratic,2020,2022,0.021,0.0149,-0.0061,0.588,0.941
+artificial intelligence,Democratic,2022,2024,0.0149,0.0737,0.0588,0.000242,0.00485
+artificial intelligence,Republican,2020,2022,0.0137,0.0205,0.0069,0.567,0.928
+artificial intelligence,Republican,2022,2024,0.0205,0.0341,0.0136,0.354,0.87
+background checks,Democratic,2020,2022,0.2625,0.2627,0.0002,1,1
+background checks,Democratic,2022,2024,0.2627,0.2861,0.0234,0.546,0.921
+background checks,Republican,2020,2022,0.071,0.0323,-0.0388,0.027,0.225
+background checks,Republican,2022,2024,0.0323,0.0284,-0.0038,0.827,1
+bear arms,Democratic,2020,2022,0.0315,0.0299,-0.0016,1,1
+bear arms,Democratic,2022,2024,0.0299,0.0177,-0.0122,0.324,0.86
+bear arms,Republican,2020,2022,0.265,0.2346,-0.0304,0.385,0.87
+bear arms,Republican,2022,2024,0.2346,0.2074,-0.0272,0.41,0.876
+billionaires,Democratic,2020,2022,0.0866,0.0866,-0.0,1,1
+billionaires,Democratic,2022,2024,0.0866,0.1327,0.0462,0.0644,0.399
+billionaires,Republican,2020,2022,0.0164,0.0088,-0.0076,0.507,0.89
+billionaires,Republican,2022,2024,0.0088,0.0199,0.0111,0.341,0.87
+bipartisan,Democratic,2020,2022,0.4593,0.4955,0.0362,0.368,0.87
+bipartisan,Democratic,2022,2024,0.4955,0.531,0.0355,0.397,0.875
+bipartisan,Republican,2020,2022,0.276,0.2053,-0.0707,0.0347,0.276
+bipartisan,Republican,2022,2024,0.2053,0.2017,-0.0036,0.925,1
+bodily autonomy,Democratic,2020,2022,0.0052,0.0448,0.0395,0.000731,0.0114
+bodily autonomy,Democratic,2022,2024,0.0448,0.0619,0.0172,0.392,0.872
+bodily autonomy,Republican,2020,2022,0.0,0.0029,0.0029,0.482,0.882
+bodily autonomy,Republican,2022,2024,0.0029,0.0028,-0.0001,1,1
+border,Democratic,2020,2022,0.3045,0.2746,-0.0298,0.41,0.876
+border,Democratic,2022,2024,0.2746,0.3687,0.0941,0.0105,0.113
+border,Republican,2020,2022,0.5902,0.6598,0.0697,0.0623,0.394
+border,Republican,2022,2024,0.6598,0.7472,0.0873,0.0126,0.129
+both parties / both sides of the aisle,Democratic,2020,2022,0.1496,0.1433,-0.0063,0.833,1
+both parties / both sides of the aisle,Democratic,2022,2024,0.1433,0.1622,0.019,0.522,0.897
+both parties / both sides of the aisle,Republican,2020,2022,0.1093,0.1144,0.0051,0.905,1
+both parties / both sides of the aisle,Republican,2022,2024,0.1144,0.1165,0.0021,1,1
+budget,Democratic,2020,2022,0.3307,0.2955,-0.0352,0.333,0.866
+budget,Democratic,2022,2024,0.2955,0.2832,-0.0123,0.735,0.997
+budget,Republican,2020,2022,0.4399,0.4282,-0.0117,0.762,1
+budget,Republican,2022,2024,0.4282,0.4375,0.0093,0.818,1
+business,Democratic,2020,2022,0.7585,0.791,0.0325,0.325,0.86
+business,Democratic,2022,2024,0.791,0.7286,-0.0624,0.0591,0.39
+business,Republican,2020,2022,0.847,0.8475,0.0005,1,1
+business,Republican,2022,2024,0.8475,0.7926,-0.0549,0.0614,0.394
+carbon / greenhouse gases,Democratic,2020,2022,0.2205,0.2388,0.0183,0.593,0.942
+carbon / greenhouse gases,Democratic,2022,2024,0.2388,0.177,-0.0618,0.0573,0.39
+carbon / greenhouse gases,Republican,2020,2022,0.0683,0.1085,0.0402,0.0633,0.396
+carbon / greenhouse gases,Republican,2022,2024,0.1085,0.0852,-0.0233,0.307,0.85
+career politicians,Democratic,2020,2022,0.0682,0.0627,-0.0056,0.88,1
+career politicians,Democratic,2022,2024,0.0627,0.056,-0.0066,0.747,1
+career politicians,Republican,2020,2022,0.1366,0.1672,0.0305,0.294,0.826
+career politicians,Republican,2022,2024,0.1672,0.1449,-0.0223,0.464,0.882
+cartels,Democratic,2020,2022,0.0105,0.003,-0.0075,0.378,0.87
+cartels,Democratic,2022,2024,0.003,0.0265,0.0236,0.0206,0.185
+cartels,Republican,2020,2022,0.0492,0.1232,0.074,0.000418,0.00731
+cartels,Republican,2022,2024,0.1232,0.1875,0.0643,0.0212,0.188
+child care,Democratic,2020,2022,0.2152,0.3015,0.0863,0.00992,0.108
+child care,Democratic,2022,2024,0.3015,0.2979,-0.0036,0.933,1
+child care,Republican,2020,2022,0.0328,0.0293,-0.0035,0.832,1
+child care,Republican,2022,2024,0.0293,0.0455,0.0161,0.319,0.86
+civil rights,Democratic,2020,2022,0.3018,0.3045,0.0026,1,1
+civil rights,Democratic,2022,2024,0.3045,0.2566,-0.0478,0.171,0.701
+civil rights,Republican,2020,2022,0.0738,0.0528,-0.021,0.283,0.809
+civil rights,Republican,2022,2024,0.0528,0.0483,-0.0045,0.863,1
+clean air / clean water,Democratic,2020,2022,0.2572,0.2925,0.0353,0.314,0.858
+clean air / clean water,Democratic,2022,2024,0.2925,0.236,-0.0565,0.0979,0.507
+clean air / clean water,Republican,2020,2022,0.0546,0.0528,-0.0019,1,1
+clean air / clean water,Republican,2022,2024,0.0528,0.0426,-0.0102,0.594,0.942
+clean energy,Democratic,2020,2022,0.2782,0.3313,0.0531,0.142,0.632
+clean energy,Democratic,2022,2024,0.3313,0.2832,-0.0482,0.182,0.707
+clean energy,Republican,2020,2022,0.041,0.0411,0.0001,1,1
+clean energy,Republican,2022,2024,0.0411,0.0369,-0.0041,0.846,1
+climate,Democratic,2020,2022,0.5827,0.606,0.0233,0.543,0.92
+climate,Democratic,2022,2024,0.606,0.5723,-0.0337,0.39,0.872
+climate,Republican,2020,2022,0.123,0.1466,0.0237,0.379,0.87
+climate,Republican,2022,2024,0.1466,0.1335,-0.0131,0.662,0.965
+common sense,Democratic,2020,2022,0.3937,0.3672,-0.0265,0.488,0.882
+common sense,Democratic,2022,2024,0.3672,0.3953,0.0281,0.476,0.882
+common sense,Republican,2020,2022,0.2923,0.3519,0.0596,0.0914,0.481
+common sense,Republican,2022,2024,0.3519,0.3778,0.0259,0.528,0.903
+communism / communist,Democratic,2020,2022,0.0079,0.0269,0.019,0.0764,0.442
+communism / communist,Democratic,2022,2024,0.0269,0.0295,0.0026,1,1
+communism / communist,Republican,2020,2022,0.1093,0.173,0.0637,0.0169,0.16
+communism / communist,Republican,2022,2024,0.173,0.1648,-0.0082,0.839,1
+conservative,Democratic,2020,2022,0.1181,0.1045,-0.0136,0.635,0.945
+conservative,Democratic,2022,2024,0.1045,0.0855,-0.0189,0.432,0.882
+conservative,Republican,2020,2022,0.5656,0.5924,0.0268,0.493,0.882
+conservative,Republican,2022,2024,0.5924,0.5455,-0.0469,0.22,0.739
+corporations / corporate,Democratic,2020,2022,0.4987,0.4896,-0.0091,0.822,1
+corporations / corporate,Democratic,2022,2024,0.4896,0.4808,-0.0087,0.878,1
+corporations / corporate,Republican,2020,2022,0.1885,0.2053,0.0168,0.636,0.945
+corporations / corporate,Republican,2022,2024,0.2053,0.1705,-0.0348,0.245,0.762
+corruption,Democratic,2020,2022,0.2388,0.2149,-0.0239,0.475,0.882
+corruption,Democratic,2022,2024,0.2149,0.1888,-0.0261,0.443,0.882
+corruption,Republican,2020,2022,0.1448,0.1584,0.0135,0.675,0.972
+corruption,Republican,2022,2024,0.1584,0.1932,0.0348,0.233,0.752
+cost of living,Democratic,2020,2022,0.1076,0.1373,0.0297,0.252,0.766
+cost of living,Democratic,2022,2024,0.1373,0.1829,0.0456,0.116,0.559
+cost of living,Republican,2020,2022,0.0383,0.085,0.0468,0.0113,0.119
+cost of living,Republican,2022,2024,0.085,0.1477,0.0627,0.0127,0.129
+crime,Democratic,2020,2022,0.2756,0.2955,0.0199,0.562,0.928
+crime,Democratic,2022,2024,0.2955,0.2537,-0.0418,0.228,0.75
+crime,Republican,2020,2022,0.2732,0.4282,0.1549,1.89e-05,0.000457
+crime,Republican,2022,2024,0.4282,0.4773,0.0491,0.196,0.725
+criminal justice,Democratic,2020,2022,0.2703,0.2687,-0.0017,1,1
+criminal justice,Democratic,2022,2024,0.2687,0.2094,-0.0592,0.0859,0.47
+criminal justice,Republican,2020,2022,0.1093,0.0909,-0.0184,0.454,0.882
+criminal justice,Republican,2022,2024,0.0909,0.0881,-0.0028,1,1
 data centers,Democratic,2020,2022,0.0,0.0,0.0,1,1
-data centers,Democratic,2022,2024,0.0,0.0,0.0,1,1
-data centers,Republican,2020,2022,0.0,0.0031,0.0031,0.477,0.989
-data centers,Republican,2022,2024,0.0031,0.003,-0.0001,1,1
-democracy,Democratic,2020,2022,0.2865,0.4196,0.1331,0.000297,0.00527
-democracy,Democratic,2022,2024,0.4196,0.4557,0.0361,0.379,0.946
-democracy,Republican,2020,2022,0.0567,0.118,0.0614,0.00564,0.0677
-democracy,Republican,2022,2024,0.118,0.1194,0.0014,1,1
-economic growth,Democratic,2020,2022,0.1,0.1136,0.0136,0.62,1
-economic growth,Democratic,2022,2024,0.1136,0.1297,0.0162,0.546,1
-economic growth,Republican,2020,2022,0.1586,0.1398,-0.0189,0.518,1
-economic growth,Republican,2022,2024,0.1398,0.191,0.0513,0.093,0.47
-elected officials,Democratic,2020,2022,0.2378,0.306,0.0682,0.0475,0.32
-elected officials,Democratic,2022,2024,0.306,0.2563,-0.0497,0.185,0.641
-elected officials,Republican,2020,2022,0.17,0.1398,-0.0302,0.29,0.809
-elected officials,Republican,2022,2024,0.1398,0.1612,0.0214,0.448,0.989
-election integrity,Democratic,2020,2022,0.0027,0.0095,0.0068,0.34,0.894
-election integrity,Democratic,2022,2024,0.0095,0.0095,0.0,1,1
-election integrity,Republican,2020,2022,0.0142,0.1025,0.0883,3.52e-07,1.96e-05
-election integrity,Republican,2022,2024,0.1025,0.0896,-0.0129,0.598,1
-elites,Democratic,2020,2022,0.0135,0.0221,0.0086,0.561,1
-elites,Democratic,2022,2024,0.0221,0.0158,-0.0063,0.772,1
-elites,Republican,2020,2022,0.0425,0.0807,0.0383,0.0518,0.343
-elites,Republican,2022,2024,0.0807,0.0507,-0.03,0.155,0.593
-energy independence / dominance,Democratic,2020,2022,0.0243,0.0379,0.0135,0.376,0.946
-energy independence / dominance,Democratic,2022,2024,0.0379,0.0506,0.0128,0.448,0.989
-energy independence / dominance,Republican,2020,2022,0.1048,0.2702,0.1654,3.02e-08,1.92e-06
-energy independence / dominance,Republican,2022,2024,0.2702,0.2239,-0.0463,0.175,0.635
-extreme / extremist,Democratic,2020,2022,0.0595,0.1514,0.092,7.65e-05,0.00179
-extreme / extremist,Democratic,2022,2024,0.1514,0.2911,0.1397,2.35e-05,0.000653
-extreme / extremist,Republican,2020,2022,0.1076,0.1118,0.0042,0.902,1
-extreme / extremist,Republican,2022,2024,0.1118,0.0687,-0.0431,0.0569,0.351
-faith / God,Democratic,2020,2022,0.0973,0.1262,0.0289,0.272,0.779
-faith / God,Democratic,2022,2024,0.1262,0.0886,-0.0376,0.158,0.598
-faith / God,Republican,2020,2022,0.3229,0.3354,0.0125,0.743,1
-faith / God,Republican,2022,2024,0.3354,0.3224,-0.013,0.74,1
-fentanyl,Democratic,2020,2022,0.0081,0.0221,0.014,0.2,0.658
-fentanyl,Democratic,2022,2024,0.0221,0.0918,0.0697,0.000124,0.00275
-fentanyl,Republican,2020,2022,0.0113,0.0839,0.0725,4.07e-06,0.000151
-fentanyl,Republican,2022,2024,0.0839,0.194,0.1102,4.56e-05,0.00119
-foreign policy,Democratic,2020,2022,0.1514,0.1293,-0.022,0.443,0.989
-foreign policy,Democratic,2022,2024,0.1293,0.1519,0.0226,0.426,0.981
-foreign policy,Republican,2020,2022,0.0907,0.1491,0.0584,0.0232,0.202
-foreign policy,Republican,2022,2024,0.1491,0.1582,0.0091,0.829,1
-freedom,Democratic,2020,2022,0.2297,0.3502,0.1204,0.000517,0.0082
-freedom,Democratic,2022,2024,0.3502,0.5316,0.1815,4.85e-06,0.000166
-freedom,Republican,2020,2022,0.5411,0.5373,-0.0038,0.938,1
-freedom,Republican,2022,2024,0.5373,0.5313,-0.0059,0.938,1
-future generations,Democratic,2020,2022,0.173,0.1104,-0.0626,0.0221,0.2
-future generations,Democratic,2022,2024,0.1104,0.1361,0.0257,0.336,0.894
-future generations,Republican,2020,2022,0.1728,0.1553,-0.0175,0.603,1
-future generations,Republican,2022,2024,0.1553,0.1522,-0.003,0.914,1
-gun violence,Democratic,2020,2022,0.2784,0.2808,0.0024,1,1
-gun violence,Democratic,2022,2024,0.2808,0.3291,0.0484,0.196,0.654
-gun violence,Republican,2020,2022,0.0312,0.0217,-0.0094,0.483,0.989
-gun violence,Republican,2022,2024,0.0217,0.0299,0.0081,0.626,1
-hardworking,Democratic,2020,2022,0.2514,0.224,-0.0274,0.42,0.981
-hardworking,Democratic,2022,2024,0.224,0.2152,-0.0088,0.848,1
-hardworking,Republican,2020,2022,0.2181,0.2267,0.0086,0.853,1
-hardworking,Republican,2022,2024,0.2267,0.2358,0.0091,0.853,1
-health care,Democratic,2020,2022,0.8459,0.8517,0.0058,0.915,1
-health care,Democratic,2022,2024,0.8517,0.8639,0.0122,0.733,1
-health care,Republican,2020,2022,0.6317,0.4658,-0.1659,1.94e-05,0.000575
-health care,Republican,2022,2024,0.4658,0.4478,-0.0181,0.695,1
-health insurance,Democratic,2020,2022,0.2,0.1703,-0.0297,0.328,0.887
-health insurance,Democratic,2022,2024,0.1703,0.1297,-0.0406,0.182,0.641
-health insurance,Republican,2020,2022,0.1841,0.0839,-0.1003,0.000184,0.00356
-health insurance,Republican,2022,2024,0.0839,0.0687,-0.0152,0.467,0.989
-housing,Democratic,2020,2022,0.3703,0.4763,0.1061,0.00529,0.0652
-housing,Democratic,2022,2024,0.4763,0.5538,0.0775,0.0564,0.351
-housing,Republican,2020,2022,0.1473,0.1491,0.0018,1,1
-housing,Republican,2022,2024,0.1491,0.191,0.042,0.177,0.635
-human rights,Democratic,2020,2022,0.1757,0.1924,0.0168,0.621,1
-human rights,Democratic,2022,2024,0.1924,0.2057,0.0133,0.692,1
-human rights,Republican,2020,2022,0.068,0.0621,-0.0059,0.876,1
-human rights,Republican,2022,2024,0.0621,0.0448,-0.0173,0.386,0.946
-illegal immigration / aliens,Democratic,2020,2022,0.0108,0.0095,-0.0013,1,1
-illegal immigration / aliens,Democratic,2022,2024,0.0095,0.019,0.0095,0.34,0.894
-illegal immigration / aliens,Republican,2020,2022,0.2946,0.2981,0.0035,0.933,1
-illegal immigration / aliens,Republican,2022,2024,0.2981,0.3313,0.0332,0.401,0.952
-inflation,Democratic,2020,2022,0.0324,0.1577,0.1253,6.96e-09,5.15e-07
-inflation,Democratic,2022,2024,0.1577,0.1614,0.0037,0.914,1
-inflation,Republican,2020,2022,0.0312,0.413,0.3819,2.82e-37,1.25e-34
-inflation,Republican,2022,2024,0.413,0.4,-0.013,0.751,1
-law enforcement / police,Democratic,2020,2022,0.2919,0.3596,0.0677,0.0604,0.362
-law enforcement / police,Democratic,2022,2024,0.3596,0.3671,0.0075,0.869,1
-law enforcement / police,Republican,2020,2022,0.4759,0.5466,0.0707,0.0762,0.434
-law enforcement / police,Republican,2022,2024,0.5466,0.4955,-0.0511,0.211,0.675
-liberty,Democratic,2020,2022,0.0784,0.0852,0.0068,0.781,1
-liberty,Democratic,2022,2024,0.0852,0.0823,-0.0029,1,1
-liberty,Republican,2020,2022,0.2295,0.2453,0.0159,0.651,1
-liberty,Republican,2022,2024,0.2453,0.2567,0.0114,0.787,1
-mental health,Democratic,2020,2022,0.2324,0.2839,0.0515,0.136,0.546
-mental health,Democratic,2022,2024,0.2839,0.3323,0.0484,0.197,0.654
-mental health,Republican,2020,2022,0.1105,0.1398,0.0293,0.293,0.813
-mental health,Republican,2022,2024,0.1398,0.1582,0.0185,0.513,1
-middle class,Democratic,2020,2022,0.3135,0.2429,-0.0706,0.0414,0.297
-middle class,Democratic,2022,2024,0.2429,0.2627,0.0198,0.584,1
-middle class,Republican,2020,2022,0.1558,0.1677,0.0119,0.677,1
-middle class,Republican,2022,2024,0.1677,0.1463,-0.0214,0.455,0.989
-national security,Democratic,2020,2022,0.1811,0.1956,0.0145,0.695,1
-national security,Democratic,2022,2024,0.1956,0.2057,0.0101,0.767,1
-national security,Republican,2020,2022,0.2918,0.2857,-0.0061,0.865,1
-national security,Republican,2022,2024,0.2857,0.3493,0.0635,0.0937,0.47
-open borders,Democratic,2020,2022,0.0054,0.0032,-0.0023,1,1
-open borders,Democratic,2022,2024,0.0032,0.0063,0.0032,0.624,1
-open borders,Republican,2020,2022,0.051,0.1242,0.0732,0.000853,0.0126
-open borders,Republican,2022,2024,0.1242,0.1284,0.0041,0.907,1
-parental rights,Democratic,2020,2022,0.0027,0.0032,0.0005,1,1
-parental rights,Democratic,2022,2024,0.0032,0.0032,0.0,1,1
-parental rights,Republican,2020,2022,0.0227,0.0621,0.0394,0.0117,0.118
-parental rights,Republican,2022,2024,0.0621,0.0806,0.0185,0.369,0.946
-partial-birth / late-term abortion,Democratic,2020,2022,0.0,0.0,0.0,1,1
-partial-birth / late-term abortion,Democratic,2022,2024,0.0,0.0,0.0,1,1
-partial-birth / late-term abortion,Republican,2020,2022,0.0482,0.0373,-0.0109,0.57,1
-partial-birth / late-term abortion,Republican,2022,2024,0.0373,0.0358,-0.0014,1,1
-pro-abortion,Democratic,2020,2022,0.0027,0.0032,0.0005,1,1
-pro-abortion,Democratic,2022,2024,0.0032,0.0032,0.0,1,1
-pro-abortion,Republican,2020,2022,0.0085,0.0124,0.0039,0.714,1
-pro-abortion,Republican,2022,2024,0.0124,0.009,-0.0035,0.72,1
-pro-choice,Democratic,2020,2022,0.1054,0.1609,0.0555,0.0408,0.297
-pro-choice,Democratic,2022,2024,0.1609,0.1139,-0.047,0.106,0.499
-pro-choice,Republican,2020,2022,0.0057,0.0062,0.0005,1,1
-pro-choice,Republican,2022,2024,0.0062,0.003,-0.0032,0.617,1
-pro-life / unborn,Democratic,2020,2022,0.0,0.0126,0.0126,0.0449,0.306
-pro-life / unborn,Democratic,2022,2024,0.0126,0.0316,0.019,0.114,0.512
-pro-life / unborn,Republican,2020,2022,0.3909,0.3758,-0.0152,0.693,1
-pro-life / unborn,Republican,2022,2024,0.3758,0.3164,-0.0594,0.119,0.524
-public safety,Democratic,2020,2022,0.0811,0.1325,0.0514,0.0334,0.247
-public safety,Democratic,2022,2024,0.1325,0.2057,0.0732,0.0148,0.137
-public safety,Republican,2020,2022,0.0708,0.1366,0.0658,0.00512,0.065
-public safety,Republican,2022,2024,0.1366,0.1373,0.0007,1,1
-public schools,Democratic,2020,2022,0.3676,0.3722,0.0047,0.937,1
-public schools,Democratic,2022,2024,0.3722,0.3544,-0.0178,0.68,1
-public schools,Republican,2020,2022,0.119,0.1491,0.0301,0.259,0.757
-public schools,Republican,2022,2024,0.1491,0.1403,-0.0088,0.825,1
-radical left,Democratic,2020,2022,0.0027,0.0,-0.0027,1,1
-radical left,Democratic,2022,2024,0.0,0.0,0.0,1,1
-radical left,Republican,2020,2022,0.0425,0.1211,0.0786,0.000183,0.00356
-radical left,Republican,2022,2024,0.1211,0.1134,-0.0077,0.809,1
-renewable energy,Democratic,2020,2022,0.1703,0.1356,-0.0346,0.244,0.749
-renewable energy,Democratic,2022,2024,0.1356,0.1646,0.0289,0.319,0.873
-renewable energy,Republican,2020,2022,0.051,0.0373,-0.0137,0.456,0.989
-renewable energy,Republican,2022,2024,0.0373,0.0657,0.0284,0.114,0.512
-reproductive freedom / rights,Democratic,2020,2022,0.1405,0.2871,0.1465,3.25e-06,0.000144
-reproductive freedom / rights,Democratic,2022,2024,0.2871,0.5222,0.2351,1.76e-09,1.56e-07
-reproductive freedom / rights,Republican,2020,2022,0.0028,0.0,-0.0028,1,1
-reproductive freedom / rights,Republican,2022,2024,0.0,0.003,0.003,1,1
-right to life / sanctity of life,Democratic,2020,2022,0.0027,0.0063,0.0036,0.598,1
-right to life / sanctity of life,Democratic,2022,2024,0.0063,0.019,0.0127,0.177,0.635
-right to life / sanctity of life,Republican,2020,2022,0.2946,0.2484,-0.0462,0.195,0.654
-right to life / sanctity of life,Republican,2022,2024,0.2484,0.203,-0.0455,0.191,0.654
-school choice,Democratic,2020,2022,0.0027,0.0032,0.0005,1,1
-school choice,Democratic,2022,2024,0.0032,0.0032,0.0,1,1
-school choice,Republican,2020,2022,0.0878,0.1429,0.055,0.0289,0.238
-school choice,Republican,2022,2024,0.1429,0.1254,-0.0175,0.567,1
-small business,Democratic,2020,2022,0.427,0.4826,0.0556,0.166,0.621
-small business,Democratic,2022,2024,0.4826,0.4462,-0.0364,0.381,0.946
-small business,Republican,2020,2022,0.5127,0.4907,-0.0221,0.59,1
-small business,Republican,2022,2024,0.4907,0.4448,-0.0459,0.242,0.749
-socialism / socialist,Democratic,2020,2022,0.0135,0.0063,-0.0072,0.461,0.989
-socialism / socialist,Democratic,2022,2024,0.0063,0.0063,0.0,1,1
-socialism / socialist,Republican,2020,2022,0.2096,0.2174,0.0078,0.851,1
-socialism / socialist,Republican,2022,2024,0.2174,0.1493,-0.0681,0.0263,0.225
-special interests,Democratic,2020,2022,0.1703,0.1325,-0.0378,0.202,0.659
-special interests,Democratic,2022,2024,0.1325,0.1234,-0.0091,0.812,1
-special interests,Republican,2020,2022,0.0737,0.0807,0.0071,0.774,1
-special interests,Republican,2022,2024,0.0807,0.0746,-0.0061,0.773,1
-tariffs,Democratic,2020,2022,0.0432,0.0095,-0.0338,0.00869,0.0965
-tariffs,Democratic,2022,2024,0.0095,0.0158,0.0064,0.505,0.991
-tariffs,Republican,2020,2022,0.0283,0.0217,-0.0066,0.631,1
-tariffs,Republican,2022,2024,0.0217,0.0269,0.0051,0.802,1
-tax cuts,Democratic,2020,2022,0.0892,0.0789,-0.0103,0.681,1
-tax cuts,Democratic,2022,2024,0.0789,0.0759,-0.0029,1,1
-tax cuts,Republican,2020,2022,0.2295,0.1801,-0.0493,0.127,0.529
-tax cuts,Republican,2022,2024,0.1801,0.1254,-0.0548,0.0644,0.376
-term limits,Democratic,2020,2022,0.0162,0.0221,0.0059,0.588,1
-term limits,Democratic,2022,2024,0.0221,0.0411,0.0191,0.182,0.641
-term limits,Republican,2020,2022,0.1161,0.0963,-0.0199,0.454,0.989
-term limits,Republican,2022,2024,0.0963,0.1254,0.0291,0.264,0.767
-the swamp,Democratic,2020,2022,0.0054,0.0063,0.0009,1,1
-the swamp,Democratic,2022,2024,0.0063,0.0032,-0.0031,1,1
-the swamp,Republican,2020,2022,0.0453,0.0311,-0.0143,0.424,0.981
-the swamp,Republican,2022,2024,0.0311,0.0388,0.0078,0.674,1
-unions,Democratic,2020,2022,0.3108,0.3817,0.0709,0.0535,0.349
-unions,Democratic,2022,2024,0.3817,0.3861,0.0044,0.935,1
-unions,Republican,2020,2022,0.0935,0.1056,0.0121,0.609,1
-unions,Republican,2022,2024,0.1056,0.1075,0.0019,1,1
-veterans,Democratic,2020,2022,0.5514,0.5457,-0.0056,0.939,1
-veterans,Democratic,2022,2024,0.5457,0.5665,0.0207,0.631,1
-veterans,Republican,2020,2022,0.5977,0.5714,-0.0263,0.532,1
-veterans,Republican,2022,2024,0.5714,0.5731,0.0017,1,1
-voting rights,Democratic,2020,2022,0.1459,0.2965,0.1506,1.85e-06,9.14e-05
-voting rights,Democratic,2022,2024,0.2965,0.2943,-0.0022,1,1
-voting rights,Republican,2020,2022,0.0113,0.0093,-0.002,1,1
-voting rights,Republican,2022,2024,0.0093,0.003,-0.0063,0.364,0.946
-woke,Democratic,2020,2022,0.0027,0.0063,0.0036,0.598,1
-woke,Democratic,2022,2024,0.0063,0.0032,-0.0031,1,1
-woke,Republican,2020,2022,0.0057,0.059,0.0533,5.83e-05,0.00144
-woke,Republican,2022,2024,0.059,0.0985,0.0395,0.082,0.44
-working class,Democratic,2020,2022,0.1216,0.1167,-0.0049,0.906,1
-working class,Democratic,2022,2024,0.1167,0.1551,0.0383,0.166,0.621
-working class,Republican,2020,2022,0.0368,0.0683,0.0315,0.0816,0.44
-working class,Republican,2022,2024,0.0683,0.0597,-0.0086,0.75,1
-working families,Democratic,2020,2022,0.3243,0.3502,0.0258,0.517,1
-working families,Democratic,2022,2024,0.3502,0.3924,0.0422,0.285,0.802
-working families,Republican,2020,2022,0.0992,0.118,0.0189,0.458,0.989
-working families,Republican,2022,2024,0.118,0.1194,0.0014,1,1
-working people,Democratic,2020,2022,0.1541,0.1388,-0.0153,0.591,1
-working people,Democratic,2022,2024,0.1388,0.1266,-0.0122,0.725,1
-working people,Republican,2020,2022,0.0397,0.0466,0.0069,0.707,1
-working people,Republican,2022,2024,0.0466,0.0507,0.0042,0.857,1
+data centers,Democratic,2022,2024,0.0,0.0088,0.0088,0.249,0.766
+data centers,Republican,2020,2022,0.0,0.0088,0.0088,0.112,0.547
+data centers,Republican,2022,2024,0.0088,0.0028,-0.006,0.366,0.87
+democracy / democratic,Democratic,2020,2022,0.4016,0.5284,0.1268,0.000728,0.0114
+democracy / democratic,Democratic,2022,2024,0.5284,0.5398,0.0115,0.817,1
+democracy / democratic,Republican,2020,2022,0.1093,0.1935,0.0843,0.00214,0.0299
+democracy / democratic,Republican,2022,2024,0.1935,0.1761,-0.0174,0.559,0.928
+disabilities / disabled,Democratic,2020,2022,0.3412,0.3343,-0.0069,0.874,1
+disabilities / disabled,Democratic,2022,2024,0.3343,0.3186,-0.0157,0.682,0.978
+disabilities / disabled,Republican,2020,2022,0.1311,0.1085,-0.0226,0.418,0.876
+disabilities / disabled,Republican,2022,2024,0.1085,0.1222,0.0137,0.635,0.945
+discrimination,Democratic,2020,2022,0.4016,0.3701,-0.0314,0.399,0.875
+discrimination,Democratic,2022,2024,0.3701,0.3422,-0.028,0.47,0.882
+discrimination,Republican,2020,2022,0.082,0.085,0.0031,0.893,1
+discrimination,Republican,2022,2024,0.085,0.071,-0.014,0.571,0.928
+disparities,Democratic,2020,2022,0.1522,0.1552,0.003,0.918,1
+disparities,Democratic,2022,2024,0.1552,0.1563,0.0011,1,1
+disparities,Republican,2020,2022,0.0164,0.0176,0.0012,1,1
+disparities,Republican,2022,2024,0.0176,0.017,-0.0005,1,1
+economic growth,Democratic,2020,2022,0.1627,0.1701,0.0074,0.841,1
+economic growth,Democratic,2022,2024,0.1701,0.1888,0.0186,0.548,0.922
+economic growth,Republican,2020,2022,0.1995,0.1701,-0.0294,0.334,0.866
+economic growth,Republican,2022,2024,0.1701,0.2131,0.043,0.177,0.707
+economy / economic,Democratic,2020,2022,0.8399,0.8537,0.0138,0.678,0.975
+economy / economic,Democratic,2022,2024,0.8537,0.8201,-0.0337,0.253,0.766
+economy / economic,Republican,2020,2022,0.7842,0.7947,0.0106,0.782,1
+economy / economic,Republican,2022,2024,0.7947,0.8011,0.0064,0.85,1
+education,Democratic,2020,2022,0.8714,0.8388,-0.0326,0.241,0.761
+education,Democratic,2022,2024,0.8388,0.8024,-0.0364,0.23,0.751
+education,Republican,2020,2022,0.5902,0.6422,0.0521,0.164,0.697
+education,Republican,2022,2024,0.6422,0.6591,0.0169,0.69,0.982
+elected officials,Democratic,2020,2022,0.294,0.3582,0.0642,0.0782,0.444
+elected officials,Democratic,2022,2024,0.3582,0.3127,-0.0455,0.222,0.739
+elected officials,Republican,2020,2022,0.2104,0.173,-0.0374,0.216,0.739
+elected officials,Republican,2022,2024,0.173,0.2045,0.0315,0.332,0.866
+election integrity,Democratic,2020,2022,0.0026,0.0239,0.0213,0.0149,0.143
+election integrity,Democratic,2022,2024,0.0239,0.0206,-0.0032,0.8,1
+election integrity,Republican,2020,2022,0.0164,0.129,0.1126,1.53e-09,1.73e-07
+election integrity,Republican,2022,2024,0.129,0.1165,-0.0126,0.644,0.948
+elites,Democratic,2020,2022,0.021,0.0149,-0.0061,0.588,0.941
+elites,Democratic,2022,2024,0.0149,0.0147,-0.0002,1,1
+elites,Republican,2020,2022,0.0492,0.0792,0.03,0.123,0.586
+elites,Republican,2022,2024,0.0792,0.0852,0.006,0.784,1
+energy,Democratic,2020,2022,0.5827,0.606,0.0233,0.543,0.92
+energy,Democratic,2022,2024,0.606,0.5546,-0.0514,0.185,0.708
+energy,Republican,2020,2022,0.3962,0.5718,0.1757,3.03e-06,0.000112
+energy,Republican,2022,2024,0.5718,0.5369,-0.0349,0.36,0.87
+energy independence / dominance,Democratic,2020,2022,0.0341,0.0597,0.0256,0.111,0.547
+energy independence / dominance,Democratic,2022,2024,0.0597,0.0619,0.0022,1,1
+energy independence / dominance,Republican,2020,2022,0.1202,0.305,0.1848,2e-09,1.75e-07
+energy independence / dominance,Republican,2022,2024,0.305,0.2614,-0.0436,0.207,0.739
+equality,Democratic,2020,2022,0.4383,0.4507,0.0124,0.763,1
+equality,Democratic,2022,2024,0.4507,0.4012,-0.0496,0.213,0.739
+equality,Republican,2020,2022,0.0601,0.0411,-0.0191,0.305,0.85
+equality,Republican,2022,2024,0.0411,0.0369,-0.0041,0.846,1
+equity / equitable,Democratic,2020,2022,0.2231,0.3343,0.1112,0.00105,0.0154
+equity / equitable,Democratic,2022,2024,0.3343,0.3068,-0.0275,0.458,0.882
+equity / equitable,Republican,2020,2022,0.0464,0.0499,0.0034,0.862,1
+equity / equitable,Republican,2022,2024,0.0499,0.0739,0.024,0.21,0.739
+extremist / extremism,Democratic,2020,2022,0.063,0.1881,0.1251,3.03e-07,1.63e-05
+extremist / extremism,Democratic,2022,2024,0.1881,0.2625,0.0745,0.0215,0.188
+extremist / extremism,Republican,2020,2022,0.0601,0.0616,0.0015,1,1
+extremist / extremism,Republican,2022,2024,0.0616,0.0824,0.0208,0.307,0.85
+faith / God,Democratic,2020,2022,0.1522,0.1672,0.0149,0.61,0.945
+faith / God,Democratic,2022,2024,0.1672,0.1357,-0.0315,0.283,0.809
+faith / God,Republican,2020,2022,0.3525,0.3783,0.0258,0.483,0.882
+faith / God,Republican,2022,2024,0.3783,0.3722,-0.0061,0.876,1
+families,Democratic,2020,2022,0.8241,0.8179,-0.0062,0.845,1
+families,Democratic,2022,2024,0.8179,0.8614,0.0434,0.142,0.632
+families,Republican,2020,2022,0.6803,0.6921,0.0118,0.746,1
+families,Republican,2022,2024,0.6921,0.7188,0.0267,0.454,0.882
+fentanyl,Democratic,2020,2022,0.0184,0.0358,0.0174,0.167,0.698
+fentanyl,Democratic,2022,2024,0.0358,0.1268,0.091,1.57e-05,0.000392
+fentanyl,Republican,2020,2022,0.0219,0.1173,0.0954,2.92e-07,1.63e-05
+fentanyl,Republican,2022,2024,0.1173,0.2528,0.1355,4.07e-06,0.000119
+foreign policy / foreign affairs,Democratic,2020,2022,0.1969,0.1612,-0.0357,0.242,0.761
+foreign policy / foreign affairs,Democratic,2022,2024,0.1612,0.1829,0.0217,0.476,0.882
+foreign policy / foreign affairs,Republican,2020,2022,0.112,0.176,0.0639,0.0178,0.166
+foreign policy / foreign affairs,Republican,2022,2024,0.176,0.1903,0.0144,0.695,0.983
+fossil fuels,Democratic,2020,2022,0.1785,0.206,0.0275,0.392,0.872
+fossil fuels,Democratic,2022,2024,0.206,0.1209,-0.085,0.00341,0.0426
+fossil fuels,Republican,2020,2022,0.0437,0.0616,0.0179,0.314,0.858
+fossil fuels,Republican,2022,2024,0.0616,0.0682,0.0066,0.76,1
+freedom,Democratic,2020,2022,0.3202,0.4597,0.1395,0.000159,0.00328
+freedom,Democratic,2022,2024,0.4597,0.6254,0.1657,2.03e-05,0.000473
+freedom,Republican,2020,2022,0.582,0.6129,0.0309,0.443,0.882
+freedom,Republican,2022,2024,0.6129,0.5852,-0.0277,0.486,0.882
+future generations,Democratic,2020,2022,0.2362,0.194,-0.0422,0.174,0.707
+future generations,Democratic,2022,2024,0.194,0.177,-0.017,0.62,0.945
+future generations,Republican,2020,2022,0.1967,0.1789,-0.0178,0.564,0.928
+future generations,Republican,2022,2024,0.1789,0.1761,-0.0027,1,1
+groceries / grocery,Democratic,2020,2022,0.1286,0.1701,0.0415,0.14,0.631
+groceries / grocery,Democratic,2022,2024,0.1701,0.2035,0.0334,0.278,0.809
+groceries / grocery,Republican,2020,2022,0.0519,0.1584,0.1064,3.24e-06,0.000114
+groceries / grocery,Republican,2022,2024,0.1584,0.1591,0.0007,1,1
+gun violence,Democratic,2020,2022,0.3386,0.3761,0.0375,0.31,0.854
+gun violence,Democratic,2022,2024,0.3761,0.3953,0.0192,0.635,0.945
+gun violence,Republican,2020,2022,0.0519,0.0293,-0.0226,0.183,0.707
+gun violence,Republican,2022,2024,0.0293,0.0455,0.0161,0.319,0.86
+hardworking,Democratic,2020,2022,0.3307,0.3015,-0.0292,0.422,0.878
+hardworking,Democratic,2022,2024,0.3015,0.2714,-0.0301,0.395,0.875
+hardworking,Republican,2020,2022,0.276,0.2962,0.0202,0.561,0.928
+hardworking,Republican,2022,2024,0.2962,0.3011,0.0049,0.934,1
+health care,Democratic,2020,2022,0.8871,0.8985,0.0114,0.631,0.945
+health care,Democratic,2022,2024,0.8985,0.8938,-0.0047,0.9,1
+health care,Republican,2020,2022,0.6858,0.5044,-0.1814,1.23e-06,5.37e-05
+health care,Republican,2022,2024,0.5044,0.5,-0.0044,0.939,1
+health insurance,Democratic,2020,2022,0.3202,0.2955,-0.0247,0.517,0.895
+health insurance,Democratic,2022,2024,0.2955,0.2271,-0.0684,0.0443,0.324
+health insurance,Republican,2020,2022,0.2186,0.1144,-0.1042,0.00027,0.00524
+health insurance,Republican,2022,2024,0.1144,0.0966,-0.0178,0.46,0.882
+higher education,Democratic,2020,2022,0.2756,0.2507,-0.0248,0.497,0.882
+higher education,Democratic,2022,2024,0.2507,0.2212,-0.0295,0.414,0.876
+higher education,Republican,2020,2022,0.1066,0.0997,-0.0069,0.805,1
+higher education,Republican,2022,2024,0.0997,0.0938,-0.006,0.799,1
+homelessness,Democratic,2020,2022,0.2362,0.2507,0.0145,0.663,0.965
+homelessness,Democratic,2022,2024,0.2507,0.2301,-0.0207,0.589,0.941
+homelessness,Republican,2020,2022,0.1421,0.1378,-0.0042,0.914,1
+homelessness,Republican,2022,2024,0.1378,0.1648,0.0269,0.342,0.87
+homeowners / homeownership,Democratic,2020,2022,0.1522,0.1313,-0.0209,0.454,0.882
+homeowners / homeownership,Democratic,2022,2024,0.1313,0.1563,0.025,0.381,0.87
+homeowners / homeownership,Republican,2020,2022,0.0574,0.0352,-0.0222,0.211,0.739
+homeowners / homeownership,Republican,2022,2024,0.0352,0.0625,0.0273,0.114,0.554
+housing,Democratic,2020,2022,0.4803,0.5463,0.066,0.085,0.469
+housing,Democratic,2022,2024,0.5463,0.5959,0.0496,0.213,0.739
+housing,Republican,2020,2022,0.1803,0.1965,0.0162,0.63,0.945
+housing,Republican,2022,2024,0.1965,0.2358,0.0393,0.231,0.751
+human rights,Democratic,2020,2022,0.3176,0.3164,-0.0012,1,1
+human rights,Democratic,2022,2024,0.3164,0.3392,0.0228,0.566,0.928
+human rights,Republican,2020,2022,0.0902,0.1026,0.0125,0.611,0.945
+human rights,Republican,2022,2024,0.1026,0.071,-0.0316,0.176,0.707
+illegal immigration / aliens,Democratic,2020,2022,0.0131,0.0209,0.0078,0.562,0.928
+illegal immigration / aliens,Democratic,2022,2024,0.0209,0.0324,0.0116,0.475,0.882
+illegal immigration / aliens,Republican,2020,2022,0.3415,0.3578,0.0162,0.693,0.983
+illegal immigration / aliens,Republican,2022,2024,0.3578,0.4119,0.0542,0.16,0.687
+immigration / immigrants / migrants,Democratic,2020,2022,0.4777,0.4836,0.0059,0.881,1
+immigration / immigrants / migrants,Democratic,2022,2024,0.4836,0.5162,0.0326,0.441,0.882
+immigration / immigrants / migrants,Republican,2020,2022,0.6066,0.5894,-0.0171,0.646,0.948
+immigration / immigrants / migrants,Republican,2022,2024,0.5894,0.6648,0.0753,0.0414,0.309
+inclusion / inclusive,Democratic,2020,2022,0.1601,0.1761,0.016,0.616,0.945
+inclusion / inclusive,Democratic,2022,2024,0.1761,0.2212,0.0451,0.149,0.652
+inclusion / inclusive,Republican,2020,2022,0.0246,0.0293,0.0047,0.817,1
+inclusion / inclusive,Republican,2022,2024,0.0293,0.0426,0.0133,0.417,0.876
+independent-minded / independent voice,Democratic,2020,2022,0.0577,0.0448,-0.013,0.5,0.882
+independent-minded / independent voice,Democratic,2022,2024,0.0448,0.0236,-0.0212,0.143,0.632
+independent-minded / independent voice,Republican,2020,2022,0.0464,0.0323,-0.0142,0.441,0.882
+independent-minded / independent voice,Republican,2022,2024,0.0323,0.0312,-0.001,1,1
+inflation,Democratic,2020,2022,0.0604,0.2687,0.2083,9.91e-15,1.73e-12
+inflation,Democratic,2022,2024,0.2687,0.3363,0.0676,0.065,0.399
+inflation,Republican,2020,2022,0.0328,0.4751,0.4423,1.95e-47,1.37e-44
+inflation,Republican,2022,2024,0.4751,0.4773,0.0022,1,1
+infrastructure,Democratic,2020,2022,0.5696,0.6119,0.0424,0.255,0.768
+infrastructure,Democratic,2022,2024,0.6119,0.6077,-0.0043,0.937,1
+infrastructure,Republican,2020,2022,0.3224,0.2933,-0.0291,0.416,0.876
+infrastructure,Republican,2022,2024,0.2933,0.304,0.0107,0.803,1
+innovation,Democratic,2020,2022,0.2126,0.2388,0.0262,0.42,0.878
+innovation,Democratic,2022,2024,0.2388,0.2861,0.0473,0.189,0.71
+innovation,Republican,2020,2022,0.224,0.2111,-0.0129,0.716,0.988
+innovation,Republican,2022,2024,0.2111,0.1989,-0.0123,0.707,0.988
+jobs,Democratic,2020,2022,0.7559,0.7821,0.0262,0.425,0.879
+jobs,Democratic,2022,2024,0.7821,0.7375,-0.0446,0.178,0.707
+jobs,Republican,2020,2022,0.6639,0.6393,-0.0246,0.528,0.903
+jobs,Republican,2022,2024,0.6393,0.5511,-0.0882,0.0203,0.184
+law enforcement / police,Democratic,2020,2022,0.4646,0.5134,0.0489,0.203,0.739
+law enforcement / police,Democratic,2022,2024,0.5134,0.469,-0.0444,0.281,0.809
+law enforcement / police,Republican,2020,2022,0.5109,0.5924,0.0814,0.0341,0.275
+law enforcement / police,Republican,2022,2024,0.5924,0.5597,-0.0327,0.398,0.875
+liberty,Democratic,2020,2022,0.1627,0.1881,0.0253,0.377,0.87
+liberty,Democratic,2022,2024,0.1881,0.1534,-0.0347,0.26,0.782
+liberty,Republican,2020,2022,0.3142,0.3959,0.0817,0.0274,0.226
+liberty,Republican,2022,2024,0.3959,0.375,-0.0209,0.585,0.941
+lobbyists / lobbying,Democratic,2020,2022,0.2283,0.2209,-0.0075,0.858,1
+lobbyists / lobbying,Democratic,2022,2024,0.2209,0.2212,0.0003,1,1
+lobbyists / lobbying,Republican,2020,2022,0.1011,0.0792,-0.0219,0.359,0.87
+lobbyists / lobbying,Republican,2022,2024,0.0792,0.0824,0.0032,0.89,1
+mail voting / absentee voting,Democratic,2020,2022,0.3491,0.2388,-0.1103,0.00139,0.0198
+mail voting / absentee voting,Democratic,2022,2024,0.2388,0.1888,-0.05,0.133,0.61
+mail voting / absentee voting,Republican,2020,2022,0.1311,0.1496,0.0184,0.516,0.895
+mail voting / absentee voting,Republican,2022,2024,0.1496,0.1193,-0.0302,0.266,0.786
+manufacturing,Democratic,2020,2022,0.2835,0.3224,0.0389,0.289,0.818
+manufacturing,Democratic,2022,2024,0.3224,0.3451,0.0227,0.568,0.928
+manufacturing,Republican,2020,2022,0.2623,0.2757,0.0134,0.734,0.997
+manufacturing,Republican,2022,2024,0.2757,0.2301,-0.0455,0.19,0.71
+mental health,Democratic,2020,2022,0.3648,0.4388,0.074,0.047,0.332
+mental health,Democratic,2022,2024,0.4388,0.4425,0.0037,0.938,1
+mental health,Republican,2020,2022,0.1721,0.173,0.0009,1,1
+mental health,Republican,2022,2024,0.173,0.2045,0.0315,0.332,0.866
+middle class,Democratic,2020,2022,0.399,0.3343,-0.0646,0.0749,0.437
+middle class,Democratic,2022,2024,0.3343,0.3274,-0.0069,0.87,1
+middle class,Republican,2020,2022,0.1776,0.1906,0.013,0.698,0.984
+middle class,Republican,2022,2024,0.1906,0.1648,-0.0258,0.426,0.879
+military,Democratic,2020,2022,0.4803,0.4448,-0.0355,0.368,0.87
+military,Democratic,2022,2024,0.4448,0.41,-0.0347,0.392,0.872
+military,Republican,2020,2022,0.582,0.5718,-0.0101,0.819,1
+military,Republican,2022,2024,0.5718,0.5824,0.0105,0.818,1
+minimum wage,Democratic,2020,2022,0.3071,0.3045,-0.0026,1,1
+minimum wage,Democratic,2022,2024,0.3045,0.2655,-0.039,0.268,0.786
+minimum wage,Republican,2020,2022,0.0219,0.0381,0.0163,0.268,0.786
+minimum wage,Republican,2022,2024,0.0381,0.017,-0.0211,0.106,0.532
+national debt / federal debt,Democratic,2020,2022,0.0814,0.0507,-0.0306,0.134,0.611
+national debt / federal debt,Democratic,2022,2024,0.0507,0.0708,0.0201,0.334,0.866
+national debt / federal debt,Republican,2020,2022,0.2104,0.2405,0.0301,0.368,0.87
+national debt / federal debt,Republican,2022,2024,0.2405,0.2443,0.0038,0.93,1
+national defense,Democratic,2020,2022,0.1076,0.0746,-0.033,0.154,0.671
+national defense,Democratic,2022,2024,0.0746,0.059,-0.0156,0.444,0.882
+national defense,Republican,2020,2022,0.1803,0.173,-0.0073,0.844,1
+national defense,Republican,2022,2024,0.173,0.1818,0.0088,0.767,1
+national emergency / public health emergency,Democratic,2020,2022,0.042,0.0627,0.0207,0.238,0.761
+national emergency / public health emergency,Democratic,2022,2024,0.0627,0.0324,-0.0302,0.0716,0.425
+national emergency / public health emergency,Republican,2020,2022,0.041,0.0528,0.0118,0.481,0.882
+national emergency / public health emergency,Republican,2022,2024,0.0528,0.0597,0.0069,0.743,1
+national security,Democratic,2020,2022,0.2677,0.2597,-0.008,0.865,1
+national security,Democratic,2022,2024,0.2597,0.2861,0.0264,0.489,0.882
+national security,Republican,2020,2022,0.3224,0.3431,0.0207,0.577,0.934
+national security,Republican,2022,2024,0.3431,0.3949,0.0518,0.181,0.707
+oil,Democratic,2020,2022,0.2336,0.2955,0.0619,0.0618,0.394
+oil,Democratic,2022,2024,0.2955,0.2183,-0.0772,0.0222,0.192
+oil,Republican,2020,2022,0.1585,0.2639,0.1055,0.000613,0.0102
+oil,Republican,2022,2024,0.2639,0.2358,-0.0281,0.43,0.882
+open borders,Democratic,2020,2022,0.0105,0.003,-0.0075,0.378,0.87
+open borders,Democratic,2022,2024,0.003,0.0088,0.0059,0.624,0.945
+open borders,Republican,2020,2022,0.0628,0.176,0.1131,3.57e-06,0.000114
+open borders,Republican,2022,2024,0.176,0.2301,0.0542,0.0892,0.48
+out-of-pocket costs / deductibles / co-pays,Democratic,2020,2022,0.1759,0.1731,-0.0027,1,1
+out-of-pocket costs / deductibles / co-pays,Democratic,2022,2024,0.1731,0.1327,-0.0404,0.164,0.697
+out-of-pocket costs / deductibles / co-pays,Republican,2020,2022,0.0956,0.0469,-0.0487,0.0133,0.13
+out-of-pocket costs / deductibles / co-pays,Republican,2022,2024,0.0469,0.0455,-0.0015,1,1
+overreach,Democratic,2020,2022,0.0105,0.0299,0.0194,0.101,0.522
+overreach,Democratic,2022,2024,0.0299,0.0177,-0.0122,0.324,0.86
+overreach,Republican,2020,2022,0.1038,0.1378,0.034,0.167,0.698
+overreach,Republican,2022,2024,0.1378,0.1648,0.0269,0.342,0.87
+parental rights,Democratic,2020,2022,0.0026,0.009,0.0063,0.345,0.87
+parental rights,Democratic,2022,2024,0.009,0.0059,-0.0031,0.685,0.98
+parental rights,Republican,2020,2022,0.0273,0.0909,0.0636,0.000315,0.00581
+parental rights,Republican,2022,2024,0.0909,0.1222,0.0312,0.219,0.739
+partial-birth / late-term abortion,Democratic,2020,2022,0.0,0.003,0.003,0.468,0.882
+partial-birth / late-term abortion,Democratic,2022,2024,0.003,0.0029,-0.0,1,1
+partial-birth / late-term abortion,Republican,2020,2022,0.0464,0.044,-0.0025,1,1
+partial-birth / late-term abortion,Republican,2022,2024,0.044,0.0426,-0.0014,1,1
+partisan / partisanship,Democratic,2020,2022,0.3045,0.2716,-0.0328,0.364,0.87
+partisan / partisanship,Democratic,2022,2024,0.2716,0.2271,-0.0445,0.212,0.739
+partisan / partisanship,Republican,2020,2022,0.1831,0.1613,-0.0218,0.486,0.882
+partisan / partisanship,Republican,2022,2024,0.1613,0.1477,-0.0136,0.674,0.972
+poverty,Democratic,2020,2022,0.2625,0.2925,0.0301,0.403,0.876
+poverty,Democratic,2022,2024,0.2925,0.2301,-0.0624,0.0663,0.4
+poverty,Republican,2020,2022,0.1148,0.1144,-0.0004,1,1
+poverty,Republican,2022,2024,0.1144,0.0852,-0.0291,0.207,0.739
+prescription drugs,Democratic,2020,2022,0.4121,0.4448,0.0327,0.405,0.876
+prescription drugs,Democratic,2022,2024,0.4448,0.4159,-0.0288,0.484,0.882
+prescription drugs,Republican,2020,2022,0.1749,0.1085,-0.0664,0.0132,0.13
+prescription drugs,Republican,2022,2024,0.1085,0.0994,-0.0091,0.711,0.988
+pro-abortion,Democratic,2020,2022,0.0026,0.006,0.0033,0.602,0.945
+pro-abortion,Democratic,2022,2024,0.006,0.0088,0.0029,1,1
+pro-abortion,Republican,2020,2022,0.0137,0.0176,0.0039,0.766,1
+pro-abortion,Republican,2022,2024,0.0176,0.017,-0.0005,1,1
+pro-choice,Democratic,2020,2022,0.1444,0.2,0.0556,0.0581,0.39
+pro-choice,Democratic,2022,2024,0.2,0.1593,-0.0407,0.192,0.715
+pro-choice,Republican,2020,2022,0.0082,0.0117,0.0035,0.717,0.988
+pro-choice,Republican,2022,2024,0.0117,0.0085,-0.0032,0.721,0.992
+pro-life / unborn,Democratic,2020,2022,0.0052,0.0328,0.0276,0.00882,0.098
+pro-life / unborn,Democratic,2022,2024,0.0328,0.0324,-0.0004,1,1
+pro-life / unborn,Republican,2020,2022,0.418,0.4194,0.0013,1,1
+pro-life / unborn,Republican,2022,2024,0.4194,0.3608,-0.0586,0.12,0.574
+progressive,Democratic,2020,2022,0.273,0.3313,0.0584,0.102,0.522
+progressive,Democratic,2022,2024,0.3313,0.2773,-0.0541,0.133,0.61
+progressive,Republican,2020,2022,0.0902,0.1144,0.0242,0.32,0.86
+progressive,Republican,2022,2024,0.1144,0.1023,-0.0121,0.627,0.945
+public safety,Democratic,2020,2022,0.1417,0.1761,0.0344,0.219,0.739
+public safety,Democratic,2022,2024,0.1761,0.2566,0.0805,0.0117,0.122
+public safety,Republican,2020,2022,0.1093,0.1642,0.0549,0.0369,0.284
+public safety,Republican,2022,2024,0.1642,0.1875,0.0233,0.427,0.879
+public schools,Democratic,2020,2022,0.4672,0.4597,-0.0075,0.881,1
+public schools,Democratic,2022,2024,0.4597,0.4218,-0.0379,0.352,0.87
+public schools,Republican,2020,2022,0.1612,0.1848,0.0235,0.427,0.879
+public schools,Republican,2022,2024,0.1848,0.1676,-0.0171,0.618,0.945
+racial justice / racial equality,Democratic,2020,2022,0.1129,0.1224,0.0095,0.728,0.994
+racial justice / racial equality,Democratic,2022,2024,0.1224,0.0708,-0.0516,0.0264,0.223
+racial justice / racial equality,Republican,2020,2022,0.0055,0.0059,0.0004,1,1
+racial justice / racial equality,Republican,2022,2024,0.0059,0.0028,-0.003,0.619,0.945
+radical left,Democratic,2020,2022,0.0079,0.003,-0.0049,0.627,0.945
+radical left,Democratic,2022,2024,0.003,0.0,-0.003,0.497,0.882
+radical left,Republican,2020,2022,0.0683,0.129,0.0607,0.00755,0.0852
+radical left,Republican,2022,2024,0.129,0.1392,0.0102,0.739,0.999
+regulation,Democratic,2020,2022,0.2598,0.2358,-0.024,0.489,0.882
+regulation,Democratic,2022,2024,0.2358,0.233,-0.0028,1,1
+regulation,Republican,2020,2022,0.5546,0.5073,-0.0473,0.228,0.75
+regulation,Republican,2022,2024,0.5073,0.4858,-0.0215,0.595,0.942
+renewable energy,Democratic,2020,2022,0.2625,0.2299,-0.0326,0.34,0.87
+renewable energy,Democratic,2022,2024,0.2299,0.236,0.0061,0.856,1
+renewable energy,Republican,2020,2022,0.0574,0.0499,-0.0075,0.74,0.999
+renewable energy,Republican,2022,2024,0.0499,0.071,0.0212,0.268,0.786
+rent / renters / tenants,Democratic,2020,2022,0.21,0.2239,0.0139,0.716,0.988
+rent / renters / tenants,Democratic,2022,2024,0.2239,0.2153,-0.0085,0.852,1
+rent / renters / tenants,Republican,2020,2022,0.071,0.0587,-0.0124,0.544,0.92
+rent / renters / tenants,Republican,2022,2024,0.0587,0.0767,0.0181,0.368,0.87
+reproductive rights / freedom / health care,Democratic,2020,2022,0.189,0.394,0.2051,1.73e-09,1.73e-07
+reproductive rights / freedom / health care,Democratic,2022,2024,0.394,0.5723,0.1782,3.75e-06,0.000114
+reproductive rights / freedom / health care,Republican,2020,2022,0.0027,0.0029,0.0002,1,1
+reproductive rights / freedom / health care,Republican,2022,2024,0.0029,0.0085,0.0056,0.624,0.945
+right to life / sanctity of life,Democratic,2020,2022,0.0026,0.009,0.0063,0.345,0.87
+right to life / sanctity of life,Democratic,2022,2024,0.009,0.0147,0.0058,0.725,0.994
+right to life / sanctity of life,Republican,2020,2022,0.3005,0.2933,-0.0073,0.869,1
+right to life / sanctity of life,Republican,2022,2024,0.2933,0.2216,-0.0717,0.0367,0.284
+rural,Democratic,2020,2022,0.4016,0.394,-0.0075,0.878,1
+rural,Democratic,2022,2024,0.394,0.3599,-0.0341,0.382,0.87
+rural,Republican,2020,2022,0.2322,0.2317,-0.0006,1,1
+rural,Republican,2022,2024,0.2317,0.2159,-0.0158,0.649,0.948
+school choice,Democratic,2020,2022,0.0052,0.003,-0.0023,1,1
+school choice,Democratic,2022,2024,0.003,0.0029,-0.0,1,1
+school choice,Republican,2020,2022,0.0956,0.1701,0.0745,0.00374,0.0459
+school choice,Republican,2022,2024,0.1701,0.1648,-0.0053,0.919,1
+seniors / the elderly,Democratic,2020,2022,0.4488,0.4448,-0.004,0.94,1
+seniors / the elderly,Democratic,2022,2024,0.4448,0.5103,0.0655,0.0905,0.48
+seniors / the elderly,Republican,2020,2022,0.2568,0.2434,-0.0134,0.728,0.994
+seniors / the elderly,Republican,2022,2024,0.2434,0.267,0.0236,0.487,0.882
+small business,Democratic,2020,2022,0.5538,0.5761,0.0223,0.597,0.942
+small business,Democratic,2022,2024,0.5761,0.528,-0.0481,0.216,0.739
+small business,Republican,2020,2022,0.5847,0.566,-0.0187,0.648,0.948
+small business,Republican,2022,2024,0.566,0.5199,-0.0461,0.253,0.766
+socialism / socialist,Democratic,2020,2022,0.0262,0.0149,-0.0113,0.434,0.882
+socialism / socialist,Democratic,2022,2024,0.0149,0.0059,-0.009,0.284,0.809
+socialism / socialist,Republican,2020,2022,0.2459,0.261,0.0151,0.666,0.967
+socialism / socialist,Republican,2022,2024,0.261,0.1818,-0.0792,0.0134,0.13
+special interests,Democratic,2020,2022,0.252,0.2388,-0.0132,0.728,0.994
+special interests,Democratic,2022,2024,0.2388,0.1976,-0.0412,0.225,0.747
+special interests,Republican,2020,2022,0.1311,0.1232,-0.008,0.822,1
+special interests,Republican,2022,2024,0.1232,0.1278,0.0047,0.909,1
+spending,Democratic,2020,2022,0.2572,0.2507,-0.0065,0.864,1
+spending,Democratic,2022,2024,0.2507,0.2183,-0.0325,0.363,0.87
+spending,Republican,2020,2022,0.4781,0.5806,0.1025,0.00671,0.0771
+spending,Republican,2022,2024,0.5806,0.5909,0.0103,0.817,1
+student loans / student debt,Democratic,2020,2022,0.3491,0.2866,-0.0625,0.0777,0.444
+student loans / student debt,Democratic,2022,2024,0.2866,0.2271,-0.0594,0.0787,0.444
+student loans / student debt,Republican,2020,2022,0.0902,0.085,-0.0051,0.894,1
+student loans / student debt,Republican,2022,2024,0.085,0.0824,-0.0027,1,1
+tariffs,Democratic,2020,2022,0.0761,0.0358,-0.0403,0.0236,0.202
+tariffs,Democratic,2022,2024,0.0358,0.0265,-0.0093,0.515,0.895
+tariffs,Republican,2020,2022,0.0383,0.0352,-0.0031,0.845,1
+tariffs,Republican,2022,2024,0.0352,0.0312,-0.0039,0.834,1
+tax cuts,Democratic,2020,2022,0.1549,0.1224,-0.0325,0.235,0.755
+tax cuts,Democratic,2022,2024,0.1224,0.1032,-0.0191,0.466,0.882
+tax cuts,Republican,2020,2022,0.2486,0.2082,-0.0404,0.211,0.739
+tax cuts,Republican,2022,2024,0.2082,0.1449,-0.0633,0.0359,0.282
+taxes,Democratic,2020,2022,0.5748,0.6119,0.0371,0.323,0.86
+taxes,Democratic,2022,2024,0.6119,0.6165,0.0046,0.937,1
+taxes,Republican,2020,2022,0.7596,0.7361,-0.0235,0.489,0.882
+taxes,Republican,2022,2024,0.7361,0.7273,-0.0088,0.798,1
+term limits,Democratic,2020,2022,0.0341,0.0418,0.0077,0.695,0.983
+term limits,Democratic,2022,2024,0.0418,0.0501,0.0084,0.714,0.988
+term limits,Republican,2020,2022,0.1557,0.1173,-0.0384,0.155,0.671
+term limits,Republican,2022,2024,0.1173,0.1506,0.0333,0.221,0.739
+the environment,Democratic,2020,2022,0.5512,0.5552,0.004,0.94,1
+the environment,Democratic,2022,2024,0.5552,0.5398,-0.0154,0.699,0.984
+the environment,Republican,2020,2022,0.276,0.2375,-0.0384,0.263,0.786
+the environment,Republican,2022,2024,0.2375,0.2585,0.021,0.539,0.918
+the rich / the wealthy,Democratic,2020,2022,0.3123,0.2716,-0.0407,0.25,0.766
+the rich / the wealthy,Democratic,2022,2024,0.2716,0.3009,0.0292,0.443,0.882
+the rich / the wealthy,Republican,2020,2022,0.0546,0.0352,-0.0195,0.277,0.809
+the rich / the wealthy,Republican,2022,2024,0.0352,0.0455,0.0103,0.565,0.928
+the swamp,Democratic,2020,2022,0.0079,0.009,0.0011,1,1
+the swamp,Democratic,2022,2024,0.009,0.0029,-0.006,0.371,0.87
+the swamp,Republican,2020,2022,0.0656,0.0411,-0.0245,0.182,0.707
+the swamp,Republican,2022,2024,0.0411,0.0426,0.0016,1,1
+undocumented,Democratic,2020,2022,0.126,0.1164,-0.0096,0.732,0.997
+undocumented,Democratic,2022,2024,0.1164,0.1062,-0.0102,0.714,0.988
+undocumented,Republican,2020,2022,0.0383,0.0381,-0.0001,1,1
+undocumented,Republican,2022,2024,0.0381,0.0369,-0.0012,1,1
+unions,Democratic,2020,2022,0.4619,0.4567,-0.0052,0.94,1
+unions,Democratic,2022,2024,0.4567,0.472,0.0153,0.7,0.984
+unions,Republican,2020,2022,0.1639,0.1906,0.0267,0.375,0.87
+unions,Republican,2022,2024,0.1906,0.1761,-0.0145,0.625,0.945
+vaccines,Democratic,2020,2022,0.0787,0.1672,0.0884,0.000325,0.00584
+vaccines,Democratic,2022,2024,0.1672,0.0914,-0.0757,0.00394,0.0475
+vaccines,Republican,2020,2022,0.0738,0.1818,0.108,1.42e-05,0.000383
+vaccines,Republican,2022,2024,0.1818,0.108,-0.0739,0.00672,0.0771
+veterans,Democratic,2020,2022,0.6247,0.6119,-0.0127,0.758,1
+veterans,Democratic,2022,2024,0.6119,0.6224,0.0105,0.812,1
+veterans,Republican,2020,2022,0.6475,0.6305,-0.017,0.639,0.946
+veterans,Republican,2022,2024,0.6305,0.6506,0.0201,0.635,0.945
+voting rights,Democratic,2020,2022,0.2152,0.3821,0.1669,1.12e-06,5.23e-05
+voting rights,Democratic,2022,2024,0.3821,0.354,-0.0281,0.473,0.882
+voting rights,Republican,2020,2022,0.0219,0.0264,0.0045,0.808,1
+voting rights,Republican,2022,2024,0.0264,0.0114,-0.015,0.169,0.7
+wars,Democratic,2020,2022,0.336,0.3313,-0.0046,0.937,1
+wars,Democratic,2022,2024,0.3313,0.3333,0.002,1,1
+wars,Republican,2020,2022,0.3306,0.2991,-0.0315,0.374,0.87
+wars,Republican,2022,2024,0.2991,0.3551,0.056,0.124,0.587
+woke,Democratic,2020,2022,0.0026,0.003,0.0004,1,1
+woke,Democratic,2022,2024,0.003,0.0029,-0.0,1,1
+woke,Republican,2020,2022,0.0055,0.085,0.0796,7.28e-08,4.63e-06
+woke,Republican,2022,2024,0.085,0.1307,0.0456,0.0661,0.4
+working class,Democratic,2020,2022,0.1627,0.1463,-0.0165,0.605,0.945
+working class,Democratic,2022,2024,0.1463,0.1858,0.0396,0.179,0.707
+working class,Republican,2020,2022,0.041,0.085,0.0441,0.0189,0.174
+working class,Republican,2022,2024,0.085,0.0767,-0.0083,0.781,1
+working families,Democratic,2020,2022,0.3911,0.4269,0.0358,0.361,0.87
+working families,Democratic,2022,2024,0.4269,0.4454,0.0186,0.642,0.948
+working families,Republican,2020,2022,0.123,0.1408,0.0178,0.506,0.889
+working families,Republican,2022,2024,0.1408,0.1506,0.0098,0.747,1
+working people / working men and women,Democratic,2020,2022,0.2152,0.1731,-0.0421,0.186,0.708
+working people / working men and women,Democratic,2022,2024,0.1731,0.174,0.0009,1,1
+working people / working men and women,Republican,2020,2022,0.0519,0.0616,0.0097,0.627,0.945
+working people / working men and women,Republican,2022,2024,0.0616,0.0625,0.0009,1,1
+AFL-CIO,Democratic,2024,2026,0.1829,0.1917,0.0089,0.779,0.909
+AFL-CIO,Republican,2024,2026,0.0057,0.014,0.0083,0.451,0.661
+AFSCME,Democratic,2024,2026,0.115,0.1117,-0.0034,0.908,1
+AFSCME,Republican,2024,2026,0.0028,0.0028,-0.0,1,1
+AIPAC,Democratic,2024,2026,0.0236,0.0874,0.0638,0.000147,0.00184
+AIPAC,Republican,2024,2026,0.0085,0.0056,-0.0029,0.684,0.846
+Affordable Care Act / Obamacare,Democratic,2024,2026,0.3009,0.3034,0.0025,1,1
+Affordable Care Act / Obamacare,Republican,2024,2026,0.1335,0.112,-0.0215,0.424,0.645
+Afghanistan,Democratic,2024,2026,0.0973,0.0801,-0.0172,0.438,0.656
+Afghanistan,Republican,2024,2026,0.1477,0.098,-0.0497,0.0514,0.171
+America First,Democratic,2024,2026,0.0059,0.0097,0.0038,0.695,0.857
+America First,Republican,2024,2026,0.2045,0.3081,0.1036,0.00193,0.014
+American Dream,Democratic,2024,2026,0.2035,0.2354,0.0319,0.331,0.568
+American Dream,Republican,2024,2026,0.2955,0.3025,0.0071,0.87,0.967
+Biden,Democratic,2024,2026,0.3097,0.1456,-0.1641,8.44e-08,2.69e-06
+Biden,Republican,2024,2026,0.5142,0.3221,-0.1921,2.18e-07,6.12e-06
+Big Pharma,Democratic,2024,2026,0.0914,0.085,-0.0065,0.796,0.917
+Big Pharma,Republican,2024,2026,0.0199,0.0112,-0.0087,0.381,0.617
+COVID-19 / coronavirus / pandemic,Democratic,2024,2026,0.41,0.233,-0.177,2.45e-07,6.12e-06
+COVID-19 / coronavirus / pandemic,Republican,2024,2026,0.2869,0.1849,-0.1021,0.00144,0.0115
+Chamber of Commerce,Democratic,2024,2026,0.0767,0.0583,-0.0184,0.378,0.617
+Chamber of Commerce,Republican,2024,2026,0.1477,0.1232,-0.0245,0.38,0.617
+China / CCP,Democratic,2024,2026,0.1829,0.1141,-0.0688,0.00912,0.0474
+China / CCP,Republican,2024,2026,0.3324,0.2297,-0.1027,0.00261,0.0175
+Citizens United,Democratic,2024,2026,0.1622,0.2694,0.1072,0.000408,0.00408
+Citizens United,Republican,2024,2026,0.0,0.0084,0.0084,0.249,0.485
+Constitution,Democratic,2024,2026,0.2832,0.3689,0.0857,0.0156,0.0649
+Constitution,Republican,2024,2026,0.483,0.4566,-0.0264,0.499,0.689
+Democrats / Democratic Party,Democratic,2024,2026,0.8053,0.8034,-0.0019,1,1
+Democrats / Democratic Party,Republican,2024,2026,0.5398,0.4314,-0.1084,0.0043,0.0264
+Giffords,Democratic,2024,2026,0.115,0.0971,-0.018,0.474,0.675
+Giffords,Republican,2024,2026,0.0028,0.0,-0.0028,0.496,0.689
+Green New Deal,Democratic,2024,2026,0.0767,0.0558,-0.0209,0.299,0.545
+Green New Deal,Republican,2024,2026,0.0739,0.0448,-0.029,0.113,0.307
+Human Rights Campaign,Democratic,2024,2026,0.1268,0.0704,-0.0565,0.0123,0.0552
+Human Rights Campaign,Republican,2024,2026,0.0028,0.0028,-0.0,1,1
+Israel,Democratic,2024,2026,0.1711,0.1675,-0.0036,0.922,1
+Israel,Republican,2024,2026,0.2528,0.1261,-0.1268,2.12e-05,0.000323
+LGBTQ,Democratic,2024,2026,0.3451,0.2718,-0.0733,0.0317,0.119
+LGBTQ,Republican,2024,2026,0.0227,0.014,-0.0087,0.417,0.642
+League of Conservation Voters,Democratic,2024,2026,0.1563,0.1529,-0.0034,0.919,1
+League of Conservation Voters,Republican,2024,2026,0.0,0.0,0.0,1,1
+MAGA,Democratic,2024,2026,0.1268,0.1359,0.0091,0.746,0.889
+MAGA,Republican,2024,2026,0.0597,0.07,0.0104,0.648,0.814
+Medicaid,Democratic,2024,2026,0.2537,0.4466,0.1929,3.57e-08,1.39e-06
+Medicaid,Republican,2024,2026,0.054,0.084,0.0301,0.139,0.344
+Medicare,Democratic,2024,2026,0.6106,0.5971,-0.0135,0.709,0.867
+Medicare,Republican,2024,2026,0.233,0.2073,-0.0257,0.416,0.642
+Moms Demand Action,Democratic,2024,2026,0.1298,0.1141,-0.0157,0.574,0.767
+Moms Demand Action,Republican,2024,2026,0.0,0.0,0.0,1,1
+NARAL / Reproductive Freedom for All,Democratic,2024,2026,0.1593,0.1044,-0.0549,0.0287,0.109
+NARAL / Reproductive Freedom for All,Republican,2024,2026,0.0028,0.0,-0.0028,0.496,0.689
+NRA,Democratic,2024,2026,0.0767,0.0461,-0.0306,0.0897,0.26
+NRA,Republican,2024,2026,0.1733,0.1373,-0.036,0.213,0.448
+National Education Association / AFT,Democratic,2024,2026,0.1357,0.1189,-0.0168,0.51,0.694
+National Education Association / AFT,Republican,2024,2026,0.0057,0.0084,0.0027,1,1
+National Right to Life,Democratic,2024,2026,0.0029,0.0,-0.0029,0.451,0.661
+National Right to Life,Republican,2024,2026,0.0739,0.0364,-0.0374,0.0323,0.12
+Planned Parenthood,Democratic,2024,2026,0.2743,0.2233,-0.051,0.125,0.328
+Planned Parenthood,Republican,2024,2026,0.0795,0.0392,-0.0403,0.0258,0.1
+Republicans / Republican Party,Democratic,2024,2026,0.6313,0.5752,-0.056,0.134,0.338
+Republicans / Republican Party,Republican,2024,2026,0.7614,0.6667,-0.0947,0.00607,0.0325
+Roe v. Wade / Dobbs,Democratic,2024,2026,0.354,0.2282,-0.1258,0.00018,0.00217
+Roe v. Wade / Dobbs,Republican,2024,2026,0.0369,0.0196,-0.0173,0.18,0.404
+SEIU,Democratic,2024,2026,0.1091,0.1408,0.0316,0.225,0.461
+SEIU,Republican,2024,2026,0.0057,0.0028,-0.0029,0.622,0.803
+SNAP / food stamps,Democratic,2024,2026,0.0678,0.1772,0.1093,5.58e-06,0.000103
+SNAP / food stamps,Republican,2024,2026,0.0199,0.028,0.0081,0.625,0.803
+STEM,Democratic,2024,2026,0.0855,0.0558,-0.0297,0.115,0.307
+STEM,Republican,2024,2026,0.0227,0.028,0.0053,0.812,0.931
+Second Amendment,Democratic,2024,2026,0.0855,0.0825,-0.003,0.895,0.989
+Second Amendment,Republican,2024,2026,0.4602,0.4118,-0.0485,0.199,0.432
+Sierra Club,Democratic,2024,2026,0.1327,0.1238,-0.009,0.743,0.889
+Sierra Club,Republican,2024,2026,0.0,0.0,0.0,1,1
+Social Security,Democratic,2024,2026,0.5133,0.4442,-0.0691,0.0664,0.211
+Social Security,Republican,2024,2026,0.233,0.2493,0.0163,0.661,0.823
+Supreme Court,Democratic,2024,2026,0.295,0.2549,-0.0401,0.249,0.485
+Supreme Court,Republican,2024,2026,0.1108,0.0756,-0.0352,0.121,0.319
+Teamsters,Democratic,2024,2026,0.0944,0.1286,0.0342,0.165,0.38
+Teamsters,Republican,2024,2026,0.0114,0.0112,-0.0002,1,1
+Trump,Democratic,2024,2026,0.3422,0.5413,0.1991,4.76e-08,1.67e-06
+Trump,Republican,2024,2026,0.4886,0.549,0.0604,0.115,0.307
+UAW,Democratic,2024,2026,0.0855,0.1019,0.0164,0.456,0.662
+UAW,Republican,2024,2026,0.0057,0.0028,-0.0029,0.622,0.803
+Ukraine,Democratic,2024,2026,0.1357,0.0558,-0.0799,0.000199,0.00233
+Ukraine,Republican,2024,2026,0.1335,0.0728,-0.0607,0.00921,0.0474
+a woman's right to choose,Democratic,2024,2026,0.1622,0.0947,-0.0676,0.00566,0.0321
+a woman's right to choose,Republican,2024,2026,0.0057,0.0,-0.0057,0.246,0.484
+abortion,Democratic,2024,2026,0.528,0.2985,-0.2295,1.82e-10,1.06e-08
+abortion,Republican,2024,2026,0.2784,0.1765,-0.1019,0.00125,0.0104
+abortion ban,Democratic,2024,2026,0.174,0.0777,-0.0964,7.2e-05,0.000969
+abortion ban,Republican,2024,2026,0.0284,0.0028,-0.0256,0.00569,0.0321
+affordable / affordability,Democratic,2024,2026,0.7729,0.8204,0.0475,0.12,0.318
+affordable / affordability,Republican,2024,2026,0.3097,0.5014,0.1917,2.73e-07,6.37e-06
+agriculture,Democratic,2024,2026,0.3068,0.2816,-0.0252,0.469,0.673
+agriculture,Republican,2024,2026,0.2784,0.3053,0.0269,0.458,0.662
+artificial intelligence,Democratic,2024,2026,0.0737,0.2524,0.1787,3.21e-11,2.8e-09
+artificial intelligence,Republican,2024,2026,0.0341,0.1289,0.0948,3.54e-06,6.88e-05
+background checks,Democratic,2024,2026,0.2861,0.1845,-0.1017,0.00124,0.0104
+background checks,Republican,2024,2026,0.0284,0.0224,-0.006,0.641,0.814
+bear arms,Democratic,2024,2026,0.0177,0.0218,0.0041,0.796,0.917
+bear arms,Republican,2024,2026,0.2074,0.1737,-0.0337,0.293,0.536
+billionaires,Democratic,2024,2026,0.1327,0.3689,0.2362,1.04e-13,1.22e-11
+billionaires,Republican,2024,2026,0.0199,0.0196,-0.0003,1,1
+bipartisan,Democratic,2024,2026,0.531,0.4199,-0.1111,0.00261,0.0175
+bipartisan,Republican,2024,2026,0.2017,0.1821,-0.0196,0.567,0.761
+bodily autonomy,Democratic,2024,2026,0.0619,0.034,-0.028,0.0823,0.244
+bodily autonomy,Republican,2024,2026,0.0028,0.0028,-0.0,1,1
+border,Democratic,2024,2026,0.3687,0.3252,-0.0435,0.218,0.454
+border,Republican,2024,2026,0.7472,0.6751,-0.0721,0.0383,0.134
+both parties / both sides of the aisle,Democratic,2024,2026,0.1622,0.1869,0.0247,0.388,0.622
+both parties / both sides of the aisle,Republican,2024,2026,0.1165,0.0896,-0.0268,0.267,0.51
+budget,Democratic,2024,2026,0.2832,0.3447,0.0615,0.0829,0.244
+budget,Republican,2024,2026,0.4375,0.3782,-0.0593,0.109,0.304
+business,Democratic,2024,2026,0.7286,0.7476,0.019,0.56,0.754
+business,Republican,2024,2026,0.7926,0.8375,0.0449,0.146,0.351
+carbon / greenhouse gases,Democratic,2024,2026,0.177,0.1165,-0.0605,0.0214,0.0852
+carbon / greenhouse gases,Republican,2024,2026,0.0852,0.0336,-0.0516,0.00394,0.0247
+career politicians,Democratic,2024,2026,0.056,0.1553,0.0993,1.19e-05,0.000207
+career politicians,Republican,2024,2026,0.1449,0.1877,0.0428,0.132,0.338
+cartels,Democratic,2024,2026,0.0265,0.0267,0.0002,1,1
+cartels,Republican,2024,2026,0.1875,0.1457,-0.0418,0.158,0.37
+child care,Democratic,2024,2026,0.2979,0.4029,0.105,0.00285,0.0185
+child care,Republican,2024,2026,0.0455,0.0644,0.019,0.324,0.563
+civil rights,Democratic,2024,2026,0.2566,0.2621,0.0055,0.933,1
+civil rights,Republican,2024,2026,0.0483,0.0448,-0.0035,0.86,0.962
+clean air / clean water,Democratic,2024,2026,0.236,0.2524,0.0164,0.61,0.8
+clean air / clean water,Republican,2024,2026,0.0426,0.0532,0.0106,0.599,0.791
+clean energy,Democratic,2024,2026,0.2832,0.267,-0.0162,0.623,0.803
+clean energy,Republican,2024,2026,0.0369,0.0252,-0.0117,0.395,0.631
+climate,Democratic,2024,2026,0.5723,0.3859,-0.1863,3.85e-07,8.42e-06
+climate,Republican,2024,2026,0.1335,0.07,-0.0635,0.00601,0.0325
+common sense,Democratic,2024,2026,0.3953,0.3568,-0.0385,0.289,0.535
+common sense,Republican,2024,2026,0.3778,0.4286,0.0507,0.193,0.422
+communism / communist,Democratic,2024,2026,0.0295,0.017,-0.0125,0.325,0.563
+communism / communist,Republican,2024,2026,0.1648,0.1373,-0.0275,0.345,0.587
+conservative,Democratic,2024,2026,0.0855,0.085,-0.0006,1,1
+conservative,Republican,2024,2026,0.5455,0.5826,0.0372,0.326,0.563
+corporations / corporate,Democratic,2024,2026,0.4808,0.6165,0.1357,0.000223,0.00244
+corporations / corporate,Republican,2024,2026,0.1705,0.1961,0.0256,0.384,0.62
+corruption,Democratic,2024,2026,0.1888,0.3908,0.202,1.51e-09,7.55e-08
+corruption,Republican,2024,2026,0.1932,0.1709,-0.0223,0.496,0.689
+cost of living,Democratic,2024,2026,0.1829,0.3034,0.1205,0.000136,0.00176
+cost of living,Republican,2024,2026,0.1477,0.1905,0.0427,0.134,0.338
+crime,Democratic,2024,2026,0.2537,0.2549,0.0012,1,1
+crime,Republican,2024,2026,0.4773,0.381,-0.0963,0.00998,0.0485
+criminal justice,Democratic,2024,2026,0.2094,0.1262,-0.0832,0.00285,0.0185
+criminal justice,Republican,2024,2026,0.0881,0.0532,-0.0348,0.0788,0.238
+data centers,Democratic,2024,2026,0.0088,0.2257,0.2169,7.13e-23,1.25e-20
+data centers,Republican,2024,2026,0.0028,0.0392,0.0364,0.000875,0.00822
+democracy / democratic,Democratic,2024,2026,0.5398,0.5583,0.0184,0.658,0.823
+democracy / democratic,Republican,2024,2026,0.1761,0.1513,-0.0249,0.417,0.642
+disabilities / disabled,Democratic,2024,2026,0.3186,0.3204,0.0018,1,1
+disabilities / disabled,Republican,2024,2026,0.1222,0.1457,0.0235,0.379,0.617
+discrimination,Democratic,2024,2026,0.3422,0.25,-0.0922,0.00612,0.0325
+discrimination,Republican,2024,2026,0.071,0.0728,0.0018,1,1
+disparities,Democratic,2024,2026,0.1563,0.0922,-0.0641,0.00949,0.0474
+disparities,Republican,2024,2026,0.017,0.0028,-0.0142,0.0673,0.212
+economic growth,Democratic,2024,2026,0.1888,0.1214,-0.0674,0.0108,0.0511
+economic growth,Republican,2024,2026,0.2131,0.2325,0.0194,0.588,0.78
+economy / economic,Democratic,2024,2026,0.8201,0.8277,0.0076,0.847,0.955
+economy / economic,Republican,2024,2026,0.8011,0.7731,-0.028,0.409,0.642
+education,Democratic,2024,2026,0.8024,0.7718,-0.0305,0.327,0.563
+education,Republican,2024,2026,0.6591,0.6162,-0.0428,0.242,0.482
+elected officials,Democratic,2024,2026,0.3127,0.3519,0.0393,0.277,0.521
+elected officials,Republican,2024,2026,0.2045,0.1653,-0.0393,0.208,0.442
+election integrity,Democratic,2024,2026,0.0206,0.0097,-0.0109,0.237,0.477
+election integrity,Republican,2024,2026,0.1165,0.1289,0.0124,0.648,0.814
+elites,Democratic,2024,2026,0.0147,0.0267,0.0119,0.316,0.563
+elites,Republican,2024,2026,0.0852,0.056,-0.0292,0.144,0.348
+energy,Democratic,2024,2026,0.5546,0.5898,0.0352,0.336,0.574
+energy,Republican,2024,2026,0.5369,0.577,0.0401,0.291,0.535
+energy independence / dominance,Democratic,2024,2026,0.0619,0.0437,-0.0183,0.322,0.563
+energy independence / dominance,Republican,2024,2026,0.2614,0.2773,0.0159,0.672,0.834
+equality,Democratic,2024,2026,0.4012,0.3252,-0.0759,0.0326,0.12
+equality,Republican,2024,2026,0.0369,0.0392,0.0023,1,1
+equity / equitable,Democratic,2024,2026,0.3068,0.2233,-0.0835,0.0121,0.0552
+equity / equitable,Republican,2024,2026,0.0739,0.0588,-0.015,0.453,0.661
+extremist / extremism,Democratic,2024,2026,0.2625,0.1942,-0.0684,0.0282,0.108
+extremist / extremism,Republican,2024,2026,0.0824,0.0672,-0.0152,0.477,0.675
+faith / God,Democratic,2024,2026,0.1357,0.1772,0.0415,0.132,0.338
+faith / God,Republican,2024,2026,0.3722,0.4118,0.0396,0.283,0.526
+families,Democratic,2024,2026,0.8614,0.9102,0.0488,0.0367,0.13
+families,Republican,2024,2026,0.7188,0.7983,0.0796,0.0141,0.06
+fentanyl,Democratic,2024,2026,0.1268,0.0704,-0.0565,0.0123,0.0552
+fentanyl,Republican,2024,2026,0.2528,0.2409,-0.0119,0.728,0.88
+foreign policy / foreign affairs,Democratic,2024,2026,0.1829,0.1893,0.0064,0.851,0.955
+foreign policy / foreign affairs,Republican,2024,2026,0.1903,0.1008,-0.0895,0.000892,0.00822
+fossil fuels,Democratic,2024,2026,0.1209,0.1092,-0.0117,0.646,0.814
+fossil fuels,Republican,2024,2026,0.0682,0.0196,-0.0486,0.00158,0.012
+freedom,Democratic,2024,2026,0.6254,0.534,-0.0914,0.0118,0.0552
+freedom,Republican,2024,2026,0.5852,0.5658,-0.0194,0.649,0.814
+future generations,Democratic,2024,2026,0.177,0.182,0.005,0.924,1
+future generations,Republican,2024,2026,0.1761,0.1709,-0.0053,0.921,1
+groceries / grocery,Democratic,2024,2026,0.2035,0.4029,0.1994,3.97e-09,1.74e-07
+groceries / grocery,Republican,2024,2026,0.1591,0.2017,0.0426,0.144,0.348
+gun violence,Democratic,2024,2026,0.3953,0.2306,-0.1647,1.59e-06,3.28e-05
+gun violence,Republican,2024,2026,0.0455,0.0196,-0.0258,0.0582,0.19
+hardworking,Democratic,2024,2026,0.2714,0.2985,0.0272,0.419,0.642
+hardworking,Republican,2024,2026,0.3011,0.3081,0.007,0.871,0.967
+health care,Democratic,2024,2026,0.8938,0.9223,0.0285,0.202,0.433
+health care,Republican,2024,2026,0.5,0.5322,0.0322,0.409,0.642
+health insurance,Democratic,2024,2026,0.2271,0.2379,0.0107,0.795,0.917
+health insurance,Republican,2024,2026,0.0966,0.098,0.0014,1,1
+higher education,Democratic,2024,2026,0.2212,0.1917,-0.0295,0.32,0.563
+higher education,Republican,2024,2026,0.0938,0.0756,-0.0181,0.42,0.642
+homelessness,Democratic,2024,2026,0.2301,0.1772,-0.0529,0.0821,0.244
+homelessness,Republican,2024,2026,0.1648,0.112,-0.0527,0.0499,0.168
+homeowners / homeownership,Democratic,2024,2026,0.1563,0.216,0.0597,0.0397,0.137
+homeowners / homeownership,Republican,2024,2026,0.0625,0.1485,0.086,0.000217,0.00244
+housing,Democratic,2024,2026,0.5959,0.7087,0.1129,0.00151,0.0117
+housing,Republican,2024,2026,0.2358,0.3333,0.0975,0.00463,0.0279
+human rights,Democratic,2024,2026,0.3392,0.3107,-0.0286,0.433,0.651
+human rights,Republican,2024,2026,0.071,0.0448,-0.0262,0.149,0.356
+illegal immigration / aliens,Democratic,2024,2026,0.0324,0.0146,-0.0179,0.138,0.344
+illegal immigration / aliens,Republican,2024,2026,0.4119,0.2801,-0.1318,0.000273,0.0029
+immigration / immigrants / migrants,Democratic,2024,2026,0.5162,0.5583,0.042,0.27,0.514
+immigration / immigrants / migrants,Republican,2024,2026,0.6648,0.5434,-0.1214,0.000978,0.00877
+inclusion / inclusive,Democratic,2024,2026,0.2212,0.1311,-0.0902,0.0013,0.0106
+inclusion / inclusive,Republican,2024,2026,0.0426,0.0392,-0.0034,0.852,0.955
+independent-minded / independent voice,Democratic,2024,2026,0.0236,0.0437,0.0201,0.162,0.375
+independent-minded / independent voice,Republican,2024,2026,0.0312,0.0448,0.0136,0.433,0.651
+inflation,Democratic,2024,2026,0.3363,0.2039,-0.1324,4.5e-05,0.00063
+inflation,Republican,2024,2026,0.4773,0.3669,-0.1103,0.00305,0.0194
+infrastructure,Democratic,2024,2026,0.6077,0.5558,-0.0518,0.159,0.37
+infrastructure,Republican,2024,2026,0.304,0.3725,0.0686,0.0571,0.188
+innovation,Democratic,2024,2026,0.2861,0.2427,-0.0434,0.183,0.409
+innovation,Republican,2024,2026,0.1989,0.2577,0.0588,0.0734,0.227
+jobs,Democratic,2024,2026,0.7375,0.7136,-0.0239,0.512,0.694
+jobs,Republican,2024,2026,0.5511,0.6134,0.0623,0.0946,0.269
+law enforcement / police,Democratic,2024,2026,0.469,0.4417,-0.0273,0.462,0.666
+law enforcement / police,Republican,2024,2026,0.5597,0.5938,0.0342,0.363,0.607
+liberty,Democratic,2024,2026,0.1534,0.1456,-0.0078,0.837,0.954
+liberty,Republican,2024,2026,0.375,0.3221,-0.0529,0.156,0.369
+lobbyists / lobbying,Democratic,2024,2026,0.2212,0.301,0.0797,0.0159,0.0654
+lobbyists / lobbying,Republican,2024,2026,0.0824,0.1092,0.0269,0.252,0.487
+mail voting / absentee voting,Democratic,2024,2026,0.1888,0.2209,0.0321,0.319,0.563
+mail voting / absentee voting,Republican,2024,2026,0.1193,0.098,-0.0213,0.399,0.635
+manufacturing,Democratic,2024,2026,0.3451,0.267,-0.0781,0.0209,0.0839
+manufacturing,Republican,2024,2026,0.2301,0.3137,0.0836,0.0143,0.0604
+mental health,Democratic,2024,2026,0.4425,0.4126,-0.0299,0.416,0.642
+mental health,Republican,2024,2026,0.2045,0.1905,-0.0141,0.706,0.867
+middle class,Democratic,2024,2026,0.3274,0.318,-0.0095,0.814,0.931
+middle class,Republican,2024,2026,0.1648,0.1485,-0.0163,0.606,0.797
+military,Democratic,2024,2026,0.41,0.4709,0.0608,0.105,0.295
+military,Republican,2024,2026,0.5824,0.5294,-0.053,0.174,0.395
+minimum wage,Democratic,2024,2026,0.2655,0.2427,-0.0228,0.5,0.689
+minimum wage,Republican,2024,2026,0.017,0.014,-0.003,0.771,0.903
+national debt / federal debt,Democratic,2024,2026,0.0708,0.0752,0.0044,0.888,0.984
+national debt / federal debt,Republican,2024,2026,0.2443,0.1485,-0.0959,0.00173,0.0129
+national defense,Democratic,2024,2026,0.059,0.0534,-0.0056,0.752,0.889
+national defense,Republican,2024,2026,0.1818,0.1429,-0.039,0.185,0.41
+national emergency / public health emergency,Democratic,2024,2026,0.0324,0.0364,0.004,0.843,0.954
+national emergency / public health emergency,Republican,2024,2026,0.0597,0.0336,-0.026,0.111,0.305
+national security,Democratic,2024,2026,0.2861,0.199,-0.0871,0.00588,0.0325
+national security,Republican,2024,2026,0.3949,0.3529,-0.0419,0.277,0.521
+oil,Democratic,2024,2026,0.2183,0.1869,-0.0314,0.314,0.563
+oil,Republican,2024,2026,0.2358,0.1681,-0.0677,0.0251,0.0987
+open borders,Democratic,2024,2026,0.0088,0.0073,-0.0016,1,1
+open borders,Republican,2024,2026,0.2301,0.1317,-0.0985,0.000854,0.00822
+out-of-pocket costs / deductibles / co-pays,Democratic,2024,2026,0.1327,0.1675,0.0347,0.22,0.456
+out-of-pocket costs / deductibles / co-pays,Republican,2024,2026,0.0455,0.0532,0.0078,0.73,0.88
+overreach,Democratic,2024,2026,0.0177,0.0655,0.0478,0.00117,0.0103
+overreach,Republican,2024,2026,0.1648,0.1989,0.0341,0.245,0.484
+parental rights,Democratic,2024,2026,0.0059,0.0049,-0.001,1,1
+parental rights,Republican,2024,2026,0.1222,0.1793,0.0571,0.0361,0.129
+partial-birth / late-term abortion,Democratic,2024,2026,0.0029,0.0,-0.0029,0.451,0.661
+partial-birth / late-term abortion,Republican,2024,2026,0.0426,0.0196,-0.023,0.0862,0.251
+partisan / partisanship,Democratic,2024,2026,0.2271,0.2524,0.0253,0.441,0.657
+partisan / partisanship,Republican,2024,2026,0.1477,0.1261,-0.0217,0.445,0.659
+poverty,Democratic,2024,2026,0.2301,0.2112,-0.0189,0.537,0.725
+poverty,Republican,2024,2026,0.0852,0.084,-0.0012,1,1
+prescription drugs,Democratic,2024,2026,0.4159,0.3689,-0.047,0.202,0.433
+prescription drugs,Republican,2024,2026,0.0994,0.1092,0.0098,0.713,0.87
+pro-abortion,Democratic,2024,2026,0.0088,0.0,-0.0088,0.0915,0.263
+pro-abortion,Republican,2024,2026,0.017,0.014,-0.003,0.771,0.903
+pro-choice,Democratic,2024,2026,0.1593,0.0947,-0.0646,0.0102,0.0487
+pro-choice,Republican,2024,2026,0.0085,0.0028,-0.0057,0.37,0.612
+pro-life / unborn,Democratic,2024,2026,0.0324,0.0097,-0.0227,0.0347,0.125
+pro-life / unborn,Republican,2024,2026,0.3608,0.2689,-0.0919,0.00961,0.0474
+progressive,Democratic,2024,2026,0.2773,0.2451,-0.0321,0.358,0.602
+progressive,Republican,2024,2026,0.1023,0.0756,-0.0266,0.236,0.477
+public safety,Democratic,2024,2026,0.2566,0.2864,0.0298,0.367,0.609
+public safety,Republican,2024,2026,0.1875,0.2885,0.101,0.00198,0.0142
+public schools,Democratic,2024,2026,0.4218,0.4466,0.0248,0.506,0.694
+public schools,Republican,2024,2026,0.1676,0.1401,-0.0276,0.349,0.59
+racial justice / racial equality,Democratic,2024,2026,0.0708,0.0485,-0.0223,0.214,0.448
+racial justice / racial equality,Republican,2024,2026,0.0028,0.0056,0.0028,1,1
+radical left,Democratic,2024,2026,0.0,0.0,0.0,1,1
+radical left,Republican,2024,2026,0.1392,0.1148,-0.0244,0.367,0.609
+regulation,Democratic,2024,2026,0.233,0.2549,0.0218,0.497,0.689
+regulation,Republican,2024,2026,0.4858,0.5462,0.0604,0.115,0.307
+renewable energy,Democratic,2024,2026,0.236,0.1602,-0.0758,0.00957,0.0474
+renewable energy,Republican,2024,2026,0.071,0.0308,-0.0402,0.0164,0.0669
+rent / renters / tenants,Democratic,2024,2026,0.2153,0.335,0.1196,0.000322,0.00331
+rent / renters / tenants,Republican,2024,2026,0.0767,0.0896,0.0129,0.587,0.78
+reproductive rights / freedom / health care,Democratic,2024,2026,0.5723,0.415,-0.1572,2.05e-05,0.000323
+reproductive rights / freedom / health care,Republican,2024,2026,0.0085,0.0084,-0.0001,1,1
+right to life / sanctity of life,Democratic,2024,2026,0.0147,0.0073,-0.0075,0.478,0.675
+right to life / sanctity of life,Republican,2024,2026,0.2216,0.1821,-0.0395,0.192,0.422
+rural,Democratic,2024,2026,0.3599,0.449,0.0891,0.014,0.06
+rural,Republican,2024,2026,0.2159,0.2997,0.0838,0.0127,0.0563
+school choice,Democratic,2024,2026,0.0029,0.0024,-0.0005,1,1
+school choice,Republican,2024,2026,0.1648,0.1232,-0.0415,0.134,0.338
+seniors / the elderly,Democratic,2024,2026,0.5103,0.4442,-0.0661,0.0781,0.238
+seniors / the elderly,Republican,2024,2026,0.267,0.3053,0.0383,0.28,0.525
+small business,Democratic,2024,2026,0.528,0.5534,0.0254,0.508,0.694
+small business,Republican,2024,2026,0.5199,0.5882,0.0683,0.0702,0.219
+socialism / socialist,Democratic,2024,2026,0.0059,0.0243,0.0184,0.0753,0.231
+socialism / socialist,Republican,2024,2026,0.1818,0.1653,-0.0166,0.62,0.803
+special interests,Democratic,2024,2026,0.1976,0.2864,0.0888,0.00503,0.0298
+special interests,Republican,2024,2026,0.1278,0.1373,0.0094,0.741,0.889
+spending,Democratic,2024,2026,0.2183,0.2524,0.0341,0.301,0.546
+spending,Republican,2024,2026,0.5909,0.577,-0.0139,0.761,0.896
+student loans / student debt,Democratic,2024,2026,0.2271,0.1893,-0.0378,0.206,0.44
+student loans / student debt,Republican,2024,2026,0.0824,0.0672,-0.0152,0.477,0.675
+tariffs,Democratic,2024,2026,0.0265,0.301,0.2744,4.21e-26,1.47e-23
+tariffs,Republican,2024,2026,0.0312,0.056,0.0248,0.141,0.347
+tax cuts,Democratic,2024,2026,0.1032,0.1117,0.0084,0.725,0.88
+tax cuts,Republican,2024,2026,0.1449,0.1989,0.054,0.0593,0.19
+taxes,Democratic,2024,2026,0.6165,0.6675,0.051,0.168,0.384
+taxes,Republican,2024,2026,0.7273,0.7675,0.0402,0.227,0.462
+term limits,Democratic,2024,2026,0.0501,0.1383,0.0882,4.12e-05,0.000601
+term limits,Republican,2024,2026,0.1506,0.1176,-0.0329,0.225,0.461
+the environment,Democratic,2024,2026,0.5398,0.4806,-0.0592,0.107,0.301
+the environment,Republican,2024,2026,0.2585,0.1961,-0.0624,0.0491,0.167
+the rich / the wealthy,Democratic,2024,2026,0.3009,0.3883,0.0875,0.0138,0.06
+the rich / the wealthy,Republican,2024,2026,0.0455,0.0616,0.0162,0.405,0.642
+the swamp,Democratic,2024,2026,0.0029,0.0073,0.0043,0.631,0.806
+the swamp,Republican,2024,2026,0.0426,0.0448,0.0022,1,1
+undocumented,Democratic,2024,2026,0.1062,0.0947,-0.0115,0.626,0.803
+undocumented,Republican,2024,2026,0.0369,0.0336,-0.0033,0.841,0.954
+unions,Democratic,2024,2026,0.472,0.5267,0.0547,0.143,0.348
+unions,Republican,2024,2026,0.1761,0.1373,-0.0389,0.179,0.404
+vaccines,Democratic,2024,2026,0.0914,0.0752,-0.0162,0.428,0.648
+vaccines,Republican,2024,2026,0.108,0.084,-0.0239,0.309,0.557
+veterans,Democratic,2024,2026,0.6224,0.5801,-0.0423,0.262,0.504
+veterans,Republican,2024,2026,0.6506,0.577,-0.0735,0.0454,0.156
+voting rights,Democratic,2024,2026,0.354,0.2888,-0.0651,0.0592,0.19
+voting rights,Republican,2024,2026,0.0114,0.0168,0.0054,0.752,0.889
+wars,Democratic,2024,2026,0.3333,0.4345,0.1011,0.00536,0.0313
+wars,Republican,2024,2026,0.3551,0.2493,-0.1058,0.00245,0.0171
+woke,Democratic,2024,2026,0.0029,0.0024,-0.0005,1,1
+woke,Republican,2024,2026,0.1307,0.1008,-0.0298,0.241,0.481
+working class,Democratic,2024,2026,0.1858,0.2524,0.0666,0.0342,0.125
+working class,Republican,2024,2026,0.0767,0.084,0.0073,0.783,0.91
+working families,Democratic,2024,2026,0.4454,0.6359,0.1905,2.29e-07,6.12e-06
+working families,Republican,2024,2026,0.1506,0.3613,0.2108,1.26e-10,8.85e-09
+working people / working men and women,Democratic,2024,2026,0.174,0.3083,0.1342,2.08e-05,0.000323
+working people / working men and women,Republican,2024,2026,0.0625,0.056,-0.0065,0.752,0.889

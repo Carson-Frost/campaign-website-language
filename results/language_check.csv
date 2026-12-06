@@ -1,13 +1,13 @@
 length,rule,langid,paragraphs,words
-8+ words,Spanish,en,6,1225
-8+ words,Spanish,es,856,45315
-8+ words,Spanish,other,16,770
-8+ words,kept,en,117863,4963489
-8+ words,kept,es,437,7097
-8+ words,kept,other,2021,24199
-under 8 words,Spanish,en,3,18
-under 8 words,Spanish,es,16,94
-under 8 words,Spanish,other,4,22
-under 8 words,kept,en,86546,302366
-under 8 words,kept,es,4488,14586
-under 8 words,kept,other,24027,80102
+8+ words,Spanish,en,10,1269
+8+ words,Spanish,es,2927,140901
+8+ words,Spanish,other,120,5399
+8+ words,kept,en,254056,12279044
+8+ words,kept,es,1152,17877
+8+ words,kept,other,5099,91404
+under 8 words,Spanish,en,5,28
+under 8 words,Spanish,es,81,476
+under 8 words,Spanish,other,8,44
+under 8 words,kept,en,150880,529360
+under 8 words,kept,es,7374,24379
+under 8 words,kept,other,39757,131558
