@@ -2,11 +2,12 @@
 which change from one election to the next.
 
 A term is **split** when the Democratic and Republican shares differ in the same direction in 2020, 2022
-and 2024, each with a Benjamini-Hochberg adjusted p-value below 0.05 (adjusted over the 171 comparisons
-of those three years, as in results/term_gaps.csv). A term is **moving** when at least one party's share
+and 2024, each with a Benjamini-Hochberg adjusted p-value below 0.05 (adjusted over every term
+in those three years, as in results/term_gaps.csv). A term is **moving** when at least one party's share
 changes between consecutive elections (2020 to 2022 or 2022 to 2024) with an adjusted p-value below 0.05,
-adjusted over all 57 terms by two parties by two pairs of elections, 228 comparisons. The two
-properties give four classes. Changes compare each year's candidates as independent groups, which
+adjusted over every term by two parties by two pairs of elections. The two
+properties give four classes. Changes from 2024 to 2026 are tested the same way and adjusted as their own family,
+as the 2026 party gaps are, and they do not decide a class. Changes compare each year's candidates as independent groups, which
 understates the uncertainty for candidates who ran in both years.
 
 Writes results/term_changes.csv (every within-party change with its test) and results/term_classes.csv
@@ -16,11 +17,12 @@ import csv
 from collections import defaultdict
 
 import inference as inf
-from common import ROOT
+from common import ROOT, progress
 
 RESULTS = ROOT / "results"
 YEARS = ("2020", "2022", "2024")
 PAIRS = (("2020", "2022"), ("2022", "2024"))
+LATER = (("2024", "2026"),)   # adjusted apart, and used by no class
 PARTIES = ("Democratic", "Republican")
 ALPHA = 0.05
 
@@ -36,12 +38,12 @@ def load_counts():
     return counts, themes
 
 
-def changes(counts, terms):
+def changes(counts, terms, pairs=PAIRS):
     """Within-party change between consecutive elections, with exact tests adjusted over the whole family."""
     rows = []
     for t in terms:
         for g in PARTIES:
-            for y0, y1 in PAIRS:
+            for y0, y1 in pairs:
                 (k0, n0), (k1, n1) = counts[(t, y0, g)], counts[(t, y1, g)]
                 p = inf.fisher_exact(k0, n0 - k0, k1, n1 - k1)
                 rows.append(dict(term=t, party=g, y0=y0, y1=y1, share0=k0 / n0, share1=k1 / n1, change=k1 / n1 - k0 / n0, p=p))
@@ -75,13 +77,14 @@ def classify(counts, themes, gap_rows):
 
 
 def main():
+    progress("questions", "started")
     counts, themes = load_counts()
     out, chg = classify(counts, themes, inf.term_gaps())
     with open(RESULTS / "term_changes.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["term", "party", "year_from", "year_to", "share_from", "share_to", "change", "fisher_p",
                     "q_benjamini_hochberg"])
-        for r in chg:
+        for r in chg + changes(counts, sorted(themes), LATER):
             w.writerow([r["term"], r["party"], r["y0"], r["y1"], round(r["share0"], 4), round(r["share1"], 4),
                         round(r["change"], 4), f'{r["p"]:.3g}', f'{r["q"]:.3g}'])
     with open(RESULTS / "term_classes.csv", "w", newline="", encoding="utf-8") as f:
@@ -91,6 +94,7 @@ def main():
         for r in out:
             w.writerow([r["theme"], r["term"], r["label"], r["favors"], *(round(x, 4) for x in r["gaps"]),
                         *(f"{x:.3g}" for x in r["gap_q"]), r["moves"]])
+    progress("questions", "finished")
 
 
 if __name__ == "__main__":

@@ -6,6 +6,7 @@ import unittest
 
 import inference as inf
 import questions as qn
+from terms import TERMS
 
 
 def counts_for(**shares):
@@ -85,8 +86,8 @@ class ChangeTest(unittest.TestCase):
     def test_tracked_results_give_a_row_for_every_term_and_the_expected_known_cases(self):
         counts, themes = qn.load_counts()
         out, chg = qn.classify(counts, themes, inf.term_gaps())
-        self.assertEqual(len(out), 57)
-        self.assertEqual(len(chg), 57 * 2 * 2)
+        self.assertEqual(len(out), len(TERMS))
+        self.assertEqual(len(chg), len(TERMS) * 2 * 2)
         by = {r["term"]: r for r in out}
         self.assertEqual(by["climate"]["favors"], "Democratic")
         self.assertTrue(by["climate"]["split"])

@@ -1,4 +1,4 @@
-﻿"""Term shares under the three collection windows (analysis plan, Amendment 4).
+"""Term shares under the three collection windows (analysis plan, Amendment 4).
 
 The text of a candidate-year can come from the 60 days before election day (pages_cc.jsonl), the
 120 days before it (pages_cc_120.jsonl) or the whole election year (pages_cc_year.jsonl), each
@@ -12,10 +12,10 @@ Republican candidates in every year (2026 provisional) this writes:
 Run after cc.py --window 120 and --window year, from tools/.
 """
 import csv
-import re
 from collections import Counter
 
 from analyze import RESULTS, SHARE_HEADER, analyzed_texts, load_texts, share_rows
+from common import counting, progress
 from terms import TERMS
 
 WINDOWS = ("60", "120", "year")
@@ -24,9 +24,9 @@ PARTIES = ("Democratic", "Republican")
 
 
 def main():
-    pats = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in TERMS]
+    progress("windows", "started")
     analyzed, meta = {}, None
-    for w in WINDOWS:
+    for w in counting("windows", WINDOWS, "windows loaded"):
         meta, *_, done = analyzed_texts(loaded=load_texts(window=w))
         analyzed[w] = {k: t for k, t in done.items() if k[0] in YEARS and meta[k]["party_group"] in PARTIES}
     common = set.intersection(*(set(a) for a in analyzed.values()))
@@ -47,7 +47,8 @@ def main():
         for w in WINDOWS:
             for sample, keys in (("all", analyzed[w]), ("common", common)):
                 texts = {k: analyzed[w][k] for k in sorted(keys)}
-                out.writerows([w, sample] + r for r in share_rows(texts, meta, pats) if r[3] == "All")
+                out.writerows([w, sample] + r for r in share_rows(texts, meta, TERMS) if r[3] == "All")
+    progress("windows", "finished")
 
 
 if __name__ == "__main__":

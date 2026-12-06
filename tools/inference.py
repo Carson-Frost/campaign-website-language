@@ -18,7 +18,7 @@ import math
 from collections import defaultdict
 from math import comb, sqrt
 
-from common import ROOT
+from common import ROOT, progress
 
 RESULTS = ROOT / "results"
 Z95 = 1.959964
@@ -180,6 +180,7 @@ BOUND_HEADER = ["theme", "term", "year", "party_group", "using", "analyzed", "wi
 
 
 def main():
+    progress("inference", "started")
     with open(RESULTS / "term_gaps.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(GAP_HEADER)
@@ -188,6 +189,7 @@ def main():
         w = csv.writer(f)
         w.writerow(BOUND_HEADER)
         w.writerows(term_bounds())
+    progress("inference", "finished")
 
 
 if __name__ == "__main__":

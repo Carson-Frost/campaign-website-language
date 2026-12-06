@@ -1,0 +1,1393 @@
+# The terms this study counts: what each one means, the words that count, and the set phrases that do not.
+#
+# The rule is the same for every term. A site uses a term when one of its `words` appears, unless every
+# appearance sits inside one of its `skip` phrases, where the same word means something else. Who the word
+# is about, who says it, and whether it is praise or criticism never matter. A word inside the name of a law
+# or a group counts when it keeps its meaning: the Voting Rights Act counts for "voting rights", and the
+# Inflation Reduction Act counts for "inflation". `tools/names.toml` says which of those uses are tagged as
+# part of a name.
+#
+# A phrase is in `skip` only when it passes two tests:
+#   1. It is a set phrase that means something else by itself, without the rest of the sentence.
+#   2. It decides a use on the sites of at least two candidates. `tools/phrases.py` lists the phrases that fail.
+# `unless` phrases pass the second test too. A use with another meaning that no phrase covers still counts.
+#
+# How to read `words`, `skip` and `unless`:
+#   - A small letter matches a small or a capital letter. A capital letter matches only a capital.
+#   - A space matches a space or a hyphen.
+#   - A star stands for the rest of a word: "credit union*" is "credit union" and "credit unions".
+#   - {state} is any state's name.
+#   - `unless` lists longer phrases that count although a skip phrase is inside them.
+#
+# `words` holds the forms of one word: singular and plural, written as one word or two, and other endings
+# that keep the meaning. Singular "elite" is left out of "elites", because it is often praise ("an elite
+# team"). `list` says where a term came from: "plan" is the first 57 terms, "abortion" the eight other wordings
+# of that topic, "added" common phrases and other issues, "groups" the endorsing groups, "gap" the 19 terms added
+# after a check for what the list missed, and "author" the 46 terms added from wordings the author marked.
+# Missing subjects were added by a written rule that does not use party or year, one term left out by mistake was
+# restored, and no term was dropped. Each of the 73 wordings the author marked was tested by one rule, which does not
+# use party or year either: a wording for a listed term joined it, and any other became a term when at least 100
+# candidates use it and at least 27 of 30 random uses have its meaning. `results/marked_wordings.csv` gives every
+# outcome. Early results had been seen when the terms after the first 57 were added. The words, skip and unless lists
+# were revised after results were seen, last on 2026-12-06.
+
+[[term]]
+name = "working people / working men and women"
+theme = "Economy / Class"
+list = "plan"
+meaning = "People who work for a living."
+words = ["working people", "working men and women"]
+
+[[term]]
+name = "working families"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Families supported by people who work for wages."
+words = ["working family", "working families"]
+
+[[term]]
+name = "working class"
+theme = "Economy / Class"
+list = "plan"
+meaning = "The social class of people who work for wages."
+words = ["working class", "working classes"]
+
+[[term]]
+name = "middle class"
+theme = "Economy / Class"
+list = "plan"
+meaning = "The middle-income social class."
+words = ["middle class", "middle classes"]
+
+[[term]]
+name = "hardworking"
+theme = "Economy / Class"
+list = "plan"
+meaning = "People described as working hard."
+words = ["hardworking", "hard working", "hard worker", "hard workers", "hardest working"]
+
+[[term]]
+name = "small business"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Small firms and their owners."
+words = [
+  "small business", "small businesses", "small businessman", "small businessmen", "small businesswoman",
+  "small businesswomen",
+]
+
+[[term]]
+name = "inflation"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Rising prices, or the rate at which they rise."
+words = ["inflation", "inflationary"]
+
+[[term]]
+name = "cost of living"
+theme = "Economy / Class"
+list = "plan"
+meaning = "What housing, food and other necessities cost."
+words = ["cost of living", "costs of living"]
+
+[[term]]
+name = "affordable / affordability"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Being within people's means."
+words = ["affordable", "affordability", "affordably"]
+
+[[term]]
+name = "unions"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Labor unions: workers who organize, and the groups they form."
+words = ["union", "unions", "unionize", "unionized", "unionizing", "unionization", "unionist", "unionists"]
+skip = [
+  "european union", "soviet union", "credit union*", "student union*", "conservative union",
+  "taxpayers union", "civil liberties union", "union of concerned scientists", "perfect union",
+  "state of the union", "state of our union", "state in the union", "union county", "union counties",
+  "Union City", "Union Station", "Union Pacific", "Union League", "Union Institute", "Union University",
+  "Union Gospel Mission", "union high school", "union elementary", "Union School", "Union-Tribune",
+]
+
+[[term]]
+name = "billionaires"
+theme = "Economy / Class"
+list = "plan"
+meaning = "People with a billion dollars or more."
+words = ["billionaire", "billionaires"]
+
+[[term]]
+name = "corporations / corporate"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Business corporations, and their money, power and people."
+words = ["corporation", "corporations", "corporate"]
+
+[[term]]
+name = "Big Pharma"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Large drug companies."
+words = ["big pharma"]
+
+[[term]]
+name = "tariffs"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Taxes on imports."
+words = ["tariff", "tariffs"]
+
+[[term]]
+name = "tax cuts"
+theme = "Economy / Class"
+list = "plan"
+meaning = "Reductions in taxes."
+words = ["tax cut", "tax cuts"]
+
+[[term]]
+name = "radical left"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "The far left in politics."
+words = ["radical left", "radical leftist", "radical leftists"]
+
+[[term]]
+name = "socialism / socialist"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Socialism, and people, parties or policies called socialist."
+words = ["socialism", "socialist", "socialists", "socialistic"]
+
+[[term]]
+name = "woke"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "The political label for progressive social views."
+words = ["woke", "wokeness", "wokeism"]
+skip = ["woke up"]
+
+[[term]]
+name = "MAGA"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "The Make America Great Again movement, its slogan and its supporters."
+words = ["maga", "make america great again"]
+
+[[term]]
+name = "extremist / extremism"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Groups or people, or their politics, called extremist."
+# Was "extreme / extremist". It failed the check by a person (10 of 12 uses right), and its wrong uses each came
+# from a phrase on one site, which no skip phrase may cover, so the bare adjective "extreme" was left out.
+words = ["extremist", "extremists", "extremism"]
+
+[[term]]
+name = "Trump"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Donald Trump, and his administration, campaign, policies and businesses."
+words = ["trump"]
+skip = ["Trump Jr", "Trump, Jr"]
+
+[[term]]
+name = "Biden"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Joe Biden, and his administration, campaign and policies."
+words = ["biden"]
+skip = ["hunter biden", "jill biden"]
+
+[[term]]
+name = "career politicians"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Politicians who make a career of holding office."
+words = ["career politician", "career politicians"]
+
+[[term]]
+name = "the swamp"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "The Washington establishment."
+words = ["the swamp"]
+
+[[term]]
+name = "elites"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "A powerful or privileged class of people."
+words = ["elites", "elitist", "elitists", "elitism"]
+
+[[term]]
+name = "corruption"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Dishonest or illegal use of power, and the people and systems that practice it."
+words = ["corrupt", "corrupts", "corrupted", "corrupting", "corruption"]
+
+[[term]]
+name = "bipartisan"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Involving both major parties."
+words = ["bipartisan", "bi partisan", "bipartisanship", "bi partisanship"]
+
+[[term]]
+name = "common sense"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Practical, sound judgment."
+words = ["common sense", "commonsense"]
+
+[[term]]
+name = "term limits"
+theme = "Opponents / Politics"
+list = "plan"
+meaning = "Limits on how many terms an official may serve."
+words = ["term limit", "term limits", "term limited"]
+
+[[term]]
+name = "freedom"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Being free: political, religious, personal or economic freedom."
+words = ["freedom", "freedoms"]
+
+[[term]]
+name = "liberty"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Being free, and the rights that protect it."
+words = ["liberty", "liberties"]
+
+[[term]]
+name = "democracy / democratic"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Democracy as a system of government or a value."
+words = ["democracy", "democracies", "democratic", "democratically"]
+skip = [
+  "Democratic", "democratic party", "democratic nomin*", "democratic candidate*", "democratic congress*",
+  "democratic socialis*",
+]
+unless = ["Democratic institution*", "anti democratic", "Americans for Democratic Action"]
+
+[[term]]
+name = "Constitution"
+theme = "Rights / Values"
+list = "plan"
+meaning = "The constitution of the United States, a state or another country, and what is constitutional."
+words = [
+  "constitution", "constitutions", "constitutional", "constitutionally", "constitutionality",
+  "constitutionalist", "constitutionalists",
+]
+
+[[term]]
+name = "Second Amendment"
+theme = "Rights / Values"
+list = "plan"
+meaning = "The Second Amendment to the U.S. Constitution, and gun rights under it."
+words = ["second amendment", "second amendments", "2nd amendment", "2nd amendments"]
+
+[[term]]
+name = "faith / God"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Religious faith, religion, or God."
+words = ["faith", "faiths", "god"]
+skip = [
+  "good faith", "bad faith", "true faith", "leap of faith", "faith in", "faith and trust in",
+  "have faith that", "keep* faith with",
+]
+unless = ["faith in god", "faith in jesus", "faith in christ"]
+
+[[term]]
+name = "parental rights"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Parents' rights over their children's upbringing, schooling and care."
+words = [
+  "parental right", "parental rights", "parents' right", "parents' rights", "parents right", "parents rights",
+  "parent rights", "parent's right", "parent's rights",
+]
+
+[[term]]
+name = "abortion"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Abortion."
+words = ["abortion", "abortions", "abortionist", "abortionists"]
+
+[[term]]
+name = "reproductive rights / freedom / health care"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Rights and care around abortion, contraception, fertility and pregnancy."
+words = [
+  "reproductive freedom", "reproductive freedoms", "reproductive right", "reproductive rights",
+  "reproductive health care", "reproductive healthcare",
+]
+
+[[term]]
+name = "pro-life / unborn"
+theme = "Rights / Values"
+list = "plan"
+meaning = "Opposition to abortion, and the fetus called the unborn."
+words = ["pro life", "prolife", "pro lifer", "pro lifers", "unborn"]
+
+[[term]]
+name = "election integrity"
+theme = "Rights / Values"
+list = "plan"
+meaning = "The security, accuracy and honesty of elections."
+words = ["election integrity"]
+
+[[term]]
+name = "border"
+theme = "Security / Immigration"
+list = "plan"
+meaning = "A national border, and its security and policy."
+words = ["border", "borders"]
+
+[[term]]
+name = "illegal immigration / aliens"
+theme = "Security / Immigration"
+list = "plan"
+meaning = "Immigration, or immigrants, outside the law."
+words = [
+  "illegal immigration", "illegal immigrant", "illegal immigrants", "illegal alien", "illegal aliens",
+  "illegal migrant", "illegal migrants", "illegal migration",
+]
+
+[[term]]
+name = "open borders"
+theme = "Security / Immigration"
+list = "plan"
+meaning = "Little or no control of a border, as a policy."
+words = ["open border", "open borders"]
+
+[[term]]
+name = "fentanyl"
+theme = "Security / Immigration"
+list = "plan"
+meaning = "The drug fentanyl."
+words = ["fentanyl"]
+
+[[term]]
+name = "cartels"
+theme = "Security / Immigration"
+list = "plan"
+meaning = "Criminal cartels, mainly drug and trafficking cartels."
+words = ["cartel", "cartels"]
+
+[[term]]
+name = "law enforcement / police"
+theme = "Security / Immigration"
+list = "plan"
+meaning = "Police forces, their officers and their work."
+words = ["law enforcement", "police", "policing"]
+
+[[term]]
+name = "China / CCP"
+theme = "Security / Immigration"
+list = "plan"
+meaning = "The country of China, its government and its Communist Party."
+words = ["china", "ccp", "chinese communist"]
+
+[[term]]
+name = "Social Security"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "The Social Security program."
+words = ["social security"]
+skip = ["social security number*"]
+
+[[term]]
+name = "Medicare"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "The Medicare program."
+words = ["medicare"]
+
+[[term]]
+name = "veterans"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "People who served in the military."
+words = ["veteran", "veterans", "vets"]
+skip = ["animal vets"]
+
+[[term]]
+name = "health care"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "Medical care: its cost, coverage, workers and system."
+words = ["health care", "healthcare"]
+
+[[term]]
+name = "climate"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "The Earth's climate, and climate change."
+words = ["climate", "climates"]
+skip = [
+  "political climate*", "business climate*", "economic climate*", "hostile climate*", "friendly climate*",
+]
+
+[[term]]
+name = "clean energy"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "Energy from sources that pollute little."
+words = ["clean energy"]
+
+[[term]]
+name = "energy independence / dominance"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "A country making enough energy not to need imports, or leading energy markets."
+words = ["energy independence", "energy independent", "energy dominance", "energy dominant"]
+
+[[term]]
+name = "housing"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "Places to live, and their cost and policy."
+words = ["housing"]
+
+[[term]]
+name = "child care"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "Care for young children."
+words = ["child care", "childcare"]
+
+[[term]]
+name = "artificial intelligence"
+theme = "Programs / Policy"
+list = "plan"
+meaning = "Artificial intelligence technology."
+words = ["artificial intelligence", "AI", "A.I"]
+
+[[term]]
+name = "pro-choice"
+theme = "Abortion"
+list = "abortion"
+meaning = "Support for abortion rights."
+words = ["pro choice", "prochoice"]
+
+[[term]]
+name = "a woman's right to choose"
+theme = "Abortion"
+list = "abortion"
+meaning = "The right to choose abortion."
+words = [
+  "woman's right to choose", "women's right to choose", "womans right to choose", "womens right to choose",
+  "womens' right to choose", "woman's freedom to choose", "women's freedom to choose",
+]
+
+[[term]]
+name = "bodily autonomy"
+theme = "Abortion"
+list = "abortion"
+meaning = "Control over one's own body."
+words = ["bodily autonomy", "bodily integrity"]
+
+[[term]]
+name = "Roe v. Wade / Dobbs"
+theme = "Abortion"
+list = "abortion"
+meaning = "The Supreme Court decisions Roe v. Wade and Dobbs v. Jackson."
+words = ["roe v. wade", "roe v wade", "roe vs. wade", "roe vs wade", "dobbs", "Roe"]
+skip = ["dobbs ferry", "Ann Roe", "Terry Roe"]
+
+[[term]]
+name = "abortion ban"
+theme = "Abortion"
+list = "abortion"
+meaning = "Laws that ban abortion."
+words = ["abortion ban", "abortion bans"]
+
+[[term]]
+name = "pro-abortion"
+theme = "Abortion"
+list = "abortion"
+meaning = "Support for abortion, as a label."
+words = ["pro abortion", "proabortion"]
+
+[[term]]
+name = "partial-birth / late-term abortion"
+theme = "Abortion"
+list = "abortion"
+meaning = "Abortions late in pregnancy."
+words = ["partial birth abortion", "partial birth abortions", "late term abortion", "late term abortions"]
+
+[[term]]
+name = "right to life / sanctity of life"
+theme = "Abortion"
+list = "abortion"
+meaning = "The principle that life, the unborn included, must be protected."
+words = ["right to life", "sanctity of life", "sanctity of human life"]
+skip = ["right to life, liberty"]
+
+[[term]]
+name = "minimum wage"
+theme = "Economy / Class"
+list = "added"
+meaning = "The lowest wage the law allows."
+words = ["minimum wage", "minimum wages"]
+
+[[term]]
+name = "prescription drugs"
+theme = "Programs / Policy"
+list = "added"
+meaning = "Medicines that need a prescription, and their prices and policy."
+words = ["prescription drug", "prescription drugs"]
+
+[[term]]
+name = "rural"
+theme = "Programs / Policy"
+list = "added"
+meaning = "The countryside, and the people and places in it."
+words = ["rural"]
+
+[[term]]
+name = "Republicans / Republican Party"
+theme = "Opponents / Politics"
+list = "added"
+meaning = "The Republican Party, its members, candidates, officials and organizations."
+words = ["republican", "republicans", "republicanism", "GOP", "G.O.P"]
+
+[[term]]
+name = "Democrats / Democratic Party"
+theme = "Opponents / Politics"
+list = "added"
+meaning = "The Democratic Party, its members, candidates, officials and organizations."
+words = [
+  "democrat", "democrats", "Democratic", "democratic party", "democratic nomin*", "democratic candidate*",
+  "democratic congress*", "dem", "dems",
+]
+skip = [
+  "Democratic institution*", "anti democratic", "Americans for Democratic Action", "Democratic Republic",
+  "Democratic Socialis*", "Democrat Socialis*", "Press Democrat",
+]
+
+[[term]]
+name = "economic growth"
+theme = "Economy / Class"
+list = "added"
+meaning = "Growth of the economy."
+words = ["economic growth"]
+
+[[term]]
+name = "special interests"
+theme = "Economy / Class"
+list = "added"
+meaning = "Organized groups that seek political favors."
+words = ["special interest", "special interests"]
+
+[[term]]
+name = "Citizens United"
+theme = "Economy / Class"
+list = "added"
+meaning = "The Citizens United Supreme Court decision, and the group that brought the case."
+words = ["citizens united"]
+
+[[term]]
+name = "future generations"
+theme = "Economy / Class"
+list = "added"
+meaning = "People who will live in the future."
+words = ["future generation", "future generations"]
+
+[[term]]
+name = "elected officials"
+theme = "Opponents / Politics"
+list = "added"
+meaning = "People who hold office by election."
+words = ["elected official", "elected officials"]
+
+[[term]]
+name = "civil rights"
+theme = "Rights / Values"
+list = "added"
+meaning = "Civil rights, and civil rights law."
+words = ["civil right", "civil rights"]
+
+[[term]]
+name = "voting rights"
+theme = "Rights / Values"
+list = "added"
+meaning = "The right to vote, and its protection."
+words = ["voting right", "voting rights"]
+
+[[term]]
+name = "human rights"
+theme = "Rights / Values"
+list = "added"
+meaning = "Rights that belong to every person."
+words = ["human right", "human rights"]
+
+[[term]]
+name = "bear arms"
+theme = "Rights / Values"
+list = "added"
+meaning = "The right to keep and bear arms."
+words = ["keep and bear", "bear arms", "bearing arms"]
+
+[[term]]
+name = "American Dream"
+theme = "Rights / Values"
+list = "added"
+meaning = "The ideal that anyone in America can rise."
+words = ["american dream", "american dreams"]
+
+[[term]]
+name = "Supreme Court"
+theme = "Rights / Values"
+list = "added"
+meaning = "The U.S. Supreme Court."
+words = ["supreme court", "scotus"]
+skip = ["{state} supreme court", "state supreme court*", "supreme court of {state}"]
+
+[[term]]
+name = "national security"
+theme = "Security / Immigration"
+list = "added"
+meaning = "The security of the nation."
+words = ["national security"]
+
+[[term]]
+name = "gun violence"
+theme = "Security / Immigration"
+list = "added"
+meaning = "Violence with guns."
+words = ["gun violence"]
+
+[[term]]
+name = "background checks"
+theme = "Security / Immigration"
+list = "added"
+meaning = "Screening of a person's record, mainly for gun purchases."
+words = ["background check", "background checks"]
+
+[[term]]
+name = "criminal justice"
+theme = "Security / Immigration"
+list = "added"
+meaning = "The criminal justice system, and its reform."
+words = ["criminal justice"]
+
+[[term]]
+name = "public safety"
+theme = "Security / Immigration"
+list = "added"
+meaning = "The safety of the public, from crime, fire and disasters."
+words = ["public safety"]
+
+[[term]]
+name = "mental health"
+theme = "Programs / Policy"
+list = "added"
+meaning = "Mental health, and care for it."
+words = ["mental health", "mental healthcare"]
+
+[[term]]
+name = "health insurance"
+theme = "Programs / Policy"
+list = "added"
+meaning = "Insurance that covers medical costs."
+words = ["health insurance"]
+
+[[term]]
+name = "public schools"
+theme = "Programs / Policy"
+list = "added"
+meaning = "Publicly funded schools."
+words = ["public school", "public schools", "public schooling"]
+
+[[term]]
+name = "renewable energy"
+theme = "Programs / Policy"
+list = "added"
+meaning = "Energy from sources that renew themselves."
+words = ["renewable energy", "renewable energies"]
+
+[[term]]
+name = "foreign policy / foreign affairs"
+theme = "Programs / Policy"
+list = "added"
+meaning = "A nation's dealings with other nations."
+words = ["foreign policy", "foreign policies", "foreign affairs"]
+
+[[term]]
+name = "school choice"
+theme = "Programs / Policy"
+list = "added"
+meaning = "Policies that let families choose a school with public money."
+words = ["school choice"]
+
+[[term]]
+name = "data centers"
+theme = "Programs / Policy"
+list = "added"
+meaning = "Buildings full of computer servers."
+words = ["data center", "data centers", "datacenter", "datacenters"]
+
+[[term]]
+name = "Planned Parenthood"
+theme = "Endorsements"
+list = "groups"
+meaning = "Planned Parenthood, its action funds and its affiliates."
+words = ["planned parenthood"]
+
+[[term]]
+name = "NRA"
+theme = "Endorsements"
+list = "groups"
+meaning = "The National Rifle Association."
+words = ["nra", "national rifle association"]
+
+[[term]]
+name = "AFL-CIO"
+theme = "Endorsements"
+list = "groups"
+meaning = "The AFL-CIO, and its state and local councils."
+words = ["afl cio", "aflcio"]
+
+[[term]]
+name = "Chamber of Commerce"
+theme = "Endorsements"
+list = "groups"
+meaning = "Any chamber of commerce, national or local."
+words = ["chamber of commerce", "chambers of commerce"]
+
+[[term]]
+name = "Sierra Club"
+theme = "Endorsements"
+list = "groups"
+meaning = "The Sierra Club, and its chapters."
+words = ["sierra club"]
+
+[[term]]
+name = "League of Conservation Voters"
+theme = "Endorsements"
+list = "groups"
+meaning = "The League of Conservation Voters, and its state leagues."
+words = ["league of conservation voters", "LCV"]
+
+[[term]]
+name = "NARAL / Reproductive Freedom for All"
+theme = "Endorsements"
+list = "groups"
+meaning = "NARAL Pro-Choice America, since renamed Reproductive Freedom for All, and its affiliates."
+words = [
+  "naral", "Reproductive Freedom for All", "Reproductive Freedom For All", "REPRODUCTIVE FREEDOM FOR ALL",
+]
+
+[[term]]
+name = "Moms Demand Action"
+theme = "Endorsements"
+list = "groups"
+meaning = "The group Moms Demand Action."
+words = ["moms demand action"]
+
+[[term]]
+name = "Teamsters"
+theme = "Endorsements"
+list = "groups"
+meaning = "The Teamsters union, its locals and its councils."
+words = ["teamster", "teamsters"]
+
+[[term]]
+name = "National Education Association / AFT"
+theme = "Endorsements"
+list = "groups"
+meaning = "The National Education Association, the American Federation of Teachers, and their affiliates."
+words = ["national education association", "aft", "american federation of teachers"]
+
+[[term]]
+name = "SEIU"
+theme = "Endorsements"
+list = "groups"
+meaning = "The Service Employees International Union, and its locals."
+words = ["seiu", "service employees international union"]
+
+[[term]]
+name = "Giffords"
+theme = "Endorsements"
+list = "groups"
+meaning = "The gun safety group Giffords, and its founder Gabby Giffords."
+words = ["giffords"]
+
+[[term]]
+name = "AFSCME"
+theme = "Endorsements"
+list = "groups"
+meaning = "The public employees' union AFSCME, its councils and its locals."
+words = ["afscme", "american federation of state"]
+
+[[term]]
+name = "UAW"
+theme = "Endorsements"
+list = "groups"
+meaning = "The United Auto Workers, its regions and its locals."
+words = ["uaw", "united auto workers", "united auto worker"]
+
+[[term]]
+name = "Human Rights Campaign"
+theme = "Endorsements"
+list = "groups"
+meaning = "The LGBTQ rights group Human Rights Campaign."
+words = ["human rights campaign"]
+
+[[term]]
+name = "National Right to Life"
+theme = "Endorsements"
+list = "groups"
+meaning = "The National Right to Life Committee, and its political funds."
+words = ["national right to life"]
+
+[[term]]
+name = "AIPAC"
+theme = "Endorsements"
+list = "groups"
+meaning = "The American Israel Public Affairs Committee."
+words = ["aipac"]
+
+[[term]]
+name = "jobs"
+theme = "Economy / Class"
+list = "gap"
+meaning = "Paid work, and how much of it there is."
+words = ["jobs"]
+skip = ["do their jobs", "doing their jobs", "do our jobs", "Steve Jobs"]
+
+[[term]]
+name = "taxes"
+theme = "Economy / Class"
+list = "gap"
+meaning = "Money people and firms must pay to governments."
+words = ["tax", "taxes", "taxation"]
+
+[[term]]
+name = "spending"
+theme = "Economy / Class"
+list = "gap"
+meaning = "Money being spent, mainly by governments."
+words = ["spending", "overspending"]
+skip = [
+  "spending time", "spending quality time", "spending countless hours", "spending years", "spending * years",
+  "spending more time", "spending the day",
+]
+
+[[term]]
+name = "regulation"
+theme = "Economy / Class"
+list = "gap"
+meaning = "Government rules for business and other activity."
+words = ["regulation", "regulations", "regulatory"]
+
+[[term]]
+name = "infrastructure"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "Roads, bridges, transit, networks and other public works."
+words = ["infrastructure"]
+
+[[term]]
+name = "education"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "Schooling, at any level."
+words = ["education", "educational"]
+
+[[term]]
+name = "higher education"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "Colleges and universities, and their cost."
+words = ["higher education", "higher ed"]
+
+[[term]]
+name = "agriculture"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "Farming, and policy for it."
+words = ["agriculture", "agricultural"]
+
+[[term]]
+name = "energy"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "Power and fuel, and policy for them."
+words = ["energy"]
+skip = [
+  "time and energy", "time, energy", "energy and passion", "positive energy", "youthful energy", "fresh energy",
+  "grassroots energy", "energy and drive", "boundless energy", "energy and enthusiasm",
+]
+
+[[term]]
+name = "the environment"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "The natural world, and its protection."
+words = [
+  "the environment", "our environment", "environmental", "environmentally", "environmentalist",
+  "environmentalists", "environmentalism",
+]
+
+[[term]]
+name = "Affordable Care Act / Obamacare"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "The 2010 health care law."
+words = [
+  "affordable care act", "obamacare", "ACA", "patient protection and affordable care act",
+  "patient protection & affordable care act",
+]
+skip = ["ACA 5"]
+
+[[term]]
+name = "COVID-19 / coronavirus / pandemic"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "The disease COVID-19, and the pandemic."
+words = ["covid*", "coronavirus", "pandemic"]
+skip = ["next pandemic"]
+
+[[term]]
+name = "homelessness"
+theme = "Programs / Policy"
+list = "gap"
+meaning = "Being without a home, and people who are."
+words = ["homelessness", "homeless"]
+
+[[term]]
+name = "immigration / immigrants / migrants"
+theme = "Security / Immigration"
+list = "gap"
+meaning = "People moving to the country to live, and policy for it."
+words = [
+  "immigration", "immigrant", "immigrants", "migrant", "migrants", "immigrate", "immigrates", "immigrated", "immigrating",
+]
+
+[[term]]
+name = "crime"
+theme = "Security / Immigration"
+list = "gap"
+meaning = "Acts against criminal law."
+words = ["crime", "crimes"]
+
+[[term]]
+name = "military"
+theme = "Security / Immigration"
+list = "gap"
+meaning = "The armed forces, and service in them."
+words = ["military"]
+
+[[term]]
+name = "Israel"
+theme = "Security / Immigration"
+list = "gap"
+meaning = "The country of Israel."
+words = ["israel"]
+skip = ["Steve Israel"]
+
+[[term]]
+name = "discrimination"
+theme = "Rights / Values"
+list = "gap"
+meaning = "Unequal treatment of people for who they are."
+words = ["discrimination", "discriminate", "discriminates", "discriminated", "discriminating", "discriminatory"]
+
+[[term]]
+name = "LGBTQ"
+theme = "Rights / Values"
+list = "gap"
+meaning = "Lesbian, gay, bisexual, transgender and queer people, and their rights."
+words = ["lgbt*"]
+
+[[term]]
+name = "economy / economic"
+theme = "Economy / Class"
+list = "author"
+meaning = "How the country or a place makes, earns and spends money, and policy for it."
+words = ["economy", "economies", "economic", "economically"]
+skip = ["fuel economy"]
+
+[[term]]
+name = "business"
+theme = "Economy / Class"
+list = "author"
+meaning = "Companies, and the people who own and run them."
+words = [
+  "business", "businesses", "businessman", "businessmen", "businesswoman", "businesswomen", "businessperson",
+  "businesspeople",
+]
+skip = [
+  "business hours", "business day*", "Fox Business", "unfinished business", "business of the people",
+  "business as usual", "people's business", "business of government",
+]
+
+[[term]]
+name = "manufacturing"
+theme = "Economy / Class"
+list = "author"
+meaning = "Making goods, and the companies that make them."
+words = ["manufacturing", "manufacturer", "manufacturers", "manufacture", "manufactures"]
+skip = ["browser manufacturer*"]
+
+[[term]]
+name = "innovation"
+theme = "Economy / Class"
+list = "author"
+meaning = "New technology, products and methods, as something policy should encourage."
+words = ["innovation", "innovations"]
+
+[[term]]
+name = "families"
+theme = "Economy / Class"
+list = "author"
+meaning = "Families as the people that policy affects."
+words = ["families"]
+
+[[term]]
+name = "the rich / the wealthy"
+theme = "Economy / Class"
+list = "author"
+meaning = "People with a great deal of money."
+words = [
+  "the rich", "the richest", "wealthy", "wealthiest", "super rich", "ultra rich", "superrich", "ultrawealthy",
+  "rich people",
+]
+skip = [
+  "the richest country", "the richest nation", "wealthiest nation*", "wealthiest countr*", "wealthy countr*",
+  "the wealthiest and most", "the rich history", "the rich tapestry",
+]
+
+[[term]]
+name = "poverty"
+theme = "Economy / Class"
+list = "author"
+meaning = "Being poor, and policy to reduce it."
+words = ["poverty"]
+
+[[term]]
+name = "groceries / grocery"
+theme = "Economy / Class"
+list = "author"
+meaning = "Food bought at a store, and what it costs."
+words = ["groceries", "grocery"]
+
+[[term]]
+name = "rent / renters / tenants"
+theme = "Economy / Class"
+list = "author"
+meaning = "What people pay for a home they do not own, and the people who pay it."
+words = ["rent", "rents", "renting", "renter", "renters", "tenant", "tenants", "rental assistance", "rental housing"]
+skip = ["sell, rent", "sell or rent", "trade, rent", "rent seek*"]
+
+[[term]]
+name = "homeowners / homeownership"
+theme = "Economy / Class"
+list = "author"
+meaning = "Owning a home, and the people who do."
+words = ["homeowner", "homeowners", "home owner", "home owners", "homeownership", "home ownership"]
+
+[[term]]
+name = "budget"
+theme = "Economy / Class"
+list = "author"
+meaning = "A government's plan for raising and spending money."
+words = ["budget", "budgets", "budgetary", "budgeting"]
+skip = ["family budget*", "household budget*", "families' budgets"]
+
+[[term]]
+name = "national debt / federal debt"
+theme = "Economy / Class"
+list = "author"
+meaning = "Money the federal government owes."
+words = [
+  "national debt", "national debts", "federal debt", "government debt", "public debt", "u.s. debt", "us debt",
+  "nation's debt", "country's debt", "debt ceiling", "debt limit",
+]
+
+[[term]]
+name = "Medicaid"
+theme = "Programs / Policy"
+list = "author"
+meaning = "The Medicaid program."
+words = ["medicaid"]
+
+[[term]]
+name = "out-of-pocket costs / deductibles / co-pays"
+theme = "Programs / Policy"
+list = "author"
+meaning = "What insured patients pay themselves for care."
+words = [
+  "out of pocket", "deductible", "deductibles", "copay", "copays", "co pay", "co pays", "copayment", "copayments",
+  "co payment", "co payments",
+]
+skip = ["tax deductible", "not deductible"]
+
+[[term]]
+name = "vaccines"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Vaccines, and rules about them."
+words = ["vaccine", "vaccines", "vaccination", "vaccinations", "vaccinate", "vaccinates", "vaccinated", "vaccinating"]
+
+[[term]]
+name = "SNAP / food stamps"
+theme = "Programs / Policy"
+list = "author"
+meaning = "The federal program that helps people buy food, once called food stamps."
+words = ["SNAP", "food stamp", "food stamps", "supplemental nutrition assistance"]
+
+[[term]]
+name = "seniors / the elderly"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Older people, and programs for them."
+words = ["seniors", "senior citizen", "senior citizens", "elderly"]
+skip = ["graduating seniors", "juniors and seniors", "high school seniors", "college seniors"]
+
+[[term]]
+name = "student loans / student debt"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Money borrowed to pay for college, and policy for it."
+words = [
+  "student loan", "student loans", "student debt", "student debts", "college debt", "college loan", "college loans",
+]
+
+[[term]]
+name = "STEM"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Science, technology, engineering and math in schools and jobs."
+words = [
+  "STEM", "science, technology, engineering, and math*", "science, technology, engineering and math*",
+  "science, technology, engineering, & math*", "science, technology, engineering & math*",
+]
+
+[[term]]
+name = "oil"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Petroleum, its industry, and policy for it."
+words = ["oil"]
+skip = ["olive oil"]
+
+[[term]]
+name = "fossil fuels"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Coal, oil and natural gas, named together."
+words = ["fossil fuel", "fossil fuels"]
+
+[[term]]
+name = "carbon / greenhouse gases"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Carbon and other gases that warm the climate."
+words = ["carbon", "greenhouse gas", "greenhouse gases", "greenhouse gasses"]
+skip = ["Carbon County", "carbon fiber", "carbon monoxide"]
+
+[[term]]
+name = "Green New Deal"
+theme = "Programs / Policy"
+list = "author"
+meaning = "The Green New Deal, a plan on climate and jobs."
+words = ["green new deal", "GND"]
+
+[[term]]
+name = "clean air / clean water"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Air and water without pollution."
+words = ["clean air", "clean water", "clean drinking water", "cleaner air", "cleaner water"]
+
+[[term]]
+name = "mail voting / absentee voting"
+theme = "Programs / Policy"
+list = "author"
+meaning = "Voting with a ballot that is mailed, or cast before election day because the voter will be away."
+words = [
+  "vote by mail", "votes by mail", "voted by mail", "voting by mail", "ballot by mail", "ballots by mail",
+  "mail in voting", "mail in ballot", "mail in ballots", "mail in vote", "mail in votes", "mail voting",
+  "mail ballot", "mail ballots", "absentee ballot", "absentee ballots", "absentee voting", "absentee vote",
+  "absentee votes", "absentee voter", "absentee voters", "vote absentee", "voting absentee",
+]
+
+[[term]]
+name = "national emergency / public health emergency"
+theme = "Programs / Policy"
+list = "author"
+meaning = "An emergency declared or called for a whole nation, state or public, such as a public health emergency."
+words = [
+  "national emergency", "national emergencies", "public health emergency", "public health emergencies",
+  "state of emergency", "states of emergency", "climate emergency", "emergency powers",
+]
+
+[[term]]
+name = "undocumented"
+theme = "Security / Immigration"
+list = "author"
+meaning = "Immigrants without legal status."
+words = ["undocumented"]
+
+[[term]]
+name = "national defense"
+theme = "Security / Immigration"
+list = "author"
+meaning = "Protecting the country with its armed forces."
+words = ["national defense", "nation's defense", "country's defense"]
+
+[[term]]
+name = "wars"
+theme = "Security / Immigration"
+list = "author"
+meaning = "Armed conflict."
+words = ["war", "wars"]
+skip = [
+  "war chest*", "war room*", "star wars", "culture war*", "trade war*", "tariff war*", "war on drug*", "drug war*",
+  "war on poverty", "war on coal", "war on energy", "war on american energy", "war on fossil fuels", "war on cheap",
+  "economic war*", "political war*", "war on women", "war on parents",
+]
+
+[[term]]
+name = "Ukraine"
+theme = "Security / Immigration"
+list = "author"
+meaning = "The country of Ukraine, and the war there."
+words = ["ukraine"]
+
+[[term]]
+name = "Afghanistan"
+theme = "Security / Immigration"
+list = "author"
+meaning = "The country of Afghanistan, and the war there."
+words = ["afghanistan"]
+
+[[term]]
+name = "equality"
+theme = "Rights / Values"
+list = "author"
+meaning = "Equal rights and treatment for people."
+words = ["equality"]
+
+[[term]]
+name = "equity / equitable"
+theme = "Rights / Values"
+list = "author"
+meaning = "Fair treatment and outcomes for people."
+words = ["equity", "equitable", "equitably"]
+skip = ["private equity", "actors' equity", "actors equity"]
+
+[[term]]
+name = "racial justice / racial equality"
+theme = "Rights / Values"
+list = "author"
+meaning = "Fair and equal treatment of people of every race."
+words = ["racial justice", "racially just", "racial equality", "racial equity"]
+
+[[term]]
+name = "inclusion / inclusive"
+theme = "Rights / Values"
+list = "author"
+meaning = "Making a place for people of every kind."
+words = ["inclusion", "inclusive", "inclusivity", "inclusiveness"]
+skip = ["all inclusive"]
+
+[[term]]
+name = "disparities"
+theme = "Rights / Values"
+list = "author"
+meaning = "Unequal outcomes between groups of people."
+words = ["disparity", "disparities"]
+
+[[term]]
+name = "disabilities / disabled"
+theme = "Rights / Values"
+list = "author"
+meaning = "People with disabilities, and programs and rights for them."
+words = ["disability", "disabilities", "disabled"]
+
+[[term]]
+name = "America First"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "The slogan and policy of putting America first."
+words = ["america first", "american first"]
+
+[[term]]
+name = "conservative"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "The conservative side in politics, its people and its values."
+words = ["conservative", "conservatives", "conservatism"]
+skip = ["conservative estimate*"]
+
+[[term]]
+name = "progressive"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "The progressive side in politics, its people and its values."
+words = ["progressive", "progressives", "progressivism"]
+skip = ["progressive tax*", "progressive income"]
+
+[[term]]
+name = "communism / communist"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "Communism, and people, parties or governments called communist."
+words = ["communism", "communist", "communists", "communistic"]
+
+[[term]]
+name = "partisan / partisanship"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "Putting a party first."
+words = ["partisan", "partisans", "partisanship", "hyperpartisan", "hyperpartisanship"]
+skip = ["non partisan*", "bi partisan*", "multi partisan", "cross partisan"]
+
+[[term]]
+name = "both parties / both sides of the aisle"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "The two major parties, named together."
+words = [
+  "both parties", "both major parties", "both political parties", "both major political parties",
+  "both sides of the aisle", "both sides of the political aisle",
+]
+
+[[term]]
+name = "lobbyists / lobbying"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "People paid to influence government, and their work."
+words = ["lobbyist", "lobbyists", "lobbying", "lobby", "lobbies", "lobbied"]
+skip = ["in the lobby"]
+
+[[term]]
+name = "overreach"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "Government going beyond its proper power."
+words = ["overreach", "overreaches", "overreached", "overreaching", "over reach", "over reaching"]
+
+[[term]]
+name = "independent-minded / independent voice"
+theme = "Opponents / Politics"
+list = "author"
+meaning = "Independence from party in a person's thinking and leadership."
+words = [
+  "independent minded", "independent mind", "independent mindedness", "independent voice", "independent voices",
+  "independent leader", "independent leaders", "independent leadership", "independent thinker", "independent thinkers",
+  "independent thinking", "independent spirit", "independent streak", "fiercely independent", "independently minded",
+]
