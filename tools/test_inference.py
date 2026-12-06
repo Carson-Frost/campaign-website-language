@@ -7,6 +7,7 @@ import unittest
 
 import inference as inf
 from common import ROOT
+from terms import TERMS
 
 # The fifteen p-values of Benjamini and Hochberg (1995), their worked example.
 BH_1995 = [0.0001, 0.0004, 0.0019, 0.0095, 0.0201, 0.0278, 0.0298, 0.0344, 0.0459, 0.3240, 0.4262, 0.5719,
@@ -148,12 +149,12 @@ class TableTest(unittest.TestCase):
             terms = {r["term"] for r in csv.DictReader(f)}
         years = {"2020", "2022", "2024", "2026"}
         self.assertEqual({(r[1], r[2]) for r in self.gaps}, {(t, y) for t in terms for y in years})
-        self.assertEqual(len(self.gaps), 57 * 4)
+        self.assertEqual(len(self.gaps), len(TERMS) * 4)
 
     def test_working_families_2020_matches_the_walkthrough_example(self):
         row = next(r for r in self.gaps if r[1] == "working families" and r[2] == "2020")
-        self.assertEqual((row[3], row[4]), (120, 370))
-        self.assertAlmostEqual(row[7], 120 / 370, places=4)
+        self.assertEqual((row[3], row[4]), (149, 381))
+        self.assertAlmostEqual(row[7], 149 / 381, places=4)
 
     def test_intervals_contain_their_estimates(self):
         for r in self.gaps:
@@ -170,7 +171,7 @@ class TableTest(unittest.TestCase):
 
     def test_each_wave_is_adjusted_on_its_own(self):
         early = [r for r in self.gaps if int(r[2]) <= 2024]
-        self.assertEqual(len(early), 57 * 3)
+        self.assertEqual(len(early), len(TERMS) * 3)
         recomputed = inf.benjamini_hochberg([float(r[16]) for r in early])
         for r, q in zip(early, recomputed):
             self.assertAlmostEqual(float(r[17]), q, delta=abs(q) * 1.5e-2 + 1e-12)

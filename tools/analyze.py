@@ -11,7 +11,7 @@ words and passes screen(), which drops text that is not campaign content.
 
 Outputs in results/: coverage.csv, term_shares.csv, term_shares_2026_live.csv,
 distinctive_terms.csv, examples.json, corpus_stats.json, excluded_sites.csv (screened out),
-term_matches_sample.csv (20 random users per term, for hand-coding match precision), selection.csv
+selection.csv
 (analyzed against unanalyzed candidates; needs artifacts/data/results.csv from vote_results.py and
 artifacts/data/seat_pres.csv from seat_pres.py) and
 term_shares_panel.csv (candidates analyzed in two or more years),
@@ -19,17 +19,17 @@ term_shares_min_words.csv (shares at 50, 100 and 200 words), site_length.csv (wo
 term_shares_added.csv (shares for the added abortion wordings in terms.ADDED_TERMS).
 """
 import csv
-import functools
 import json
 import random
 import re
+import statistics
 from collections import Counter, defaultdict
 
 import numpy as np
 
 from common import ROOT, DATA
 from match_fec import toks
-from sites import MAX_PAGES, main_host, norm_site
+from sites import main_host, norm_site
 from terms import ADDED_TERMS, TERMS
 
 MIN_WORDS = 100
@@ -68,18 +68,22 @@ CAMPAIGN = re.compile(r"\b(?:congress(?:ional|man|woman)?|senat(?:e|or)|elect(?:
                       r"progressive|polic(?:y|ies))\b", re.I)
 SPAM = re.compile(r"\b(?:slots?|slot\d+|casino|judi|togel|gacor|sbobet|maxwin|poker|jackpot|viagra|cialis)\b", re.I)
 SPAM_ONLY = re.compile(r"\b(?:slot\d+|togel|gacor|sbobet|maxwin)\b", re.I)
+# A notice the browser shows when scripts are off, such as "JavaScript is disabled in your browser."
+BROWSER_NOTICE = re.compile(r"\bjavascript is disabled\b", re.I)
 DEAD = re.compile(r"domain (?:is )?for sale|buy this domain|hosting provider|account (?:has been )?suspended|"
                   r"site (?:is )?(?:temporarily )?unavailable|this site can.t be reached|parked free", re.I)
 
 
 def para_kind(p):
-    """Paragraphs dropped before analysis: page code, spam, placeholder (lorem ipsum) and Spanish text.
+    """Paragraphs dropped before analysis: page code, browser notices, spam, placeholder (lorem ipsum) and Spanish text.
 
     The English term list cannot read placeholder or Spanish text, and spam injected into a hacked
     campaign site is not the campaign's.
     """
     if len(re.findall(r"[{};]\s*-*[\w-]+\s*:", p)) >= 3 or len(re.findall(r"\.css-\w", p)) >= 3:
         return "page code"  # stylesheet fragments that strip_css could not parse
+    if BROWSER_NOTICE.search(p) and len(p.split()) <= 20:
+        return "page code"
     hits = {m.lower() for m in SPAM.findall(p)}  # one hit alone may be a name such as Judi
     if len(hits) >= 2 or SPAM_ONLY.search(p):
         return "spam"
@@ -90,14 +94,21 @@ def para_kind(p):
     return "not English" if es >= 2 and es > en else ""
 
 
-def load_texts(live2026=False, paras_out=None, window=WINDOW):
+def load_meta():
+    """{(year, cand_key): row of sites_input.csv}."""
+    with open(DATA / "sites_input.csv", encoding="utf-8") as f:
+        return {(r["year"], r["cand_key"]): r for r in csv.DictReader(f)}
+
+
+def load_texts(live2026=False, paras_out=None, window=WINDOW, meta=None):
     """meta, texts, source, status and dropped: words removed per candidate-year by para_kind().
 
     paras_out, a list, receives (key, paragraph, para_kind) for every paragraph (check_language.py).
     window picks the Common Crawl collection (cc.py --window): "60" is pages_cc.jsonl, and "120" or
     "year" is pages_cc_120.jsonl or pages_cc_year.jsonl. The Wayback pages are the 60-day collection.
+    meta is load_meta(), or the same with other addresses as the website (choose_address.py).
     """
-    meta = {(r["year"], r["cand_key"]): r for r in csv.DictReader(open(DATA / "sites_input.csv", encoding="utf-8"))}
+    meta = meta or load_meta()
     site = {k: norm_site(r["website"])[0] for k, r in meta.items() if r["website"]}
     pages = defaultdict(lambda: defaultdict(list))
     status = defaultdict(dict)
@@ -127,7 +138,7 @@ def load_texts(live2026=False, paras_out=None, window=WINDOW):
             continue
         paras, seen = [], set()
         docs = by_mode[mode]
-        docs = [d for d in docs if d["kind"] == "home"][:1] + [d for d in docs if d["kind"] != "home"][:MAX_PAGES]
+        docs = [d for d in docs if d["kind"] == "home"][:1] + [d for d in docs if d["kind"] != "home"]
         for d in docs:
             for para in d["text"].split("\n"):
                 para = strip_css(normalize(para)).strip()
@@ -149,14 +160,28 @@ def load_texts(live2026=False, paras_out=None, window=WINDOW):
 REVIEWED_CAMPAIGN = {("2022", "H2NJ03308")}  # flagged, but hand review found genuine issue posts by the candidate
 # Passed screen(), but hand review found only site-builder page titles, each with the same site description.
 REVIEWED_NOT_CAMPAIGN = {("2026", "H4TX14111"): "site-builder page titles only",
-                         ("2026", "H6IL01191"): "site-builder page titles only"}
+                         ("2026", "H6IL01191"): "site-builder page titles only",
+                         ("2026", "H6GA04194"): "site-builder page titles only"}
+
+
+# A paragraph that tells the reader about the site itself: privacy, cookies and consent to messages; the
+# reader's browser; a request to sign up; and the sample page of a new WordPress site.
+NOTICE = re.compile(r"privacy policy|cookies?\b|personal (?:information|data)|terms (?:of|and|&) |cloudflare|opt(?:ing|ed)?[- ](?:out|in)\b|"
+                    r"consent|autodial|data rates|unsubscribe|java ?script|your browser|browser you are using|different browser|"
+                    r"sign up (?:below|for|to|today)|subscribe|form not loading|wordpress|example page|doohickey|bike messenger", re.I)
+SENTENCE = 8  # words; a shorter paragraph is a menu entry, a heading or a button
+
+
+def own_sentences(text):
+    """The paragraphs of a site that are long enough for a sentence and are not a notice."""
+    return [p for p in text.split("\n") if len(p.split()) >= SENTENCE and not NOTICE.search(p)]
 
 
 def screen(text, row, key=None):
     """Why a candidate-year's text is not campaign content, or "" when it is.
 
-    Hosting-error or parked pages, and text with neither the candidate's name nor any campaign or
-    political word.
+    Hosting-error or parked pages; text with neither the candidate's name nor any campaign or political
+    word; and text with no sentence of its own, only notices and menus (own_sentences()).
     """
     if key in REVIEWED_CAMPAIGN:
         return ""
@@ -165,6 +190,8 @@ def screen(text, row, key=None):
     names = [t for t in toks(row["name"]) if len(t) >= 4][-2:] or toks(row["name"])[-1:]
     if not CAMPAIGN.search(text) and not any(re.search(rf"\b{t}\b", text, re.I) for t in names):
         return "no candidate name or campaign words"
+    if not own_sentences(text):
+        return "notices and menus only"
     return ""
 
 
@@ -251,58 +278,6 @@ DISTINCT_HEADER = ["year", "kind", "favors", "rank", "term", "welch_t", "dem_mea
                    "dem_candidates_using", "rep_candidates_using", "dem_analyzed", "rep_analyzed"]
 
 
-MATCH_CODES = RESULTS / "match_codes.csv"
-CONTEXT = 40  # characters each side that identify a judged match in any text of the same site
-
-
-def _context(t, a, b):
-    return re.sub(r"\s+", " ", t[max(0, a - CONTEXT):b + CONTEXT])
-
-
-@functools.cache
-def wrong_meaning():
-    """{(year, cand_key, term): contexts} of the matches read in full and coded 0 (another meaning).
-
-    results/match_codes.csv holds every judged match; sources auto and read cover every match of their
-    terms, so only those drop matches (the 20-match samples of the other terms do not). Its positions are
-    in the main analyzed text; each match is kept as its surrounding text, so the same match is found in
-    another text of the site (another collection window, the live crawl).
-    """
-    rows = [r for r in csv.DictReader(open(MATCH_CODES, encoding="utf-8"))
-            if r["source"] in ("auto", "read") and r["code"] == "0"]
-    texts = analyzed_texts()[-1]
-    out = defaultdict(set)
-    for r in rows:
-        t, a, b = texts[(r["year"], r["cand_key"])], int(r["start"]), int(r["end"])
-        assert t[a:b] == r["match"], r["match_id"]
-        out[(r["year"], r["cand_key"], r["term"])].add(_context(t, a, b))
-    return out
-
-
-def right_matches(lab, p, k, t, wrong=None):
-    """Matches of term lab's pattern p in candidate-year k's text t, less those coded as another meaning."""
-    if lab not in coded_terms():
-        return list(p.finditer(t))
-    drop = (wrong if wrong is not None else wrong_meaning()).get((k[0], k[1], lab))
-    return [m for m in p.finditer(t) if not drop or _context(t, m.start(), m.end()) not in drop]
-
-
-def first_match(lab, p, k, t, wrong=None):
-    """The first right-meaning match, or None: a site uses a term when this is not None."""
-    m = p.search(t)
-    if m is None or lab not in coded_terms():
-        return m
-    ms = right_matches(lab, p, k, t, wrong)
-    return ms[0] if ms else None
-
-
-@functools.cache
-def coded_terms():
-    """Terms whose every match was judged (sources auto and read in results/match_codes.csv)."""
-    return frozenset(r["term"] for r in csv.DictReader(open(MATCH_CODES, encoding="utf-8"))
-                     if r["source"] in ("auto", "read"))
-
-
 def share_rows(analyzed, meta, pats):
     hits, denom = defaultdict(Counter), Counter()
     for k, t in analyzed.items():
@@ -311,7 +286,7 @@ def share_rows(analyzed, meta, pats):
             cell = (k[0], office, r["party_group"])
             denom[cell] += 1
             for th, lab, p in pats:
-                if first_match(lab, p, k, t):
+                if p.search(t):
                     hits[cell][lab] += 1
     return [[th, lab, *cell, hits[cell][lab], denom[cell], round(hits[cell][lab] / denom[cell], 4)]
             for th, lab, _ in pats for cell in sorted(denom)]
@@ -334,20 +309,12 @@ def distinct(ranked, k=40):
     return out
 
 
-def match_sample(analyzed, meta, pats, n=20):
-    """n candidate-years per term drawn at random from those using it, each shown at one random match."""
-    rows = []
-    for _, lab, p in pats:
-        rng = random.Random(f"precision {lab}")
-        users = [k for k in sorted(analyzed) if p.search(analyzed[k])]
-        for k in rng.sample(users, min(n, len(users))):
-            t = analyzed[k].replace("\n", " ")
-            m = rng.choice(list(p.finditer(t)))
-            a = t.rfind(" ", 0, max(0, m.start() - 160)) + 1
-            b = t.find(" ", m.end() + 160)
-            r = meta[k]
-            rows.append([lab, k[0], r["party_group"], k[1], r["name"], t[a:m.start()], m.group(0), t[m.end():b if b > 0 else None]])
-    return rows
+def length_summary(counts):
+    """[analyzed, 25th percentile, median, 75th percentile, mean] of the words per site."""
+    v = sorted(counts)
+    q = lambda p: v[min(len(v) - 1, int(p * len(v)))]
+    mid = statistics.median(v)
+    return [len(v), q(0.25), int(mid) if mid == int(mid) else mid, q(0.75), round(sum(v) / len(v))]
 
 
 def close(dem_share):
@@ -420,15 +387,10 @@ def main():
             r, t = meta[k], texts[k]
             w.writerow([k[0], k[1], r["name"], r["party_group"], r["website"], excluded[k],
                         words[k] + sum(dropped[k].values()), words[k], t[:300].replace("\n", " | ")])
-    pats = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in TERMS]
     _, live_texts, _, _, _ = load_texts(live2026=True)
     live = {k: t for k, t in live_texts.items() if k[0] == "2026" and len(t.split()) >= MIN_WORDS and k in meta
             and not screen(t, meta[k], k)}
 
-    with open(RESULTS / "term_matches_sample.csv", "w", newline="", encoding="utf-8") as f:
-        w = csv.writer(f)
-        w.writerow(["term", "year", "party_group", "cand_key", "name", "before", "match", "after"])
-        w.writerows(match_sample(analyzed, meta, pats))
     with open(RESULTS / "selection.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SELECTION_HEADER)
@@ -441,11 +403,11 @@ def main():
     with open(RESULTS / "term_shares_panel.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SHARE_HEADER)
-        w.writerows(r for r in share_rows(panel, meta, pats) if r[3] == "All")
+        w.writerows(r for r in share_rows(panel, meta, TERMS) if r[3] == "All")
     with open(RESULTS / "term_shares_2026_live.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SHARE_HEADER)
-        w.writerows(share_rows(live, meta, pats))
+        w.writerows(share_rows(live, meta, TERMS))
 
     cov = Counter()
     for k, r in meta.items():
@@ -470,28 +432,24 @@ def main():
         w.writerow(["min_words"] + SHARE_HEADER)
         for m in (50, MIN_WORDS, 200):
             sub = analyzed if m == MIN_WORDS else analyzed_texts(m, loaded)[-1]
-            w.writerows([m] + r for r in share_rows(sub, meta, pats) if r[3] == "All")
+            w.writerows([m] + r for r in share_rows(sub, meta, TERMS) if r[3] == "All")
     lengths = defaultdict(list)
     for k in analyzed:
         lengths[(k[0], meta[k]["party_group"])].append(words[k])
     with open(RESULTS / "site_length.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(["year", "party_group", "analyzed", "words_p25", "words_median", "words_p75", "words_mean"])
-        for (y, g), v in sorted(lengths.items()):
-            v.sort()
-            q = lambda p: v[min(len(v) - 1, int(p * len(v)))]
-            w.writerow([y, g, len(v), q(0.25), q(0.5), q(0.75), round(sum(v) / len(v))])
+        w.writerows([y, g, *length_summary(v)] for (y, g), v in sorted(lengths.items()))
 
     with open(RESULTS / "term_shares.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SHARE_HEADER)
-        w.writerows(share_rows(analyzed, meta, pats))
+        w.writerows(share_rows(analyzed, meta, TERMS))
 
-    added = [(th, lab, re.compile(rx, re.I)) for th, lab, rx in ADDED_TERMS]
     with open(RESULTS / "term_shares_added.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
         w.writerow(SHARE_HEADER)
-        w.writerows(share_rows(analyzed, meta, added))
+        w.writerows(share_rows(analyzed, meta, ADDED_TERMS))
 
     with open(RESULTS / "distinctive_terms.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.writer(f)
@@ -508,11 +466,11 @@ def main():
         if r["party_group"] not in ("Democratic", "Republican", "Independent"):
             continue
         t = analyzed[k].replace("\n", " ")
-        for th, lab, p in pats:
+        for th, lab, p in TERMS:
             slot = kwic[(lab, k[0], r["party_group"])]
             if len(slot) >= 4:
                 continue
-            m = first_match(lab, p, k, t)
+            m = p.search(t)
             if not m:
                 continue
             a, b = max(0, m.start() - 110), min(len(t), m.end() + 110)
@@ -527,7 +485,7 @@ def main():
              "min_words_met": len(long_enough), "excluded_not_campaign": len(excluded), "analyzed": len(analyzed),
              "panel_candidates": sum(len(v) >= 2 for v in years_of.values()), "panel_candidate_years": len(panel),
              "min_words": MIN_WORDS, "source_counts": Counter(source[k] for k in analyzed),
-             "median_words": sorted(len(t.split()) for t in analyzed.values())[len(analyzed) // 2] if analyzed else 0}
+             "median_words": length_summary([len(t.split()) for t in analyzed.values()])[2] if analyzed else 0}
     json.dump(stats, open(RESULTS / "corpus_stats.json", "w"), indent=1, default=dict)
     print(json.dumps(stats, default=dict))
 

@@ -2,14 +2,16 @@
 
 Keeps only captures dated inside the window ending on election day: the 60 days before it (the
 default), 120 days, or the whole election year from January 1. For each page the latest capture in
-the window is used. Page choice matches sites.py: the homepage plus up to MAX_PAGES linked pages,
-preferring issue and biography pages.
+the window is used. Page choice matches sites.py: the homepage and every
+page it links to that has a capture in the window, except the skipped kinds (sites.SKIP), or every
+captured page when no homepage with links to follow was captured. The run ends with sites.guard.
 
 Reads artifacts/data/sites_input.csv. Appends to artifacts/data/pages_cc.jsonl for the 60-day
 window and to pages_cc_120.jsonl or pages_cc_year.jsonl for the others.
 Usage: cc.py [--window 60|120|year] [years...]   (default 60, and 2020 2022 2024)
 """
 import csv
+import errno
 import gzip
 import hashlib
 import json
@@ -24,7 +26,7 @@ from datetime import date, timedelta
 import requests
 
 from common import CACHE, DATA, GENERAL_DAY, OFFLINE, RESEARCH_UA
-from sites import MAX_PAGES, WINDOW_DAYS, choose, extract, links, main_host, norm_site, page_key
+from sites import WINDOW_DAYS, choose, extract, guard, links, main_host, norm_site, page_key
 
 CRAWLS = {
     2020: ["CC-MAIN-2020-40", "CC-MAIN-2020-45"],
@@ -49,6 +51,9 @@ S = requests.Session()
 S.headers["User-Agent"] = RESEARCH_UA
 lock = threading.Lock()
 _next = [0.0]
+# Windows Defender flags a few saved pages (base64 script data) and blocks opening them, which Python
+# reports as [Errno 22] Invalid argument. Such a page is skipped; the site's other pages are kept.
+VIRUS_ERRORS = (225, 226)  # ERROR_VIRUS_INFECTED, ERROR_VIRUS_DELETED (open() gives only errno EINVAL)
 
 
 def pace(delay=1.0):
@@ -184,7 +189,13 @@ def record(rec):
             return body.decode(cs, errors="replace")
         except LookupError:
             return body.decode("utf-8", errors="replace")
-    return cached("ccw", f"{rec['filename']} {rec['offset']}", produce)
+    try:
+        return cached("ccw", f"{rec['filename']} {rec['offset']}", produce)
+    except OSError as e:
+        if getattr(e, "winerror", None) not in VIRUS_ERRORS and e.errno != errno.EINVAL:
+            raise
+        print("skipped, blocked by the antivirus:", rec["url"], flush=True)
+        return ""
 
 
 def bounds(year, window):
@@ -208,11 +219,11 @@ def collect(row, window="60"):
                 latest[k] = rec
     if not latest:
         return []
-    out, home_links = [], []
+    out, home_links = [], None
     home = latest.get("/") or latest.get("/home") or latest.get("/index.html")
     if home:
         html = record(home)
-        home_links = links(html, home["url"], domain)
+        home_links = links(html, home["url"], domain) or None  # none to follow: read every saved page
         out.append(("home", home, html))
     for k in choose(latest, home_links):
         out.append(("page", latest[k], record(latest[k])))
@@ -258,6 +269,7 @@ def main(years, window="60"):
             if i % 100 == 0:
                 print(i, flush=True)
     print("done")
+    guard(out, rows)
 
 
 if __name__ == "__main__":
