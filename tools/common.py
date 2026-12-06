@@ -1,4 +1,5 @@
 """Shared paths, HTTP fetching with an on-disk cache, and party normalization."""
+import csv
 import hashlib
 import html
 import os
@@ -11,7 +12,7 @@ import requests
 
 ROOT = Path(__file__).resolve().parent.parent
 ART = ROOT / "artifacts"
-CACHE = ART / "cache"
+CACHE = Path(os.environ.get("CACHE_DIR") or ART / "cache")  # CACHE_DIR lets a worktree share the main cache
 DATA = ART / "data"
 DATA.mkdir(parents=True, exist_ok=True)
 
@@ -92,6 +93,22 @@ def fetch(url, kind, delay=2.0, tries=6, timeout=60, backoff=300, valid=None):
     raise RuntimeError(f"fetch failed {url}: {err}")
 
 
+def progress(step, note):
+    """Append a timestamped line about a step to artifacts/progress.txt, so a long run shows how far it is."""
+    with open(ART / "progress.txt", "a", encoding="utf-8") as f:
+        f.write(f"{time.strftime('%H:%M:%S')} {step}: {note}\n")
+
+
+def counting(step, items, unit):
+    """Yield items, writing "<done> of <total> <unit>" to progress.txt about every 5% of the way."""
+    items = list(items)
+    every = max(1, len(items) // 20)
+    for i, x in enumerate(items, 1):
+        yield x
+        if i % every == 0 or i == len(items):
+            progress(step, f"{i} of {len(items)} {unit}")
+
+
 def text_of(fragment):
     fragment = re.sub(r"<(script|style)\b.*?</\1>", " ", fragment, flags=re.S | re.I)
     return re.sub(r"\s+", " ", html.unescape(re.sub(r"<[^>]+>", " ", fragment))).strip()
@@ -108,6 +125,12 @@ PARTY_GROUPS = {
 
 
 def party_group(label):
+    """The study's four groups. A nominee on several ballot lines ("D / Working Families Party",
+    "Republican Party, Conservative Party") belongs to the major party among them."""
+    lines = re.split(r"\s*[/,]\s*", label or "")
+    if len(lines) > 1:
+        groups = [party_group(x) for x in lines]
+        return next((g for g in groups if g in ("Democratic", "Republican")), "Third party")
     label = re.sub(r"\s+Party$", "", (label or "").strip())
     if label in PARTY_GROUPS:
         return PARTY_GROUPS[label]
@@ -118,3 +141,10 @@ def party_group(label):
     if re.fullmatch(r"(?i)(independent|no party.*|unaffiliated|nonpartisan|unenrolled|non-?party.*)", label):
         return "Independent"
     return "Third party" if label else "Unknown"
+
+
+def corrections():
+    """{(year, bp_url, field): value} from corrections.csv: facts the sources get wrong in a way no rule can
+    find, each with the source that shows the right value. An empty website means there is none."""
+    with open(Path(__file__).with_name("corrections.csv"), encoding="utf-8") as f:
+        return {(r["year"], r["bp_url"], r["field"]): r["value"] for r in csv.DictReader(f)}
