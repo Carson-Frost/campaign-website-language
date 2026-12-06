@@ -1,23 +1,26 @@
 """Attach FEC candidate IDs to the Ballotpedia candidate lists for every year.
 
-Matches within the same election year, state, office and district on last name, then first name,
-against the FEC candidate master files artifacts/fec/cn{yy}.zip.
+Matches each candidate within the state and office against the FEC candidate master file of that election
+(artifacts/fec/cn{yy}.zip) by name, party, status and district (see fec_number()).
 Reads artifacts/data/candidates_bp_2020_2022_2024.csv and candidates_bp_2026.csv.
 Drops candidates the FEC's certified results list as unopposed in the general (see unopposed()).
 Writes artifacts/data/candidates.csv (the study's candidate list) and, as a cross-check against the
 FEC general-election lists for 2020-2024 (candidates_fec.csv), results/list_crosscheck.csv.
 """
 import csv
+import functools
 import io
 import re
 import unicodedata
 import zipfile
-from collections import Counter
+from collections import Counter, namedtuple
 
-from common import ART, ROOT, DATA
+from common import ART, DATA, ROOT, corrections, party_group
 
 SUFFIX = {"jr", "sr", "ii", "iii", "iv", "v", "md", "phd", "dr", "mr", "mrs", "ms"}
 LISTS = ("candidates_bp_2020_2022_2024.csv", "candidates_bp_2026.csv")
+# One entry of an FEC file; status is I for an incumbent, and year the latest election it registered for.
+Person = namedtuple("Person", "fec_id last first party district status year")
 GROUPS = ("Democratic", "Republican", "Independent", "Third party")
 
 
@@ -26,56 +29,94 @@ def toks(s):
     return [t for t in re.findall(r"[a-z]+", s) if t not in SUFFIX]
 
 
-def fec_pool(year):
-    pool = {}
+@functools.cache
+def fec_people(year):
+    """{(state, office): [Person]} from the FEC candidate master file of that election."""
+    people = {}
     z = zipfile.ZipFile(ART / "fec" / f"cn{year % 100}.zip")
     for line in io.TextIOWrapper(z.open("cn.txt"), encoding="latin-1"):
         f = line.rstrip("\n").split("|")
-        if f[3] != str(year) or f[5] not in ("H", "S"):
+        if f[5] not in ("H", "S"):
             continue
         last, _, first = f[1].partition(",")
-        key = (f[4], "Senate" if f[5] == "S" else "House", "S" if f[5] == "S" else f[6].zfill(2))
-        pool.setdefault(key, []).append((f[0], toks(last), toks(first)))
-    return pool
+        people.setdefault((f[4], "Senate" if f[5] == "S" else "House"), []).append(
+            Person(f[0], toks(last), toks(first), f[2], f[6].zfill(2), f[7], f[3]))
+    return people
 
 
-def match(pool, r):
-    d = "S" if r["office"] == "Senate" else r["district"]
-    cands = pool.get((r["state"], r["office"], d), [])
-    nt = toks(r["name"])
-    joined = "".join(nt)  # "GreyBull" on one list, "Grey Bull" on the other
-    best = [c for c in cands if c[1] and (c[1][-1] in nt or "".join(c[1]) in joined)]
-    if len(best) > 1:
-        best = [c for c in best if c[2] and c[2][0] in nt] or best[:1]
-    if not best:
-        best = [c for c in cands if set(c[1]) & set(nt) and set(c[2]) & set(nt)]
-    return best[0][0] if best else ""
+def given(name, p, letters):
+    """Whether a given name of the candidate starts like one of p's, in its first letters."""
+    return any(a[:letters] == b[:letters] for a in p.first + p.last for b in toks(name)[:-1])
 
 
-def ballot_pool(fec):
-    """The FEC general-election lists (2020-2024) as a match pool; a row may carry several IDs."""
-    pool = {}
+def same_person(name, p):
+    """Whether p can be the candidate: the same surname, or p's entry with its parts out of order.
+
+    The master file has entries such as "ARENHOLZ, ASHLEY HINSON" for Ashley Hinson and "NICK, LALOTA"
+    for Nick LaLota, and one list may join or spell a name in another way ("GreyBull", "Grey Bull").
+    """
+    nt, joined = toks(name), "".join(p.last)
+    if not joined:
+        return False
+    spelled = len(joined) >= 5 and joined in "".join(nt) and given(name, p._replace(last=[]), 2)
+    return p.last[-1] in nt[1:] or spelled or (nt[-1] in p.last + p.first and given(name, p, 2))
+
+
+OPPOSITE = {"Democratic": ("REP",), "Republican": ("DEM", "DFL")}
+
+
+def fec_number(r, people, listed=()):
+    """The FEC candidate number of r, a row of the candidate list, or "".
+
+    people holds the master file's entries for r's state and office. listed holds the numbers the FEC's own
+    general-election list prints beside r's name. They settle a choice between one person's duplicate
+    registrations, but the lists print another candidate's number beside some names. So a number is taken
+    only from a master entry that can be this person, and the entry that agrees with r on the most of
+    given name, election year, district, status and printed number wins. Among entries with the surname,
+    one of the opposite major party is a last resort.
+    """
+    def fit(p):
+        seat = p.district == (r["district"] if r["office"] == "House" else "00")
+        agree = (given(r["name"], p, 1), p.year == r["year"], seat, (p.status == "I") == bool(int(r["incumbent"])),
+                 p.fec_id in listed)
+        return p.party not in OPPOSITE.get(r["party_group"], ()), sum(agree), seat, toks(r["name"])[0] in p.first
+
+    def plausible(p):
+        return p.fec_id in listed or given(r["name"], p, 1) or (p.year == r["year"] and fit(p)[2])
+
+    fits = [p for p in people if same_person(r["name"], p) and plausible(p)]
+    return max(fits, key=fit).fec_id if fits else next(iter(listed), "")
+
+
+def best_person(r, people):
+    """The entry of one race's list that is r, a row of the candidate list, or None."""
+    return max((p for p in people if same_person(r["name"], p)),
+               key=lambda p: (p.party == r["party_group"], given(r["name"], p, 2), given(r["name"], p, 1)), default=None)
+
+
+def ballot_people(fec):
+    """{(year, state, office, district): [Person]} from the FEC general-election lists (2020-2024)."""
+    people = {}
     for r in fec:
         last, _, first = r["name"].partition(",")
-        d = "S" if r["office"] == "Senate" else r["district"]
-        pool.setdefault((r["state"], r["office"], d), []).append((r["fec_id"], toks(last), toks(first)))
-    return pool
+        people.setdefault((r["year"], r["state"], r["office"], r["district"]), []).append(
+            Person(r["fec_id"], toks(last), toks(first), r["party_group"], r["district"], "", r["year"]))
+    return people
+
+
+def listed_numbers(r, people):
+    """The numbers (a row may carry several) printed beside r's name on the FEC general-election list."""
+    best = best_person(r, people)
+    return best.fec_id.split(",") if best else []
 
 
 def unopposed():
-    """(year, FEC ID) of candidates whose general-election entry in the FEC's certified results reads
-    "Unopposed" (2020 and 2022). Florida and Louisiana declare such candidates elected without printing
-    the race on the November ballot, so they are outside the study's list of candidates on that ballot."""
-    import openpyxl
-    from vote_results import FEC_SHEETS
-    out = set()
-    for year, (name, *sheets) in FEC_SHEETS.items():
-        wb = openpyxl.load_workbook(ART / "fec" / name, read_only=True)
-        for sheet in sheets:
-            for r in wb[sheet].iter_rows(min_row=3, values_only=True):
-                if isinstance(r[15], str) and r[15].strip().lower() == "unopposed" and r[4]:
-                    out.add((year, str(r[4]).strip()))
-    return out
+    """Races (year, state, office, district) the FEC's certified results mark "Unopposed" in the general
+    election (2020 and 2022). Florida and Louisiana declare such candidates elected without printing the
+    race on the November ballot, so they are outside the study's list of candidates on that ballot."""
+    from vote_results import FEC_SHEETS, fec_races
+    return {(year, *race) for year in FEC_SHEETS for race, entries in fec_races(year).items()
+            if any(e.unopposed for e in entries)}
 
 
 def main():
@@ -83,19 +124,16 @@ def main():
     fec = list(csv.DictReader(open(DATA / "candidates_fec.csv", encoding="utf-8")))
     for r in fec:
         r["fec_id"] = ",".join(i.strip() for i in r["fec_id"].split(",") if i.strip())
-    ballot = {y: ballot_pool([r for r in fec if r["year"] == y]) for y in {r["year"] for r in fec}}
-    pools = {}
+    ballot, fixed = ballot_people(fec), corrections()
     for r in rows:
-        y = int(r["year"])
-        pools.setdefault(y, fec_pool(y))
-        master = match(pools[y], r)
-        # Prefer the ID on FEC's own general-election list; the master file holds duplicate registrations.
-        listed = [i for i in match(ballot[r["year"]], r).split(",") if i] if r["year"] in ballot else []
-        r["fec_id"] = master if master in listed or not listed else listed[0]
+        r["party_group"] = party_group(r["party"])
+        people = fec_people(int(r["year"])).get((r["state"], r["office"]), [])
+        listed = listed_numbers(r, ballot.get((r["year"], r["state"], r["office"], r["district"]), []))
+        r["fec_id"] = fixed.get((r["year"], r["bp_url"], "fec_id")) or fec_number(r, people, listed)
     off_ballot = unopposed()
-    print("not on the November ballot (unopposed):", [(r["year"], r["name"]) for r in rows
-                                                      if (r["year"], r["fec_id"]) in off_ballot])
-    rows = [r for r in rows if (r["year"], r["fec_id"]) not in off_ballot]
+    race = lambda r: (r["year"], r["office"], r["state"], r["district"])
+    print("not on the November ballot (unopposed):", [(r["year"], r["name"]) for r in rows if race(r) in off_ballot])
+    rows = [r for r in rows if race(r) not in off_ballot]
     cols = ["year", "office", "state", "district", "name", "party", "party_group", "incumbent", "fec_id", "bp_url", "ballot"]
     with open(DATA / "candidates.csv", "w", newline="", encoding="utf-8") as f:
         w = csv.DictWriter(f, fieldnames=cols, extrasaction="ignore")

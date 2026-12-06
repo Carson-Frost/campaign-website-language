@@ -33,7 +33,7 @@ import zipfile
 from collections import Counter, defaultdict
 
 from analyze import MIN_WORDS, RESULTS, analyzed_texts
-from common import ART, DATA
+from common import ART, DATA, counting, progress
 
 SENTENCES = DATA / "tone_sentences.jsonl"
 LEX = ART / "lexicons"
@@ -286,13 +286,14 @@ def build():
     import pysbd
     steps = lsdprep_rules()
     lsd = DictionaryCounter({**lsd_dictionary("LSD2015.lc3", steps), **lsd_dictionary("LSD2015_NEG.lc3", steps)})
+    progress("tone", "started")
     threat = {w.strip().lower() for w in source_bytes("threat").decode("utf-8").splitlines() if w.strip()}
     seg = pysbd.Segmenter(language="en", clean=False)
     meta, texts, source, dropped, words, excluded, analyzed = analyzed_texts()
     targets = target_patterns(meta)
     rows = []
     with open(SENTENCES, "w", encoding="utf-8") as f:
-        for k in sorted(analyzed):
+        for k in counting("tone", sorted(analyzed), "candidate-years"):
             opp, party = targets[k]
             lines = analyzed[k].split("\n")
             ld = Counter(line_drop(line) for line in lines)
@@ -320,6 +321,7 @@ def build():
         w.writerows(rows)
     below = sum(r[SCORE_HEADER.index("below_min_words")] for r in rows)
     print(f"{len(rows)} candidate-years scored; {below} below {MIN_WORDS} words after the line rules")
+    progress("tone", "finished")
 
 
 if __name__ == "__main__":

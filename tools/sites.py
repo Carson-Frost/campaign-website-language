@@ -1,9 +1,14 @@
 """Collect campaign-website text for each candidate-year.
 
 Archived mode (any year): Wayback Machine captures from the 60 days before that year's general
-election. Live mode (2026 only, run before election day): the site as served now.
-Pages per site: the homepage plus up to MAX_PAGES (3) linked pages on the same site, preferring
-issue and biography pages and skipping donation, volunteer, contact, shop and event pages.
+election. Live mode (2026 only): the site as served before election day; on or after it, live mode
+reads only the fetch cache (OFFLINE=1), whose live pages were all saved October 2-3, 2026.
+Pages per site: the homepage and every page on the same site that it links to, skipping donation,
+volunteer, contact, shop and event pages and single news, blog and press posts (SKIP). A site with no
+saved homepage with links to follow (none saved, blocked, or built by script) has every saved page read
+instead, skipping the same kinds.
+After a run, guard() stops with an error if a candidate-year that had text in the previous file
+(pages_<mode>.prev.jsonl) has none now.
 
 Reads artifacts/data/sites_input.csv (year, cand_key, website). Appends one JSON line per page to
 artifacts/data/pages_<mode>.jsonl; raw HTML stays in the fetch cache.
@@ -20,20 +25,20 @@ from datetime import date, timedelta
 
 import trafilatura
 
-from common import DATA, GENERAL_DAY, fetch
+from common import DATA, GENERAL_DAY, OFFLINE, fetch
 
-MAX_PAGES = 3  # Wayback blocks clients that exceed roughly 10-15 requests per minute
 WINDOW_DAYS = 60
 PREFER = re.compile(r"issue|priorit|platform|polic|position|plan|agenda|vision|values|stand|fight|believe|"
                     r"about|meet|bio|story|who-|why|record|accomplish|endorse", re.I)
-SKIP = re.compile(r"donat|contribut|give|volunteer|contact|shop|store|merch|event|calendar|privacy|terms|"
-                  r"login|signup|sign-up|join|subscribe|cart|checkout|wp-|feed|\.pdf$|\.jpe?g$|\.png$|"
-                  r"/tag/|/category/|/author/|/page/\d|news/.+|press/.+|blog/.+|media/.+|actblue|winred|"
-                  r"anedot|facebook|twitter|instagram|youtube|mailto:|tel:", re.I)
+# Whole path words only, so /preventing-gun-violence is not an event page and /restore-roe not a store.
+SKIP = re.compile(r"(?<![a-z0-9])(?:(?:donat|contribut|volunteer|contact|shop|merch|subscri)[a-z]*|"
+                  r"(?:give|store|event|calendar|privacy|terms|login|signup|sign-up|join|cart|checkout|feed)s?"
+                  r"(?![a-z0-9])|wp-|tag/|category/|author/|page/\d|(?:news|press|blog|media)/.+|actblue|winred|"
+                  r"anedot|facebook|twitter|instagram|youtube|mailto:|tel:)|\.pdf$|\.jpe?g$|\.png$", re.I)
 
 
-NOT_CAMPAIGN_HOST = re.compile(r"(^|\.)(facebook|instagram|twitter|x|youtube|tiktok|linkedin|linktr|actblue|winred|"
-                               r"anedot|ballotpedia|house|senate)\.(com|ee|org|gov)$", re.I)
+NOT_CAMPAIGN_HOST = re.compile(r"(^|\.)(facebook|instagram|twitter|x|youtube|tiktok|linkedin|linktr|mewe|actblue|winred|"
+                               r"anedot|ballotpedia)\.(com|ee|org)$|\.gov$", re.I)
 
 
 def clean_site(site):
@@ -120,12 +125,14 @@ def captures(domain, start, end):
 
 
 def choose(cands, home_links):
-    """Order candidate page keys: linked from the homepage first, preferred names first."""
-    linked = [page_key(u) for u in home_links]
-    keys = [k for k in dict.fromkeys(linked + sorted(cands)) if k in cands and k != "/"]
-    keys = [k for k in keys if not SKIP.search(k)]
-    keys.sort(key=lambda k: (k not in linked, not PREFER.search(k), k.count("/"), len(k)))
-    return keys[:MAX_PAGES]
+    """Every saved page key the homepage links to, except skipped ones; preferred names first.
+
+    There is no page limit, and a page the homepage does not link to is never read. home_links None
+    means no homepage with links to follow was saved: then every saved page is read, except skipped ones.
+    """
+    linked = cands if home_links is None else dict.fromkeys(page_key(u) for u in home_links)
+    keys = [k for k in linked if k in cands and k != "/" and not SKIP.search(k)]
+    return sorted(keys, key=lambda k: (not PREFER.search(k), k.count("/"), len(k), k))
 
 
 def archived(row):
@@ -136,10 +143,10 @@ def archived(row):
         return []
     out = []
     home = caps.get("/") or caps.get("/home") or caps.get("/index.html")
-    home_links = []
+    home_links = None
     if home:
         html = fetch(f"https://web.archive.org/web/{home[0]}id_/{home[1]}", "wb", delay=6.0, backoff=600, tries=4)
-        home_links = links(html, home[1], domain)
+        home_links = links(html, home[1], domain) or None  # none to follow: read every saved page
         out.append(("home", home, html))
     for k in choose(caps, home_links):
         ts, orig = caps[k]
@@ -157,7 +164,7 @@ def live(row):
         root = f"http://{host}/"
         html = fetch(root, "live", delay=1.0, tries=2, timeout=40, backoff=5)
     out = [("home", ("live", root), html)]
-    for u in sorted(links(html, root, domain), key=lambda u: (not PREFER.search(u), u.count("/"), len(u)))[:MAX_PAGES]:
+    for u in sorted(links(html, root, domain), key=lambda u: (not PREFER.search(u), u.count("/"), len(u))):
         try:
             out.append(("page", ("live", u), fetch(u, "live", delay=1.0, tries=2, timeout=40, backoff=5)))
         except Exception:
@@ -188,11 +195,54 @@ def work(row, mode):
     return [json.dumps(r) + "\n" for r in recs]
 
 
+def with_text(path):
+    """(year, cand_key, site) of every candidate-year with any page text in a pages file.
+
+    A candidate-year's page lines come just before its status line, which names the site.
+    """
+    out, texted = set(), set()
+    for d in map(json.loads, open(path, encoding="utf-8")):
+        key = (d["year"], d["cand_key"])
+        if d["kind"] != "status":
+            if d.get("text", "").strip():
+                texted.add(key)
+        elif key in texted:
+            texted.discard(key)
+            out.add(key + (d["site"],))
+    return out
+
+
+def lost_text(prev, new, rows):
+    """Candidate-years in rows (same site) that had page text in prev and have none in new."""
+    keep = {(r["year"], r["cand_key"], norm_site(r["website"])[0]) for r in rows}
+    return sorted((with_text(prev) - with_text(new)) & keep)
+
+
+def guard(out, rows):
+    """Stop the run if any candidate-year lost all its text against pages_<mode>.prev.jsonl beside out."""
+    prev = out.with_name(out.stem + ".prev.jsonl")
+    if not prev.exists():
+        print(f"guard: no {prev.name} to compare against", flush=True)
+        return
+    lost = lost_text(prev, out, rows)
+    if lost:
+        sys.exit(f"STOP: {len(lost)} candidate-years had text in {prev.name} and have none in {out.name}: "
+                 + ", ".join(f"{y} {k}" for y, k, _ in lost[:20]) + (" ..." if len(lost) > 20 else ""))
+    print(f"guard: no candidate-year lost its text against {prev.name}", flush=True)
+
+
+def live_fetch_allowed(today, offline):
+    """Live pages are fetched only before the 2026 election day; on or after it, only the cache is read."""
+    return offline or today < date.fromisoformat(GENERAL_DAY[2026])
+
+
 def main(mode, workers=None):
     workers = workers or (1 if mode == "archived" else 6)
     rows = [r for r in csv.DictReader(open(DATA / "sites_input.csv", encoding="utf-8")) if r["website"]]
     if mode == "live":
         rows = [r for r in rows if r["year"] == "2026"]
+        if not live_fetch_allowed(date.today(), OFFLINE):
+            sys.exit("live mode on or after election day reads only pages saved before it: run with OFFLINE=1")
     out = DATA / f"pages_{mode}.jsonl"
     done = set()
     if out.exists():
@@ -211,6 +261,7 @@ def main(mode, workers=None):
             if i % 50 == 0:
                 print(i, flush=True)
     print("done")
+    guard(out, rows)
 
 
 if __name__ == "__main__":

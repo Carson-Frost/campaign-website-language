@@ -15,7 +15,8 @@ LI = re.compile(r'<li><a href="(https://ballotpedia\.org/[^"]+)">([^<]+)</a>(.*?
 
 
 def page(title, kind="bp"):
-    return fetch(BP + urllib.parse.quote(title.replace(" ", "_"), safe="_,()'%"), kind, delay=6.0)
+    """A Ballotpedia page, with apostrophes as characters: names and links write them as &#39; in places."""
+    return fetch(BP + urllib.parse.quote(title.replace(" ", "_"), safe="_,()'%"), kind, delay=6.0).replace("&#39;", "'")
 
 
 def list_after(section, label):
@@ -47,16 +48,22 @@ def district_lists(year, state, t):
     start = t.find('id="Candidates"')
     end = t.find('id="Voting_information"', start)
     body = t[start:end if end > 0 else None]
-    heads = list(re.finditer(r'<h3><span class="mw-headline" id="([^"]+)"', body))
+    # Other headings belong to the district above them, such as "Primary held August 11" (Alabama, 2026).
+    heads = list(re.finditer(r'<h3><span class="mw-headline" id="(District_\d+[^"]*)"', body))
     rows = []
     for k, h in enumerate(heads):
         sec = body[h.start(): heads[k + 1].start() if k + 1 < len(heads) else None]
-        dist = h.group(1).replace("_", " ")
-        m = re.search(r"(\d+)", dist)
-        district = f"{int(m.group(1)):02d}" if m else "00"
+        number = int(re.search(r"\d+", h.group(1)).group())
+        district = f"{number:02d}"
         jungle = state == "Louisiana"  # 2026 too: Callais canceled the new partisan House primaries
+        seat = dict(year=year, office="House", state=ABBR[state], district=district,
+                    ballot="November all-party primary" if jungle else "general")
         ul = list_after(sec, "Primary candidates" if jungle else "General election candidates")
-        if ul in (None, "canceled"):
+        if ul is None:  # some districts show the general election as a vote box only
+            rows += [dict(seat, name=n, party=p, party_group=party_group(p), incumbent=i, bp_url=u) for n, u, p, i in
+                     votebox(sec, r"General election for U\.S\. House " + re.escape(state) + f" District {number}")]
+            continue
+        if ul == "canceled":
             continue
         for url, name, tail in LI.findall(ul):
             tail_t = text_of(tail)
@@ -64,13 +71,9 @@ def district_lists(year, state, t):
                 continue
             parties = re.findall(r"\(([^()]*)\)", tail_t)
             party = next((p for p in parties if p != "Incumbent"), "")
-            rows.append(dict(year=year, office="House", state=ABBR[state], district=district,
-                             name=name.strip(), party=party, party_group=party_group(party),
-                             incumbent=int("Incumbent" in parties), bp_url=url,
-                             ballot="November all-party primary" if jungle else "general"))
+            rows.append(dict(seat, name=" ".join(name.split()), party=party, party_group=party_group(party),
+                             incumbent=int("Incumbent" in parties), bp_url=url))
     return rows
-
-
 
 
 def votebox(t, want):

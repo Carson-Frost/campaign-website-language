@@ -1,0 +1,218 @@
+# The names the study tags. A use inside one of these names still counts. The tag only marks it, so that a
+# reader can leave names out on a term's page.
+#
+# The test: read the name and ask what the term's word means in it.
+#   - The word means something else (the "Union" in "Union County"): the phrase is a `skip` phrase in terms.toml.
+#   - The word keeps the term's meaning, and the name is longer than the term itself: it is a name here.
+#   - Anything else is ordinary use.
+# The same names are used for every term, and who or what a name is never matters. The 18 endorsement terms are
+# groups themselves, so inside them only the names of laws are tagged.
+#
+# How a name is found, in this order, after the `skip` phrases:
+#   1. `names`: a name written out, in the notation of terms.toml, where {state} is any state. {name} is one to
+#      three capitalized words. The longest name wins.
+#   2. `not_names`: a use inside one of these is ordinary, although it looks like a name, unless a longer
+#      written-out name holds it.
+#   3. `ends` and `starts`: a run of capitalized words that begins at the use and reaches a word in `ends`
+#      ("Police" to "Association"), or that begins at words in `starts` and reaches the use ("Coalition to" to
+#      "Gun Violence"). The words in `small` may stand inside the run. A comma, a full stop, a line break, 's after
+#      the use, any other small word, or a word in `breaks` ends the run.
+
+small = ["of", "for", "and", "&", "to", "on", "in", "against", "with"]
+breaks = [
+  "Candidate", "Candidates", "Nominee", "Endorses", "Endorse", "Endorsed", "Endorsement", "Endorsements",
+  "Issues", "Issue", "Organizations", "Read", "More", "Home", "About", "Contact", "Donate", "Is", "Are", "Was", "Will", "Must", "Has", "Have",
+  "Votes", "Vote", "Voted", "Passes", "Passed", "Introduces", "Introduced", "Introduce", "Supports", "Announces", "News",
+  "Announced", "Signed", "Signs", "Leads", "Who", "Which", "When", "Where", "While", "We", "I", "He", "She", "They",
+  "It", "This", "That", "The", "Our", "Congressman", "Congresswoman", "Senator", "Representative", "Rep", "Sen",
+  "Governor", "Mayor", "President", "Former", "Second", "2nd", "Member", "Chair", "Chairman", "Leader", "Whip", "City", "County",
+]
+not_names = [
+  "Corporate PAC*", "Corporate Super PAC*", "Corporate Action", "Corporation Commission*", "Union Hall", "Unions and", "Democrat and", "Democrat Communist", "Democratic and", "Republican and", "Republican &",
+  "Trump {name} Administration", "Trump Administration", "Biden Administration", "Biden {name} Administration", "Biden Department", "Trump Department",
+  "Democratic Administration", "Republican Administration", "Democrat Administration",
+  "Democrat on", "Democrats on", "Republican on", "Republicans on", "Democratic Party", "Republican Party", "Democrat Party",
+  "Bipartisan", "National Security Council", "Center for Medicare", "House Democracy Partnership", "{state} GOP Sen*", "{state} GOP Rep*", "to End Citizens United", "End Citizens United to get",
+  "Constitution and", "Constitution &", "Constitutional Amendment*", "& Second Amendment", "and Second Amendment",
+  "Chinese Communist Party", "China Communist Party", "Action on", "Leading National Pro Life",
+  "Council of Economic Advis*", "National Economic Council", "White House Business Council", "Governor's Council on Medicaid", "Center for Medicare and Medicaid", "Center for Medicare & Medicaid",
+  "National Defense University", "National Council on Disability", "National Center for Minority Health and Health Care Disparities", "China's Communist Party",
+]
+
+[[kind]]
+kind = "law"
+means = "A law, bill, proposed amendment or treaty."
+ends = ["Act", "Acts", "Amendment"]
+starts = []
+small = ["a", "an", "from", "by", "at", "as", "your", "their"]
+names = [
+  "affordable care act", "affordable healthcare act", "affordable health care act", "patient protection and affordable care act",
+  "patient protection & affordable care act", "inflation reduction act",
+  "voting rights act", "voting rights advancement act", "tax cuts and jobs act", "tax cuts & jobs act", "tax cut and jobs act",
+  "tax cuts and job act", "civil rights act", "civil rights acts", "social security act", "social security fairness act",
+  "social security expansion act", "social security 2100",
+  "Bipartisan Infrastructure Law", "Bipartisan Infrastructure Deal", "Bipartisan Infrastructure Framework", "Bipartisan Infrastructure Bill",
+  "Bipartisan Infrastructure Package", "bipartisan infrastructure act", "Bipartisan Infrastructure and Jobs Act",
+  "Bipartisan Infrastructure Investment and Jobs Act", "bipartisan safer communities act",
+  "Bipartisan Background Check* Act", "Bipartisan Budget Act", "Bipartisan Budget Control Act", "Bipartisan Campaign Reform Act",
+  "Bipartisan Innovation Act", "freedom to vote act", "Freedom to Vote: John", "american dream and promise act", "medicare for all act",
+  "Working Families Tax Cut*", "Working Family Tax Cut*", "Working Families & Retirement Tax Cut*", "george floyd justice in policing act", "violence against women act",
+  "paris climate agreement", "paris climate accord*", "paris climate treaty", "Veterans Access, Choice and Accountability Act", "Veterans Access, Choice, and Accountability Act", "Drain the Swamp Act", "AI Civil Rights Act",
+  "secure the border act", "secure our border act", "protecting our democracy act", "save our democracy act",
+  "coronavirus aid, relief, and economic security act", "coronavirus aid, relief and economic security act",
+  "Regulations from the Executive in Need of Scrutiny Act", "child care is essential act",
+  "War Powers Resolution", "Green New Deal for Cities", "Green New Deal for Public Housing", "Green New Deal for Public Housing Act", "Green New Deal for Public Schools", "Green New Deal for Public Schools Act",
+  "National Defense Authorization Bill*",
+  "1994 Crime Bill", "'94 Crime Bill", "Convention on the Elimination of * Discrimination Against Women", "Convention on the Elimination of Discrimination Against Women",
+]
+
+[[kind]]
+kind = "group"
+means = "An organization outside government: a party body, caucus, union, association, fund, company or school."
+ends = [
+  "PAC", "Association", "Assn", "Assoc", "Coalition", "Alliance", "Federation", "League", "Society", "Guild",
+  "Brotherhood", "Network", "Foundation", "Institute", "Partnership", "Conference", "Council", "Caucus", "Club", "Clubs",
+  "Union", "Party", "University", "Action Fund", "Victory Fund", "Defense Fund", "Leadership Fund", "Political Action",
+]
+starts = [
+  "Coalition to", "Coalition for", "Coalition of", "Coalition against", "Coalition on", "Association of", "Association for", "Alliance for", "Alliance of", "Alliance to",
+  "Federation of", "Federation for", "League of", "Society of", "Society for", "Brotherhood of", "Network for", "Network of", "Foundation for",
+  "Institute for", "Conference of", "Conference on", "Council of", "Council for", "Council on", "Caucus of", "Caucus on", "Caucus for", "Caucus to", "Center for", "Center on", "Center to", "Campaign for", "Campaign to", "Campaign against",
+  "Citizens for", "Americans for", "Students for", "Women for", "Mothers for", "Mothers against", "Moms for", "Physicians for", "Doctors for",
+  "Nurses for", "Parents for", "Voters for", "Partnership to", "Partnership for", "Advocates for", "Friends of", "Order of", "Veterans for", "Committee to", "Committee for",
+  "Union of", "Forum for", "Grassroots for",
+]
+names = [
+  # party bodies
+  "{state} Democratic Party", "{state} Republican Party", "County Democratic Party", "County Republican Party", "District Democratic Party", "District Republican Party",
+  "State Democratic Party", "State Republican Party", "City Democratic Party", "City Republican Party", "County Democrat Party",
+  "Democratic Party of {name}", "Republican Party of {name}", "Democratic National Committee*", "Republican National Committee*",
+  "Democratic National Convention", "Republican National Convention", "Democratic {name} Committee*", "Republican {name} Committee*",
+  "Democratic Committee*", "Republican Committee*", "Democratic County Committee*", "Republican County Committee*", "Democratic City Committee*", "Democratic Organization*", "Republican Organization*", "County Democrats", "County Republicans",
+  "Young Democrats", "Young Republicans", "College Democrats", "College Republicans", "Teen Republicans", "High School Democrats",
+  "Stonewall Democrats", "District Democrats", "Township Democrats", "New Democrats", "{state} State Democrats", "Area Democrats", "Area Progressive Democrats",
+  "Democratic Women", "Democratic Women's", "Republican Women", "Republican Women's", "Republican Assembly", "Republican National Hispanic Assembly",
+  "Congress of Republicans", "Democratic Socialists of {name}",
+  "Democrats of {name}", "Democrats of the {name}", "Dems of {name}", "Republicans of {name} County", "Latino Republicans of {name}", "Hispanic Republicans of {name}", "Conservative Republicans of {name}", "Democratic Party of the {name}", "Republican Party of the {name}",
+  "County Dems", "Cty Dems", "Cty. Dems", "Township Dems", "Young Dems", "College Dems", "New Dems", "New Dem", "Progressive Dems", "Dem Central Committee",
+  "County GOP", "{state} GOP", "Township GOP", "Los Angeles GOP", "San Diego GOP", "GOP Committee", "Township Republicans", "Area Republicans", "Hispanic Assembly",
+  "CA Democratic Party", "SF Democratic Party", "MT Democratic Party", "IL Democratic Party", "CO Democratic Party", "Travis Co. Democratic Party",
+  "San Bernardino Democratic Party", "San Francisco Democratic Party", "Bronx Democratic Party", "DuPage Democratic Party", "South Jersey Democratic Party",
+  "Bronx Republican Party", "Brooklyn Republican Party", "Manhattan Republican Party", "Queens Republican Party", "Spokane Republican Party", "Cranston Democratic Party", "Spartanburg Democratic Party", "RI Democratic Party", "Hocking Co. Democratic Party", "County Democratic Board of Directors",
+  "CA Republican Party", "IL Republican Party", "MT Republican Party", "CO Republican Party", "Democratic County Chairmen's Association", "Democratic County Chairs Association",
+  # party-minded groups
+  "Democratic Majority for Israel", "Justice Democrats", "Log Cabin Republicans", "Progressive Democrats of {name}", "Democrats for {name}",
+  "Republicans for {name}", "Democrats Serve", "Democrats Work for America", "Republican Main Street", "Mainstream Republicans", "Armenian Democrats", "Bold Democrats", "LD Democrats", "Democratic Precinct Organization", "Democrats for the {name}",
+  "Democrats Abroad", "Democrats with Disabilities", "Tejano Democrats", "Environmental Democrats", "Black {name} Democrats", "Women Democrats", "Asian Democrats",
+  "American Democrats", "Village Independent Democrats", "Lambda Independent Democrats", "Downtown Independent Democrats", "Stuyvesant Independent Democrats",
+  "Alice B. Toklas {name} Democratic", "University Democrats", "Bruin Democrats", "Triton Democrats", "UC Irvine Democrats", "Austin Democrats", "Action Democrats", "Elect Democratic Women",
+  "Elect Democrat Women", "Round Rock Democrats", "Preston Hollow Democrats", "Valley Democrats", "Grays Harbor Democrats", "Central City Democrats",
+  "Uptown Community Democrats", "Grand Street Democrats", "Tilden Democrats", "Northwest Democrats", "Greater Irvine Republicans", "Greater Costa Mesa Republicans",
+  "Mount Diablo Republicans", "Silicon Valley Republicans", "Tri Valley Republicans", "Santa Cruz GOP", "San Benito GOP", "Monterey GOP", "Aggie Dems", "Arab American Dems", "Eastern Michigan University Dems", "Fems for Dems", "NMU Dems", "WSU Dems", "Los Angeles Democrats", "Spanish Speaking Democrats", "United Rural Democrats", "Trojan Democrats", "County Senior Democrats", "Texas Black Democrats", "Democratic Activists for Women Now", "Democratic Jewish Outreach",
+  "Central Valley Impact Republicans", "Collin County Conservative Republicans", "Democratic Forum", "Democratic Movement", "No Dem Left Behind", "Texas Democratic Veterans",
+  # groups whose name has no closing word
+  "End Citizens United", "Reproductive Freedom for All", "Reproductive Freedoms for All", "Abortion Action {name}", "Human Rights Campaign", "Human Rights Watch", "Human Rights First",
+  "Pro Choice America", "Pro Life America", "NARAL Pro Choice", "NARAL Pro Choice {state}", "Vote Pro Choice", "Pro Life Texans",
+  "Moms Demand Action for Gun Violence", "Courage to Fight Gun Violence", "Brady United Against Gun Violence", "Stop Gun Violence PAC",
+  "Protect Health Care PAC", "Committee to Protect Health Care", "Committee to Protect Healthcare", "Social Security and Medicare PAC",
+  "Committee to Preserve Social Security and Medicare", "Committee to Preserve Social Security & Medicare", "Social Security Works",
+  "Right to Life of {name}", "National Right to Life", "{state} Right to Life", "County Right to Life", "NJ Right to Life", "N.J. Right to Life",
+  "NC Right to Life", "IN Right to Life", "Democracy for America", "Clean Energy for America", "Foreign Policy for America", "Foreign Policy 4 {name}",
+  "National Security Leaders for America", "National Security Leaders of America", "Stand for Health Freedom", "Climate Hawks Vote", "Climate Reality Project", "Climate Lobby", "Youth for Climate Action",
+  "U.S. Term Limits", "US Term Limits", "Disabled American Veterans", "Veterans of Foreign Wars", "Veterans of America", "Vietnam Veterans of America",
+  "Veterans for {name}", "Concerned Veterans", "American War Veterans", "Jewish War Veterans", "Combined Law Enforcement Associations", "Affiliated Police Associations", "Veterans in Defense of Liberty", "Freedom to Marry", "Alliance Defending Freedom", "Freedom Fund",
+  "Young Women's Freedom Center", "Mental Health America", "Mental Health Now", "SEIU Healthcare", "United Healthcare Workers", "Demand Universal Healthcare", "Abundant Housing {name}",
+  "Police Leaders for Community Safety", "League of Sportsmen, Law Enforcement", "Bipartisan Policy Center", "Bipartisan {name} Caucus", "Rights and Democracy", "Act for Democracy",
+  "Bikers for Trump", "Latinos for Trump", "Blacks for Trump", "Black Voices for Trump", "Women for Trump", "Veterans for Trump", "Trump Organization",
+  "{name} Corporation", "Liberty High",
+  "American Israel Public Affairs Committee", "American Israel Political Affairs Committee", "Pro Israel America",
+  "Believers for Biden", "Virginians for Trump", "Mayors 4 Medicare", "Trump Hotel", "Vote Vets", "Combat Vets for Congress", "Ohio Veterans United", "Progressive Veterans of {name}",
+  "Military Order of the Purple Heart", "Education Minnesota", "Committee on Political Education", "Institute of Higher Education", "League for Sportsmen, Law Enforcement",
+  "{name} Environmental Voters", "Environmental Working Group", "Growth Energy", "NV Energy", "Xcel Energy", "Siemens Energy", "Peninsula Clean Energy", "Freedom's Defense Fund",
+  "Common Sense Media", "American Corporate Partners", "Hindus for Human Rights", "FreedomWorks", "Freedom Works", "American Economic Liberties Project", "NextEra Energy", "Agee Energy", "Stepping Stone Housing", "Faith Family Church", "Protect Public Schools, Inc", "Right to Life Across Texas", "Crime Victims United", "Workers for Trump", "Iranian Americans for the Constitution", "Pride Health Care", "St. Vincent's Healthcare",
+  "Families for Freedom", "Patriots for Freedom", "Liberty Mutual", "Comal for Liberty", "Restore Liberty", "Catholics for Housing", "Housing Hope", "National Tax Limitation Committee",
+  "{name} Against Gun Violence", "Brady United to Prevent Gun Violence", "Teachers Unify to End Gun Violence", "SBA ProLife America", "{name} State Right to Life", "Right to Life Southwest Indiana",
+  "Pro Choice {state}", "NARAL, Pro Choice America", "Abortion Forward", "Election Integrity Project", "Crime Stoppers", "Rural Letter Carriers", "MO MAD MAGA", "Missouri MAGA Patriot*",
+  "Muslims for Democracy", "Door to Door Democracy", "Jobs for America's Graduates", "Jobs for {state} Graduates", "LGBT Detroit", "Church of God", "Church of God in Christ", "Civil Rights Museum",
+  # names for the terms the author marked
+  "equality california", "Equality {state}", "Equality NC", "Equality PA", "Equality CA", "Garden State Equality", "Silver State Equality", "Georgia Equality",
+  "Freethought Equality", "Freethought Equality Fund", "Free Thought Equality", "Elect Equality Campaign", "PARS Equality Center",
+  "progressive turnout project", "progressive change campaign committee", "Progressive Democrats of the {name}", "Modesto Progressive Democrats", "Green Progressives of {name}", "Progressive Vietnamese American Organization",
+  "Young Conservatives of {name}", "United Conservatives of {state}", "Nolensville Conservatives", "Latinos United Conservative Action",
+  "Latinos for America First", "America First Insight", "America First Works", "America First Legal", "America First Policies", "America First Republic",
+  "Clean Water Action", "Moms Clean Air Force", "Oil Change Action", "Oil for Change Action", "Texans for Vaccine Choice", "Stand for Vaccine Choice",
+  "{name} Poverty Law Center", "Veterans and Military Families for Progress", "Astor Services for Children and Families", "Iraq and Afghanistan Veterans of America", "War Veteran Fund",
+  "Immigrant Legal Resource Center", "National Immigrant Justice Center", "Michigan Immigrant Rights Center", "Michigan Rent Is Too Damn High Coalition", "Mid Michigan Tenant Resource Center",
+  "Citizens for a Sound Economy", "World Economic Forum", "State Innovation Exchange", "Seniors in Service", "Oregon Legal Services for the Elderly",
+  "{name} School of Business", "{name} College of Business", "{name} Business School", "{name} Business Journal", "{name} Business Roundtable", "{name} Business Alliance",
+  "Fox Business", "FOX Business", "Business Insider", "Business Wire", "Buffalo Business First", "Long Island Business News",
+  # labor unions
+  "International Union", "International Union of {name}", "Intl Union", "Intl Union of {name}", "National Union", "National Union of {name}", "Local Union", "Union Local", "Workers Union", "Employees Union", "Transit Union", "Transportation Union", "Teachers Union",
+  "Nurses Union", "Police Union", "Firefighters Union", "Carpenters Union", "Carpenters' Union", "Machinists Union", "Machinists' Union", "Ironworkers Union", "Painters Union", "Laborers Union", "Laborers' Union", "Culinary Union",
+  "Mail Handlers Union", "Farmers Union", "Communications Union", "Warehouse Union", "Department Store Union", "Officers Union", "Officers' Union", "Guard Union", "Fire Fighters Union", "Steelworkers Union", "Autoworkers Union", "Building Trades Union*", "Seafarers Union", "Sailors Union", "Teamsters Union", "Sheriffs Union", "Pipefitters Union", "Local Unions", "Farmers' Union", "Workers' Union", "Federation of Labor Unions", "Trade Unionists",
+  "Teachers' Union", "County Teacher's Union", "Law Enforcement Officers Union", "Police Officers Union", "Police Officers' Union", "Border Patrol Union", "Bartenders Union", "Central Labor Union", "Faculty Union", "United Union of {name}", "United Union of Roofers", "Sprinkler Fitter* Union",
+  "Parents Union", "Grain Millers Union", "Elevators Union", "Maritime Union", "Sailors' Union", "UA Union of Plumbers", "Colorado Union of Taxpayers", "AFGE Union", "AFGE Labor Union", "CWA Union", "Farmworker Union", "Law Enforcement Labor Services Union",
+  "United Automobile, Aerospace and Agricultural Implement Workers", "United Automobile, Aerospace & Agricultural Implement Workers",
+]
+
+# The name a tagged use is listed under, and the words that show it is that one: a tagged name that holds one of the
+# phrases is listed under the name on the left, and the longest phrase wins. Names that differ only in capitals,
+# hyphens, apostrophes, "and" or "&" are joined without being listed here. This changes no outcome.
+[called]
+"Voting Rights Act" = ["voting rights act"]
+"Affordable Care Act" = ["affordable care act", "patient protection and affordable care act", "patient protection & affordable care act"]
+"Inflation Reduction Act" = ["inflation reduction act"]
+"Tax Cuts and Jobs Act" = ["tax cuts and jobs act", "tax cuts & jobs act", "tax cut and jobs act", "tax cuts and job act"]
+"Infrastructure Investment and Jobs Act" = ["infrastructure investment and jobs act"]
+"Bipartisan Infrastructure Law" = ["bipartisan infrastructure *"]
+"Working Families Tax Cut" = ["working famil* tax cut*", "working families & retirement tax cut*"]
+"Paris Climate Agreement" = ["paris climate *"]
+"George Floyd Justice in Policing Act" = ["justice in policing act"]
+"Freedom to Vote Act" = ["freedom to vote act", "freedom to vote: john"]
+"Pro-Choice Caucus" = ["pro choice caucus"]
+"Pro-Life Caucus" = ["pro life caucus"]
+"House Freedom Caucus" = ["freedom caucus"]
+"LGBTQ+ Equality Caucus" = ["lgbt* equality caucus", "lgbt*+ equality caucus", "congressional equality caucus"]
+"LGBTQ+ Victory Fund" = ["lgbt* victory fund", "lgbt*+ victory fund"]
+"NARAL Pro-Choice America" = ["pro choice america"]
+"Susan B. Anthony Pro-Life America" = ["pro life america", "prolife america"]
+"National Right to Life" = ["national right to life"]
+"Faith & Freedom Coalition" = ["faith and freedom coalition", "faith & freedom coalition"]
+"Committee to Protect Health Care" = ["committee to protect health care", "committee to protect healthcare"]
+"National Committee to Preserve Social Security and Medicare" = ["committee to preserve social security *"]
+"Democratic National Committee" = ["democratic national committee"]
+"Democratic Congressional Campaign Committee" = ["democratic congressional campaign committee"]
+"Democratic Senatorial Campaign Committee" = ["democratic senatorial campaign committee"]
+"Republican National Committee" = ["republican national committee"]
+"House Democratic Caucus" = ["house democratic caucus"]
+"House Republican Conference" = ["house republican conference", "house gop conference"]
+"New Democrat Coalition" = ["new democrat coalition", "new dem coalition", "new dems"]
+"Jewish Democratic Council of America" = ["jewish democratic council"]
+"Elect Democratic Women" = ["elect democratic women", "elect democrat women"]
+"Service Employees International Union" = ["service employees international union", "service employees' international union"]
+"Laborers' International Union of North America" = ["laborers international union", "laborers' international union", "laborer's international union"]
+"International Union of Operating Engineers" = ["union of operating engineers"]
+"International Union of Painters and Allied Trades" = ["union of painters"]
+"International Union of Bricklayers and Allied Craftworkers" = ["union of bricklayers"]
+"International Union of Elevator Constructors" = ["union of elevator"]
+"International Union of Police Associations" = ["international union of police"]
+"Amalgamated Transit Union" = ["amalgamated transit union"]
+"American Postal Workers Union" = ["american postal workers union"]
+"National Union of Healthcare Workers" = ["national union of healthcare"]
+"International Longshore and Warehouse Union" = ["warehouse union"]
+"Retail, Wholesale and Department Store Union" = ["department store union"]
+"United Food and Commercial Workers International Union" = ["food and commercial workers", "food & commercial workers"]
+"John Lewis Voting Rights Advancement Act" = ["voting rights advancement act", "lewis voting rights act"]
+"National Federation of Independent Business" = ["national federation of independent business*", "national independent federation of small businesses"]
+"National Defense Authorization Act" = ["national defense authorization*"]
+"Balanced Budget Amendment" = ["balanced budget amendment", "balanced budget constitutional amendment"]
+"American Conservative Union" = ["american conservative union"]
+"Conservative Party of New York State" = ["nys conservative party", "ny conservative party", "new york state conservative party"]
+"Congressional Progressive Caucus" = ["congressional progressive caucus", "house progressive caucus"]
+"Progressive Turnout Project" = ["progressive turnout project"]
+"Equality California" = ["equality california", "equality ca"]
+"Freethought Equality Fund" = ["freethought equality fund*"]
+"Americans with Disabilities Act" = ["americans with disabilities act", "american with disabilities act"]
+"Individuals with Disabilities Education Act" = ["individuals with disabilities education act", "individuals with disabilities in education act"]
+"Green New Deal for Public Housing Act" = ["green new deal for public housing"]
+"American Association of Senior Citizens" = ["american association of senior citizens", "american association for senior citizens"]
