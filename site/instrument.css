@@ -229,7 +229,6 @@ table.hocount { width: 100%; table-layout: fixed; border-collapse: collapse; fon
 @media (max-width: 760px) { .controls:has(.term-body), .term-picker:has(.term-body), .term-picker:has(.term-body) .cat-btn { width: 100%; } .term-body .term-opt { white-space: normal; } .term-picker .term-menu:has(.term-body) { min-width: 0; } .term-body { grid-template-columns: 120px minmax(0, 1fr); } .tcat { padding: 8px 12px; } }
 /* Overview cards: each term is one outlined card that opens the term in the Terms tab. */
 .multiple figcaption { font-size: 19px; line-height: 24px; margin-bottom: 0; }
-.sub-hint { font-style: normal; color: var(--ink); }
 .multiples:has(> .card) { gap: 16px; }
 .multiple.card, .multiple.card:nth-child(n) { padding: 20px 20px 14px; border: 1px solid #E2E6EB; border-radius: 10px; transition: background-color .16s ease, border-color .16s ease; }
 .multiple.card figcaption { padding: 0; margin-bottom: 4px; }

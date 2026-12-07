@@ -149,7 +149,7 @@ function termGrid() {
 function renderTable(host) {
   const showPickers = !query.trim();
   host.innerHTML = `<h1 class="title">How has the language of congressional campaigns shifted across cycles?</h1>
-    <p class="sub">Share of analyzed House and Senate candidates whose campaign website used the term at least once. <span class="sub-hint">Click any term to see how many times each site used it.</span></p>
+    <p class="sub">Share of analyzed House and Senate candidates whose campaign website used the term at least once.</p>
     <div class="toprow">
       <div id="topicshost">${showPickers ? topicChipsHTML() : ""}</div>
       <div id="sorthost">${showPickers ? sortPickerHTML() : ""}</div>
