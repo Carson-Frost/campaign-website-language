@@ -149,7 +149,7 @@ function termGrid() {
 function renderTable(host) {
   const showPickers = !query.trim();
   host.innerHTML = `<h1 class="title">How has the language of congressional campaigns shifted across cycles?</h1>
-    <p class="sub">Share of analyzed House and Senate candidates whose campaign website used the term at least once. <span class="sub-hint">Click any term to see how many times each site used it.</span></p>
+    <p class="sub">Share of analyzed House and Senate candidates whose campaign website used the term at least once.</p>
     <div class="toprow">
       <div id="topicshost">${showPickers ? topicChipsHTML() : ""}</div>
       <div id="sorthost">${showPickers ? sortPickerHTML() : ""}</div>
@@ -289,9 +289,9 @@ function renderMethod(host) {
     ["excluded", "The text was not campaign content, such as spam, a parked domain, or only menus."]];
   const sec = (h, body) => `<section class="onesec msec"><h2 class="onehead">${h}</h2>${body}</section>`;
   host.innerHTML = `<h1 class="title">Method</h1>
-    ${sec("Candidates on the Ballot", `<p>The study covers the ${nf(C.length)} Democratic and Republican candidates for the U.S. House and Senate on the November ballot in 2020, 2022, 2024, and 2026, as listed by Ballotpedia, without write-ins. A person who ran in more than one of these years counts once for each year.</p>`)}
+    ${sec("Candidates on the Ballot", `<p>The project covers the ${nf(C.length)} Democratic and Republican candidates for the U.S. House and Senate on the November ballot in 2020, 2022, 2024, and 2026, as listed by Ballotpedia, without write-ins. A person who ran in more than one of these years counts once for each year.</p>`)}
     ${sec("Finding Each Campaign Website", `<p>Each website address comes from the campaign committee’s filing with the Federal Election Commission. When the filing lists no website, or its website has too little saved text to analyze, the website linked on the candidate’s Ballotpedia page is used instead.</p>`)}
-    ${sec("Collecting the Text", `<p>The text comes from copies saved between January 1 of the election year and election day, almost all from <a href="https://commoncrawl.org/">Common Crawl</a>, with the <a href="https://web.archive.org/">Wayback Machine</a> as a fallback. For every site, the study reads the home page and every page it links to, skipping pages such as donation, shop, event, and news-post pages. A second copy of each 2026 website, saved from the live site on October 2 and 3, 2026, and used only <a href="${repo}/blob/main/results/term_shares_2026_live.csv">as a check</a>, holds just the home page and at most three of the pages it links to.</p>`)}
+    ${sec("Collecting the Text", `<p>The text comes from copies saved between January 1 of the election year and election day, almost all from <a href="https://commoncrawl.org/">Common Crawl</a>, with the <a href="https://web.archive.org/">Wayback Machine</a> as a fallback. For every site, the project reads the home page and every page it links to, skipping pages such as donation, shop, event, and news-post pages. A second copy of each 2026 website, saved from the live site on October 2 and 3, 2026, and used only <a href="${repo}/blob/main/results/term_shares_2026_live.csv">as a check</a>, holds just the home page and at most three of the pages it links to.</p>`)}
     ${sec("Candidates Analyzed", `<p>${nf(an.length)} of the ${nf(C.length)} candidates were analyzed. The other ${nf(out.length)} were left out because no website was found, no saved copy of it had text, or the saved text had fewer than 100 words or was not campaign content. The first table shows who was analyzed by year and party; the second gives each reason.</p>
       <table class="hocount mtable"><caption>Candidates Analyzed, Out of Those on the Ballot</caption>
         <thead><tr><th scope="col">Year</th><th scope="col">Democratic</th><th scope="col">Republican</th></tr></thead><tbody>${cov}</tbody></table>
@@ -304,7 +304,7 @@ function renderMethod(host) {
     ${sec("Limitations", `<ul class="mlist">
       <li>Only ${Math.min(...shares)}% to ${Math.max(...shares)}% of candidates were analyzed, by year and party, and they were more often incumbents (${inc(an)}, against ${inc(out)} of the rest) and winners.</li>
       <li>Longer websites have more chances to use any term.</li>
-      <li>The study measures whether a website uses a word, not why. A site that praises unions and one that attacks them count the same.</li>
+      <li>The project measures whether a website uses a word, not why. A site that praises unions and one that attacks them count the same.</li>
       <li>Every term was chosen, and its words revised, after some results were seen, the first 57 included (the plan that names them already lists their shares), so the differences describe the data rather than test predictions.</li></ul>`)}
     ${sec("Data and Code", `<p>The code and result tables are on <a href="${repo}">GitHub</a>.</p>`)}`;
 }
