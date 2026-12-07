@@ -235,7 +235,7 @@ function drawCounts() {
   const w = Math.min(host.clientWidth, 800);
   host.innerHTML = INS.lineChart(ti, w, { less, names: w >= 640, h: w < 500 ? 290 : 366 });
   $("#wasKey").style.visibility = Object.values(less).some(Boolean) ? "" : "hidden";
-  if (d) $("#termtimes").innerHTML = `<section class="onesec"><h2 class="onehead">Times Each Site Used It</h2><div class="timesgrid">${YEARS.map(table).join("")}</div></section>`;
+  if (d) $("#termtimes").innerHTML = `<section class="onesec"><h2 class="onehead">Total Uses</h2><div class="timesgrid">${YEARS.map(table).join("")}</div></section>`;
 }
 
 function wireBox(box) {
