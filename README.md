@@ -2,7 +2,7 @@
 
 **Live site:** https://carson-frost.github.io/campaign-website-language/
 
-A study of the words and phrases U.S. House and Senate candidates used on their campaign websites in
+A project that explores the words and phrases that U.S. House and Senate candidates used on their campaign websites in
 2020, 2022, 2024, and 2026, and how Democrats and Republicans differ, for my honors senior project. The site shows the results, the
 terms, and how they were counted.
 
