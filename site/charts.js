@@ -109,7 +109,7 @@ const buildChart = (ti, W, o, H, small = false) => {
   const addSeg = (ax, ay, bx, by, hw, kind, party) => {
     const k = Math.max(1, Math.ceil(Math.hypot(bx - ax, by - ay) / 2)), pts = [];
     for (let t = 0; t <= k; t++) pts.push([ax + (bx - ax) * t / k, ay + (by - ay) * t / k]);
-    obs.push({ pts, e: hw + 2, kind, party });
+    obs.push({ pts, e: hw + 2, kind, party, x0: Math.min(ax, bx), x1: Math.max(ax, bx), t: Math.min(ay, by), b: Math.max(ay, by) });
   };
   INS.PARTIES.forEach(p => {
     runs(p).forEach(run => {
@@ -135,6 +135,7 @@ const buildChart = (ti, W, o, H, small = false) => {
     }
     for (const sg of obs) {
       const e = sg.e;
+      if (sg.x1 < b.x0 - e - 1 || sg.x0 > b.x1 + e + 1 || sg.b < b.t - e - 1 || sg.t > b.b + e + 1) continue;   // nowhere near it
       for (const pt of sg.pts) { if (pt[0] >= b.x0 - e && pt[0] <= b.x1 + e && pt[1] >= b.t - e && pt[1] <= b.b + e) { n += sg.party === mine ? (sg.kind === "line" ? 120 : 60) : (sg.kind === "line" ? 150 : 160); break; } }
     }
     for (const p2 of placed) if (!(b.x1 + 2 < p2.x0 || b.x0 - 2 > p2.x1 || b.b + 1 < p2.t || b.t - 1 > p2.b)) n += 200;
@@ -421,7 +422,16 @@ const fit = (ti, W, o) => {
   }
   return best;
 };
-INS.lineChart = (ti, W, o = {}) => fit(ti, W, o).svg;
+/* Overview's small charts, kept once drawn: placing their labels is most of the work of drawing the page, and one depends
+   only on its term and size, so a return to Overview draws none of them again. */
+const minis = new Map();
+const fitOnce = (ti, W, o) => {
+  if (!o.mini || o.less) return fit(ti, W, o);
+  const key = `${ti}/${W}/${o.h || ""}`;
+  if (!minis.has(key)) minis.set(key, fit(ti, W, o));
+  return minis.get(key);
+};
+INS.lineChart = (ti, W, o = {}) => fitOnce(ti, W, o).svg;
 /* The height a chart needs, so several charts in one view can share it. */
-INS.lineChartHeight = (ti, W, o = {}) => fit(ti, W, o).H;
+INS.lineChartHeight = (ti, W, o = {}) => fitOnce(ti, W, o).H;
 })();

@@ -123,8 +123,16 @@ const RENAMED = {
   "foreign-policy": "foreign-policy-foreign-affairs", naral: "naral-reproductive-freedom-for-all",
   "teachers-unions-nea-aft": "national-education-association-aft",
 };
+/* What was counted for each term (build_data.py, counted), which only the Terms tab shows: loaded with the rest where the
+   page opens on a term, and otherwise after it, so a term opened from Overview is drawn whole. INS.COUNTED is null until
+   it is in, and stays so if it cannot be read. */
+INS.COUNTED = null;
+const loadCounted = () => fetch("data/counted.json").then(r => r.json()).then(d => { INS.COUNTED = d; }).catch(() => {});
+
 INS.init = async () => {
-  const [site, disp] = await Promise.all([fetch("data/site.json").then(r => r.json()), fetch("terms-display.json").then(r => r.json())]);
+  const main = Promise.all([fetch("data/site.json").then(r => r.json()), fetch("terms-display.json").then(r => r.json())]);
+  INS.countedIn = S.tab === "howoften" ? loadCounted() : main.then(loadCounted);
+  const [site, disp] = await main;
   INS.D = site;
   INS.DN = disp.terms;
   site.terms.forEach((t, i) => { if (!INS.HIDE.has(t.term)) INS.TERM_BY_SLUG[INS.slug(t.term)] = i; });

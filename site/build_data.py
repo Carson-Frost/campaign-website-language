@@ -1,8 +1,8 @@
 """Build the data the site reads.
 
 Writes into site/data/:
-site.json (the terms, their topics, and each candidate with the terms its website uses) and counted/<n>.json (the words
-counted, names tagged, phrases excluded and times used for term n, as counted() below describes). Also writes
+site.json (the terms, their topics, and each candidate with the terms its website uses) and counted.json (for each
+term, in the same order, the words counted, names tagged, phrases excluded and times used, as counted() below describes). Also writes
 site/terms-display.json so display names are regenerated from the live TERMS list.
 """
 import json
@@ -155,11 +155,9 @@ def main():
 
     OUT.mkdir(parents=True, exist_ok=True)
     json.dump(out, open(OUT / "site.json", "w", encoding="utf-8"), ensure_ascii=False, separators=(",", ":"))
-    (OUT / "counted").mkdir(exist_ok=True)
     details = counted(analyzed, meta)
-    for i, (_, lab, _) in enumerate(TERMS):
-        json.dump(details[lab], open(OUT / "counted" / f"{i}.json", "w", encoding="utf-8"),
-                  ensure_ascii=False, separators=(",", ":"))
+    rows = [json.dumps(details[lab], ensure_ascii=False, separators=(",", ":")) for _, lab, _ in TERMS]
+    (OUT / "counted.json").write_text("[" + ",\n".join(rows) + "]\n", encoding="utf-8")   # a term to a line
 
     # Regenerate display names so every TERM has a chart title ready: quoted title-cased label.
     display = {"terms": {lab: f"“{title_case(lab)}”" for _, lab, _ in TERMS}}

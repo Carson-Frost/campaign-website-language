@@ -130,6 +130,11 @@ input:focus-visible + .box { outline: 2px solid var(--focus); outline-offset: 2p
 .cat-picker .cat-opt:focus { background: var(--faint); outline: none; }
 .cat-picker .cat-opt.on { font-weight: 600; }
 .cat-picker .cat-opt .cat-check { color: var(--focus); flex: none; }
+/* While a menu is open the view behind it takes no mouse, so a click beside the menu only closes it. */
+#view:has(.cat-menu:not([hidden])) { pointer-events: none; }
+#view:has(.cat-menu:not([hidden])) .cat-picker { pointer-events: auto; }
+/* iOS sends a tap to the page only where the cursor is a pointer. */
+@media (hover: none) { body:has(.cat-menu:not([hidden])) { cursor: pointer; } }
 @media (max-width: 540px) {
   .cat-picker { display: block; }
   .cat-picker .cat-btn { width: 100%; min-width: 0; }

@@ -359,8 +359,9 @@ class CountedTest(unittest.TestCase):
         data = common.ROOT / "site" / "data"
         site = json.loads((data / "site.json").read_text(encoding="utf-8"))
         using = Counter((t, f"{c['year']}{c['party']}") for c in site["candidates"] for t in c.get("terms", []))
-        for i, t in enumerate(site["terms"]):
-            c = json.loads((data / "counted" / f"{i}.json").read_text(encoding="utf-8"))
+        counted = json.loads((data / "counted.json").read_text(encoding="utf-8"))
+        self.assertEqual(len(counted), len(site["terms"]))
+        for i, (t, c) in enumerate(zip(site["terms"], counted)):
             for y in common.YEARS:
                 for p in "DR":
                     with self.subTest(term=t["term"], year=y, party=p):
