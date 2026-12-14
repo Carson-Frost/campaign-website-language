@@ -202,7 +202,7 @@ function drawBox() {
   const tag = names ? "div" : "ul";
   $("#termcols").classList.toggle("names", names && rows.length > 0);
   $("#termbox").innerHTML = `<div class="tbox${open ? " open" : ""}"><div class="btabs" role="tablist" aria-label="What Counts as This Term">${BOX_TABS.map((t, i) =>
-      `<button type="button" role="tab" id="btab${i}" aria-controls="bpane" aria-selected="${i === tab}" tabindex="${i === tab ? 0 : -1}" data-btab="${i}">${t}</button>`).join("")}</div>
+      `<button type="button" role="tab" id="btab${i}" aria-controls="bpane" aria-selected="${i === tab}" tabindex="${i === tab ? 0 : -1}" data-btab="${i}">${t}${i ? ` (${nf([d.words, d.names, d.excluded][i].length)})` : ""}</button>`).join("")}</div>
     <div class="bpane" id="bpane" role="tabpanel" aria-labelledby="btab${tab}">${!rows.length ? `<p class="bnone">None</p>` : `
       ${names && rows.length > SEARCH_ROWS ? `<input type="search" class="bfind" placeholder="Find a Name" aria-label="Find a Name" autocomplete="off">` : ""}
       ${names ? `<div class="crow2 pick chead"><span></span><span></span><span class="two">Used</span><span class="two"><span tabindex="0" data-tip="${EFFECT_TIP}">Effect</span></span></div>` : ""}
