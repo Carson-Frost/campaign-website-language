@@ -97,7 +97,7 @@ class TermFileTest(unittest.TestCase):
         now = {slug(name) for name in FINDERS}
         data_js = (ROOT / "site" / "data.js").read_text(encoding="utf-8")
         renamed = dict(re.findall(r'"?([a-z-]+)"?: "([a-z-]+)"', re.search(r"const RENAMED = \{(.*?)\}", data_js, re.S)[1]))
-        for older in ("democracy", "working people", "reproductive freedom / rights", "China", "Minimum wage",
+        for older in ("democracy", "working people", "reproductive freedom / rights", "reproductive rights / freedom / health care", "radical left", "election integrity", "China", "Minimum wage",
                       "Prescription drugs", "Rural communities", "Republican Party", "Democratic Party", "American dream",
                       "foreign policy", "NARAL", "Teachers unions (NEA/AFT)"):
             self.assertIn(renamed.get(slug(older), slug(older)), now, older)
@@ -120,6 +120,20 @@ class RuleTest(unittest.TestCase):
         self.check("extremist / extremism",
                    ["MAGA extremists", "an extremist agenda", "violent extremism"],
                    ["extreme weather", "extreme Republicans", "extremely proud"])
+
+    def test_reproductive(self):
+        self.check("reproductive",
+                   ["reproductive rights", "Reproductive Health", "reproductive care", "reproductive justice", "reproductive and maternal care"],
+                   ["a career in reproductive biology"])
+
+    def test_the_same_idea_in_other_words(self):
+        self.check("abortion ban", ["a national ban on abortion", "voted to ban abortions"], ["abortion rights"])
+        self.check("tax cuts", ["cut taxes", "cutting taxes"], ["raise taxes"])
+        self.check("radical left / far left", ["the far-left agenda"], ["left the far north"])
+        self.check("election integrity / security", ["the integrity of our elections", "election security"], ["won the election"])
+        self.check("economic growth", ["grow our economy"], ["the economy"])
+        self.check("renewable energy", ["invest in renewables", "renewable sources"])
+        self.check("the swamp", ["the D.C. swamp", "the Washington swamp"], ["Swamp the Vote", "Cypress Island Swamp"])
 
     def test_unions(self):
         self.check("unions", ["National Farmers Union", "our union", "Make unions strong", "the Teachers Union of Union City"],

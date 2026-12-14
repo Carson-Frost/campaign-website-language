@@ -29,7 +29,7 @@
 # use party or year either: a wording for a listed term joined it, and any other became a term when at least 100
 # candidates use it and at least 27 of 30 random uses have its meaning. `results/marked_wordings.csv` gives every
 # outcome. Early results had been seen when the terms after the first 57 were added. The words, skip and unless lists
-# were revised after results were seen, last on 2026-12-06.
+# were revised after results were seen, last on 2026-12-13.
 
 [[term]]
 name = "working people / working men and women"
@@ -144,14 +144,14 @@ name = "tax cuts"
 theme = "Economy / Class"
 list = "plan"
 meaning = "Reductions in taxes."
-words = ["tax cut", "tax cuts"]
+words = ["tax cut", "tax cuts", "cut taxes", "cuts taxes", "cutting taxes"]
 
 [[term]]
-name = "radical left"
+name = "radical left / far left"
 theme = "Opponents / Politics"
 list = "plan"
 meaning = "The far left in politics."
-words = ["radical left", "radical leftist", "radical leftists"]
+words = ["radical left", "radical leftist", "radical leftists", "far left", "extreme left"]
 
 [[term]]
 name = "socialism / socialist"
@@ -212,7 +212,7 @@ name = "the swamp"
 theme = "Opponents / Politics"
 list = "plan"
 meaning = "The Washington establishment."
-words = ["the swamp"]
+words = ["the swamp", "dc swamp", "d.c. swamp", "washington swamp", "washington's swamp"]
 
 [[term]]
 name = "elites"
@@ -322,14 +322,12 @@ meaning = "Abortion."
 words = ["abortion", "abortions", "abortionist", "abortionists"]
 
 [[term]]
-name = "reproductive rights / freedom / health care"
+name = "reproductive"
 theme = "Rights / Values"
 list = "plan"
-meaning = "Rights and care around abortion, contraception, fertility and pregnancy."
-words = [
-  "reproductive freedom", "reproductive freedoms", "reproductive right", "reproductive rights",
-  "reproductive health care", "reproductive healthcare",
-]
+meaning = "Reproduction as a matter of rights, choice or health: abortion, contraception, fertility and pregnancy."
+words = ["reproductive", "reproductive right", "reproductive rights", "reproductive freedom", "reproductive freedoms", "reproductive justice", "reproductive choice", "reproductive choices", "reproductive health care", "reproductive healthcare", "reproductive health", "reproductive care"]
+skip = ["reproductive biology"]
 
 [[term]]
 name = "pro-life / unborn"
@@ -339,11 +337,11 @@ meaning = "Opposition to abortion, and the fetus called the unborn."
 words = ["pro life", "prolife", "pro lifer", "pro lifers", "unborn"]
 
 [[term]]
-name = "election integrity"
+name = "election integrity / security"
 theme = "Rights / Values"
 list = "plan"
 meaning = "The security, accuracy and honesty of elections."
-words = ["election integrity"]
+words = ["election integrity", "integrity of election", "integrity of elections", "integrity of the election", "integrity of the elections", "integrity of our election", "integrity of our elections", "integrity in our elections", "election security", "secure election", "secure elections", "secure our election", "secure our elections", "securing our election", "securing our elections"]
 
 [[term]]
 name = "border"
@@ -509,7 +507,7 @@ name = "abortion ban"
 theme = "Abortion"
 list = "abortion"
 meaning = "Laws that ban abortion."
-words = ["abortion ban", "abortion bans"]
+words = ["abortion ban", "abortion bans", "ban abortion", "ban abortions", "bans abortion", "bans abortions", "banned abortion", "banned abortions", "banning abortion", "banning abortions", "ban on abortion", "ban on abortions", "bans on abortion", "bans on abortions"]
 
 [[term]]
 name = "pro-abortion"
@@ -580,7 +578,7 @@ name = "economic growth"
 theme = "Economy / Class"
 list = "added"
 meaning = "Growth of the economy."
-words = ["economic growth"]
+words = ["economic growth", "grow the economy", "grows the economy", "growing the economy", "grow our economy", "grows our economy", "growing our economy", "growing economy", "economy grow", "economy grows", "economy growing", "economy growth"]
 
 [[term]]
 name = "special interests"
@@ -714,7 +712,7 @@ name = "renewable energy"
 theme = "Programs / Policy"
 list = "added"
 meaning = "Energy from sources that renew themselves."
-words = ["renewable energy", "renewable energies"]
+words = ["renewable energy", "renewable energies", "renewable", "renewables"]
 
 [[term]]
 name = "foreign policy / foreign affairs"
@@ -1046,7 +1044,7 @@ name = "innovation"
 theme = "Economy / Class"
 list = "author"
 meaning = "New technology, products and methods, as something policy should encourage."
-words = ["innovation", "innovations"]
+words = ["innovation", "innovations", "innovative", "innovate", "innovates", "innovated", "innovating", "innovator", "innovators"]
 
 [[term]]
 name = "families"
