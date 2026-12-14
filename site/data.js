@@ -118,7 +118,8 @@ INS.cell = (ti, y, p, less = 0) => {
 /* A term's name in older links, and its name now. */
 const RENAMED = {
   democracy: "democracy-democratic", "working-people": "working-people-working-men-and-women",
-  "reproductive-freedom-rights": "reproductive-rights-freedom-health-care", china: "china-ccp", "rural-communities": "rural",
+  "reproductive-freedom-rights": "reproductive", "reproductive-rights-freedom-health-care": "reproductive",
+  "radical-left": "radical-left-far-left", "election-integrity": "election-integrity-security", china: "china-ccp", "rural-communities": "rural",
   "republican-party": "republicans-republican-party", "democratic-party": "democrats-democratic-party",
   "foreign-policy": "foreign-policy-foreign-affairs", naral: "naral-reproductive-freedom-for-all",
   "teachers-unions-nea-aft": "national-education-association-aft",
