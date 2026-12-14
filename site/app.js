@@ -338,12 +338,18 @@ function setupTip() {
 
 /* ---------- wiring ---------- */
 function setup() {
-  function closeCatMenu() {
-    const m = $("#catMenu"), b = $("#catBtn");
-    if (m) m.hidden = true;
-    if (b) b.setAttribute("aria-expanded", "false");
+  /* Closes every open menu but the one in `keep`, and returns the button of one it closed. */
+  function closeMenus(keep) {
+    let closed = null;
+    $$(".cat-picker").forEach(pk => {
+      const m = pk.querySelector(".cat-menu"), b = pk.querySelector(".cat-btn");
+      if (pk === keep || m.hidden) return;
+      m.hidden = true; b.setAttribute("aria-expanded", "false"); closed = b;
+    });
+    return closed;
   }
   document.addEventListener("click", e => {
+    closeMenus(e.target.closest(".cat-picker"));
     const btn = e.target.closest("#catBtn");
     if (btn) {
       e.preventDefault();
@@ -405,22 +411,14 @@ function setup() {
       }
       const slug = opt.dataset.cat;
       S.topics = slug ? new Set([slug]) : new Set();
-      closeCatMenu();
+      closeMenus();
       INS.commit({ push: true, focus: "#catBtn" });
       return;
     }
-    if (!e.target.closest(".cat-picker")) {
-      closeCatMenu();
-      const sm = $("#sortMenu"), sb = $("#sortBtn");
-      if (sm) sm.hidden = true;
-      if (sb) sb.setAttribute("aria-expanded", "false");
-    }
   });
   document.addEventListener("keydown", e => {
-    if (e.key === "Escape" && (e.target.closest(".cat-picker") || !$("#catMenu")?.hidden)) {
-      closeCatMenu();
-      const b = $("#catBtn"); if (b) b.focus();
-      return;
+    if (e.key === "Escape") {
+      const b = closeMenus(); if (b) { b.focus(); return; }
     }
     if ((e.key === "ArrowDown" || e.key === "ArrowUp") && e.target.classList.contains("cat-opt")) {
       e.preventDefault();
