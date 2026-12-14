@@ -461,7 +461,13 @@ INS.render = (o = {}) => {
   lastKey = INS.addressFor();
   document.title = S.tab === "howoften" && S.hoTerm !== undefined ? INS.dn(S.hoTerm).replace(/[“”]/g, "") + " · Campaign Website Language" : "Campaign Website Language";
   const tabs = [["explorer", "Overview", "#/"], ["howoften", "Terms", "#/t/" + INS.tslug(S.hoTerm !== undefined ? S.hoTerm : INS.TERM_BY_SLUG["health-care"])], ["method", "Method", "#/method"]];
-  $("#tabs").innerHTML = tabs.map(([id, lab, href]) => `<a class="tab" href="${href}"${id === S.tab ? ' aria-current="page"' : ""}>${lab}</a>`).join("");
+  // the links are made once and then updated: a link replaced between a press and its release loses the click
+  if (!$("#tabs").children.length) $("#tabs").innerHTML = tabs.map(([, lab]) => `<a class="tab">${lab}</a>`).join("");
+  tabs.forEach(([id, , href], i) => {
+    const a = $("#tabs").children[i];
+    a.setAttribute("href", href);
+    if (id === S.tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
+  });
   if (S.tab !== "howoften") termPage = null;   // a term opened again starts with every name counted
   ({ howoften: renderHowOften, method: renderMethod }[S.tab] || renderTable)($("#view"));
   if (o.focus) { const el = $(o.focus); if (el) el.focus(); }
