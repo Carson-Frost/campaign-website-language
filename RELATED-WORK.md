@@ -1,6 +1,6 @@
 # Related work
 
-Earlier studies that collected or scored text from candidates' campaign websites, with how this study differs from each.
+Earlier studies that collected or scored text from candidates' campaign websites, with how this project differs from each.
 
 ## Hilbig (2026)
 
@@ -8,7 +8,7 @@ U.S. House (2018–2024) and Senate (2002–2024) Candidate Websites
 
 Archived text from Democratic and Republican candidate websites, House 2018 to 2024 and Senate 2002 to 2024, from the Wayback Machine, with measures of length, vocabulary and topic shares from a trained classifier.
 
-How this study differs: this study counts specific words and adds 2026.
+How this project differs: this project counts specific words and adds 2026.
 
 ## Bailey and Reese (2026)
 
@@ -16,7 +16,7 @@ Ideological Moderation and Success in U.S. Elections, 2020–2022
 
 Scored the ideology of House, Senate and governor candidates from their website and Twitter text in 2020 and 2022.
 
-How this study differs: this study counts named words and shows how the shares changed, with ranges for candidates who could not be analyzed.
+How this project differs: this project counts named words and shows how the shares changed, with ranges for candidates who could not be analyzed.
 
 ## Porter, Case and Treul (2025)
 
@@ -24,7 +24,7 @@ CampaignView, a Database of Policy Platforms and Biographical Narratives for Con
 
 A database of policy platforms of House primary candidates in 2018, 2020 and 2022, collected by hand a week before each primary and labeled by topic.
 
-How this study differs: this study covers general-election candidates, the House and the Senate, and counts words by code.
+How this project differs: this project covers general-election candidates, the House and the Senate, and counts words by code.
 
 ## Di Tella, Kotti, Le Pennec and Pons (2025)
 
@@ -32,7 +32,7 @@ Keep Your Enemies Closer: Strategic Platform Adjustments during US and French El
 
 Used archived House candidate websites from 2002 to 2016 to show that candidates move toward the center between primary and general election.
 
-How this study differs: this study reports shares of candidates using each term, not an ideology score.
+How this project differs: this project reports shares of candidates using each term, not an ideology score.
 
 ## Druckman, Kifer and Parkin (2009)
 
@@ -40,11 +40,11 @@ Campaign Communications in U.S. Congressional Elections
 
 Coded 736 candidate websites from 2002, 2004 and 2006 in the ten days before election day, and found that challengers and incumbents campaigned differently.
 
-How this study differs: this study covers 2020 to 2026 and measures every site with the same code instead of coders.
+How this project differs: this project covers 2020 to 2026 and measures every site with the same code instead of coders.
 
 ## Reference list
 
-Every work cited by the study, in alphabetical order. A note marks each work that was read only in part.
+Every work cited by the project, in alphabetical order. A note marks each work that was read only in part.
 
 - Baack, S. (2024). A Critical Analysis of the Largest Source for Generative AI Training Data: Common Crawl. *The 2024 ACM Conference on Fairness, Accountability, and Transparency, 2199–2208*. [`doi:10.1145/3630106.3659033`](https://doi.org/10.1145/3630106.3659033).
 

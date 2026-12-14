@@ -1,5 +1,5 @@
 """Checks how the candidate list gets its FEC numbers, seats, results and websites. The people, numbers
-and votes are copied from the FEC and Ballotpedia files the study reads.
+and votes are copied from the FEC and Ballotpedia files the project reads.
 
   python -m unittest test_candidates
 """

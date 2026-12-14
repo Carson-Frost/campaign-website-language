@@ -4,7 +4,7 @@ Matches each candidate within the state and office against the FEC candidate mas
 (artifacts/fec/cn{yy}.zip) by name, party, status and district (see fec_number()).
 Reads artifacts/data/candidates_bp_2020_2022_2024.csv and candidates_bp_2026.csv.
 Drops candidates the FEC's certified results list as unopposed in the general (see unopposed()).
-Writes artifacts/data/candidates.csv (the study's candidate list) and, as a cross-check against the
+Writes artifacts/data/candidates.csv (the project's candidate list) and, as a cross-check against the
 FEC general-election lists for 2020-2024 (candidates_fec.csv), results/list_crosscheck.csv.
 """
 import csv
@@ -113,7 +113,7 @@ def listed_numbers(r, people):
 def unopposed():
     """Races (year, state, office, district) the FEC's certified results mark "Unopposed" in the general
     election (2020 and 2022). Florida and Louisiana declare such candidates elected without printing the
-    race on the November ballot, so they are outside the study's list of candidates on that ballot."""
+    race on the November ballot, so they are outside the project's list of candidates on that ballot."""
     from vote_results import FEC_SHEETS, fec_races
     return {(year, *race) for year in FEC_SHEETS for race, entries in fec_races(year).items()
             if any(e.unopposed for e in entries)}
