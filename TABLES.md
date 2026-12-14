@@ -1,8 +1,8 @@
 # Tables
 
-A reference for the files in `results/`. The list below gives all 25 files, one line each. The 14 described under [Files](#files) are the ones the study's results rest on.
+A reference for the files in `results/`. The list below gives all 25 files, one line each. The 14 described under [Files](#files) are the ones the project's results rest on.
 
-Every file but two is a CSV, a plain-text table that opens in a spreadsheet; `corpus_stats.json` and `examples.json` are JSON. They hold counts, shares, gaps, p-values, words per site and short excerpts, never a site's full text. Many files also hold rows for independent and third-party candidates, who are outside the study; the site's downloads under `/files/` remove those rows. Results for 2026 are unofficial counts. Every column name is written as it appears in the file and is explained under [Column names](#column-names).
+Every file but two is a CSV, a plain-text table that opens in a spreadsheet; `corpus_stats.json` and `examples.json` are JSON. They hold counts, shares, gaps, p-values, words per site and short excerpts, never a site's full text. Many files also hold rows for independent and third-party candidates, who are outside the project; the site's downloads under `/files/` remove those rows. Results for 2026 are unofficial counts. Every column name is written as it appears in the file and is explained under [Column names](#column-names).
 
 ## All Files
 
@@ -130,11 +130,11 @@ The column names a reader meets in the files, in plain words, in the order the f
 
 ### theme, term
 
-The theme a term belongs to, one of seven, and the term itself, as the study's code spells it, which can differ in capitals and quotation marks from how this site shows it.
+The theme a term belongs to, one of seven, and the term itself, as the project's code spells it, which can differ in capitals and quotation marks from how this site shows it.
 
 ### year, office, party_group
 
-The election year; House, Senate, or All offices together; and Democratic or Republican (Independent and Third party, in the files that hold them, are outside the study).
+The election year; House, Senate, or All offices together; and Democratic or Republican (Independent and Third party, in the files that hold them, are outside the project).
 
 ### candidates_using, candidates_analyzed
 

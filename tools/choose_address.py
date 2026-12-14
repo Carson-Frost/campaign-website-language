@@ -1,7 +1,7 @@
 """Choose the address each candidate-year is read from, when the first one has no usable text.
 
 The rule: if a candidate's campaign address in FEC filings has no usable text from the election year, the
-address on Ballotpedia is used. Usable text is what the study analyzes: at least 100 words of campaign text
+address on Ballotpedia is used. Usable text is what the project analyzes: at least 100 words of campaign text
 saved in the election year (analyze.analyzed_texts). An address is looked at only when every one before it
 has no usable text, and when none has, the first address stays.
 

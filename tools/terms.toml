@@ -1,4 +1,4 @@
-# The terms this study counts: what each one means, the words that count, and the set phrases that do not.
+# The terms this project counts: what each one means, the words that count, and the set phrases that do not.
 #
 # The rule is the same for every term. A site uses a term when one of its `words` appears, unless every
 # appearance sits inside one of its `skip` phrases, where the same word means something else. Who the word

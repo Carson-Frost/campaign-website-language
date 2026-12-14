@@ -1,4 +1,4 @@
-"""The terms the study counts, read from terms.toml, and the topics that group them on the site.
+"""The terms the project counts, read from terms.toml, and the topics that group them on the site.
 
 TERMS lists every term as (theme, name, finder), where the finder finds the term's uses in a text (rule.py).
 ADDED_TERMS are the eight abortion wordings added after the first 57 terms.

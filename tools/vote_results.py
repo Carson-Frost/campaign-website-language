@@ -75,7 +75,7 @@ def race_results(rows, entries, fixed=()):
 
 
 def seat(office, dist):
-    """The study's district code for a workbook row, or None for the rest of a House term, a separate race."""
+    """The project's district code for a workbook row, or None for the rest of a House term, a separate race."""
     if office == "Senate":
         return "S2" if "UNEXPIRED" in dist.upper() else "S"
     number = re.match(r"\d+", dist)
