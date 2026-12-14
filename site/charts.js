@@ -28,14 +28,14 @@ const textWidth = (t, px) => {
   return measurer.measureText(t).width;
 };
 
-/* o.less, as {"2020D": 3}, is how many candidates to leave out of the count for each year and party. A line that moves is
-   drawn where it was too, dashed. o.mini is a chart in Overview, which prints no party names; o.names = false leaves them to
+/* o.less, as {"2020D": 3}, is how many candidates to leave out of the count for each year and party. Where o.was, in the
+   same form, gives another share, that line is drawn too, dashed, under the name o.wasLabel. o.mini is a chart in Overview, which prints no party names; o.names = false leaves them to
    the key beside a larger chart.
    One drawing of the chart at height H. `bad` counts the labels that could not be set clear of another party's mark,
    another label, a scale label or the edge. */
 const buildChart = (ti, W, o, H, small = false) => {
   const data = INS.lineData(ti, o.less), mini = !!o.mini, names = o.names !== false;
-  const full = o.less ? INS.lineData(ti) : data, moved = p => data[p].some((c, i) => c.k !== full[p][i].k);
+  const full = o.less ? INS.lineData(ti, o.was) : data, moved = p => data[p].some((c, i) => c.k !== full[p][i].k);
   const narrow = W < 560;
   let bad = 0, soft = 0;   // soft: a label on its own line from before names were left out
   const valText = c => INS.pctOf(c.k, c.n);
@@ -386,7 +386,7 @@ const buildChart = (ti, W, o, H, small = false) => {
     data[p].forEach((c, i) => {
       if (!drawn(c)) return;
       const x = X(i), y = Y(c.share);
-      const tip = `${PNAME[p]}, ${yl(c.y)}\n${c.k} of ${c.n} analyzed candidates\n95% Interval ${Math.round(c.ci[0] * 100)} to ${Math.round(c.ci[1] * 100)}%` + (full[p][i].k !== c.k ? `\nWith every name counted: ${full[p][i].k}, ${INS.pctOf(full[p][i].k, c.n)}` : "");
+      const tip = `${PNAME[p]}, ${yl(c.y)}\n${c.k} of ${c.n} analyzed candidates\n95% Interval ${Math.round(c.ci[0] * 100)} to ${Math.round(c.ci[1] * 100)}%` + (full[p][i].k !== c.k ? `\n${o.wasLabel}: ${full[p][i].k}, ${INS.pctOf(full[p][i].k, c.n)}` : "");
       const lab = `${PNAME[p]}, ${yl(c.y)}: ${INS.pctOf(c.k, c.n)} of ${c.n} analyzed candidates`;
       const oc = data[INS.PARTIES.find(z => z !== p)][i], oy = drawn(oc) ? Y(oc.share) : null;
       // 44 px tall, cut at the midpoint toward the other party's mark; the part cut off is added on the far side

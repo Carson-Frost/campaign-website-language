@@ -176,7 +176,7 @@ function renderHowOften(host) {
   if (INS.COUNTED) termPage.d = INS.COUNTED[ti];
   host.innerHTML = `<h1 class="title">${esc(INS.dn(ti))}</h1>
     <div class="toprow"><div class="controls">${termPickerHTML({ name: INS.DN[INS.D.terms[ti].term], all: false, cats: true })}</div>
-      <div class="chartkey parties" aria-label="Chart key"><span id="wasKey" class="waskey"><i class="psw" aria-hidden="true"></i>All Names Counted</span><span><i class="psw d" aria-hidden="true"></i>Democratic</span><span><i class="psw r" aria-hidden="true"></i>Republican</span></div></div>
+      <div class="chartkey parties" aria-label="Chart key"><span id="wasKey" class="waskey"><i class="psw" aria-hidden="true"></i><span></span></span><span><i class="psw d" aria-hidden="true"></i>Democratic</span><span><i class="psw r" aria-hidden="true"></i>Republican</span></div></div>
     <section class="onesec termcols" id="termcols"><div class="termleft"><div><h2 class="onehead">Used at Least Once</h2>
       <p class="secsub">Share of candidates whose website used the term.</p></div>
       <div class="onechart" id="termchart"></div></div><div id="termbox"></div></section>
@@ -195,16 +195,18 @@ const bothParties = k => INS.PARTIES.map((p, i) => { const v = INS.pct1Of(k[i], 
 function drawBox() {
   const { d, tab, open } = termPage, rows = [d.words, d.names, d.excluded][tab], names = tab === 1;
   const extra = i => (i < FIRST_ROWS ? "" : " extra");
-  const check = (attr, label, k, cls) => `<label class="crow2 pick${cls}"><input type="checkbox" ${attr}><span class="box" aria-hidden="true"></span><span class="nm">${label}</span>${bothParties(k)}</label>`;
+  const check = (attr, label, k, cls, id) => `<label class="crow2 pick${cls}"><input type="checkbox" ${attr}><span class="box" aria-hidden="true"></span><span class="nm">${label}</span>${bothParties(k)}${INS.PARTIES.map(p =>
+    `<span class="fig2 eff ${p}" title="${PNAME[p]}"><span class="vh">${PNAME[p]} effect </span><span data-eff="${id}${p}"></span></span>`).join("")}</label>`;
   const inNames = INS.PARTIES.map(p => YEARS.reduce((n, y) => n + (d.named[y + p] || []).length, 0));
-  const list = rows.map(([w, ...k], i) => (names ? check(`data-name="${i}"`, esc(curly(w)), k, extra(i)) : `<li class="crow2${extra(i)}"><span>${esc(curly(w))}</span>${bothParties(k)}</li>`)).join("");
+  const list = rows.map(([w, ...k], i) => (names ? check(`data-name="${i}"`, esc(curly(w)), k, extra(i), i) : `<li class="crow2${extra(i)}"><span>${esc(curly(w))}</span>${bothParties(k)}</li>`)).join("");
   const tag = names ? "div" : "ul";
   $("#termcols").classList.toggle("names", names && rows.length > 0);
   $("#termbox").innerHTML = `<div class="tbox${open ? " open" : ""}"><div class="btabs" role="tablist" aria-label="What Counts as This Term">${BOX_TABS.map((t, i) =>
       `<button type="button" role="tab" id="btab${i}" aria-controls="bpane" aria-selected="${i === tab}" tabindex="${i === tab ? 0 : -1}" data-btab="${i}">${t}</button>`).join("")}</div>
     <div class="bpane" id="bpane" role="tabpanel" aria-labelledby="btab${tab}">${!rows.length ? `<p class="bnone">None</p>` : `
       ${names && rows.length > SEARCH_ROWS ? `<input type="search" class="bfind" placeholder="Find a Name" aria-label="Find a Name" autocomplete="off">` : ""}
-      ${names && rows.length > 1 ? check("data-allnames", "All Names", inNames, " all") : ""}
+      ${names ? `<div class="crow2 pick chead"><span></span><span></span><span class="two">Used</span><span class="two"><span tabindex="0" data-tip="${EFFECT_TIP}">Effect</span></span></div>` : ""}
+      ${names && rows.length > 1 ? check("data-allnames", "All Names", inNames, " all", "all") : ""}
       <div class="blist"><${tag}>${list}</${tag}><p class="bnone" id="bnomatch" hidden>No name matches.</p>
       ${rows.length > FIRST_ROWS ? `<button type="button" class="bmore"></button>` : ""}</div>`}</div></div>`;
   drawOpen();
@@ -219,7 +221,21 @@ function drawChecks() {
   $$("[data-name]").forEach(b => { b.checked = !termPage.off.has(+b.dataset.name); });
   const all = $("[data-allnames]");
   if (all) { all.checked = !termPage.off.size; all.indeterminate = termPage.off.size > 0 && termPage.off.size < termPage.d.names.length; }
+  $$("[data-eff]").forEach(el => {
+    const id = el.dataset.eff.slice(0, -1), p = el.dataset.eff.slice(-1);
+    const k = YEARS.reduce((n, y) => n + onlyIn(y + p, id === "all" ? null : +id), 0);
+    el.textContent = k ? "−" + (Math.max(1, Math.round(1000 * k / YEARS.reduce((n, y) => n + INS.group(y, p).n, 0))) / 10).toFixed(1) : "0";
+    el.parentElement.classList.toggle("none", !k);
+  });
 }
+/* How many sites of one year and party count only because of the name, beside the names already left out; with no name
+   given, only because of names. That is how far the share drops without it. */
+const EFFECT_TIP = "How many points the share drops\nwithout the name. Candidates who also\nuse the term elsewhere still count.";
+const onlyIn = (cell, name) => (termPage.d.named[cell] || []).filter(([outside, ...uses]) => {
+  if (outside) return false;
+  const ids = uses.filter((_, i) => i % 2 === 0);
+  return name === null || (ids.includes(name) && ids.every(i => i === name || termPage.off.has(i)));
+}).length;
 
 /* The chart and the tables, for the names that are checked. A site whose every use is in a name left out no longer counts. */
 function drawCounts() {
@@ -236,13 +252,19 @@ function drawCounts() {
     at[0] = INS.group(y, p).n - at.slice(1).reduce((a, b) => a + b, 0);
   }));
   const w = Math.min(host.clientWidth, 800);
-  host.innerHTML = INS.lineChart(ti, w, { less, names: w >= 640, h: w < 500 ? 290 : 366 });
-  $("#wasKey").style.visibility = Object.values(less).some(Boolean) ? "" : "hidden";
+  /* A dashed line beside the share: with no name left out, the share without any tagged name, while the list of them is
+     open; once one is left out, the share with every name. */
+  const was = {}, bare = d && termPage.tab === 1 && !off.size;
+  if (bare) YEARS.forEach(y => INS.PARTIES.forEach(p => { was[y + p] = onlyIn(y + p, null); }));
+  const wasLabel = bare ? "Without Tagged Names" : "All Names Counted";
+  host.innerHTML = INS.lineChart(ti, w, { less, was, wasLabel, names: w >= 640, h: w < 500 ? 290 : 366 });
+  $("#wasKey").style.visibility = Object.values(bare ? was : less).some(Boolean) ? "" : "hidden";
+  $("#wasKey span").textContent = wasLabel;
   if (d) $("#termtimes").innerHTML = `<section class="onesec"><h2 class="onehead">Total Uses</h2><div class="timesgrid">${YEARS.map(table).join("")}</div></section>`;
 }
 
 function wireBox(box) {
-  const go = i => { termPage.tab = i; termPage.open = false; drawBox(); $(`#btab${i}`).focus({ preventScroll: true }); };
+  const go = i => { termPage.tab = i; termPage.open = false; drawBox(); drawCounts(); $(`#btab${i}`).focus({ preventScroll: true }); };
   box.addEventListener("click", e => {
     const t = e.target.closest("[data-btab]"), m = e.target.closest(".bmore");
     if (t) go(+t.dataset.btab);

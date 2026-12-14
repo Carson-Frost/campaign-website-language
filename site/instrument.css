@@ -173,7 +173,13 @@ input:focus-visible + .box { outline: 2px solid var(--focus); outline-offset: 2p
 .blist ul { list-style: none; margin: 0; padding: 0; }
 .crow2 { display: grid; grid-template-columns: minmax(0, 1fr) 54px 54px; gap: 10px; align-items: start; padding: 8px 16px; border-bottom: 1px solid var(--faint); line-height: 22px; overflow-wrap: anywhere; }
 .crow2 .fig2 { text-align: right; font-weight: 600; position: relative; }
-.crow2.pick { grid-template-columns: 18px minmax(0, 1fr) 54px 54px; cursor: pointer; position: relative; }
+.crow2.pick { grid-template-columns: 18px minmax(0, 1fr) 50px 50px 46px 38px; column-gap: 6px; cursor: pointer; position: relative; }
+.crow2 .nm { padding-left: 4px; }
+.crow2 .eff { font-weight: 400; }
+.crow2 .eff.none { color: var(--sec); }
+.crow2.chead { cursor: default; padding-top: 10px; padding-bottom: 4px; border-bottom: 0; color: var(--sec); font-size: 14px; scrollbar-gutter: stable; overflow: hidden; flex: none; scrollbar-width: thin; }
+.crow2.chead.pick:hover { background: none; }
+.chead .two { grid-column: span 2; text-align: right; }
 .crow2.pick:hover { background: #FAFBFC; }
 .crow2.all { flex: none; overflow: hidden; background: #F2F1EA; font-weight: 600; }
 .crow2.all:hover { background: #ECEBE2; }
@@ -198,7 +204,7 @@ input:focus-visible + .box { outline: 2px solid var(--focus); outline-offset: 2p
   .termcols { grid-template-columns: minmax(0, 1fr); gap: 16px; }
   .tbox.open { max-height: none; }
   .blist { overflow: visible; }
-  .blist, .crow2.all { scrollbar-gutter: auto; }
+  .blist, .crow2.all, .crow2.chead { scrollbar-gutter: auto; }
   .timesgrid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 }
 @media (min-width: 761px) and (max-width: 980px) { .toprow .chartkey:has(.waskey) { margin-left: auto; } }
@@ -207,7 +213,10 @@ input:focus-visible + .box { outline: 2px solid var(--focus); outline-offset: 2p
   .timesgrid { column-gap: 24px; }
   .btabs button { font-size: 15px; padding: 0 4px; }
   .crow2 { grid-template-columns: minmax(0, 1fr) 50px 50px; gap: 8px; padding: 8px 12px; }
-  .crow2.pick { grid-template-columns: 18px minmax(0, 1fr) 50px 50px; padding: 11px 12px; }
+  .crow2.pick { grid-template-columns: 18px minmax(0, 1fr) 50px 50px 38px 38px; padding: 11px 12px; row-gap: 2px; }
+  .crow2.pick .nm { grid-column: 2 / -1; }
+  .crow2.pick .nm + .fig2 { grid-column: 3; }
+  .crow2.chead { padding: 10px 12px 2px; }
   .bfind { height: 44px; margin: 12px 12px 6px; }
 }
 /* Where the box is under the chart, the chart stays at the top of the screen while the names below it are checked. */
