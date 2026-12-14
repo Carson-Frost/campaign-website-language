@@ -85,12 +85,15 @@ function termMatchesTopics(ti) {
   return topics.some(t => S.topics.has(t));
 }
 
+/* Whether the picked term is outside the picked category. The menus stay on screen together, so the later choice stands
+   and the other goes back to All. */
+const apart = () => !!query && !INS.D.terms.some((t, ti) => INS.DN[t.term] === query && termMatchesTopics(ti));
+
 /* Every term as a small chart, each drawing both parties across all four cycles. */
 function termGrid() {
   const q = query.trim().toLowerCase();
   const all = INS.visibleTermIds();
-  const shownIdx = q ? all.filter(ti => INS.dn(ti).toLowerCase().includes(q))
-                     : all.filter(termMatchesTopics);
+  const shownIdx = all.filter(ti => termMatchesTopics(ti) && (!q || INS.dn(ti).toLowerCase().includes(q)));
   if (!shownIdx.length) {
     return `<p class="nomatch">No term matches “${esc(query)}”.</p>`;
   }
@@ -146,13 +149,13 @@ function termGrid() {
   return secs;
 }
 
+const OVERVIEW_HEAD = `<h1 class="title">How has the language of congressional campaigns shifted across cycles?</h1>
+    <p class="sub">Share of analyzed House and Senate candidates whose campaign website used the term at least once.</p>`;
 function renderTable(host) {
-  const showPickers = !query.trim();
-  host.innerHTML = `<h1 class="title">How has the language of congressional campaigns shifted across cycles?</h1>
-    <p class="sub">Share of analyzed House and Senate candidates whose campaign website used the term at least once.</p>
+  host.innerHTML = `${OVERVIEW_HEAD}
     <div class="toprow">
-      <div id="topicshost">${showPickers ? topicChipsHTML() : ""}</div>
-      <div id="sorthost">${showPickers ? sortPickerHTML() : ""}</div>
+      <div id="topicshost">${topicChipsHTML()}</div>
+      <div id="sorthost">${sortPickerHTML()}</div>
       <div class="controls">${termPickerHTML()}</div>
       <div class="chartkey parties" aria-label="Party key"><span><i class="psw d" aria-hidden="true"></i>Democratic</span><span><i class="psw r" aria-hidden="true"></i>Republican</span></div>
     </div>
@@ -161,7 +164,7 @@ function renderTable(host) {
 
 /* ---------- one term's page ---------- */
 /* What the reader has set on the term in view: the tab of the box beside the chart, whether its list is open, and the names
-   left out, by index. `d` is data/counted/<ti>.json, loaded when the term is opened (build_data.py, counted). */
+   left out, by index. `d` is the term's row of INS.COUNTED. */
 let termPage = null;
 const BOX_TABS = ["Words", "Tagged", "Excluded"], FIRST_ROWS = 6, SEARCH_ROWS = 12;
 const SPANS = [[0, 0], [1, 3], [4, 9], [10, 19], [20, Infinity]];
@@ -170,6 +173,7 @@ const curly = s => s.replace(/['‘]/g, "’");
 function renderHowOften(host) {
   const ti = S.hoTerm;
   if (!termPage || termPage.ti !== ti) termPage = { ti, tab: termPage ? termPage.tab : 0, open: false, off: new Set(), d: null };
+  if (INS.COUNTED) termPage.d = INS.COUNTED[ti];
   host.innerHTML = `<h1 class="title">${esc(INS.dn(ti))}</h1>
     <div class="toprow"><div class="controls">${termPickerHTML({ name: INS.DN[INS.D.terms[ti].term], all: false, cats: true })}</div>
       <div class="chartkey parties" aria-label="Chart key"><span id="wasKey" class="waskey"><i class="psw" aria-hidden="true"></i>All Names Counted</span><span><i class="psw d" aria-hidden="true"></i>Democratic</span><span><i class="psw r" aria-hidden="true"></i>Republican</span></div></div>
@@ -181,8 +185,7 @@ function renderHowOften(host) {
   drawCounts();
   if (termPage.d) { drawBox(); return; }
   const at = termPage;
-  fetch(`data/counted/${ti}.json`).then(r => r.json()).then(d => { at.d = d; if (termPage === at) { drawBox(); drawCounts(); } })
-    .catch(() => {});   // without the file the page is its chart
+  INS.countedIn.then(() => { if (INS.COUNTED && termPage === at) { at.d = INS.COUNTED[ti]; drawBox(); drawCounts(); } });   // without the file the page is its chart
 }
 
 /* Two percentages, each of that party's analyzed candidates over all years. */
@@ -402,7 +405,7 @@ function setup() {
       }
       if (opt.dataset.term !== undefined) {
         if (S.tab === "howoften") { const ti = INS.D.terms.findIndex(t => INS.DN[t.term] === opt.dataset.term); if (ti >= 0) S.hoTerm = ti; }
-        else query = opt.dataset.term;
+        else { query = opt.dataset.term; if (apart()) S.topics = new Set(); }
         const m = $("#termMenu"), b = $("#termBtn");
         if (m) m.hidden = true;
         if (b) b.setAttribute("aria-expanded", "false");
@@ -411,6 +414,7 @@ function setup() {
       }
       const slug = opt.dataset.cat;
       S.topics = slug ? new Set([slug]) : new Set();
+      if (apart()) query = "";
       closeMenus();
       INS.commit({ push: true, focus: "#catBtn" });
       return;
@@ -455,17 +459,17 @@ function setup() {
 /* ---------- the shell ---------- */
 function titleFocus() { const h = $("#view h1"); if (h) { h.tabIndex = -1; h.focus({ preventScroll: true }); } }
 
+/* The tabs are written in index.html and only marked here: a link replaced between a press and its release loses the click. */
+function markTab() {
+  const at = ["explorer", "howoften", "method"].indexOf(S.tab);
+  [...$("#tabs").children].forEach((a, i) => { if (i === at) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current"); });
+}
+
 INS.render = (o = {}) => {
   lastKey = INS.addressFor();
   document.title = S.tab === "howoften" && S.hoTerm !== undefined ? INS.dn(S.hoTerm).replace(/[“”]/g, "") + " · Campaign Website Language" : "Campaign Website Language";
-  const tabs = [["explorer", "Overview", "#/"], ["howoften", "Terms", "#/t/" + INS.tslug(S.hoTerm !== undefined ? S.hoTerm : INS.TERM_BY_SLUG["health-care"])], ["method", "Method", "#/method"]];
-  // the links are made once and then updated: a link replaced between a press and its release loses the click
-  if (!$("#tabs").children.length) $("#tabs").innerHTML = tabs.map(([, lab]) => `<a class="tab">${lab}</a>`).join("");
-  tabs.forEach(([id, , href], i) => {
-    const a = $("#tabs").children[i];
-    a.setAttribute("href", href);
-    if (id === S.tab) a.setAttribute("aria-current", "page"); else a.removeAttribute("aria-current");
-  });
+  $("#tabs").children[1].setAttribute("href", "#/t/" + INS.tslug(S.hoTerm !== undefined ? S.hoTerm : INS.TERM_BY_SLUG["health-care"]));
+  markTab();
   if (S.tab !== "howoften") termPage = null;   // a term opened again starts with every name counted
   ({ howoften: renderHowOften, method: renderMethod }[S.tab] || renderTable)($("#view"));
   if (o.focus) { const el = $(o.focus); if (el) el.focus(); }
@@ -486,6 +490,7 @@ function wire() {
     const before = lastKey;
     const a = document.activeElement, again = a && a.id ? "#" + a.id : "";
     INS.readAddress();
+    if (apart()) query = "";
     const now = INS.addressFor();
     INS.render();
     // a new view, reached by a link, starts at its title, so focus is never left on the page behind
@@ -497,6 +502,10 @@ function wire() {
 }
 
 (async () => {
+  // before the data is in, the page already shows its tabs, and Overview its title
+  INS.readAddress();
+  markTab();
+  if (/^#?\/?$/.test(location.hash)) $("#view").innerHTML = OVERVIEW_HEAD;
   await INS.init();
   setup(); setupTip(); wire();
   INS.readAddress();
@@ -504,6 +513,7 @@ function wire() {
      lays a view out as a later one does. */
   await Promise.all(["400", "500", "600", "700"].map(w => document.fonts.load(`${w} 16px "IBM Plex Sans"`)));
   await document.fonts.ready;
+  if (S.tab === "howoften") await INS.countedIn;   // a term is drawn whole, not its chart first
   INS.render();
   document.documentElement.dataset.ready = "1";
 })();
