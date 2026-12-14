@@ -223,38 +223,38 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Economy / Class,tariffs,2026,All,Independent,18,66,0.2727
 50,Economy / Class,tariffs,2026,All,Republican,20,359,0.0557
 50,Economy / Class,tariffs,2026,All,Third party,13,80,0.1625
-50,Economy / Class,tax cuts,2020,All,Democratic,59,385,0.1532
+50,Economy / Class,tax cuts,2020,All,Democratic,69,385,0.1792
 50,Economy / Class,tax cuts,2020,All,Independent,2,35,0.0571
-50,Economy / Class,tax cuts,2020,All,Republican,92,373,0.2466
-50,Economy / Class,tax cuts,2020,All,Third party,4,90,0.0444
-50,Economy / Class,tax cuts,2022,All,Democratic,41,339,0.1209
+50,Economy / Class,tax cuts,2020,All,Republican,112,373,0.3003
+50,Economy / Class,tax cuts,2020,All,Third party,7,90,0.0778
+50,Economy / Class,tax cuts,2022,All,Democratic,53,339,0.1563
 50,Economy / Class,tax cuts,2022,All,Independent,0,30,0.0
-50,Economy / Class,tax cuts,2022,All,Republican,71,344,0.2064
-50,Economy / Class,tax cuts,2022,All,Third party,1,57,0.0175
-50,Economy / Class,tax cuts,2024,All,Democratic,35,340,0.1029
+50,Economy / Class,tax cuts,2022,All,Republican,96,344,0.2791
+50,Economy / Class,tax cuts,2022,All,Third party,3,57,0.0526
+50,Economy / Class,tax cuts,2024,All,Democratic,46,340,0.1353
 50,Economy / Class,tax cuts,2024,All,Independent,2,17,0.1176
-50,Economy / Class,tax cuts,2024,All,Republican,51,353,0.1445
+50,Economy / Class,tax cuts,2024,All,Republican,71,353,0.2011
 50,Economy / Class,tax cuts,2024,All,Third party,3,67,0.0448
-50,Economy / Class,tax cuts,2026,All,Democratic,46,413,0.1114
-50,Economy / Class,tax cuts,2026,All,Independent,8,66,0.1212
-50,Economy / Class,tax cuts,2026,All,Republican,71,359,0.1978
+50,Economy / Class,tax cuts,2026,All,Democratic,66,413,0.1598
+50,Economy / Class,tax cuts,2026,All,Independent,10,66,0.1515
+50,Economy / Class,tax cuts,2026,All,Republican,102,359,0.2841
 50,Economy / Class,tax cuts,2026,All,Third party,8,80,0.1
-50,Opponents / Politics,radical left,2020,All,Democratic,3,385,0.0078
-50,Opponents / Politics,radical left,2020,All,Independent,0,35,0.0
-50,Opponents / Politics,radical left,2020,All,Republican,25,373,0.067
-50,Opponents / Politics,radical left,2020,All,Third party,1,90,0.0111
-50,Opponents / Politics,radical left,2022,All,Democratic,1,339,0.0029
-50,Opponents / Politics,radical left,2022,All,Independent,0,30,0.0
-50,Opponents / Politics,radical left,2022,All,Republican,44,344,0.1279
-50,Opponents / Politics,radical left,2022,All,Third party,1,57,0.0175
-50,Opponents / Politics,radical left,2024,All,Democratic,0,340,0.0
-50,Opponents / Politics,radical left,2024,All,Independent,0,17,0.0
-50,Opponents / Politics,radical left,2024,All,Republican,49,353,0.1388
-50,Opponents / Politics,radical left,2024,All,Third party,1,67,0.0149
-50,Opponents / Politics,radical left,2026,All,Democratic,0,413,0.0
-50,Opponents / Politics,radical left,2026,All,Independent,0,66,0.0
-50,Opponents / Politics,radical left,2026,All,Republican,41,359,0.1142
-50,Opponents / Politics,radical left,2026,All,Third party,1,80,0.0125
+50,Opponents / Politics,radical left / far left,2020,All,Democratic,3,385,0.0078
+50,Opponents / Politics,radical left / far left,2020,All,Independent,2,35,0.0571
+50,Opponents / Politics,radical left / far left,2020,All,Republican,49,373,0.1314
+50,Opponents / Politics,radical left / far left,2020,All,Third party,4,90,0.0444
+50,Opponents / Politics,radical left / far left,2022,All,Democratic,3,339,0.0088
+50,Opponents / Politics,radical left / far left,2022,All,Independent,1,30,0.0333
+50,Opponents / Politics,radical left / far left,2022,All,Republican,75,344,0.218
+50,Opponents / Politics,radical left / far left,2022,All,Third party,2,57,0.0351
+50,Opponents / Politics,radical left / far left,2024,All,Democratic,2,340,0.0059
+50,Opponents / Politics,radical left / far left,2024,All,Independent,0,17,0.0
+50,Opponents / Politics,radical left / far left,2024,All,Republican,76,353,0.2153
+50,Opponents / Politics,radical left / far left,2024,All,Third party,2,67,0.0299
+50,Opponents / Politics,radical left / far left,2026,All,Democratic,2,413,0.0048
+50,Opponents / Politics,radical left / far left,2026,All,Independent,2,66,0.0303
+50,Opponents / Politics,radical left / far left,2026,All,Republican,58,359,0.1616
+50,Opponents / Politics,radical left / far left,2026,All,Third party,2,80,0.025
 50,Opponents / Politics,socialism / socialist,2020,All,Democratic,10,385,0.026
 50,Opponents / Politics,socialism / socialist,2020,All,Independent,6,35,0.1714
 50,Opponents / Politics,socialism / socialist,2020,All,Republican,90,373,0.2413
@@ -367,21 +367,21 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Opponents / Politics,career politicians,2026,All,Independent,18,66,0.2727
 50,Opponents / Politics,career politicians,2026,All,Republican,67,359,0.1866
 50,Opponents / Politics,career politicians,2026,All,Third party,14,80,0.175
-50,Opponents / Politics,the swamp,2020,All,Democratic,3,385,0.0078
+50,Opponents / Politics,the swamp,2020,All,Democratic,4,385,0.0104
 50,Opponents / Politics,the swamp,2020,All,Independent,0,35,0.0
-50,Opponents / Politics,the swamp,2020,All,Republican,24,373,0.0643
-50,Opponents / Politics,the swamp,2020,All,Third party,2,90,0.0222
+50,Opponents / Politics,the swamp,2020,All,Republican,28,373,0.0751
+50,Opponents / Politics,the swamp,2020,All,Third party,3,90,0.0333
 50,Opponents / Politics,the swamp,2022,All,Democratic,3,339,0.0088
-50,Opponents / Politics,the swamp,2022,All,Independent,0,30,0.0
-50,Opponents / Politics,the swamp,2022,All,Republican,14,344,0.0407
+50,Opponents / Politics,the swamp,2022,All,Independent,1,30,0.0333
+50,Opponents / Politics,the swamp,2022,All,Republican,18,344,0.0523
 50,Opponents / Politics,the swamp,2022,All,Third party,2,57,0.0351
 50,Opponents / Politics,the swamp,2024,All,Democratic,1,340,0.0029
 50,Opponents / Politics,the swamp,2024,All,Independent,0,17,0.0
-50,Opponents / Politics,the swamp,2024,All,Republican,15,353,0.0425
-50,Opponents / Politics,the swamp,2024,All,Third party,0,67,0.0
+50,Opponents / Politics,the swamp,2024,All,Republican,17,353,0.0482
+50,Opponents / Politics,the swamp,2024,All,Third party,1,67,0.0149
 50,Opponents / Politics,the swamp,2026,All,Democratic,3,413,0.0073
-50,Opponents / Politics,the swamp,2026,All,Independent,2,66,0.0303
-50,Opponents / Politics,the swamp,2026,All,Republican,16,359,0.0446
+50,Opponents / Politics,the swamp,2026,All,Independent,3,66,0.0455
+50,Opponents / Politics,the swamp,2026,All,Republican,21,359,0.0585
 50,Opponents / Politics,the swamp,2026,All,Third party,0,80,0.0
 50,Opponents / Politics,elites,2020,All,Democratic,8,385,0.0208
 50,Opponents / Politics,elites,2020,All,Independent,2,35,0.0571
@@ -591,22 +591,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Rights / Values,abortion,2026,All,Independent,19,66,0.2879
 50,Rights / Values,abortion,2026,All,Republican,63,359,0.1755
 50,Rights / Values,abortion,2026,All,Third party,15,80,0.1875
-50,Rights / Values,reproductive rights / freedom / health care,2020,All,Democratic,72,385,0.187
-50,Rights / Values,reproductive rights / freedom / health care,2020,All,Independent,2,35,0.0571
-50,Rights / Values,reproductive rights / freedom / health care,2020,All,Republican,1,373,0.0027
-50,Rights / Values,reproductive rights / freedom / health care,2020,All,Third party,0,90,0.0
-50,Rights / Values,reproductive rights / freedom / health care,2022,All,Democratic,132,339,0.3894
-50,Rights / Values,reproductive rights / freedom / health care,2022,All,Independent,2,30,0.0667
-50,Rights / Values,reproductive rights / freedom / health care,2022,All,Republican,1,344,0.0029
-50,Rights / Values,reproductive rights / freedom / health care,2022,All,Third party,1,57,0.0175
-50,Rights / Values,reproductive rights / freedom / health care,2024,All,Democratic,194,340,0.5706
-50,Rights / Values,reproductive rights / freedom / health care,2024,All,Independent,2,17,0.1176
-50,Rights / Values,reproductive rights / freedom / health care,2024,All,Republican,3,353,0.0085
-50,Rights / Values,reproductive rights / freedom / health care,2024,All,Third party,2,67,0.0299
-50,Rights / Values,reproductive rights / freedom / health care,2026,All,Democratic,171,413,0.414
-50,Rights / Values,reproductive rights / freedom / health care,2026,All,Independent,7,66,0.1061
-50,Rights / Values,reproductive rights / freedom / health care,2026,All,Republican,3,359,0.0084
-50,Rights / Values,reproductive rights / freedom / health care,2026,All,Third party,11,80,0.1375
+50,Rights / Values,reproductive,2020,All,Democratic,99,385,0.2571
+50,Rights / Values,reproductive,2020,All,Independent,2,35,0.0571
+50,Rights / Values,reproductive,2020,All,Republican,3,373,0.008
+50,Rights / Values,reproductive,2020,All,Third party,1,90,0.0111
+50,Rights / Values,reproductive,2022,All,Democratic,157,339,0.4631
+50,Rights / Values,reproductive,2022,All,Independent,2,30,0.0667
+50,Rights / Values,reproductive,2022,All,Republican,3,344,0.0087
+50,Rights / Values,reproductive,2022,All,Third party,2,57,0.0351
+50,Rights / Values,reproductive,2024,All,Democratic,222,340,0.6529
+50,Rights / Values,reproductive,2024,All,Independent,4,17,0.2353
+50,Rights / Values,reproductive,2024,All,Republican,4,353,0.0113
+50,Rights / Values,reproductive,2024,All,Third party,5,67,0.0746
+50,Rights / Values,reproductive,2026,All,Democratic,191,413,0.4625
+50,Rights / Values,reproductive,2026,All,Independent,10,66,0.1515
+50,Rights / Values,reproductive,2026,All,Republican,6,359,0.0167
+50,Rights / Values,reproductive,2026,All,Third party,13,80,0.1625
 50,Rights / Values,pro-life / unborn,2020,All,Democratic,2,385,0.0052
 50,Rights / Values,pro-life / unborn,2020,All,Independent,7,35,0.2
 50,Rights / Values,pro-life / unborn,2020,All,Republican,154,373,0.4129
@@ -623,22 +623,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Rights / Values,pro-life / unborn,2026,All,Independent,8,66,0.1212
 50,Rights / Values,pro-life / unborn,2026,All,Republican,96,359,0.2674
 50,Rights / Values,pro-life / unborn,2026,All,Third party,6,80,0.075
-50,Rights / Values,election integrity,2020,All,Democratic,1,385,0.0026
-50,Rights / Values,election integrity,2020,All,Independent,1,35,0.0286
-50,Rights / Values,election integrity,2020,All,Republican,6,373,0.0161
-50,Rights / Values,election integrity,2020,All,Third party,0,90,0.0
-50,Rights / Values,election integrity,2022,All,Democratic,8,339,0.0236
-50,Rights / Values,election integrity,2022,All,Independent,3,30,0.1
-50,Rights / Values,election integrity,2022,All,Republican,44,344,0.1279
-50,Rights / Values,election integrity,2022,All,Third party,2,57,0.0351
-50,Rights / Values,election integrity,2024,All,Democratic,7,340,0.0206
-50,Rights / Values,election integrity,2024,All,Independent,0,17,0.0
-50,Rights / Values,election integrity,2024,All,Republican,41,353,0.1161
-50,Rights / Values,election integrity,2024,All,Third party,1,67,0.0149
-50,Rights / Values,election integrity,2026,All,Democratic,4,413,0.0097
-50,Rights / Values,election integrity,2026,All,Independent,3,66,0.0455
-50,Rights / Values,election integrity,2026,All,Republican,46,359,0.1281
-50,Rights / Values,election integrity,2026,All,Third party,3,80,0.0375
+50,Rights / Values,election integrity / security,2020,All,Democratic,15,385,0.039
+50,Rights / Values,election integrity / security,2020,All,Independent,2,35,0.0571
+50,Rights / Values,election integrity / security,2020,All,Republican,6,373,0.0161
+50,Rights / Values,election integrity / security,2020,All,Third party,1,90,0.0111
+50,Rights / Values,election integrity / security,2022,All,Democratic,28,339,0.0826
+50,Rights / Values,election integrity / security,2022,All,Independent,3,30,0.1
+50,Rights / Values,election integrity / security,2022,All,Republican,62,344,0.1802
+50,Rights / Values,election integrity / security,2022,All,Third party,3,57,0.0526
+50,Rights / Values,election integrity / security,2024,All,Democratic,30,340,0.0882
+50,Rights / Values,election integrity / security,2024,All,Independent,1,17,0.0588
+50,Rights / Values,election integrity / security,2024,All,Republican,55,353,0.1558
+50,Rights / Values,election integrity / security,2024,All,Third party,3,67,0.0448
+50,Rights / Values,election integrity / security,2026,All,Democratic,19,413,0.046
+50,Rights / Values,election integrity / security,2026,All,Independent,6,66,0.0909
+50,Rights / Values,election integrity / security,2026,All,Republican,56,359,0.156
+50,Rights / Values,election integrity / security,2026,All,Third party,5,80,0.0625
 50,Security / Immigration,border,2020,All,Democratic,116,385,0.3013
 50,Security / Immigration,border,2020,All,Independent,12,35,0.3429
 50,Security / Immigration,border,2020,All,Republican,216,373,0.5791
@@ -975,21 +975,21 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Abortion,Roe v. Wade / Dobbs,2026,All,Independent,5,66,0.0758
 50,Abortion,Roe v. Wade / Dobbs,2026,All,Republican,7,359,0.0195
 50,Abortion,Roe v. Wade / Dobbs,2026,All,Third party,5,80,0.0625
-50,Abortion,abortion ban,2020,All,Democratic,5,385,0.013
+50,Abortion,abortion ban,2020,All,Democratic,8,385,0.0208
 50,Abortion,abortion ban,2020,All,Independent,0,35,0.0
-50,Abortion,abortion ban,2020,All,Republican,3,373,0.008
-50,Abortion,abortion ban,2020,All,Third party,0,90,0.0
-50,Abortion,abortion ban,2022,All,Democratic,29,339,0.0855
-50,Abortion,abortion ban,2022,All,Independent,0,30,0.0
-50,Abortion,abortion ban,2022,All,Republican,4,344,0.0116
+50,Abortion,abortion ban,2020,All,Republican,8,373,0.0214
+50,Abortion,abortion ban,2020,All,Third party,1,90,0.0111
+50,Abortion,abortion ban,2022,All,Democratic,45,339,0.1327
+50,Abortion,abortion ban,2022,All,Independent,1,30,0.0333
+50,Abortion,abortion ban,2022,All,Republican,9,344,0.0262
 50,Abortion,abortion ban,2022,All,Third party,1,57,0.0175
-50,Abortion,abortion ban,2024,All,Democratic,59,340,0.1735
-50,Abortion,abortion ban,2024,All,Independent,0,17,0.0
-50,Abortion,abortion ban,2024,All,Republican,10,353,0.0283
-50,Abortion,abortion ban,2024,All,Third party,1,67,0.0149
-50,Abortion,abortion ban,2026,All,Democratic,32,413,0.0775
-50,Abortion,abortion ban,2026,All,Independent,1,66,0.0152
-50,Abortion,abortion ban,2026,All,Republican,1,359,0.0028
+50,Abortion,abortion ban,2024,All,Democratic,78,340,0.2294
+50,Abortion,abortion ban,2024,All,Independent,1,17,0.0588
+50,Abortion,abortion ban,2024,All,Republican,15,353,0.0425
+50,Abortion,abortion ban,2024,All,Third party,2,67,0.0299
+50,Abortion,abortion ban,2026,All,Democratic,38,413,0.092
+50,Abortion,abortion ban,2026,All,Independent,4,66,0.0606
+50,Abortion,abortion ban,2026,All,Republican,2,359,0.0056
 50,Abortion,abortion ban,2026,All,Third party,1,80,0.0125
 50,Abortion,pro-abortion,2020,All,Democratic,1,385,0.0026
 50,Abortion,pro-abortion,2020,All,Independent,0,35,0.0
@@ -1119,22 +1119,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Opponents / Politics,Democrats / Democratic Party,2026,All,Independent,29,66,0.4394
 50,Opponents / Politics,Democrats / Democratic Party,2026,All,Republican,154,359,0.429
 50,Opponents / Politics,Democrats / Democratic Party,2026,All,Third party,40,80,0.5
-50,Economy / Class,economic growth,2020,All,Democratic,62,385,0.161
+50,Economy / Class,economic growth,2020,All,Democratic,93,385,0.2416
 50,Economy / Class,economic growth,2020,All,Independent,5,35,0.1429
-50,Economy / Class,economic growth,2020,All,Republican,73,373,0.1957
+50,Economy / Class,economic growth,2020,All,Republican,110,373,0.2949
 50,Economy / Class,economic growth,2020,All,Third party,5,90,0.0556
-50,Economy / Class,economic growth,2022,All,Democratic,57,339,0.1681
-50,Economy / Class,economic growth,2022,All,Independent,2,30,0.0667
-50,Economy / Class,economic growth,2022,All,Republican,58,344,0.1686
-50,Economy / Class,economic growth,2022,All,Third party,4,57,0.0702
-50,Economy / Class,economic growth,2024,All,Democratic,64,340,0.1882
+50,Economy / Class,economic growth,2022,All,Democratic,82,339,0.2419
+50,Economy / Class,economic growth,2022,All,Independent,3,30,0.1
+50,Economy / Class,economic growth,2022,All,Republican,95,344,0.2762
+50,Economy / Class,economic growth,2022,All,Third party,5,57,0.0877
+50,Economy / Class,economic growth,2024,All,Democratic,86,340,0.2529
 50,Economy / Class,economic growth,2024,All,Independent,2,17,0.1176
-50,Economy / Class,economic growth,2024,All,Republican,75,353,0.2125
-50,Economy / Class,economic growth,2024,All,Third party,12,67,0.1791
-50,Economy / Class,economic growth,2026,All,Democratic,50,413,0.1211
-50,Economy / Class,economic growth,2026,All,Independent,10,66,0.1515
-50,Economy / Class,economic growth,2026,All,Republican,83,359,0.2312
-50,Economy / Class,economic growth,2026,All,Third party,8,80,0.1
+50,Economy / Class,economic growth,2024,All,Republican,107,353,0.3031
+50,Economy / Class,economic growth,2024,All,Third party,14,67,0.209
+50,Economy / Class,economic growth,2026,All,Democratic,74,413,0.1792
+50,Economy / Class,economic growth,2026,All,Independent,12,66,0.1818
+50,Economy / Class,economic growth,2026,All,Republican,115,359,0.3203
+50,Economy / Class,economic growth,2026,All,Third party,9,80,0.1125
 50,Economy / Class,special interests,2020,All,Democratic,96,385,0.2494
 50,Economy / Class,special interests,2020,All,Independent,6,35,0.1714
 50,Economy / Class,special interests,2020,All,Republican,48,373,0.1287
@@ -1423,22 +1423,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Programs / Policy,public schools,2026,All,Independent,18,66,0.2727
 50,Programs / Policy,public schools,2026,All,Republican,50,359,0.1393
 50,Programs / Policy,public schools,2026,All,Third party,13,80,0.1625
-50,Programs / Policy,renewable energy,2020,All,Democratic,100,385,0.2597
+50,Programs / Policy,renewable energy,2020,All,Democratic,117,385,0.3039
 50,Programs / Policy,renewable energy,2020,All,Independent,7,35,0.2
-50,Programs / Policy,renewable energy,2020,All,Republican,21,373,0.0563
-50,Programs / Policy,renewable energy,2020,All,Third party,9,90,0.1
-50,Programs / Policy,renewable energy,2022,All,Democratic,77,339,0.2271
+50,Programs / Policy,renewable energy,2020,All,Republican,33,373,0.0885
+50,Programs / Policy,renewable energy,2020,All,Third party,13,90,0.1444
+50,Programs / Policy,renewable energy,2022,All,Democratic,90,339,0.2655
 50,Programs / Policy,renewable energy,2022,All,Independent,2,30,0.0667
-50,Programs / Policy,renewable energy,2022,All,Republican,17,344,0.0494
-50,Programs / Policy,renewable energy,2022,All,Third party,3,57,0.0526
-50,Programs / Policy,renewable energy,2024,All,Democratic,80,340,0.2353
-50,Programs / Policy,renewable energy,2024,All,Independent,4,17,0.2353
-50,Programs / Policy,renewable energy,2024,All,Republican,25,353,0.0708
-50,Programs / Policy,renewable energy,2024,All,Third party,5,67,0.0746
-50,Programs / Policy,renewable energy,2026,All,Democratic,66,413,0.1598
-50,Programs / Policy,renewable energy,2026,All,Independent,5,66,0.0758
-50,Programs / Policy,renewable energy,2026,All,Republican,11,359,0.0306
-50,Programs / Policy,renewable energy,2026,All,Third party,8,80,0.1
+50,Programs / Policy,renewable energy,2022,All,Republican,32,344,0.093
+50,Programs / Policy,renewable energy,2022,All,Third party,5,57,0.0877
+50,Programs / Policy,renewable energy,2024,All,Democratic,93,340,0.2735
+50,Programs / Policy,renewable energy,2024,All,Independent,5,17,0.2941
+50,Programs / Policy,renewable energy,2024,All,Republican,34,353,0.0963
+50,Programs / Policy,renewable energy,2024,All,Third party,6,67,0.0896
+50,Programs / Policy,renewable energy,2026,All,Democratic,77,413,0.1864
+50,Programs / Policy,renewable energy,2026,All,Independent,9,66,0.1364
+50,Programs / Policy,renewable energy,2026,All,Republican,19,359,0.0529
+50,Programs / Policy,renewable energy,2026,All,Third party,10,80,0.125
 50,Programs / Policy,foreign policy / foreign affairs,2020,All,Democratic,75,385,0.1948
 50,Programs / Policy,foreign policy / foreign affairs,2020,All,Independent,2,35,0.0571
 50,Programs / Policy,foreign policy / foreign affairs,2020,All,Republican,41,373,0.1099
@@ -2111,22 +2111,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 50,Economy / Class,manufacturing,2026,All,Independent,18,66,0.2727
 50,Economy / Class,manufacturing,2026,All,Republican,112,359,0.312
 50,Economy / Class,manufacturing,2026,All,Third party,12,80,0.15
-50,Economy / Class,innovation,2020,All,Democratic,81,385,0.2104
-50,Economy / Class,innovation,2020,All,Independent,6,35,0.1714
-50,Economy / Class,innovation,2020,All,Republican,82,373,0.2198
-50,Economy / Class,innovation,2020,All,Third party,8,90,0.0889
-50,Economy / Class,innovation,2022,All,Democratic,80,339,0.236
-50,Economy / Class,innovation,2022,All,Independent,6,30,0.2
-50,Economy / Class,innovation,2022,All,Republican,72,344,0.2093
-50,Economy / Class,innovation,2022,All,Third party,10,57,0.1754
-50,Economy / Class,innovation,2024,All,Democratic,97,340,0.2853
-50,Economy / Class,innovation,2024,All,Independent,5,17,0.2941
-50,Economy / Class,innovation,2024,All,Republican,70,353,0.1983
-50,Economy / Class,innovation,2024,All,Third party,17,67,0.2537
-50,Economy / Class,innovation,2026,All,Democratic,100,413,0.2421
-50,Economy / Class,innovation,2026,All,Independent,17,66,0.2576
-50,Economy / Class,innovation,2026,All,Republican,92,359,0.2563
-50,Economy / Class,innovation,2026,All,Third party,19,80,0.2375
+50,Economy / Class,innovation,2020,All,Democratic,127,385,0.3299
+50,Economy / Class,innovation,2020,All,Independent,7,35,0.2
+50,Economy / Class,innovation,2020,All,Republican,117,373,0.3137
+50,Economy / Class,innovation,2020,All,Third party,12,90,0.1333
+50,Economy / Class,innovation,2022,All,Democratic,109,339,0.3215
+50,Economy / Class,innovation,2022,All,Independent,7,30,0.2333
+50,Economy / Class,innovation,2022,All,Republican,92,344,0.2674
+50,Economy / Class,innovation,2022,All,Third party,12,57,0.2105
+50,Economy / Class,innovation,2024,All,Democratic,124,340,0.3647
+50,Economy / Class,innovation,2024,All,Independent,6,17,0.3529
+50,Economy / Class,innovation,2024,All,Republican,94,353,0.2663
+50,Economy / Class,innovation,2024,All,Third party,22,67,0.3284
+50,Economy / Class,innovation,2026,All,Democratic,128,413,0.3099
+50,Economy / Class,innovation,2026,All,Independent,21,66,0.3182
+50,Economy / Class,innovation,2026,All,Republican,109,359,0.3036
+50,Economy / Class,innovation,2026,All,Third party,23,80,0.2875
 50,Economy / Class,families,2020,All,Democratic,314,385,0.8156
 50,Economy / Class,families,2020,All,Independent,13,35,0.3714
 50,Economy / Class,families,2020,All,Republican,252,373,0.6756
@@ -3023,38 +3023,38 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Economy / Class,tariffs,2026,All,Independent,18,66,0.2727
 100,Economy / Class,tariffs,2026,All,Republican,20,357,0.056
 100,Economy / Class,tariffs,2026,All,Third party,13,80,0.1625
-100,Economy / Class,tax cuts,2020,All,Democratic,59,381,0.1549
+100,Economy / Class,tax cuts,2020,All,Democratic,69,381,0.1811
 100,Economy / Class,tax cuts,2020,All,Independent,2,34,0.0588
-100,Economy / Class,tax cuts,2020,All,Republican,91,366,0.2486
-100,Economy / Class,tax cuts,2020,All,Third party,4,88,0.0455
-100,Economy / Class,tax cuts,2022,All,Democratic,41,335,0.1224
+100,Economy / Class,tax cuts,2020,All,Republican,111,366,0.3033
+100,Economy / Class,tax cuts,2020,All,Third party,7,88,0.0795
+100,Economy / Class,tax cuts,2022,All,Democratic,53,335,0.1582
 100,Economy / Class,tax cuts,2022,All,Independent,0,29,0.0
-100,Economy / Class,tax cuts,2022,All,Republican,71,341,0.2082
-100,Economy / Class,tax cuts,2022,All,Third party,1,56,0.0179
-100,Economy / Class,tax cuts,2024,All,Democratic,35,339,0.1032
+100,Economy / Class,tax cuts,2022,All,Republican,96,341,0.2815
+100,Economy / Class,tax cuts,2022,All,Third party,3,56,0.0536
+100,Economy / Class,tax cuts,2024,All,Democratic,46,339,0.1357
 100,Economy / Class,tax cuts,2024,All,Independent,2,17,0.1176
-100,Economy / Class,tax cuts,2024,All,Republican,51,352,0.1449
+100,Economy / Class,tax cuts,2024,All,Republican,71,352,0.2017
 100,Economy / Class,tax cuts,2024,All,Third party,3,66,0.0455
-100,Economy / Class,tax cuts,2026,All,Democratic,46,412,0.1117
-100,Economy / Class,tax cuts,2026,All,Independent,8,66,0.1212
-100,Economy / Class,tax cuts,2026,All,Republican,71,357,0.1989
+100,Economy / Class,tax cuts,2026,All,Democratic,66,412,0.1602
+100,Economy / Class,tax cuts,2026,All,Independent,10,66,0.1515
+100,Economy / Class,tax cuts,2026,All,Republican,102,357,0.2857
 100,Economy / Class,tax cuts,2026,All,Third party,8,80,0.1
-100,Opponents / Politics,radical left,2020,All,Democratic,3,381,0.0079
-100,Opponents / Politics,radical left,2020,All,Independent,0,34,0.0
-100,Opponents / Politics,radical left,2020,All,Republican,25,366,0.0683
-100,Opponents / Politics,radical left,2020,All,Third party,1,88,0.0114
-100,Opponents / Politics,radical left,2022,All,Democratic,1,335,0.003
-100,Opponents / Politics,radical left,2022,All,Independent,0,29,0.0
-100,Opponents / Politics,radical left,2022,All,Republican,44,341,0.129
-100,Opponents / Politics,radical left,2022,All,Third party,1,56,0.0179
-100,Opponents / Politics,radical left,2024,All,Democratic,0,339,0.0
-100,Opponents / Politics,radical left,2024,All,Independent,0,17,0.0
-100,Opponents / Politics,radical left,2024,All,Republican,49,352,0.1392
-100,Opponents / Politics,radical left,2024,All,Third party,1,66,0.0152
-100,Opponents / Politics,radical left,2026,All,Democratic,0,412,0.0
-100,Opponents / Politics,radical left,2026,All,Independent,0,66,0.0
-100,Opponents / Politics,radical left,2026,All,Republican,41,357,0.1148
-100,Opponents / Politics,radical left,2026,All,Third party,1,80,0.0125
+100,Opponents / Politics,radical left / far left,2020,All,Democratic,3,381,0.0079
+100,Opponents / Politics,radical left / far left,2020,All,Independent,2,34,0.0588
+100,Opponents / Politics,radical left / far left,2020,All,Republican,49,366,0.1339
+100,Opponents / Politics,radical left / far left,2020,All,Third party,4,88,0.0455
+100,Opponents / Politics,radical left / far left,2022,All,Democratic,3,335,0.009
+100,Opponents / Politics,radical left / far left,2022,All,Independent,1,29,0.0345
+100,Opponents / Politics,radical left / far left,2022,All,Republican,75,341,0.2199
+100,Opponents / Politics,radical left / far left,2022,All,Third party,2,56,0.0357
+100,Opponents / Politics,radical left / far left,2024,All,Democratic,2,339,0.0059
+100,Opponents / Politics,radical left / far left,2024,All,Independent,0,17,0.0
+100,Opponents / Politics,radical left / far left,2024,All,Republican,76,352,0.2159
+100,Opponents / Politics,radical left / far left,2024,All,Third party,2,66,0.0303
+100,Opponents / Politics,radical left / far left,2026,All,Democratic,2,412,0.0049
+100,Opponents / Politics,radical left / far left,2026,All,Independent,2,66,0.0303
+100,Opponents / Politics,radical left / far left,2026,All,Republican,58,357,0.1625
+100,Opponents / Politics,radical left / far left,2026,All,Third party,2,80,0.025
 100,Opponents / Politics,socialism / socialist,2020,All,Democratic,10,381,0.0262
 100,Opponents / Politics,socialism / socialist,2020,All,Independent,6,34,0.1765
 100,Opponents / Politics,socialism / socialist,2020,All,Republican,90,366,0.2459
@@ -3167,21 +3167,21 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Opponents / Politics,career politicians,2026,All,Independent,18,66,0.2727
 100,Opponents / Politics,career politicians,2026,All,Republican,67,357,0.1877
 100,Opponents / Politics,career politicians,2026,All,Third party,14,80,0.175
-100,Opponents / Politics,the swamp,2020,All,Democratic,3,381,0.0079
+100,Opponents / Politics,the swamp,2020,All,Democratic,4,381,0.0105
 100,Opponents / Politics,the swamp,2020,All,Independent,0,34,0.0
-100,Opponents / Politics,the swamp,2020,All,Republican,24,366,0.0656
-100,Opponents / Politics,the swamp,2020,All,Third party,2,88,0.0227
+100,Opponents / Politics,the swamp,2020,All,Republican,28,366,0.0765
+100,Opponents / Politics,the swamp,2020,All,Third party,3,88,0.0341
 100,Opponents / Politics,the swamp,2022,All,Democratic,3,335,0.009
-100,Opponents / Politics,the swamp,2022,All,Independent,0,29,0.0
-100,Opponents / Politics,the swamp,2022,All,Republican,14,341,0.0411
+100,Opponents / Politics,the swamp,2022,All,Independent,1,29,0.0345
+100,Opponents / Politics,the swamp,2022,All,Republican,18,341,0.0528
 100,Opponents / Politics,the swamp,2022,All,Third party,2,56,0.0357
 100,Opponents / Politics,the swamp,2024,All,Democratic,1,339,0.0029
 100,Opponents / Politics,the swamp,2024,All,Independent,0,17,0.0
-100,Opponents / Politics,the swamp,2024,All,Republican,15,352,0.0426
-100,Opponents / Politics,the swamp,2024,All,Third party,0,66,0.0
+100,Opponents / Politics,the swamp,2024,All,Republican,17,352,0.0483
+100,Opponents / Politics,the swamp,2024,All,Third party,1,66,0.0152
 100,Opponents / Politics,the swamp,2026,All,Democratic,3,412,0.0073
-100,Opponents / Politics,the swamp,2026,All,Independent,2,66,0.0303
-100,Opponents / Politics,the swamp,2026,All,Republican,16,357,0.0448
+100,Opponents / Politics,the swamp,2026,All,Independent,3,66,0.0455
+100,Opponents / Politics,the swamp,2026,All,Republican,21,357,0.0588
 100,Opponents / Politics,the swamp,2026,All,Third party,0,80,0.0
 100,Opponents / Politics,elites,2020,All,Democratic,8,381,0.021
 100,Opponents / Politics,elites,2020,All,Independent,2,34,0.0588
@@ -3391,22 +3391,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Rights / Values,abortion,2026,All,Independent,19,66,0.2879
 100,Rights / Values,abortion,2026,All,Republican,63,357,0.1765
 100,Rights / Values,abortion,2026,All,Third party,15,80,0.1875
-100,Rights / Values,reproductive rights / freedom / health care,2020,All,Democratic,72,381,0.189
-100,Rights / Values,reproductive rights / freedom / health care,2020,All,Independent,2,34,0.0588
-100,Rights / Values,reproductive rights / freedom / health care,2020,All,Republican,1,366,0.0027
-100,Rights / Values,reproductive rights / freedom / health care,2020,All,Third party,0,88,0.0
-100,Rights / Values,reproductive rights / freedom / health care,2022,All,Democratic,132,335,0.394
-100,Rights / Values,reproductive rights / freedom / health care,2022,All,Independent,2,29,0.069
-100,Rights / Values,reproductive rights / freedom / health care,2022,All,Republican,1,341,0.0029
-100,Rights / Values,reproductive rights / freedom / health care,2022,All,Third party,1,56,0.0179
-100,Rights / Values,reproductive rights / freedom / health care,2024,All,Democratic,194,339,0.5723
-100,Rights / Values,reproductive rights / freedom / health care,2024,All,Independent,2,17,0.1176
-100,Rights / Values,reproductive rights / freedom / health care,2024,All,Republican,3,352,0.0085
-100,Rights / Values,reproductive rights / freedom / health care,2024,All,Third party,2,66,0.0303
-100,Rights / Values,reproductive rights / freedom / health care,2026,All,Democratic,171,412,0.415
-100,Rights / Values,reproductive rights / freedom / health care,2026,All,Independent,7,66,0.1061
-100,Rights / Values,reproductive rights / freedom / health care,2026,All,Republican,3,357,0.0084
-100,Rights / Values,reproductive rights / freedom / health care,2026,All,Third party,11,80,0.1375
+100,Rights / Values,reproductive,2020,All,Democratic,99,381,0.2598
+100,Rights / Values,reproductive,2020,All,Independent,2,34,0.0588
+100,Rights / Values,reproductive,2020,All,Republican,3,366,0.0082
+100,Rights / Values,reproductive,2020,All,Third party,1,88,0.0114
+100,Rights / Values,reproductive,2022,All,Democratic,157,335,0.4687
+100,Rights / Values,reproductive,2022,All,Independent,2,29,0.069
+100,Rights / Values,reproductive,2022,All,Republican,3,341,0.0088
+100,Rights / Values,reproductive,2022,All,Third party,2,56,0.0357
+100,Rights / Values,reproductive,2024,All,Democratic,222,339,0.6549
+100,Rights / Values,reproductive,2024,All,Independent,4,17,0.2353
+100,Rights / Values,reproductive,2024,All,Republican,4,352,0.0114
+100,Rights / Values,reproductive,2024,All,Third party,5,66,0.0758
+100,Rights / Values,reproductive,2026,All,Democratic,191,412,0.4636
+100,Rights / Values,reproductive,2026,All,Independent,10,66,0.1515
+100,Rights / Values,reproductive,2026,All,Republican,6,357,0.0168
+100,Rights / Values,reproductive,2026,All,Third party,13,80,0.1625
 100,Rights / Values,pro-life / unborn,2020,All,Democratic,2,381,0.0052
 100,Rights / Values,pro-life / unborn,2020,All,Independent,7,34,0.2059
 100,Rights / Values,pro-life / unborn,2020,All,Republican,153,366,0.418
@@ -3423,22 +3423,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Rights / Values,pro-life / unborn,2026,All,Independent,8,66,0.1212
 100,Rights / Values,pro-life / unborn,2026,All,Republican,96,357,0.2689
 100,Rights / Values,pro-life / unborn,2026,All,Third party,6,80,0.075
-100,Rights / Values,election integrity,2020,All,Democratic,1,381,0.0026
-100,Rights / Values,election integrity,2020,All,Independent,1,34,0.0294
-100,Rights / Values,election integrity,2020,All,Republican,6,366,0.0164
-100,Rights / Values,election integrity,2020,All,Third party,0,88,0.0
-100,Rights / Values,election integrity,2022,All,Democratic,8,335,0.0239
-100,Rights / Values,election integrity,2022,All,Independent,3,29,0.1034
-100,Rights / Values,election integrity,2022,All,Republican,44,341,0.129
-100,Rights / Values,election integrity,2022,All,Third party,2,56,0.0357
-100,Rights / Values,election integrity,2024,All,Democratic,7,339,0.0206
-100,Rights / Values,election integrity,2024,All,Independent,0,17,0.0
-100,Rights / Values,election integrity,2024,All,Republican,41,352,0.1165
-100,Rights / Values,election integrity,2024,All,Third party,1,66,0.0152
-100,Rights / Values,election integrity,2026,All,Democratic,4,412,0.0097
-100,Rights / Values,election integrity,2026,All,Independent,3,66,0.0455
-100,Rights / Values,election integrity,2026,All,Republican,46,357,0.1289
-100,Rights / Values,election integrity,2026,All,Third party,3,80,0.0375
+100,Rights / Values,election integrity / security,2020,All,Democratic,15,381,0.0394
+100,Rights / Values,election integrity / security,2020,All,Independent,2,34,0.0588
+100,Rights / Values,election integrity / security,2020,All,Republican,6,366,0.0164
+100,Rights / Values,election integrity / security,2020,All,Third party,1,88,0.0114
+100,Rights / Values,election integrity / security,2022,All,Democratic,28,335,0.0836
+100,Rights / Values,election integrity / security,2022,All,Independent,3,29,0.1034
+100,Rights / Values,election integrity / security,2022,All,Republican,62,341,0.1818
+100,Rights / Values,election integrity / security,2022,All,Third party,3,56,0.0536
+100,Rights / Values,election integrity / security,2024,All,Democratic,30,339,0.0885
+100,Rights / Values,election integrity / security,2024,All,Independent,1,17,0.0588
+100,Rights / Values,election integrity / security,2024,All,Republican,55,352,0.1562
+100,Rights / Values,election integrity / security,2024,All,Third party,3,66,0.0455
+100,Rights / Values,election integrity / security,2026,All,Democratic,19,412,0.0461
+100,Rights / Values,election integrity / security,2026,All,Independent,6,66,0.0909
+100,Rights / Values,election integrity / security,2026,All,Republican,56,357,0.1569
+100,Rights / Values,election integrity / security,2026,All,Third party,5,80,0.0625
 100,Security / Immigration,border,2020,All,Democratic,116,381,0.3045
 100,Security / Immigration,border,2020,All,Independent,12,34,0.3529
 100,Security / Immigration,border,2020,All,Republican,216,366,0.5902
@@ -3775,21 +3775,21 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Abortion,Roe v. Wade / Dobbs,2026,All,Independent,5,66,0.0758
 100,Abortion,Roe v. Wade / Dobbs,2026,All,Republican,7,357,0.0196
 100,Abortion,Roe v. Wade / Dobbs,2026,All,Third party,5,80,0.0625
-100,Abortion,abortion ban,2020,All,Democratic,5,381,0.0131
+100,Abortion,abortion ban,2020,All,Democratic,8,381,0.021
 100,Abortion,abortion ban,2020,All,Independent,0,34,0.0
-100,Abortion,abortion ban,2020,All,Republican,3,366,0.0082
-100,Abortion,abortion ban,2020,All,Third party,0,88,0.0
-100,Abortion,abortion ban,2022,All,Democratic,29,335,0.0866
-100,Abortion,abortion ban,2022,All,Independent,0,29,0.0
-100,Abortion,abortion ban,2022,All,Republican,4,341,0.0117
+100,Abortion,abortion ban,2020,All,Republican,8,366,0.0219
+100,Abortion,abortion ban,2020,All,Third party,1,88,0.0114
+100,Abortion,abortion ban,2022,All,Democratic,45,335,0.1343
+100,Abortion,abortion ban,2022,All,Independent,1,29,0.0345
+100,Abortion,abortion ban,2022,All,Republican,9,341,0.0264
 100,Abortion,abortion ban,2022,All,Third party,1,56,0.0179
-100,Abortion,abortion ban,2024,All,Democratic,59,339,0.174
-100,Abortion,abortion ban,2024,All,Independent,0,17,0.0
-100,Abortion,abortion ban,2024,All,Republican,10,352,0.0284
-100,Abortion,abortion ban,2024,All,Third party,1,66,0.0152
-100,Abortion,abortion ban,2026,All,Democratic,32,412,0.0777
-100,Abortion,abortion ban,2026,All,Independent,1,66,0.0152
-100,Abortion,abortion ban,2026,All,Republican,1,357,0.0028
+100,Abortion,abortion ban,2024,All,Democratic,78,339,0.2301
+100,Abortion,abortion ban,2024,All,Independent,1,17,0.0588
+100,Abortion,abortion ban,2024,All,Republican,15,352,0.0426
+100,Abortion,abortion ban,2024,All,Third party,2,66,0.0303
+100,Abortion,abortion ban,2026,All,Democratic,38,412,0.0922
+100,Abortion,abortion ban,2026,All,Independent,4,66,0.0606
+100,Abortion,abortion ban,2026,All,Republican,2,357,0.0056
 100,Abortion,abortion ban,2026,All,Third party,1,80,0.0125
 100,Abortion,pro-abortion,2020,All,Democratic,1,381,0.0026
 100,Abortion,pro-abortion,2020,All,Independent,0,34,0.0
@@ -3919,22 +3919,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Opponents / Politics,Democrats / Democratic Party,2026,All,Independent,29,66,0.4394
 100,Opponents / Politics,Democrats / Democratic Party,2026,All,Republican,154,357,0.4314
 100,Opponents / Politics,Democrats / Democratic Party,2026,All,Third party,40,80,0.5
-100,Economy / Class,economic growth,2020,All,Democratic,62,381,0.1627
+100,Economy / Class,economic growth,2020,All,Democratic,93,381,0.2441
 100,Economy / Class,economic growth,2020,All,Independent,5,34,0.1471
-100,Economy / Class,economic growth,2020,All,Republican,73,366,0.1995
+100,Economy / Class,economic growth,2020,All,Republican,110,366,0.3005
 100,Economy / Class,economic growth,2020,All,Third party,5,88,0.0568
-100,Economy / Class,economic growth,2022,All,Democratic,57,335,0.1701
-100,Economy / Class,economic growth,2022,All,Independent,2,29,0.069
-100,Economy / Class,economic growth,2022,All,Republican,58,341,0.1701
-100,Economy / Class,economic growth,2022,All,Third party,4,56,0.0714
-100,Economy / Class,economic growth,2024,All,Democratic,64,339,0.1888
+100,Economy / Class,economic growth,2022,All,Democratic,82,335,0.2448
+100,Economy / Class,economic growth,2022,All,Independent,3,29,0.1034
+100,Economy / Class,economic growth,2022,All,Republican,95,341,0.2786
+100,Economy / Class,economic growth,2022,All,Third party,5,56,0.0893
+100,Economy / Class,economic growth,2024,All,Democratic,86,339,0.2537
 100,Economy / Class,economic growth,2024,All,Independent,2,17,0.1176
-100,Economy / Class,economic growth,2024,All,Republican,75,352,0.2131
-100,Economy / Class,economic growth,2024,All,Third party,12,66,0.1818
-100,Economy / Class,economic growth,2026,All,Democratic,50,412,0.1214
-100,Economy / Class,economic growth,2026,All,Independent,10,66,0.1515
-100,Economy / Class,economic growth,2026,All,Republican,83,357,0.2325
-100,Economy / Class,economic growth,2026,All,Third party,8,80,0.1
+100,Economy / Class,economic growth,2024,All,Republican,107,352,0.304
+100,Economy / Class,economic growth,2024,All,Third party,14,66,0.2121
+100,Economy / Class,economic growth,2026,All,Democratic,74,412,0.1796
+100,Economy / Class,economic growth,2026,All,Independent,12,66,0.1818
+100,Economy / Class,economic growth,2026,All,Republican,115,357,0.3221
+100,Economy / Class,economic growth,2026,All,Third party,9,80,0.1125
 100,Economy / Class,special interests,2020,All,Democratic,96,381,0.252
 100,Economy / Class,special interests,2020,All,Independent,6,34,0.1765
 100,Economy / Class,special interests,2020,All,Republican,48,366,0.1311
@@ -4223,22 +4223,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Programs / Policy,public schools,2026,All,Independent,18,66,0.2727
 100,Programs / Policy,public schools,2026,All,Republican,50,357,0.1401
 100,Programs / Policy,public schools,2026,All,Third party,13,80,0.1625
-100,Programs / Policy,renewable energy,2020,All,Democratic,100,381,0.2625
+100,Programs / Policy,renewable energy,2020,All,Democratic,117,381,0.3071
 100,Programs / Policy,renewable energy,2020,All,Independent,7,34,0.2059
-100,Programs / Policy,renewable energy,2020,All,Republican,21,366,0.0574
-100,Programs / Policy,renewable energy,2020,All,Third party,9,88,0.1023
-100,Programs / Policy,renewable energy,2022,All,Democratic,77,335,0.2299
+100,Programs / Policy,renewable energy,2020,All,Republican,33,366,0.0902
+100,Programs / Policy,renewable energy,2020,All,Third party,13,88,0.1477
+100,Programs / Policy,renewable energy,2022,All,Democratic,90,335,0.2687
 100,Programs / Policy,renewable energy,2022,All,Independent,2,29,0.069
-100,Programs / Policy,renewable energy,2022,All,Republican,17,341,0.0499
-100,Programs / Policy,renewable energy,2022,All,Third party,3,56,0.0536
-100,Programs / Policy,renewable energy,2024,All,Democratic,80,339,0.236
-100,Programs / Policy,renewable energy,2024,All,Independent,4,17,0.2353
-100,Programs / Policy,renewable energy,2024,All,Republican,25,352,0.071
-100,Programs / Policy,renewable energy,2024,All,Third party,5,66,0.0758
-100,Programs / Policy,renewable energy,2026,All,Democratic,66,412,0.1602
-100,Programs / Policy,renewable energy,2026,All,Independent,5,66,0.0758
-100,Programs / Policy,renewable energy,2026,All,Republican,11,357,0.0308
-100,Programs / Policy,renewable energy,2026,All,Third party,8,80,0.1
+100,Programs / Policy,renewable energy,2022,All,Republican,32,341,0.0938
+100,Programs / Policy,renewable energy,2022,All,Third party,5,56,0.0893
+100,Programs / Policy,renewable energy,2024,All,Democratic,93,339,0.2743
+100,Programs / Policy,renewable energy,2024,All,Independent,5,17,0.2941
+100,Programs / Policy,renewable energy,2024,All,Republican,34,352,0.0966
+100,Programs / Policy,renewable energy,2024,All,Third party,6,66,0.0909
+100,Programs / Policy,renewable energy,2026,All,Democratic,77,412,0.1869
+100,Programs / Policy,renewable energy,2026,All,Independent,9,66,0.1364
+100,Programs / Policy,renewable energy,2026,All,Republican,19,357,0.0532
+100,Programs / Policy,renewable energy,2026,All,Third party,10,80,0.125
 100,Programs / Policy,foreign policy / foreign affairs,2020,All,Democratic,75,381,0.1969
 100,Programs / Policy,foreign policy / foreign affairs,2020,All,Independent,2,34,0.0588
 100,Programs / Policy,foreign policy / foreign affairs,2020,All,Republican,41,366,0.112
@@ -4911,22 +4911,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 100,Economy / Class,manufacturing,2026,All,Independent,18,66,0.2727
 100,Economy / Class,manufacturing,2026,All,Republican,112,357,0.3137
 100,Economy / Class,manufacturing,2026,All,Third party,12,80,0.15
-100,Economy / Class,innovation,2020,All,Democratic,81,381,0.2126
-100,Economy / Class,innovation,2020,All,Independent,6,34,0.1765
-100,Economy / Class,innovation,2020,All,Republican,82,366,0.224
-100,Economy / Class,innovation,2020,All,Third party,8,88,0.0909
-100,Economy / Class,innovation,2022,All,Democratic,80,335,0.2388
-100,Economy / Class,innovation,2022,All,Independent,6,29,0.2069
-100,Economy / Class,innovation,2022,All,Republican,72,341,0.2111
-100,Economy / Class,innovation,2022,All,Third party,10,56,0.1786
-100,Economy / Class,innovation,2024,All,Democratic,97,339,0.2861
-100,Economy / Class,innovation,2024,All,Independent,5,17,0.2941
-100,Economy / Class,innovation,2024,All,Republican,70,352,0.1989
-100,Economy / Class,innovation,2024,All,Third party,17,66,0.2576
-100,Economy / Class,innovation,2026,All,Democratic,100,412,0.2427
-100,Economy / Class,innovation,2026,All,Independent,17,66,0.2576
-100,Economy / Class,innovation,2026,All,Republican,92,357,0.2577
-100,Economy / Class,innovation,2026,All,Third party,19,80,0.2375
+100,Economy / Class,innovation,2020,All,Democratic,127,381,0.3333
+100,Economy / Class,innovation,2020,All,Independent,7,34,0.2059
+100,Economy / Class,innovation,2020,All,Republican,117,366,0.3197
+100,Economy / Class,innovation,2020,All,Third party,12,88,0.1364
+100,Economy / Class,innovation,2022,All,Democratic,109,335,0.3254
+100,Economy / Class,innovation,2022,All,Independent,7,29,0.2414
+100,Economy / Class,innovation,2022,All,Republican,92,341,0.2698
+100,Economy / Class,innovation,2022,All,Third party,12,56,0.2143
+100,Economy / Class,innovation,2024,All,Democratic,124,339,0.3658
+100,Economy / Class,innovation,2024,All,Independent,6,17,0.3529
+100,Economy / Class,innovation,2024,All,Republican,94,352,0.267
+100,Economy / Class,innovation,2024,All,Third party,22,66,0.3333
+100,Economy / Class,innovation,2026,All,Democratic,128,412,0.3107
+100,Economy / Class,innovation,2026,All,Independent,21,66,0.3182
+100,Economy / Class,innovation,2026,All,Republican,109,357,0.3053
+100,Economy / Class,innovation,2026,All,Third party,23,80,0.2875
 100,Economy / Class,families,2020,All,Democratic,314,381,0.8241
 100,Economy / Class,families,2020,All,Independent,13,34,0.3824
 100,Economy / Class,families,2020,All,Republican,249,366,0.6803
@@ -5823,38 +5823,38 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Economy / Class,tariffs,2026,All,Independent,18,63,0.2857
 200,Economy / Class,tariffs,2026,All,Republican,20,354,0.0565
 200,Economy / Class,tariffs,2026,All,Third party,13,76,0.1711
-200,Economy / Class,tax cuts,2020,All,Democratic,59,372,0.1586
+200,Economy / Class,tax cuts,2020,All,Democratic,69,372,0.1855
 200,Economy / Class,tax cuts,2020,All,Independent,2,31,0.0645
-200,Economy / Class,tax cuts,2020,All,Republican,90,359,0.2507
-200,Economy / Class,tax cuts,2020,All,Third party,4,84,0.0476
-200,Economy / Class,tax cuts,2022,All,Democratic,41,330,0.1242
+200,Economy / Class,tax cuts,2020,All,Republican,109,359,0.3036
+200,Economy / Class,tax cuts,2020,All,Third party,7,84,0.0833
+200,Economy / Class,tax cuts,2022,All,Democratic,53,330,0.1606
 200,Economy / Class,tax cuts,2022,All,Independent,0,28,0.0
-200,Economy / Class,tax cuts,2022,All,Republican,71,332,0.2139
-200,Economy / Class,tax cuts,2022,All,Third party,1,53,0.0189
-200,Economy / Class,tax cuts,2024,All,Democratic,35,334,0.1048
+200,Economy / Class,tax cuts,2022,All,Republican,96,332,0.2892
+200,Economy / Class,tax cuts,2022,All,Third party,3,53,0.0566
+200,Economy / Class,tax cuts,2024,All,Democratic,46,334,0.1377
 200,Economy / Class,tax cuts,2024,All,Independent,2,16,0.125
-200,Economy / Class,tax cuts,2024,All,Republican,51,348,0.1466
+200,Economy / Class,tax cuts,2024,All,Republican,71,348,0.204
 200,Economy / Class,tax cuts,2024,All,Third party,3,66,0.0455
-200,Economy / Class,tax cuts,2026,All,Democratic,46,405,0.1136
-200,Economy / Class,tax cuts,2026,All,Independent,8,63,0.127
-200,Economy / Class,tax cuts,2026,All,Republican,71,354,0.2006
+200,Economy / Class,tax cuts,2026,All,Democratic,66,405,0.163
+200,Economy / Class,tax cuts,2026,All,Independent,10,63,0.1587
+200,Economy / Class,tax cuts,2026,All,Republican,102,354,0.2881
 200,Economy / Class,tax cuts,2026,All,Third party,8,76,0.1053
-200,Opponents / Politics,radical left,2020,All,Democratic,3,372,0.0081
-200,Opponents / Politics,radical left,2020,All,Independent,0,31,0.0
-200,Opponents / Politics,radical left,2020,All,Republican,25,359,0.0696
-200,Opponents / Politics,radical left,2020,All,Third party,1,84,0.0119
-200,Opponents / Politics,radical left,2022,All,Democratic,1,330,0.003
-200,Opponents / Politics,radical left,2022,All,Independent,0,28,0.0
-200,Opponents / Politics,radical left,2022,All,Republican,43,332,0.1295
-200,Opponents / Politics,radical left,2022,All,Third party,1,53,0.0189
-200,Opponents / Politics,radical left,2024,All,Democratic,0,334,0.0
-200,Opponents / Politics,radical left,2024,All,Independent,0,16,0.0
-200,Opponents / Politics,radical left,2024,All,Republican,49,348,0.1408
-200,Opponents / Politics,radical left,2024,All,Third party,1,66,0.0152
-200,Opponents / Politics,radical left,2026,All,Democratic,0,405,0.0
-200,Opponents / Politics,radical left,2026,All,Independent,0,63,0.0
-200,Opponents / Politics,radical left,2026,All,Republican,41,354,0.1158
-200,Opponents / Politics,radical left,2026,All,Third party,1,76,0.0132
+200,Opponents / Politics,radical left / far left,2020,All,Democratic,3,372,0.0081
+200,Opponents / Politics,radical left / far left,2020,All,Independent,2,31,0.0645
+200,Opponents / Politics,radical left / far left,2020,All,Republican,49,359,0.1365
+200,Opponents / Politics,radical left / far left,2020,All,Third party,4,84,0.0476
+200,Opponents / Politics,radical left / far left,2022,All,Democratic,3,330,0.0091
+200,Opponents / Politics,radical left / far left,2022,All,Independent,1,28,0.0357
+200,Opponents / Politics,radical left / far left,2022,All,Republican,74,332,0.2229
+200,Opponents / Politics,radical left / far left,2022,All,Third party,2,53,0.0377
+200,Opponents / Politics,radical left / far left,2024,All,Democratic,2,334,0.006
+200,Opponents / Politics,radical left / far left,2024,All,Independent,0,16,0.0
+200,Opponents / Politics,radical left / far left,2024,All,Republican,76,348,0.2184
+200,Opponents / Politics,radical left / far left,2024,All,Third party,2,66,0.0303
+200,Opponents / Politics,radical left / far left,2026,All,Democratic,2,405,0.0049
+200,Opponents / Politics,radical left / far left,2026,All,Independent,2,63,0.0317
+200,Opponents / Politics,radical left / far left,2026,All,Republican,58,354,0.1638
+200,Opponents / Politics,radical left / far left,2026,All,Third party,2,76,0.0263
 200,Opponents / Politics,socialism / socialist,2020,All,Democratic,10,372,0.0269
 200,Opponents / Politics,socialism / socialist,2020,All,Independent,6,31,0.1935
 200,Opponents / Politics,socialism / socialist,2020,All,Republican,90,359,0.2507
@@ -5967,21 +5967,21 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Opponents / Politics,career politicians,2026,All,Independent,18,63,0.2857
 200,Opponents / Politics,career politicians,2026,All,Republican,67,354,0.1893
 200,Opponents / Politics,career politicians,2026,All,Third party,14,76,0.1842
-200,Opponents / Politics,the swamp,2020,All,Democratic,3,372,0.0081
+200,Opponents / Politics,the swamp,2020,All,Democratic,4,372,0.0108
 200,Opponents / Politics,the swamp,2020,All,Independent,0,31,0.0
-200,Opponents / Politics,the swamp,2020,All,Republican,24,359,0.0669
-200,Opponents / Politics,the swamp,2020,All,Third party,2,84,0.0238
+200,Opponents / Politics,the swamp,2020,All,Republican,28,359,0.078
+200,Opponents / Politics,the swamp,2020,All,Third party,3,84,0.0357
 200,Opponents / Politics,the swamp,2022,All,Democratic,3,330,0.0091
-200,Opponents / Politics,the swamp,2022,All,Independent,0,28,0.0
-200,Opponents / Politics,the swamp,2022,All,Republican,14,332,0.0422
+200,Opponents / Politics,the swamp,2022,All,Independent,1,28,0.0357
+200,Opponents / Politics,the swamp,2022,All,Republican,18,332,0.0542
 200,Opponents / Politics,the swamp,2022,All,Third party,2,53,0.0377
 200,Opponents / Politics,the swamp,2024,All,Democratic,1,334,0.003
 200,Opponents / Politics,the swamp,2024,All,Independent,0,16,0.0
-200,Opponents / Politics,the swamp,2024,All,Republican,15,348,0.0431
-200,Opponents / Politics,the swamp,2024,All,Third party,0,66,0.0
+200,Opponents / Politics,the swamp,2024,All,Republican,17,348,0.0489
+200,Opponents / Politics,the swamp,2024,All,Third party,1,66,0.0152
 200,Opponents / Politics,the swamp,2026,All,Democratic,3,405,0.0074
-200,Opponents / Politics,the swamp,2026,All,Independent,2,63,0.0317
-200,Opponents / Politics,the swamp,2026,All,Republican,16,354,0.0452
+200,Opponents / Politics,the swamp,2026,All,Independent,3,63,0.0476
+200,Opponents / Politics,the swamp,2026,All,Republican,21,354,0.0593
 200,Opponents / Politics,the swamp,2026,All,Third party,0,76,0.0
 200,Opponents / Politics,elites,2020,All,Democratic,8,372,0.0215
 200,Opponents / Politics,elites,2020,All,Independent,2,31,0.0645
@@ -6191,22 +6191,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Rights / Values,abortion,2026,All,Independent,19,63,0.3016
 200,Rights / Values,abortion,2026,All,Republican,63,354,0.178
 200,Rights / Values,abortion,2026,All,Third party,15,76,0.1974
-200,Rights / Values,reproductive rights / freedom / health care,2020,All,Democratic,72,372,0.1935
-200,Rights / Values,reproductive rights / freedom / health care,2020,All,Independent,2,31,0.0645
-200,Rights / Values,reproductive rights / freedom / health care,2020,All,Republican,1,359,0.0028
-200,Rights / Values,reproductive rights / freedom / health care,2020,All,Third party,0,84,0.0
-200,Rights / Values,reproductive rights / freedom / health care,2022,All,Democratic,132,330,0.4
-200,Rights / Values,reproductive rights / freedom / health care,2022,All,Independent,2,28,0.0714
-200,Rights / Values,reproductive rights / freedom / health care,2022,All,Republican,1,332,0.003
-200,Rights / Values,reproductive rights / freedom / health care,2022,All,Third party,1,53,0.0189
-200,Rights / Values,reproductive rights / freedom / health care,2024,All,Democratic,194,334,0.5808
-200,Rights / Values,reproductive rights / freedom / health care,2024,All,Independent,2,16,0.125
-200,Rights / Values,reproductive rights / freedom / health care,2024,All,Republican,3,348,0.0086
-200,Rights / Values,reproductive rights / freedom / health care,2024,All,Third party,2,66,0.0303
-200,Rights / Values,reproductive rights / freedom / health care,2026,All,Democratic,171,405,0.4222
-200,Rights / Values,reproductive rights / freedom / health care,2026,All,Independent,7,63,0.1111
-200,Rights / Values,reproductive rights / freedom / health care,2026,All,Republican,3,354,0.0085
-200,Rights / Values,reproductive rights / freedom / health care,2026,All,Third party,11,76,0.1447
+200,Rights / Values,reproductive,2020,All,Democratic,99,372,0.2661
+200,Rights / Values,reproductive,2020,All,Independent,2,31,0.0645
+200,Rights / Values,reproductive,2020,All,Republican,3,359,0.0084
+200,Rights / Values,reproductive,2020,All,Third party,1,84,0.0119
+200,Rights / Values,reproductive,2022,All,Democratic,157,330,0.4758
+200,Rights / Values,reproductive,2022,All,Independent,2,28,0.0714
+200,Rights / Values,reproductive,2022,All,Republican,3,332,0.009
+200,Rights / Values,reproductive,2022,All,Third party,2,53,0.0377
+200,Rights / Values,reproductive,2024,All,Democratic,222,334,0.6647
+200,Rights / Values,reproductive,2024,All,Independent,4,16,0.25
+200,Rights / Values,reproductive,2024,All,Republican,4,348,0.0115
+200,Rights / Values,reproductive,2024,All,Third party,5,66,0.0758
+200,Rights / Values,reproductive,2026,All,Democratic,191,405,0.4716
+200,Rights / Values,reproductive,2026,All,Independent,10,63,0.1587
+200,Rights / Values,reproductive,2026,All,Republican,6,354,0.0169
+200,Rights / Values,reproductive,2026,All,Third party,13,76,0.1711
 200,Rights / Values,pro-life / unborn,2020,All,Democratic,2,372,0.0054
 200,Rights / Values,pro-life / unborn,2020,All,Independent,7,31,0.2258
 200,Rights / Values,pro-life / unborn,2020,All,Republican,153,359,0.4262
@@ -6223,22 +6223,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Rights / Values,pro-life / unborn,2026,All,Independent,8,63,0.127
 200,Rights / Values,pro-life / unborn,2026,All,Republican,96,354,0.2712
 200,Rights / Values,pro-life / unborn,2026,All,Third party,6,76,0.0789
-200,Rights / Values,election integrity,2020,All,Democratic,1,372,0.0027
-200,Rights / Values,election integrity,2020,All,Independent,1,31,0.0323
-200,Rights / Values,election integrity,2020,All,Republican,6,359,0.0167
-200,Rights / Values,election integrity,2020,All,Third party,0,84,0.0
-200,Rights / Values,election integrity,2022,All,Democratic,8,330,0.0242
-200,Rights / Values,election integrity,2022,All,Independent,3,28,0.1071
-200,Rights / Values,election integrity,2022,All,Republican,44,332,0.1325
-200,Rights / Values,election integrity,2022,All,Third party,2,53,0.0377
-200,Rights / Values,election integrity,2024,All,Democratic,7,334,0.021
-200,Rights / Values,election integrity,2024,All,Independent,0,16,0.0
-200,Rights / Values,election integrity,2024,All,Republican,41,348,0.1178
-200,Rights / Values,election integrity,2024,All,Third party,1,66,0.0152
-200,Rights / Values,election integrity,2026,All,Democratic,4,405,0.0099
-200,Rights / Values,election integrity,2026,All,Independent,3,63,0.0476
-200,Rights / Values,election integrity,2026,All,Republican,46,354,0.1299
-200,Rights / Values,election integrity,2026,All,Third party,3,76,0.0395
+200,Rights / Values,election integrity / security,2020,All,Democratic,15,372,0.0403
+200,Rights / Values,election integrity / security,2020,All,Independent,2,31,0.0645
+200,Rights / Values,election integrity / security,2020,All,Republican,6,359,0.0167
+200,Rights / Values,election integrity / security,2020,All,Third party,1,84,0.0119
+200,Rights / Values,election integrity / security,2022,All,Democratic,28,330,0.0848
+200,Rights / Values,election integrity / security,2022,All,Independent,3,28,0.1071
+200,Rights / Values,election integrity / security,2022,All,Republican,62,332,0.1867
+200,Rights / Values,election integrity / security,2022,All,Third party,3,53,0.0566
+200,Rights / Values,election integrity / security,2024,All,Democratic,30,334,0.0898
+200,Rights / Values,election integrity / security,2024,All,Independent,1,16,0.0625
+200,Rights / Values,election integrity / security,2024,All,Republican,55,348,0.158
+200,Rights / Values,election integrity / security,2024,All,Third party,3,66,0.0455
+200,Rights / Values,election integrity / security,2026,All,Democratic,19,405,0.0469
+200,Rights / Values,election integrity / security,2026,All,Independent,6,63,0.0952
+200,Rights / Values,election integrity / security,2026,All,Republican,56,354,0.1582
+200,Rights / Values,election integrity / security,2026,All,Third party,5,76,0.0658
 200,Security / Immigration,border,2020,All,Democratic,116,372,0.3118
 200,Security / Immigration,border,2020,All,Independent,12,31,0.3871
 200,Security / Immigration,border,2020,All,Republican,216,359,0.6017
@@ -6575,21 +6575,21 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Abortion,Roe v. Wade / Dobbs,2026,All,Independent,5,63,0.0794
 200,Abortion,Roe v. Wade / Dobbs,2026,All,Republican,7,354,0.0198
 200,Abortion,Roe v. Wade / Dobbs,2026,All,Third party,5,76,0.0658
-200,Abortion,abortion ban,2020,All,Democratic,5,372,0.0134
+200,Abortion,abortion ban,2020,All,Democratic,8,372,0.0215
 200,Abortion,abortion ban,2020,All,Independent,0,31,0.0
-200,Abortion,abortion ban,2020,All,Republican,3,359,0.0084
-200,Abortion,abortion ban,2020,All,Third party,0,84,0.0
-200,Abortion,abortion ban,2022,All,Democratic,29,330,0.0879
-200,Abortion,abortion ban,2022,All,Independent,0,28,0.0
-200,Abortion,abortion ban,2022,All,Republican,4,332,0.012
+200,Abortion,abortion ban,2020,All,Republican,8,359,0.0223
+200,Abortion,abortion ban,2020,All,Third party,1,84,0.0119
+200,Abortion,abortion ban,2022,All,Democratic,45,330,0.1364
+200,Abortion,abortion ban,2022,All,Independent,1,28,0.0357
+200,Abortion,abortion ban,2022,All,Republican,9,332,0.0271
 200,Abortion,abortion ban,2022,All,Third party,1,53,0.0189
-200,Abortion,abortion ban,2024,All,Democratic,59,334,0.1766
-200,Abortion,abortion ban,2024,All,Independent,0,16,0.0
-200,Abortion,abortion ban,2024,All,Republican,10,348,0.0287
-200,Abortion,abortion ban,2024,All,Third party,1,66,0.0152
-200,Abortion,abortion ban,2026,All,Democratic,32,405,0.079
-200,Abortion,abortion ban,2026,All,Independent,1,63,0.0159
-200,Abortion,abortion ban,2026,All,Republican,1,354,0.0028
+200,Abortion,abortion ban,2024,All,Democratic,78,334,0.2335
+200,Abortion,abortion ban,2024,All,Independent,1,16,0.0625
+200,Abortion,abortion ban,2024,All,Republican,15,348,0.0431
+200,Abortion,abortion ban,2024,All,Third party,2,66,0.0303
+200,Abortion,abortion ban,2026,All,Democratic,38,405,0.0938
+200,Abortion,abortion ban,2026,All,Independent,4,63,0.0635
+200,Abortion,abortion ban,2026,All,Republican,2,354,0.0056
 200,Abortion,abortion ban,2026,All,Third party,1,76,0.0132
 200,Abortion,pro-abortion,2020,All,Democratic,1,372,0.0027
 200,Abortion,pro-abortion,2020,All,Independent,0,31,0.0
@@ -6719,22 +6719,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Opponents / Politics,Democrats / Democratic Party,2026,All,Independent,29,63,0.4603
 200,Opponents / Politics,Democrats / Democratic Party,2026,All,Republican,154,354,0.435
 200,Opponents / Politics,Democrats / Democratic Party,2026,All,Third party,39,76,0.5132
-200,Economy / Class,economic growth,2020,All,Democratic,62,372,0.1667
+200,Economy / Class,economic growth,2020,All,Democratic,93,372,0.25
 200,Economy / Class,economic growth,2020,All,Independent,5,31,0.1613
-200,Economy / Class,economic growth,2020,All,Republican,73,359,0.2033
+200,Economy / Class,economic growth,2020,All,Republican,109,359,0.3036
 200,Economy / Class,economic growth,2020,All,Third party,5,84,0.0595
-200,Economy / Class,economic growth,2022,All,Democratic,57,330,0.1727
-200,Economy / Class,economic growth,2022,All,Independent,2,28,0.0714
-200,Economy / Class,economic growth,2022,All,Republican,58,332,0.1747
-200,Economy / Class,economic growth,2022,All,Third party,4,53,0.0755
-200,Economy / Class,economic growth,2024,All,Democratic,64,334,0.1916
+200,Economy / Class,economic growth,2022,All,Democratic,82,330,0.2485
+200,Economy / Class,economic growth,2022,All,Independent,3,28,0.1071
+200,Economy / Class,economic growth,2022,All,Republican,95,332,0.2861
+200,Economy / Class,economic growth,2022,All,Third party,5,53,0.0943
+200,Economy / Class,economic growth,2024,All,Democratic,86,334,0.2575
 200,Economy / Class,economic growth,2024,All,Independent,2,16,0.125
-200,Economy / Class,economic growth,2024,All,Republican,75,348,0.2155
-200,Economy / Class,economic growth,2024,All,Third party,12,66,0.1818
-200,Economy / Class,economic growth,2026,All,Democratic,50,405,0.1235
-200,Economy / Class,economic growth,2026,All,Independent,10,63,0.1587
-200,Economy / Class,economic growth,2026,All,Republican,83,354,0.2345
-200,Economy / Class,economic growth,2026,All,Third party,8,76,0.1053
+200,Economy / Class,economic growth,2024,All,Republican,107,348,0.3075
+200,Economy / Class,economic growth,2024,All,Third party,14,66,0.2121
+200,Economy / Class,economic growth,2026,All,Democratic,74,405,0.1827
+200,Economy / Class,economic growth,2026,All,Independent,12,63,0.1905
+200,Economy / Class,economic growth,2026,All,Republican,115,354,0.3249
+200,Economy / Class,economic growth,2026,All,Third party,9,76,0.1184
 200,Economy / Class,special interests,2020,All,Democratic,96,372,0.2581
 200,Economy / Class,special interests,2020,All,Independent,6,31,0.1935
 200,Economy / Class,special interests,2020,All,Republican,48,359,0.1337
@@ -7023,22 +7023,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Programs / Policy,public schools,2026,All,Independent,18,63,0.2857
 200,Programs / Policy,public schools,2026,All,Republican,50,354,0.1412
 200,Programs / Policy,public schools,2026,All,Third party,13,76,0.1711
-200,Programs / Policy,renewable energy,2020,All,Democratic,100,372,0.2688
+200,Programs / Policy,renewable energy,2020,All,Democratic,117,372,0.3145
 200,Programs / Policy,renewable energy,2020,All,Independent,7,31,0.2258
-200,Programs / Policy,renewable energy,2020,All,Republican,21,359,0.0585
-200,Programs / Policy,renewable energy,2020,All,Third party,9,84,0.1071
-200,Programs / Policy,renewable energy,2022,All,Democratic,77,330,0.2333
+200,Programs / Policy,renewable energy,2020,All,Republican,33,359,0.0919
+200,Programs / Policy,renewable energy,2020,All,Third party,13,84,0.1548
+200,Programs / Policy,renewable energy,2022,All,Democratic,90,330,0.2727
 200,Programs / Policy,renewable energy,2022,All,Independent,2,28,0.0714
-200,Programs / Policy,renewable energy,2022,All,Republican,17,332,0.0512
-200,Programs / Policy,renewable energy,2022,All,Third party,3,53,0.0566
-200,Programs / Policy,renewable energy,2024,All,Democratic,80,334,0.2395
-200,Programs / Policy,renewable energy,2024,All,Independent,4,16,0.25
-200,Programs / Policy,renewable energy,2024,All,Republican,25,348,0.0718
-200,Programs / Policy,renewable energy,2024,All,Third party,5,66,0.0758
-200,Programs / Policy,renewable energy,2026,All,Democratic,66,405,0.163
-200,Programs / Policy,renewable energy,2026,All,Independent,5,63,0.0794
-200,Programs / Policy,renewable energy,2026,All,Republican,11,354,0.0311
-200,Programs / Policy,renewable energy,2026,All,Third party,8,76,0.1053
+200,Programs / Policy,renewable energy,2022,All,Republican,32,332,0.0964
+200,Programs / Policy,renewable energy,2022,All,Third party,5,53,0.0943
+200,Programs / Policy,renewable energy,2024,All,Democratic,93,334,0.2784
+200,Programs / Policy,renewable energy,2024,All,Independent,5,16,0.3125
+200,Programs / Policy,renewable energy,2024,All,Republican,34,348,0.0977
+200,Programs / Policy,renewable energy,2024,All,Third party,6,66,0.0909
+200,Programs / Policy,renewable energy,2026,All,Democratic,77,405,0.1901
+200,Programs / Policy,renewable energy,2026,All,Independent,9,63,0.1429
+200,Programs / Policy,renewable energy,2026,All,Republican,19,354,0.0537
+200,Programs / Policy,renewable energy,2026,All,Third party,10,76,0.1316
 200,Programs / Policy,foreign policy / foreign affairs,2020,All,Democratic,75,372,0.2016
 200,Programs / Policy,foreign policy / foreign affairs,2020,All,Independent,2,31,0.0645
 200,Programs / Policy,foreign policy / foreign affairs,2020,All,Republican,41,359,0.1142
@@ -7711,22 +7711,22 @@ min_words,theme,term,year,office,party_group,candidates_using,candidates_analyze
 200,Economy / Class,manufacturing,2026,All,Independent,18,63,0.2857
 200,Economy / Class,manufacturing,2026,All,Republican,112,354,0.3164
 200,Economy / Class,manufacturing,2026,All,Third party,12,76,0.1579
-200,Economy / Class,innovation,2020,All,Democratic,81,372,0.2177
-200,Economy / Class,innovation,2020,All,Independent,6,31,0.1935
-200,Economy / Class,innovation,2020,All,Republican,82,359,0.2284
-200,Economy / Class,innovation,2020,All,Third party,8,84,0.0952
-200,Economy / Class,innovation,2022,All,Democratic,80,330,0.2424
-200,Economy / Class,innovation,2022,All,Independent,6,28,0.2143
-200,Economy / Class,innovation,2022,All,Republican,72,332,0.2169
-200,Economy / Class,innovation,2022,All,Third party,10,53,0.1887
-200,Economy / Class,innovation,2024,All,Democratic,97,334,0.2904
-200,Economy / Class,innovation,2024,All,Independent,5,16,0.3125
-200,Economy / Class,innovation,2024,All,Republican,70,348,0.2011
-200,Economy / Class,innovation,2024,All,Third party,17,66,0.2576
-200,Economy / Class,innovation,2026,All,Democratic,100,405,0.2469
-200,Economy / Class,innovation,2026,All,Independent,16,63,0.254
-200,Economy / Class,innovation,2026,All,Republican,92,354,0.2599
-200,Economy / Class,innovation,2026,All,Third party,19,76,0.25
+200,Economy / Class,innovation,2020,All,Democratic,127,372,0.3414
+200,Economy / Class,innovation,2020,All,Independent,7,31,0.2258
+200,Economy / Class,innovation,2020,All,Republican,116,359,0.3231
+200,Economy / Class,innovation,2020,All,Third party,12,84,0.1429
+200,Economy / Class,innovation,2022,All,Democratic,109,330,0.3303
+200,Economy / Class,innovation,2022,All,Independent,7,28,0.25
+200,Economy / Class,innovation,2022,All,Republican,92,332,0.2771
+200,Economy / Class,innovation,2022,All,Third party,12,53,0.2264
+200,Economy / Class,innovation,2024,All,Democratic,124,334,0.3713
+200,Economy / Class,innovation,2024,All,Independent,6,16,0.375
+200,Economy / Class,innovation,2024,All,Republican,94,348,0.2701
+200,Economy / Class,innovation,2024,All,Third party,22,66,0.3333
+200,Economy / Class,innovation,2026,All,Democratic,128,405,0.316
+200,Economy / Class,innovation,2026,All,Independent,20,63,0.3175
+200,Economy / Class,innovation,2026,All,Republican,109,354,0.3079
+200,Economy / Class,innovation,2026,All,Third party,22,76,0.2895
 200,Economy / Class,families,2020,All,Democratic,313,372,0.8414
 200,Economy / Class,families,2020,All,Independent,12,31,0.3871
 200,Economy / Class,families,2020,All,Republican,247,359,0.688
