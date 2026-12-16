@@ -323,7 +323,7 @@ function renderMethod(host) {
       <table class="hocount mtable mreasons"><caption>Why a Candidate Was Not Analyzed</caption>
         <thead><tr><th scope="col">Reason</th><th scope="col">Candidates</th><th scope="col">Definition</th></tr></thead>
         <tbody>${reasons.map(([s, def]) => `<tr><th scope="row">${REASON[s]}</th><td>${nf(is(s).length)}</td><td>${def}</td></tr>`).join("")}</tbody></table>`)}
-    ${sec("Choosing the Terms", `<p>A term is a word, phrase, or group name with a one-line meaning, such as “inflation.” Of the ${nf(all)} terms, 110 were chosen first. The other 65 were added after the first results, when a sample of text from campaign websites was read to identify terms to add.</p>`)}
+    ${sec("Choosing the Terms", `<p>A term is a word, phrase, or group name with a one-line meaning, such as “inflation.” Of the ${nf(all)} terms, 57 were chosen first. The other 118 were added after the first results, when a sample of text from campaign websites was read to identify terms to add.</p>`)}
     ${sec("Counting a Term", `<p>Each term counts its listed word forms, such as union and unionize, and skips phrases where the word means something else, such as credit union. These phrases were found by listing the words that most often come just before and after a term across all websites, and picking out pairings with another meaning that at least two candidates use. A use inside a name, such as the Inflation Reduction Act for “inflation,” still counts when the word keeps its meaning. A website uses a term if it has one counted use or more. <a href="${repo}/blob/main/tools/terms.toml">Every term’s words and skipped phrases</a> are public.</p><figure class="mfig"><img src="img/tagged-names.png" width="1084" height="610" alt="The page for “inflation” with its Tagged tab open: All Names, Inflation Reduction Act, Inflation Expansion Act, Inflation Prevention Act, Inflation and Recession Act, and REIN IN Inflation Act, each with a toggle and the share of Democratic and Republican websites that used it, beside the chart."><figcaption>The list of tagged names on the page for “inflation”</figcaption></figure>`)}
     ${sec("Checking the Counts by Hand", `<p>${read} counted uses, drawn at random, were checked by hand; ${right} had the intended meaning. <a href="${repo}/blob/main/results/hand_check.csv">Every use checked</a> is public.</p>`)}
     ${sec("Testing Differences", `<p>Differences were tested with Fisher’s exact test, with p values adjusted for the number of terms tested by the Benjamini-Hochberg method; a difference is called significant when its adjusted p value is below 0.05.</p>`)}
@@ -331,7 +331,7 @@ function renderMethod(host) {
       <li>Only ${Math.min(...shares)}% to ${Math.max(...shares)}% of candidates were analyzed, by year and party, and they were more often incumbents (${inc(an)}, against ${inc(out)} of the rest) and winners.</li>
       <li>Longer websites have more chances to use any term.</li>
       <li>The project measures whether a website uses a word, not why. A site that praises unions and one that attacks them count the same.</li>
-      <li>The first 110 terms were drawn up before any websites were counted, but the other 65 were added after the first results.</li></ul>`)}
+      <li>The first 57 terms were drawn up before any websites were counted, but the other 118 were added after the first results.</li></ul>`)}
     ${sec("Data and Code", `<p>The code and result tables are on <a href="${repo}">GitHub</a>.</p>`)}`;
 }
 
